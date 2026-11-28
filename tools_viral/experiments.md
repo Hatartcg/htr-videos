@@ -116,3 +116,24 @@ Caution: A rests on 3 cases (Magikarp, Charizard, $660K). If Charizard passes 1,
 Otaku IG n=38: 100% / 0 of 0 flyers / FA 0. Meta ads n=5: 60%, 0/2 (not reachable read-only this run — skipped).
 Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov.
 reel_score.py: new --hook-text flag (story words are read from it and from the file name).
+
+## 2026-11-28 — reel-coach (v11)
+New HTR IG row (Metricool pull 28 Nov 19:22 UTC): vs split (Rayquaza/Gengar · Merida/Pooh · Zed/Jinx), 27 Nov 18:32 → 1,484 at ~28 h
+(3-s 58.7%, avg 14.4 s, reach 1,147, likes 18, shares 0, saves 1; reel check 72% → right). Same 3 rounds as vs 24 Nov 21:32 — flew 3 days later.
+Updates: Charizard $990K news 281 at 2.3 d (did not fly — v10 story gate confirmed) · top10 1,647 · top5 1,311 · guess 25 Nov 1,613 ·
+Rayquaza vs 1,308 · news_ep32 1,208 (stalled). OH: Demon Slayer hoodie 27 Nov 19:07 → 107 (3-s 47.5%).
+
+Walk-forward HTR IG, n=64:
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v10 (with the new row) | 93.8% | 13/15 | 2 | missed: 30th UPC 17 Nov, vs 27 Nov (fatigue x0.35 → 30%) |
+| A fatigue window 3 → 2 days (profile rule fatigue_days) | 95.3% | 14/15 | 2 | SHIPPED v11 |
+| A1 FATIGUE_X 0.35 → 0.5 | 95.3% | 14/15 | 2 | rejected: same score, but vs lands at a thin margin and weakens every repeat |
+| A2 FATIGUE_X 0.6 | 92.2% | 14/15 | 4 | rejected (guess 26/28 Oct back as FA) |
+| C platform: original-footage evening challenge ignores fatigue (Instagram originality) | 92.2% | 14/15 | 4 | rejected (+2 FA) |
+| A + C | 92.2% | 14/15 | 4 | rejected |
+Every fatigued flop on record came 1–2 days after the same series (guess 25→26 Oct, 26→28 Oct); 3+ days apart flew (vs 24→27, guess 21→25).
+Caution: A rests on one case (vs 27 Nov). The 28 Nov 20:30 stream reel is series "guess" 3 days after guess 25 Nov — it tests A next run.
+Otaku IG n=39: 100% / 0 of 0 flyers / FA 0 (best OH ever 177). Meta ads: not reachable read-only this run — skipped.
+vidIQ platform refs: not refreshed this run.
+Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov.

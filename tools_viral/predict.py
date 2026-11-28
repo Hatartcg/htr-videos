@@ -40,8 +40,9 @@ STORY_KW = ("fake", "scam", "stolen", "fraud", "counterfeit", "betray", "مزي�
 EXTREME_P = 0.5   # v6 floor for a hook with an extreme dollar number (rule extreme_usd)  # pseudo-count: how strongly the format rate pulls a series with few posts
 
 
-def _fatigued(h, history):
-    return any(o is not h and o["series"] == h["series"] and 0 < (h["date"] - o["date"]).days <= FATIGUE_DAYS for o in history)
+def _fatigued(h, history, days=None):
+    days = days or FATIGUE_DAYS
+    return any(o is not h and o["series"] == h["series"] and 0 < (h["date"] - o["date"]).days <= days for o in history)
 
 
 def topics_of(text):
@@ -130,7 +131,12 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     # v4 (17 Nov 2026): learn the format and SERIES rates only from "fresh" posts (not fatigued). Fatigued
     # repeats (same series ≤ FATIGUE_DAYS after the last one) flopped for a known reason and were dragging the
     # format rate down, so a fresh, proven series (guess: 3/3 fresh posts flew) could never reach 70%.
-    fresh = [h for h in same if not _fatigued(h, past)] if rules.get("fatigue") else same
+    # v11 (28 Nov 2026): fatigue window is a profile rule ("fatigue_days", default FATIGUE_DAYS = 3). HTR IG uses 2:
+    # the vs split 27 Nov 18:32 (same 3 rounds + Rayquaza as vs 24 Nov, 3 days later) flew 1,484; every fatigued
+    # flop on record came 1–2 days after (guess 26 Oct 205, guess 28 Oct 216). Walk-forward n=64: 93.8% 13/15 FA2
+    # -> 95.3% 14/15 FA2. Rejected the same run: original-footage evening challenge ignores fatigue (92.2%, FA 4).
+    fd = rules.get("fatigue_days") or FATIGUE_DAYS
+    fresh = [h for h in same if not _fatigued(h, past, fd)] if rules.get("fatigue") else same
     kf, nf = sum(h["fly"] for h in fresh), len(fresh)
     p = (kf + 1) / (nf + 3)
     why = [f"نوع الفكرة «{LABELS.get(fmt, fmt)}»: طار {kf} من {nf} (بدون الحلقات المكررة ورا بعض) في هالحساب"
@@ -166,11 +172,11 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     if extreme:
         why.append(f"رقم صادم على أول فريم (${hook_usd:,.0f}): أخبار الكروت بنص مليون دولار وفوق تطير حتى قبل وقت المساء")
         # v9 (26 Nov 2026): HTR IG threshold 1M -> 500K: the $660K fake-slab Rayquaza news (24 Nov 13:04) flew 1,185.
-    recent = [h for h in past if h["series"] == series and 0 <= (post_date - h["date"]).days <= FATIGUE_DAYS] \
+    recent = [h for h in past if h["series"] == series and 0 <= (post_date - h["date"]).days <= fd] \
         if rules.get("fatigue") else []
     if recent:
         p *= FATIGUE_X
-        why.append(f"نفس السلسلة «{series}» نزلت قبل {min((post_date - h['date']).days for h in recent)} يوم: الجمهور يتشبع، أبعدها {FATIGUE_DAYS + 1} أيام")
+        why.append(f"نفس السلسلة «{series}» نزلت قبل {min((post_date - h['date']).days for h in recent)} يوم: الجمهور يتشبع، أبعدها {fd + 1} أيام")
     # v9 (26 Nov 2026): topic_fatigue is OFF in the HTR IG profile — the Rayquaza gold-vs-SIR it penalised flew
     # (1,279 at 48 h); walk-forward 90.0% 9/12 -> 91.7% 10/12 without it. Kept here for re-testing.
     tx = rules.get("topic_fatigue")
