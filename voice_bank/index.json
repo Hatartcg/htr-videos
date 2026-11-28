@@ -77,6 +77,13 @@
   "source": "dr_vo.mp3",
   "start": 14.97,
   "end": 15.92,
-  "approved": "rejected-by-hadi-18nov"
+  "approved": "REJECTED 18 Nov 2026 — use olaya_square_v2"
+ },
+ "olaya_square_v2": {
+  "file": "voice_bank/olaya_square_v2.mp3",
+  "text": "في أبحر الجنوبية في العُليا سكوير",
+  "source": "Hadi Recording_35 (1.66-3.88s) → ElevenLabs voice changer (Hadi HTR)",
+  "approved": "hadi 28 Nov 2026 «ممتاز»",
+  "use": "ALWAYS use this clip for the showroom location line; never TTS العليا"
  }
 }
