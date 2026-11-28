@@ -1,1 +1,1 @@
-olaya_sts.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/NWsGB1X1L9rcIRa3RuB9/mcKZGGHIhXd6b8HNCybF/content.mp3?Expires=1795903200&KeyName=assets-cdn-key-1&Signature=eT9cx6BDgNWGE2znOglunCenZ0Y=
+zoruna_sts.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/C7owiAk9V6ikUfz7bFKy/JPXVRxpYuVXEOMJfGagl/content.mp3?Expires=1795910400&KeyName=assets-cdn-key-1&Signature=KDqlAEyRrNwl7dHLPctaRKXncX4=
