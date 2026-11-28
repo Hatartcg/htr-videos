@@ -1,1 +1,1 @@
-gold_cz_dn.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/FP57ewbZfuFMxT1j9q9e/I3rKECX65paQYjGfkGy7/content.mp3?Expires=1795899600&KeyName=assets-cdn-key-1&Signature=Yh2RxZtrRl-QQlTyb7-b1Cri-Ec=
+olaya_sts.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/NWsGB1X1L9rcIRa3RuB9/mcKZGGHIhXd6b8HNCybF/content.mp3?Expires=1795903200&KeyName=assets-cdn-key-1&Signature=eT9cx6BDgNWGE2znOglunCenZ0Y=
