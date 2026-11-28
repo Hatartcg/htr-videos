@@ -1,3 +1,3 @@
-Sat Nov 28 20:38:10 UTC 2026
+Sat Nov 28 20:42:41 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-tail_check.mp3 FAIL match None cps 11.1 unclear [('أرض', np.float64(0.78)), ('أبحر', np.float64(0.67))] banned [] diff None
+tail_check2.mp3 FAIL match None cps 10.5 unclear [('في', np.float64(0.4)), ('أبحر', np.float64(0.77)), ('سكوار', np.float64(0.75))] banned [] diff None
