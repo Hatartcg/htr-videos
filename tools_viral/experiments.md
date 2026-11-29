@@ -137,3 +137,30 @@ Caution: A rests on one case (vs 27 Nov). The 28 Nov 20:30 stream reel is series
 Otaku IG n=39: 100% / 0 of 0 flyers / FA 0 (best OH ever 177). Meta ads: not reachable read-only this run — skipped.
 vidIQ platform refs: not refreshed this run.
 Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov.
+
+## 2026-11-29 — reel-coach (v12)
+New HTR IG row (Metricool pull 29 Nov 19:20 UTC): stream last-pack guess (June live clip, «فيه هِت ولا لا؟» A/B), 28 Nov 20:33 → 562 at ~26 h
+(3-s 51.5%, avg 10.1 s, reach 422, likes 9, shares 0, saves 0; reel check 83% → WRONG so far). Series guess, 3 days after guess 25 Nov.
+Updates: vs split 1,484 → 1,837 at 48 h · top10 1,675 · top5 1,319 · Rayquaza vs 1,312 · news_ep32 1,217 · OP-18 dead boxes 421 (7 d, final) ·
+news_ep33 286 · Digimon 185. OH: SD-01 deck 28 Nov 19:07 → 14 views (3-s 21.4%, worst of the month).
+
+Walk-forward HTR IG, n=65:
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v11 (with the new row) | 93.8% | 14/15 | 3 | new FA: stream guess 28 Nov (p 0.76) |
+| A revert fatigue window to 3 days | 93.8% | 13/15 | 2 | rejected (loses vs 27 Nov again) |
+| N new_series_prior 0.30 / 0.35 / 0.50 | 92.3 / 92.3 / 93.8% | 13 / 13 / 14 | 3 | rejected (0.30–0.35 lose first vs 23 Oct) |
+| B soft fatigue: 3 days apart x0.5 (1–2 days stay x0.35) | 95.4% | 14/15 | 2 | SHIPPED v12 |
+| B x0.40 / x0.45 | 93.8% | 13/15 | 2 | rejected (vs 27 Nov drops under 0.40) |
+| B x0.55 / x0.60 | 93.8% | 14/15 | 3 | rejected (stream guess stays FA) |
+| B with window 3–4 days | 93.8% | 13/15 | 2 | rejected (loses guess 1 Nov, 4 days after) |
+CAUTION: B works only at x0.5 (vs lands 0.43, stream guess 0.38, cut 0.40). It separates the two 3-day repeats by series strength
+(vs 3/3 fresh flew → raw 0.86; guess 4/6 → raw 0.76). Two cases — re-test every run, and drop it the moment one more 3-day case breaks it.
+Platform basis: Instagram spreads a viewer's feed across creators/topics, so near-repeats get a smaller first test pool
+(https://about.instagram.com/blog/announcements/instagram-ranking-explained). vidIQ concept search «stream clip: last pack, will it hit?»
+(29 Nov, 6 IG outliers 34K–902K, 4.8–56.9x median): ALL show the hit / raw reaction on screen; none makes the viewer guess first
+(6 rows in platform_refs.csv). Opening clips fly as reactions, not as guess games.
+Heads-up: guess 29 Nov 21:00 is now 1 day after the stream guess → v12 says 23% (was 76% without the stream row). It tests the
+series label next run: if it flies, the stream clip should be its own series (stream-guess), not guess.
+Otaku IG n=40: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped.
+Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov.

@@ -17,11 +17,13 @@
   "new_series_prior": 0.45,
   "edu_real_prior": 0.45,
   "extreme_mega": 2000000,
-  "fatigue_days": 2
+  "fatigue_days": 2,
+  "fatigue_soft_days": 3,
+  "fatigue_soft_x": 0.5
  },
  "fly_views": 1000,
  "fly_by": "views",
  "fly_rule": "Owner rule 16 Nov 2026: any reel under 1,000 views is rejected (ما بيفلير).",
  "platform_refs": "../platform_refs.csv",
- "rules_note": "v11 (28 Nov 2026): fatigue window 3 -> 2 days (fatigue_days). vs split 27 Nov 18:32 flew 1,484 three days after vs 24 Nov; fatigued flops were 1-2 days apart (guess 26/28 Oct). Walk-forward n=64: 93.8% 13/15 FA2 -> 95.3% 14/15 FA2. Previous: v10 (27 Nov 2026): extreme_usd floor ($500K+) now needs a STORY hook (fake/scam/theft, words in predict.STORY_KW) unless the number is >= $2M (extreme_mega). Charizard $990K bare-price news (26 Nov 13:08) got 239 views, 0 shares; Magikarp $1.1M 905; $660K fake-slab story 1,202 with 14 shares. Walk-forward n=63: 92.1% 13/14 FA4 -> 95.2% 13/14 FA2. Previous: v9 (26 Nov 2026): topic_fatigue removed (the Rayquaza vs it penalised flew 1,279 at 48 h); extreme_usd 1,000,000 -> 500,000 ($660K fake-slab news flew 1,185 at 13:04). Walk-forward n=60: 90.0% 9/12 FA3 -> 93.3% 11/12 FA3."
+ "rules_note": "v12 (29 Nov 2026): soft fatigue — same series 3 days apart gets x0.5 (1–2 days still x0.35). vs split 27 Nov flew 1,837 at 3 days (strong series survives), stream last-pack guess 28 Nov 562 at 3 days did not. Walk-forward n=65: 93.8% 14/15 FA3 -> 95.4% 14/15 FA2. CAUTION: only x0.5 works (0.45 loses vs, 0.55 keeps the FA) — re-test every run. Previous: v11 (28 Nov 2026): fatigue window 3 -> 2 days (fatigue_days). vs split 27 Nov 18:32 flew 1,484 three days after vs 24 Nov; fatigued flops were 1-2 days apart (guess 26/28 Oct). Walk-forward n=64: 93.8% 13/15 FA2 -> 95.3% 14/15 FA2. Previous: v10 (27 Nov 2026): extreme_usd floor ($500K+) now needs a STORY hook (fake/scam/theft, words in predict.STORY_KW) unless the number is >= $2M (extreme_mega). Charizard $990K bare-price news (26 Nov 13:08) got 239 views, 0 shares; Magikarp $1.1M 905; $660K fake-slab story 1,202 with 14 shares. Walk-forward n=63: 92.1% 13/14 FA4 -> 95.2% 13/14 FA2. Previous: v9 (26 Nov 2026): topic_fatigue removed (the Rayquaza vs it penalised flew 1,279 at 48 h); extreme_usd 1,000,000 -> 500,000 ($660K fake-slab news flew 1,185 at 13:04). Walk-forward n=60: 90.0% 9/12 FA3 -> 93.3% 11/12 FA3."
 }

@@ -177,6 +177,17 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     if recent:
         p *= FATIGUE_X
         why.append(f"نفس السلسلة «{series}» نزلت قبل {min((post_date - h['date']).days for h in recent)} يوم: الجمهور يتشبع، أبعدها {fd + 1} أيام")
+    sd, sx = rules.get("fatigue_soft_days"), rules.get("fatigue_soft_x")
+    soft = [h for h in past if h["series"] == series and fd < (post_date - h["date"]).days <= sd] \
+        if (rules.get("fatigue") and sd and sx and not recent) else []
+    if soft:
+        # v12 (29 Nov 2026): fatigue fades instead of switching off. Same series 1–2 days apart: x0.35 (guess 26/28 Oct
+        # flopped); 3 days apart: a half penalty. At 3 days one repeat flew (vs split 27 Nov, 1,484 → 1,837) and one did
+        # not (stream last-pack guess 28 Nov, 562). Instagram's ranking spreads a viewer's feed across creators and
+        # topics, so a near-repeat gets a smaller first test pool — the penalty shrinks as the gap grows.
+        p *= sx
+        why.append(f"نفس السلسلة «{series}» نزلت قبل {min((post_date - h['date']).days for h in soft)} أيام: تشبّع خفيف، الأفضل {sd + 1} أيام")
+        recent = soft
     # v9 (26 Nov 2026): topic_fatigue is OFF in the HTR IG profile — the Rayquaza gold-vs-SIR it penalised flew
     # (1,279 at 48 h); walk-forward 90.0% 9/12 -> 91.7% 10/12 without it. Kept here for re-testing.
     tx = rules.get("topic_fatigue")
