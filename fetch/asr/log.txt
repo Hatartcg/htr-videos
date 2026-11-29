@@ -1,8 +1,4 @@
-Sun Nov 29 05:17:02 UTC 2026
+Sun Nov 29 05:22:27 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-t1130_n_a.mp3 FAIL match 0.4 cps 7.7 unclear [('لكن', np.float64(0.23)), ('ثلاثمية', np.float64(0.79)), ('وسبع', np.float64(0.5))] banned [] diff [{'op': 'insert', 'expected': '', 'heard': 'لكن'}, {'op': 'replace', 'expected': 'وثمانين', 'heard': 'وسبع'}]
-t1130_ns_a.mp3 FAIL match 0.0 cps 7.3 unclear [('اشتركوا', np.float64(0.75))] banned [] diff [{'op': 'replace', 'expected': 'ثلاثميه وثمانين', 'heard': 'اشتركوه في القناه'}]
-t1130_n_c.mp3 FAIL match 0.5 cps 6.1 unclear [('ستمية', np.float64(0.44)), ('وثلاثة', np.float64(0.77))] banned [] diff [{'op': 'replace', 'expected': 'وثلطعش', 'heard': 'وثلاثه'}]
-t1130_ns_c.mp3 FAIL match 0.0 cps 5.7 unclear [('كدش', np.float64(0.41)), ('ستميل', np.float64(0.48))] banned [] diff [{'op': 'replace', 'expected': 'ستميه وثلطعش', 'heard': 'كدش ستميل تبقي'}]
-t1130_n_d.mp3 FAIL match 0.5 cps 7.7 unclear [('ثمانمية', np.float64(0.74))] banned [] diff [{'op': 'replace', 'expected': 'ثمنميه', 'heard': 'ثمانميه'}]
-t1130_ns_d.mp3 FAIL match 0.5 cps 6.7 unclear [('ثمانمية', np.float64(0.74))] banned [] diff [{'op': 'replace', 'expected': 'ثمنميه', 'heard': 'ثمانميه'}]
+t1130_w_a.mp3 FAIL match 0.0 cps 3.9 unclear [('راكن', np.float64(0.72))] banned [] diff [{'op': 'replace', 'expected': 'ثلاثميه وثمانين', 'heard': 'راكن 380'}]
+t1130_w_c.mp3 FAIL match 0.0 cps 1.8 unclear [] banned [] diff [{'op': 'replace', 'expected': 'ستميه وثلطعش', 'heard': '613'}]

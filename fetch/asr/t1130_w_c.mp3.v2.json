@@ -1,0 +1,24 @@
+{
+ "file": "t1130_w_c.mp3",
+ "words": [
+  {
+   "w": "613",
+   "s": 0.0,
+   "e": 1.64,
+   "p": 0.82
+  }
+ ],
+ "heard": "613",
+ "unclear": [],
+ "banned": [],
+ "chars_per_sec": 1.8,
+ "match": 0.0,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "ستميه وثلطعش",
+   "heard": "613"
+  }
+ ],
+ "verdict": "FAIL"
+}
