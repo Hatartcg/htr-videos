@@ -1,3 +1,1 @@
-oh1130_st27_og.webp https://cdn.files.salla.network/products/1990851668/10a8d2cb-ae17-49aa-a450-41fd96bce6fa-original.webp
-oh1130_st25_og.webp https://cdn.files.salla.network/products/1990851668/8c90034c-a82f-4799-a3d7-b218dfb1d5ff-original.webp
-oh1130_st28_og.webp https://cdn.files.salla.network/products/1990851668/da066df8-8963-49b4-9c7b-d94b790630c8-original.webp
+oh1130_st27_v2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/Z7hQQEMgbNQUhPGeEXbn/oJn060FbamMHV4DKRMIg/content.mp3?Expires=1795935600&KeyName=assets-cdn-key-1&Signature=kxEjsFtrOj1Ulhi5kBpojm9wrKM=
