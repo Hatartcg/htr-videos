@@ -1,12 +1,1 @@
-t1130_mamo_r.json https://tcgcsv.com/tcgplayer/2/24707/prices
-t1130_im_714655.jpg https://tcgplayer-cdn.tcgplayer.com/product/714655_in_1000x1000.jpg
-t1130_im_714657.jpg https://tcgplayer-cdn.tcgplayer.com/product/714657_in_1000x1000.jpg
-t1130_im_714674.jpg https://tcgplayer-cdn.tcgplayer.com/product/714674_in_1000x1000.jpg
-t1130_im_714673.jpg https://tcgplayer-cdn.tcgplayer.com/product/714673_in_1000x1000.jpg
-t1130_im_714661.jpg https://tcgplayer-cdn.tcgplayer.com/product/714661_in_1000x1000.jpg
-t1130_im_714658.jpg https://tcgplayer-cdn.tcgplayer.com/product/714658_in_1000x1000.jpg
-t1130_im_714656.jpg https://tcgplayer-cdn.tcgplayer.com/product/714656_in_1000x1000.jpg
-t1130_im_714660.jpg https://tcgplayer-cdn.tcgplayer.com/product/714660_in_1000x1000.jpg
-t1130_im_714659.jpg https://tcgplayer-cdn.tcgplayer.com/product/714659_in_1000x1000.jpg
-t1130_im_714672.jpg https://tcgplayer-cdn.tcgplayer.com/product/714672_in_1000x1000.jpg
-t1130_im_714667.jpg https://tcgplayer-cdn.tcgplayer.com/product/714667_in_1000x1000.jpg
+t1130_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/HWu91RFSV44AbTJtySU1/f989ZiaBVanejygljtAg/content.mp3?Expires=1795939200&KeyName=assets-cdn-key-1&Signature=N2Oqfzw49M0ojZFZ_SIMej4JHew=
