@@ -1,1 +1,8 @@
-ep35_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/IQw6IgZqN2jZ1T7v1hx5/KlwYntEp9p3XH3YiRLXx/content.mp3?Expires=1795932000&KeyName=assets-cdn-key-1&Signature=k5ZS_mSR37XyA18bDgk4BPFzN8A=
+t5r_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/F1idVkHzPpX1K36z5Vok/1vpGFXZ0PFZulbzs6Awy/content.mp3?Expires=1795932000&KeyName=assets-cdn-key-1&Signature=0Kg0_XDwsIbWCaVS6hqbfi-RNcw=
+dua_cta.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/5OEEt1tSrtwKqYYS0NdR/emfUxeqZnAaqENTFw8I9/content.mp3?Expires=1795932000&KeyName=assets-cdn-key-1&Signature=tbw5dJgDj9Qw9ijAdbAFNHc2k18=
+t5r_exodia.jpg https://tcgplayer-cdn.tcgplayer.com/product/21954_in_1000x1000.jpg
+t5r_koby.jpg https://tcgplayer-cdn.tcgplayer.com/product/535277_in_1000x1000.jpg
+t5r_shinx.jpg https://tcgplayer-cdn.tcgplayer.com/product/153105_in_1000x1000.jpg
+t5r_poly.jpg https://tcgplayer-cdn.tcgplayer.com/product/22308_in_1000x1000.jpg
+t5r_jinx.jpg https://tcgplayer-cdn.tcgplayer.com/product/653098_in_1000x1000.jpg
+n35_ariel.jpg https://tcgplayer-cdn.tcgplayer.com/product/651123_in_1000x1000.jpg
