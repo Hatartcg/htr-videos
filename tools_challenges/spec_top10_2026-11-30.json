@@ -1,0 +1,87 @@
+{
+ "set_title": "MAGNIFICENT MONSTERS",
+ "set_short": "MAGNIFICENT MONSTERS",
+ "game": "YU-GI-OH! TCG",
+ "source": "سعر السوق في TCGplayer · 28 نوفمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "cards": [
+  {
+   "price": 211.89,
+   "name": "CYBERSE CONTRACT WITCH",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN018",
+   "img": "/home/claude/t10/img/t1130_im_714672.jpg"
+  },
+  {
+   "price": 225.4,
+   "name": "FAVORITE HERO FLAME WINGMAN",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN005",
+   "img": "/home/claude/t10/img/t1130_im_714659.jpg"
+  },
+  {
+   "price": 252.38,
+   "name": "WINGED KURIBOH SABATIEL LV10",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN006",
+   "img": "/home/claude/t10/img/t1130_im_714660.jpg"
+  },
+  {
+   "price": 337.09,
+   "name": "KURIBOH - MULTIPLY!",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN002",
+   "img": "/home/claude/t10/img/t1130_im_714656.jpg"
+  },
+  {
+   "price": 347.55,
+   "name": "FAVORITE HERO SHINING FLARE WINGMAN",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN004",
+   "img": "/home/claude/t10/img/t1130_im_714658.jpg"
+  },
+  {
+   "price": 379.73,
+   "name": "STARDUST DRAGON - VICTIM SANCTUARY",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN007",
+   "img": "/home/claude/t10/img/t1130_im_714661.jpg"
+  },
+  {
+   "price": 436.5,
+   "name": "SKY STRIKER MECHA - WIDOW ANCHOR",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN019",
+   "img": "/home/claude/t10/img/t1130_im_714673.jpg"
+  },
+  {
+   "price": 612.78,
+   "name": "SKY STRIKER MOBILIZE - LINKAGE!",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN020",
+   "img": "/home/claude/t10/img/t1130_im_714674.jpg"
+  },
+  {
+   "price": 819.7,
+   "name": "DARK MAGICAL CURTAIN",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN003",
+   "img": "/home/claude/t10/img/t1130_im_714657.jpg"
+  },
+  {
+   "price": 1019.66,
+   "name": "DARK MAGICIAN, THE PHARAOH'S SERVANT",
+   "rarity": "Starlight Rare · 1st Edition · MAMO-EN001",
+   "img": "/home/claude/t10/img/t1130_im_714655.jpg"
+  }
+ ],
+ "timing": {
+  "intro": 5.7,
+  "dur": [
+   3.2333333333333334,
+   3.566666666666667,
+   5.366666666666666,
+   4.266666666666667,
+   3.6,
+   4.0,
+   5.533333333333333,
+   4.2,
+   4.133333333333334
+  ],
+  "mystery": 7.8,
+  "cta": 6.1,
+  "end": 2.8,
+  "ib": 2.85
+ }
+}
