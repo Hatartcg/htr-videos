@@ -1,13 +1,13 @@
 {
  "dates": [
-  "2026-11-17",
-  "2026-11-19",
   "2026-11-21",
   "2026-11-23",
-  "2026-11-24"
+  "2026-11-25",
+  "2026-11-27",
+  "2026-11-28"
  ],
- "last": "2026-11-24",
- "d7": "2026-11-17",
+ "last": "2026-11-28",
+ "d7": "2026-11-21",
  "movers": {
   "Pokemon": [
    {
@@ -22,112 +22,93 @@
     "productId": 107000,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/107000_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 200.0,
-     "2026-11-19": 200.0,
      "2026-11-21": 200.0,
      "2026-11-23": 749.0,
-     "2026-11-24": 749.0
+     "2026-11-25": 749.0,
+     "2026-11-27": 749.0,
+     "2026-11-28": 749.0
     }
    },
    {
-    "pct": 211.3,
-    "before": 128.48,
-    "now": 400.0,
-    "name": "Rayquaza C - 8/147 (Cracked Ice)",
-    "number": "008/147",
-    "rarity": "Promo",
-    "sub": "Holofoil",
-    "set": "Miscellaneous Cards & Products",
-    "productId": 164231,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/164231_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 128.48,
-     "2026-11-19": 128.48,
-     "2026-11-21": 400.0,
-     "2026-11-23": 400.0,
-     "2026-11-24": 400.0
-    }
-   },
-   {
-    "pct": 175.3,
-    "before": 5.8,
-    "now": 15.97,
-    "name": "Floatzel",
-    "number": "16/95",
+    "pct": 268.8,
+    "before": 7.57,
+    "now": 27.92,
+    "name": "Sudowoodo",
+    "number": "35/123",
     "rarity": "Rare",
     "sub": "Reverse Holofoil",
-    "set": "Unleashed",
-    "productId": 85515,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/85515_in_1000x1000.jpg",
+    "set": "Mysterious Treasures",
+    "productId": 89594,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/89594_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 5.8,
-     "2026-11-19": 10.04,
-     "2026-11-21": 10.04,
-     "2026-11-23": 15.97,
-     "2026-11-24": 15.97
+     "2026-11-21": 7.57,
+     "2026-11-23": 7.57,
+     "2026-11-25": 7.57,
+     "2026-11-27": 7.57,
+     "2026-11-28": 27.92
     }
    },
    {
-    "pct": 164.2,
-    "before": 8.99,
-    "now": 23.75,
-    "name": "Moomoo Milk",
-    "number": "94/123",
+    "pct": 203.2,
+    "before": 99.98,
+    "now": 303.17,
+    "name": "Shinx - 98/123",
+    "number": "098/123",
+    "rarity": "Promo",
+    "sub": "Normal",
+    "set": "Countdown Calendar Promos",
+    "productId": 153105,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/153105_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 99.98,
+     "2026-11-23": 99.98,
+     "2026-11-25": 99.98,
+     "2026-11-27": 303.17,
+     "2026-11-28": 303.17
+    }
+   },
+   {
+    "pct": 200.0,
+    "before": 12.0,
+    "now": 36.0,
+    "name": "Bagon",
+    "number": "52/107",
+    "rarity": "Common",
+    "sub": "Reverse Holofoil",
+    "set": "EX Deoxys",
+    "productId": 83695,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/83695_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 12.0,
+     "2026-11-23": 12.0,
+     "2026-11-25": 36.0,
+     "2026-11-27": 36.0,
+     "2026-11-28": 36.0
+    }
+   },
+   {
+    "pct": 188.6,
+    "before": 9.14,
+    "now": 26.38,
+    "name": "Oran Berry",
+    "number": "80/106",
     "rarity": "Uncommon",
     "sub": "Reverse Holofoil",
-    "set": "HeartGold SoulSilver",
-    "productId": 87576,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/87576_in_1000x1000.jpg",
+    "set": "EX Emerald",
+    "productId": 87889,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/87889_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 8.99,
-     "2026-11-19": 23.75,
-     "2026-11-21": 23.75,
-     "2026-11-23": 23.75,
-     "2026-11-24": 23.75
+     "2026-11-21": 9.14,
+     "2026-11-23": 9.14,
+     "2026-11-25": 9.14,
+     "2026-11-27": 26.38,
+     "2026-11-28": 26.38
     }
    },
    {
-    "pct": 162.0,
-    "before": 101.46,
-    "now": 265.83,
-    "name": "Dark Charizard (4)",
-    "number": "04/82",
-    "rarity": "Holo Rare",
-    "sub": "1st Edition Holofoil",
-    "set": "Team Rocket",
-    "productId": 84572,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/84572_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 101.46,
-     "2026-11-19": 152.92,
-     "2026-11-21": 152.92,
-     "2026-11-23": 265.83,
-     "2026-11-24": 265.83
-    }
-   },
-   {
-    "pct": 142.9,
-    "before": 82.33,
-    "now": 200.0,
-    "name": "Kabuto",
-    "number": "037/144",
-    "rarity": "Uncommon",
-    "sub": "Reverse Holofoil",
-    "set": "Skyridge",
-    "productId": 86379,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/86379_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 82.33,
-     "2026-11-19": 200.0,
-     "2026-11-21": 200.0,
-     "2026-11-23": 200.0,
-     "2026-11-24": 200.0
-    }
-   },
-   {
-    "pct": 140.0,
+    "pct": 168.1,
     "before": 13.4,
-    "now": 32.16,
+    "now": 35.93,
     "name": "Jirachi - 2018 (Magnus Pedersen)",
     "number": "XY67",
     "rarity": "Promo",
@@ -136,11 +117,68 @@
     "productId": 481978,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/481978_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 13.4,
-     "2026-11-19": 13.4,
      "2026-11-21": 13.4,
      "2026-11-23": 32.16,
-     "2026-11-24": 32.16
+     "2026-11-25": 35.93,
+     "2026-11-27": 35.93,
+     "2026-11-28": 35.93
+    }
+   },
+   {
+    "pct": 158.5,
+    "before": 87.04,
+    "now": 225.0,
+    "name": "Light Azumarill",
+    "number": "013/105",
+    "rarity": "Holo Rare",
+    "sub": "1st Edition Holofoil",
+    "set": "Neo Destiny",
+    "productId": 86735,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/86735_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 87.04,
+     "2026-11-23": 87.04,
+     "2026-11-25": 225.0,
+     "2026-11-27": 225.0,
+     "2026-11-28": 225.0
+    }
+   },
+   {
+    "pct": 157.2,
+    "before": 34.99,
+    "now": 90.0,
+    "name": "Togepi",
+    "number": "114/147",
+    "rarity": "Common",
+    "sub": "Reverse Holofoil",
+    "set": "Aquapolis",
+    "productId": 89931,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/89931_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 34.99,
+     "2026-11-23": 34.99,
+     "2026-11-25": 34.99,
+     "2026-11-27": 90.0,
+     "2026-11-28": 90.0
+    }
+   },
+   {
+    "pct": 150.0,
+    "before": 99.99,
+    "now": 250.0,
+    "name": "Magneton (H18)",
+    "number": "H18/H32",
+    "rarity": "Holo Rare",
+    "sub": "Holofoil",
+    "set": "Skyridge",
+    "productId": 87095,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/87095_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 99.99,
+     "2026-11-23": 99.99,
+     "2026-11-25": 99.99,
+     "2026-11-27": 250.0,
+     "2026-11-28": 250.0
     }
    },
    {
@@ -155,49 +193,49 @@
     "productId": 107001,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/107001_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 379.98,
-     "2026-11-19": 379.98,
      "2026-11-21": 379.98,
      "2026-11-23": 379.98,
-     "2026-11-24": 899.0
+     "2026-11-25": 899.0,
+     "2026-11-27": 899.0,
+     "2026-11-28": 899.0
     }
    },
    {
-    "pct": 123.3,
-    "before": 11.19,
-    "now": 24.99,
-    "name": "Swirlix - 9/12",
-    "number": "009/012",
-    "rarity": "Promo",
-    "sub": "Holofoil",
-    "set": "McDonald's Promos 2014",
-    "productId": 110414,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/110414_in_1000x1000.jpg",
+    "pct": 124.6,
+    "before": 17.26,
+    "now": 38.77,
+    "name": "Shinx",
+    "number": "118/146",
+    "rarity": "Common",
+    "sub": "Reverse Holofoil",
+    "set": "Legends Awakened",
+    "productId": 89174,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/89174_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 11.19,
-     "2026-11-19": 11.19,
-     "2026-11-21": 11.19,
-     "2026-11-23": 24.99,
-     "2026-11-24": 24.99
+     "2026-11-21": 17.26,
+     "2026-11-23": 17.26,
+     "2026-11-25": 17.26,
+     "2026-11-27": 38.77,
+     "2026-11-28": 38.77
     }
    },
    {
-    "pct": 117.7,
-    "before": 16.53,
-    "now": 35.99,
-    "name": "Fire Energy (2024)",
-    "number": "010",
-    "rarity": "Promo",
-    "sub": "Holofoil",
-    "set": "Professor Program Promos",
-    "productId": 604500,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/604500_in_1000x1000.jpg",
+    "pct": 123.5,
+    "before": 108.25,
+    "now": 241.99,
+    "name": "Duskull (Shiny)",
+    "number": "SH2",
+    "rarity": "Shiny Holo Rare",
+    "sub": "Reverse Holofoil",
+    "set": "Stormfront",
+    "productId": 85054,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/85054_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 16.53,
-     "2026-11-19": 35.99,
-     "2026-11-21": 35.99,
-     "2026-11-23": 35.99,
-     "2026-11-24": 35.99
+     "2026-11-21": 108.25,
+     "2026-11-23": 108.25,
+     "2026-11-25": 241.99,
+     "2026-11-27": 241.99,
+     "2026-11-28": 241.99
     }
    },
    {
@@ -212,323 +250,190 @@
     "productId": 88087,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/88087_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 55.28,
-     "2026-11-19": 55.28,
      "2026-11-21": 55.28,
      "2026-11-23": 119.95,
-     "2026-11-24": 119.95
+     "2026-11-25": 119.95,
+     "2026-11-27": 119.95,
+     "2026-11-28": 119.95
     }
    },
    {
-    "pct": 107.4,
-    "before": 67.5,
-    "now": 139.99,
-    "name": "Plusle",
-    "number": "8/97",
-    "rarity": "Holo Rare",
+    "pct": 114.3,
+    "before": 140.0,
+    "now": 300.0,
+    "name": "Raichu ex",
+    "number": "97/106",
+    "rarity": "Ultra Rare",
+    "sub": "Holofoil",
+    "set": "EX Emerald",
+    "productId": 88526,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/88526_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 140.0,
+     "2026-11-23": 140.0,
+     "2026-11-25": 140.0,
+     "2026-11-27": 140.0,
+     "2026-11-28": 300.0
+    }
+   },
+   {
+    "pct": 110.1,
+    "before": 71.39,
+    "now": 150.0,
+    "name": "Misdreavus",
+    "number": "039/144",
+    "rarity": "Uncommon",
     "sub": "Reverse Holofoil",
-    "set": "EX Dragon",
-    "productId": 88161,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/88161_in_1000x1000.jpg",
+    "set": "Skyridge",
+    "productId": 87502,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/87502_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 67.5,
-     "2026-11-19": 67.5,
-     "2026-11-21": 91.66,
-     "2026-11-23": 91.66,
-     "2026-11-24": 139.99
-    }
-   },
-   {
-    "pct": 98.8,
-    "before": 30.18,
-    "now": 59.99,
-    "name": "Professor's Research [Professor Elm] - 123/131",
-    "number": "123/131",
-    "rarity": "Promo",
-    "sub": "Reverse Holofoil",
-    "set": "Professor Program Promos",
-    "productId": 722818,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722818_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 30.18,
-     "2026-11-19": 30.18,
-     "2026-11-21": 59.99,
-     "2026-11-23": 59.99,
-     "2026-11-24": 59.99
-    }
-   },
-   {
-    "pct": 92.3,
-    "before": 16.78,
-    "now": 32.26,
-    "name": "Dark Ariados",
-    "number": "017/105",
-    "rarity": "Rare",
-    "sub": "1st Edition",
-    "set": "Neo Destiny",
-    "productId": 84566,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/84566_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 16.78,
-     "2026-11-19": 16.78,
-     "2026-11-21": 16.78,
-     "2026-11-23": 16.78,
-     "2026-11-24": 32.26
-    }
-   },
-   {
-    "pct": 90.5,
-    "before": 1050.0,
-    "now": 1999.99,
-    "name": "Mewtwo (Delta Species)",
-    "number": "12/113",
-    "rarity": "Holo Rare",
-    "sub": "Reverse Holofoil",
-    "set": "EX Delta Species",
-    "productId": 87425,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/87425_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 1050.0,
-     "2026-11-19": 1050.0,
-     "2026-11-21": 1999.99,
-     "2026-11-23": 1999.99,
-     "2026-11-24": 1999.99
+     "2026-11-21": 71.39,
+     "2026-11-23": 71.39,
+     "2026-11-25": 71.39,
+     "2026-11-27": 150.0,
+     "2026-11-28": 150.0
     }
    }
   ],
   "One Piece": [
    {
-    "pct": 114.9,
-    "before": 8.07,
-    "now": 17.34,
-    "name": "Nefeltari Vivi (024)",
-    "number": "EB03-024",
-    "rarity": "SR",
-    "sub": "Foil",
-    "set": "Extra Booster: One Piece Heroines Edition",
-    "productId": 672767,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/672767_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 8.07,
-     "2026-11-19": 9.38,
-     "2026-11-21": 15.03,
-     "2026-11-23": 18.15,
-     "2026-11-24": 17.34
-    }
-   },
-   {
-    "pct": 63.6,
-    "before": 16.11,
-    "now": 26.35,
-    "name": "Nami",
-    "number": "EB02-017",
-    "rarity": "R",
-    "sub": "Foil",
-    "set": "Extra Booster: Anime 25th Collection",
-    "productId": 629110,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/629110_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 16.11,
-     "2026-11-19": 16.1,
-     "2026-11-21": 18.27,
-     "2026-11-23": 22.05,
-     "2026-11-24": 26.35
-    }
-   },
-   {
-    "pct": 48.8,
-    "before": 15.29,
-    "now": 22.75,
-    "name": "Monkey.D.Luffy (119)",
-    "number": "OP05-119",
+    "pct": 121.5,
+    "before": 10.13,
+    "now": 22.44,
+    "name": "Monkey.D.Luffy (118)",
+    "number": "OP18-118",
     "rarity": "SEC",
     "sub": "Foil",
-    "set": "Awakening of the New Era",
-    "productId": 527024,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/527024_in_1000x1000.jpg",
+    "set": "The Dominance of God",
+    "productId": 733015,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733015_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 15.29,
-     "2026-11-19": 16.2,
-     "2026-11-21": 18.48,
-     "2026-11-23": 21.44,
-     "2026-11-24": 22.75
+     "2026-11-21": 10.13,
+     "2026-11-23": 15.22,
+     "2026-11-25": 17.35,
+     "2026-11-27": 22.84,
+     "2026-11-28": 22.44
     }
    },
    {
-    "pct": 45.0,
-    "before": 20.85,
-    "now": 30.23,
-    "name": "Mamaragan",
-    "number": "OP15-078",
+    "pct": 89.1,
+    "before": 10.59,
+    "now": 20.03,
+    "name": "Kalifa (Alternate Art)",
+    "number": "OP18-100",
     "rarity": "SR",
     "sub": "Foil",
-    "set": "Adventure on Kami's Island",
-    "productId": 685429,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685429_in_1000x1000.jpg",
+    "set": "The Dominance of God",
+    "productId": 735249,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735249_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 20.85,
-     "2026-11-19": 22.2,
-     "2026-11-21": 24.72,
-     "2026-11-23": 29.9,
-     "2026-11-24": 30.23
+     "2026-11-21": 10.59,
+     "2026-11-23": 12.33,
+     "2026-11-25": 15.06,
+     "2026-11-27": 16.03,
+     "2026-11-28": 20.03
     }
    },
    {
-    "pct": 43.1,
-    "before": 178.57,
-    "now": 255.5,
-    "name": "Tony Tony.Chopper (Online Regional 2024 Vol. 3)",
-    "number": "OP01-015",
-    "rarity": "UC",
-    "sub": "Normal",
-    "set": "One Piece Promotion Cards",
-    "productId": 585981,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/585981_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 178.57,
-     "2026-11-19": 178.57,
-     "2026-11-21": 183.71,
-     "2026-11-23": 255.5,
-     "2026-11-24": 255.5
-    }
-   },
-   {
-    "pct": 42.7,
-    "before": 104.79,
-    "now": 149.49,
-    "name": "Otama (Offline Regional 2023) [Finalist]",
-    "number": "OP01-006",
-    "rarity": "PR",
-    "sub": "Foil",
-    "set": "One Piece Promotion Cards",
-    "productId": 514165,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/514165_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 104.79,
-     "2026-11-19": 104.79,
-     "2026-11-21": 112.24,
-     "2026-11-23": 149.49,
-     "2026-11-24": 149.49
-    }
-   },
-   {
-    "pct": 33.2,
-    "before": 224.5,
-    "now": 299.0,
-    "name": "Crocodile (Online Regional 2023) [Finalist]",
-    "number": "OP02-053",
-    "rarity": "PR",
-    "sub": "Foil",
-    "set": "One Piece Promotion Cards",
-    "productId": 514035,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/514035_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 224.5,
-     "2026-11-19": 224.5,
-     "2026-11-21": 299.0,
-     "2026-11-23": 299.0,
-     "2026-11-24": 299.0
-    }
-   },
-   {
-    "pct": 32.5,
-    "before": 19.5,
-    "now": 25.84,
-    "name": "Roronoa Zoro",
-    "number": "OP11-016",
-    "rarity": "UC",
-    "sub": "Normal",
-    "set": "A Fist of Divine Speed Release Event Cards",
-    "productId": 634456,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/634456_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 19.5,
-     "2026-11-19": 25.93,
-     "2026-11-21": 25.93,
-     "2026-11-23": 25.84,
-     "2026-11-24": 25.84
-    }
-   },
-   {
-    "pct": 32.3,
-    "before": 46.74,
-    "now": 61.83,
-    "name": "Donquixote Doflamingo (029)",
-    "number": "OP05-029",
-    "rarity": "UC",
-    "sub": "Normal",
-    "set": "Awakening of the New Era: 1st Anniversary Tournament Cards",
-    "productId": 530906,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/530906_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 46.74,
-     "2026-11-19": 61.83,
-     "2026-11-21": 61.83,
-     "2026-11-23": 61.83,
-     "2026-11-24": 61.83
-    }
-   },
-   {
-    "pct": 30.3,
-    "before": 13.87,
-    "now": 18.07,
-    "name": "...Nothing...at All!!!",
-    "number": "OP06-096",
+    "pct": 86.0,
+    "before": 322.45,
+    "now": 599.9,
+    "name": "Koby (Treasure Cup)",
+    "number": "OP02-098",
     "rarity": "C",
-    "sub": "Normal",
-    "set": "Wings of the Captain Pre-Release Cards",
-    "productId": 541710,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/541710_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 13.87,
-     "2026-11-19": 13.87,
-     "2026-11-21": 17.36,
-     "2026-11-23": 17.36,
-     "2026-11-24": 18.07
-    }
-   },
-   {
-    "pct": 28.9,
-    "before": 110.03,
-    "now": 141.78,
-    "name": "Jozu (Championship 2023)",
-    "number": "OP02-008",
-    "rarity": "PR",
     "sub": "Foil",
     "set": "One Piece Promotion Cards",
-    "productId": 514044,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/514044_in_1000x1000.jpg",
+    "productId": 535277,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/535277_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 110.03,
-     "2026-11-19": 128.21,
-     "2026-11-21": 128.21,
-     "2026-11-23": 128.21,
-     "2026-11-24": 141.78
+     "2026-11-21": 322.45,
+     "2026-11-23": 322.45,
+     "2026-11-25": 599.9,
+     "2026-11-27": 599.9,
+     "2026-11-28": 599.9
     }
    },
    {
-    "pct": 23.7,
-    "before": 128.15,
-    "now": 158.57,
-    "name": "Portgas.D.Ace (CS 25-26 Celebration Pack)",
-    "number": "OP07-053",
+    "pct": 76.6,
+    "before": 9.57,
+    "now": 16.9,
+    "name": "Mr.4 & Miss.Merry Christmas (Alternate Art)",
+    "number": "OP18-051",
     "rarity": "R",
     "sub": "Foil",
-    "set": "One Piece Promotion Cards",
-    "productId": 649642,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/649642_in_1000x1000.jpg",
+    "set": "The Dominance of God",
+    "productId": 735160,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735160_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 128.15,
-     "2026-11-19": 158.57,
-     "2026-11-21": 158.57,
-     "2026-11-23": 158.57,
-     "2026-11-24": 158.57
+     "2026-11-21": 9.57,
+     "2026-11-23": 10.5,
+     "2026-11-25": 10.05,
+     "2026-11-27": 12.59,
+     "2026-11-28": 16.9
     }
    },
    {
-    "pct": 23.6,
-    "before": 16.66,
-    "now": 20.59,
+    "pct": 71.9,
+    "before": 10.88,
+    "now": 18.7,
+    "name": "Karoo (004) (Alternate Art)",
+    "number": "OP18-004",
+    "rarity": "R",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 735272,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735272_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 10.88,
+     "2026-11-23": 11.88,
+     "2026-11-25": 14.55,
+     "2026-11-27": 18.6,
+     "2026-11-28": 18.7
+    }
+   },
+   {
+    "pct": 68.4,
+    "before": 13.18,
+    "now": 22.2,
+    "name": "Franky (034) (Alternate Art)",
+    "number": "OP18-034",
+    "rarity": "SR",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 735159,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735159_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 13.18,
+     "2026-11-23": 14.24,
+     "2026-11-25": 15.04,
+     "2026-11-27": 23.83,
+     "2026-11-28": 22.2
+    }
+   },
+   {
+    "pct": 64.3,
+    "before": 124.48,
+    "now": 204.56,
+    "name": "I'll Make the Call (Alternate Art)",
+    "number": "OP18-096",
+    "rarity": "R",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 734013,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/734013_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 124.48,
+     "2026-11-23": 139.94,
+     "2026-11-25": 165.39,
+     "2026-11-27": 192.42,
+     "2026-11-28": 204.56
+    }
+   },
+   {
+    "pct": 63.0,
+    "before": 16.29,
+    "now": 26.55,
     "name": "Monkey.D.Luffy (OP05-119) (Reprint)",
     "number": "OP05-119",
     "rarity": "SEC",
@@ -537,70 +442,222 @@
     "productId": 594325,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/594325_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 16.66,
-     "2026-11-19": 15.96,
      "2026-11-21": 16.29,
      "2026-11-23": 18.84,
-     "2026-11-24": 20.59
+     "2026-11-25": 22.03,
+     "2026-11-27": 26.33,
+     "2026-11-28": 26.55
     }
    },
    {
-    "pct": 20.7,
-    "before": 32.44,
-    "now": 39.14,
-    "name": "Shachi & Penguin (CS 26-27 Celebration Pack)",
-    "number": "ST10-008",
-    "rarity": "C",
-    "sub": "Foil",
-    "set": "One Piece Promotion Cards",
-    "productId": 710245,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/710245_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 32.44,
-     "2026-11-19": 32.44,
-     "2026-11-21": 39.14,
-     "2026-11-23": 39.14,
-     "2026-11-24": 39.14
-    }
-   },
-   {
-    "pct": 18.9,
-    "before": 15.57,
-    "now": 18.52,
-    "name": "Sanji & Pudding",
-    "number": "EB02-035",
-    "rarity": "SR",
+    "pct": 62.5,
+    "before": 18.27,
+    "now": 29.68,
+    "name": "Nami",
+    "number": "EB02-017",
+    "rarity": "R",
     "sub": "Foil",
     "set": "Extra Booster: Anime 25th Collection",
-    "productId": 629131,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/629131_in_1000x1000.jpg",
+    "productId": 629110,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/629110_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 15.57,
-     "2026-11-19": 15.52,
-     "2026-11-21": 16.35,
-     "2026-11-23": 18.21,
-     "2026-11-24": 18.52
+     "2026-11-21": 18.27,
+     "2026-11-23": 22.05,
+     "2026-11-25": 28.37,
+     "2026-11-27": 30.41,
+     "2026-11-28": 29.68
+    }
+   },
+   {
+    "pct": 61.9,
+    "before": 30.49,
+    "now": 49.36,
+    "name": "Nico Robin (Alternate Art)",
+    "number": "OP18-031",
+    "rarity": "SR",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 735273,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735273_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 30.49,
+     "2026-11-23": 51.32,
+     "2026-11-25": 39.31,
+     "2026-11-27": 48.46,
+     "2026-11-28": 49.36
+    }
+   },
+   {
+    "pct": 59.1,
+    "before": 25.01,
+    "now": 39.8,
+    "name": "Saint Gunko (084) (Alternate Art)",
+    "number": "OP18-084",
+    "rarity": "SR",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 735164,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735164_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 25.01,
+     "2026-11-23": 27.14,
+     "2026-11-25": 39.08,
+     "2026-11-27": 40.77,
+     "2026-11-28": 39.8
+    }
+   },
+   {
+    "pct": 57.1,
+    "before": 25.89,
+    "now": 40.68,
+    "name": "Mr.0 & Ms. All Sunday (Alternate Art)",
+    "number": "OP18-046",
+    "rarity": "SR",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 733607,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733607_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 25.89,
+     "2026-11-23": 39.19,
+     "2026-11-25": 41.49,
+     "2026-11-27": 41.55,
+     "2026-11-28": 40.68
+    }
+   },
+   {
+    "pct": 52.5,
+    "before": 18.94,
+    "now": 28.89,
+    "name": "Saint Killingham (083) (Alternate Art)",
+    "number": "OP18-083",
+    "rarity": "R",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 735163,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735163_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 18.94,
+     "2026-11-23": 19.21,
+     "2026-11-25": 17.79,
+     "2026-11-27": 29.58,
+     "2026-11-28": 28.89
+    }
+   },
+   {
+    "pct": 51.7,
+    "before": 25.82,
+    "now": 39.17,
+    "name": "Monkey.D.Luffy (118) (Alternate Art)",
+    "number": "OP18-118",
+    "rarity": "SEC",
+    "sub": "Foil",
+    "set": "The Dominance of God",
+    "productId": 734011,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/734011_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 25.82,
+     "2026-11-23": 33.38,
+     "2026-11-25": 32.16,
+     "2026-11-27": 39.79,
+     "2026-11-28": 39.17
+    }
+   },
+   {
+    "pct": 48.0,
+    "before": 18.48,
+    "now": 27.35,
+    "name": "Monkey.D.Luffy (119)",
+    "number": "OP05-119",
+    "rarity": "SEC",
+    "sub": "Foil",
+    "set": "Awakening of the New Era",
+    "productId": 527024,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/527024_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 18.48,
+     "2026-11-23": 21.44,
+     "2026-11-25": 23.41,
+     "2026-11-27": 25.69,
+     "2026-11-28": 27.35
     }
    }
   ],
   "Yu-Gi-Oh!": [
    {
-    "pct": 173.0,
-    "before": 32.96,
-    "now": 89.99,
-    "name": "Neo-Spacian Aqua Dolphin (UTR)",
-    "number": "POTD-EN003",
+    "pct": 257.7,
+    "before": 5.01,
+    "now": 17.92,
+    "name": "Rafflesia Seduction (UTR)",
+    "number": "SOD-EN020",
     "rarity": "Ultimate Rare",
-    "sub": "Unlimited",
-    "set": "Power of the Duelist",
-    "productId": 58630,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/58630_in_1000x1000.jpg",
+    "sub": "1st Edition",
+    "set": "Soul of the Duelist",
+    "productId": 58823,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/58823_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 32.96,
-     "2026-11-19": 32.96,
-     "2026-11-21": 89.99,
-     "2026-11-23": 89.99,
-     "2026-11-24": 89.99
+     "2026-11-21": 5.01,
+     "2026-11-23": 5.01,
+     "2026-11-25": 4.85,
+     "2026-11-27": 17.83,
+     "2026-11-28": 17.92
+    }
+   },
+   {
+    "pct": 243.5,
+    "before": 81.52,
+    "now": 280.0,
+    "name": "Polymerization",
+    "number": "LOB-059",
+    "rarity": "Super Rare",
+    "sub": "1st Edition",
+    "set": "The Legend of Blue Eyes White Dragon",
+    "productId": 22308,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/22308_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 81.52,
+     "2026-11-23": 81.52,
+     "2026-11-25": 81.52,
+     "2026-11-27": 81.52,
+     "2026-11-28": 280.0
+    }
+   },
+   {
+    "pct": 171.2,
+    "before": 33.17,
+    "now": 89.95,
+    "name": "Blue-Eyes Toon Dragon (SRL-EN000)",
+    "number": "SRL-EN000",
+    "rarity": "Secret Rare",
+    "sub": "Unlimited",
+    "set": "Spell Ruler (Worldwide English)",
+    "productId": 120588,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/120588_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 33.17,
+     "2026-11-23": 33.17,
+     "2026-11-25": 33.17,
+     "2026-11-27": 89.95,
+     "2026-11-28": 89.95
+    }
+   },
+   {
+    "pct": 168.4,
+    "before": 21.74,
+    "now": 58.35,
+    "name": "Suijin",
+    "number": "MRD-027",
+    "rarity": "Super Rare",
+    "sub": "1st Edition",
+    "set": "Metal Raiders",
+    "productId": 22461,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/22461_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 21.74,
+     "2026-11-23": 21.74,
+     "2026-11-25": 21.74,
+     "2026-11-27": 58.35,
+     "2026-11-28": 58.35
     }
    },
    {
@@ -615,11 +672,11 @@
     "productId": 26013,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/26013_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 39.99,
-     "2026-11-19": 39.99,
      "2026-11-21": 39.99,
      "2026-11-23": 100.61,
-     "2026-11-24": 100.61
+     "2026-11-25": 100.61,
+     "2026-11-27": 100.61,
+     "2026-11-28": 100.61
     }
    },
    {
@@ -634,247 +691,228 @@
     "productId": 26123,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/26123_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 86.53,
-     "2026-11-19": 86.53,
      "2026-11-21": 86.53,
      "2026-11-23": 89.8,
-     "2026-11-24": 177.73
+     "2026-11-25": 177.73,
+     "2026-11-27": 177.73,
+     "2026-11-28": 177.73
     }
    },
    {
-    "pct": 98.4,
-    "before": 50.39,
-    "now": 99.99,
-    "name": "Elemental Hero Lady Heat",
-    "number": "PP02-EN008",
-    "rarity": "Secret Rare",
-    "sub": "Unlimited",
-    "set": "Premium Pack 2",
-    "productId": 90813,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/90813_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 50.39,
-     "2026-11-19": 50.39,
-     "2026-11-21": 99.99,
-     "2026-11-23": 99.99,
-     "2026-11-24": 99.99
-    }
-   },
-   {
-    "pct": 86.9,
-    "before": 17.68,
-    "now": 33.04,
-    "name": "Witchcrafter Celebration (Starlight Rare)",
-    "number": "MAMS-EN050",
-    "rarity": "Starlight Rare",
-    "sub": "1st Edition",
-    "set": "Magnificent Maestros",
-    "productId": 731636,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/731636_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 17.68,
-     "2026-11-19": 17.79,
-     "2026-11-21": 28.44,
-     "2026-11-23": 31.23,
-     "2026-11-24": 33.04
-    }
-   },
-   {
-    "pct": 64.3,
-    "before": 182.63,
-    "now": 300.0,
-    "name": "Scapegoat",
-    "number": "RP01-EN090",
+    "pct": 102.7,
+    "before": 7.4,
+    "now": 15.0,
+    "name": "Gear Golem the Moving Fortress",
+    "number": "AST-018",
     "rarity": "Ultra Rare",
-    "sub": "Unlimited",
-    "set": "Retro Pack",
-    "productId": 78160,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/78160_in_1000x1000.jpg",
+    "sub": "1st Edition",
+    "set": "Ancient Sanctuary",
+    "productId": 23228,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/23228_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 182.63,
-     "2026-11-19": 182.63,
-     "2026-11-21": 300.0,
-     "2026-11-23": 300.0,
-     "2026-11-24": 300.0
+     "2026-11-21": 7.4,
+     "2026-11-23": 7.4,
+     "2026-11-25": 7.4,
+     "2026-11-27": 15.0,
+     "2026-11-28": 15.0
     }
    },
    {
-    "pct": 57.8,
-    "before": 19.0,
-    "now": 29.98,
-    "name": "Arcanite Magician (Purple)",
-    "number": "DL14-EN009",
-    "rarity": "Rare",
-    "sub": "Unlimited",
-    "set": "Duelist League Promo",
-    "productId": 80498,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/80498_in_1000x1000.jpg",
+    "pct": 100.7,
+    "before": 672.5,
+    "now": 1349.99,
+    "name": "Exodia the Forbidden One",
+    "number": "LOB-124",
+    "rarity": "Ultra Rare",
+    "sub": "1st Edition",
+    "set": "The Legend of Blue Eyes White Dragon",
+    "productId": 21954,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/21954_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 19.0,
-     "2026-11-19": 29.98,
-     "2026-11-21": 29.98,
-     "2026-11-23": 29.98,
-     "2026-11-24": 29.98
+     "2026-11-21": 672.5,
+     "2026-11-23": 672.5,
+     "2026-11-25": 672.5,
+     "2026-11-27": 1349.99,
+     "2026-11-28": 1349.99
     }
    },
    {
-    "pct": 56.7,
-    "before": 17.55,
-    "now": 27.5,
-    "name": "Hand of the Six Samurai",
-    "number": "TDGS-EN085",
+    "pct": 87.5,
+    "before": 12.53,
+    "now": 23.49,
+    "name": "Cyber Shark",
+    "number": "TDGS-EN086",
     "rarity": "Secret Rare",
-    "sub": "Unlimited",
+    "sub": "1st Edition",
     "set": "The Duelist Genesis",
-    "productId": 27583,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/27583_in_1000x1000.jpg",
+    "productId": 27584,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/27584_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 17.55,
-     "2026-11-19": 27.5,
-     "2026-11-21": 27.5,
-     "2026-11-23": 27.5,
-     "2026-11-24": 27.5
+     "2026-11-21": 12.53,
+     "2026-11-23": 12.53,
+     "2026-11-25": 12.53,
+     "2026-11-27": 23.49,
+     "2026-11-28": 23.49
     }
    },
    {
-    "pct": 51.1,
-    "before": 26.71,
-    "now": 40.35,
-    "name": "Borrelend Dragon",
-    "number": "BLGG-EN142",
-    "rarity": "Ultra Rare",
+    "pct": 80.3,
+    "before": 152.49,
+    "now": 274.98,
+    "name": "Ancient Fairy Dragon (UTR)",
+    "number": "ANPR-EN040",
+    "rarity": "Ultimate Rare",
     "sub": "1st Edition",
-    "set": "Battles of Legend: Glorious Gallery",
-    "productId": 695704,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/695704_in_1000x1000.jpg",
+    "set": "Ancient Prophecy",
+    "productId": 58477,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/58477_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 26.71,
-     "2026-11-19": 30.14,
-     "2026-11-21": 34.4,
-     "2026-11-23": 38.27,
-     "2026-11-24": 40.35
+     "2026-11-21": 152.49,
+     "2026-11-23": 152.49,
+     "2026-11-25": 152.49,
+     "2026-11-27": 150.0,
+     "2026-11-28": 274.98
     }
    },
    {
-    "pct": 48.1,
-    "before": 27.0,
-    "now": 40.0,
-    "name": "Cockroach Knight",
-    "number": "TP1-029",
-    "rarity": "Common",
+    "pct": 74.0,
+    "before": 16.09,
+    "now": 27.99,
+    "name": "Koa'ki Meiru Drago",
+    "number": "RGBT-EN024",
+    "rarity": "Ultra Rare",
     "sub": "Unlimited",
-    "set": "Tournament Pack 1",
-    "productId": 22720,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/22720_in_1000x1000.jpg",
+    "set": "Raging Battle",
+    "productId": 31867,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/31867_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 27.0,
-     "2026-11-19": 27.0,
-     "2026-11-21": 27.0,
-     "2026-11-23": 40.0,
-     "2026-11-24": 40.0
+     "2026-11-21": 16.09,
+     "2026-11-23": 16.09,
+     "2026-11-25": 27.99,
+     "2026-11-27": 27.99,
+     "2026-11-28": 27.99
     }
    },
    {
-    "pct": 46.7,
-    "before": 95.19,
-    "now": 139.6,
-    "name": "Honest (Ghost Rare)",
-    "number": "LODT-EN001",
-    "rarity": "Ghost Rare",
-    "sub": "Unlimited",
-    "set": "Light of Destruction",
-    "productId": 27458,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/27458_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 95.19,
-     "2026-11-19": 139.6,
-     "2026-11-21": 139.6,
-     "2026-11-23": 139.6,
-     "2026-11-24": 139.6
-    }
-   },
-   {
-    "pct": 42.0,
-    "before": 51.51,
-    "now": 73.12,
-    "name": "Unchained Oni of Shyma (Starlight Rare)",
-    "number": "MAMS-EN054",
+    "pct": 73.8,
+    "before": 14.73,
+    "now": 25.6,
+    "name": "Unchained Hunger (Starlight Rare)",
+    "number": "MAMS-EN059",
     "rarity": "Starlight Rare",
     "sub": "1st Edition",
     "set": "Magnificent Maestros",
-    "productId": 731648,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/731648_in_1000x1000.jpg",
+    "productId": 731663,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/731663_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 51.51,
-     "2026-11-19": 65.73,
-     "2026-11-21": 72.41,
-     "2026-11-23": 72.97,
-     "2026-11-24": 73.12
+     "2026-11-21": 14.73,
+     "2026-11-23": 17.38,
+     "2026-11-25": 20.94,
+     "2026-11-27": 24.53,
+     "2026-11-28": 25.6
     }
    },
    {
-    "pct": 41.5,
-    "before": 81.94,
-    "now": 115.97,
-    "name": "Granmarg the Rock Monarch (UTR)",
-    "number": "FET-EN009",
-    "rarity": "Ultimate Rare",
+    "pct": 73.5,
+    "before": 172.33,
+    "now": 299.0,
+    "name": "Goblin Zombie",
+    "number": "PTDN-EN098",
+    "rarity": "Secret Rare",
     "sub": "1st Edition",
-    "set": "Flaming Eternity",
-    "productId": 58765,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/58765_in_1000x1000.jpg",
+    "set": "Phantom Darkness",
+    "productId": 26693,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/26693_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 81.94,
-     "2026-11-19": 115.97,
-     "2026-11-21": 115.97,
-     "2026-11-23": 115.97,
-     "2026-11-24": 115.97
+     "2026-11-21": 172.33,
+     "2026-11-23": 172.33,
+     "2026-11-25": 206.5,
+     "2026-11-27": 299.0,
+     "2026-11-28": 299.0
     }
    },
    {
-    "pct": 41.5,
-    "before": 71.26,
-    "now": 100.84,
-    "name": "Sinister Serpent",
-    "number": "WC4-E002",
-    "rarity": "Prismatic Secret Rare",
-    "sub": "Unlimited",
-    "set": "World Championship 2004: GBA Promo",
-    "productId": 210908,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/210908_in_1000x1000.jpg",
+    "pct": 71.1,
+    "before": 12.96,
+    "now": 22.18,
+    "name": "Blackwing - Blizzard the Far North",
+    "number": "RGBT-EN010",
+    "rarity": "Rare",
+    "sub": "1st Edition",
+    "set": "Raging Battle",
+    "productId": 31853,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/31853_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 71.26,
-     "2026-11-19": 100.84,
-     "2026-11-21": 100.84,
-     "2026-11-23": 100.84,
-     "2026-11-24": 100.84
+     "2026-11-21": 12.96,
+     "2026-11-23": 12.96,
+     "2026-11-25": 14.45,
+     "2026-11-27": 22.18,
+     "2026-11-28": 22.18
     }
    },
    {
-    "pct": 41.1,
-    "before": 20.07,
-    "now": 28.31,
-    "name": "Millennium Scorpion (UTR)",
-    "number": "TLM-EN009",
-    "rarity": "Ultimate Rare",
+    "pct": 68.5,
+    "before": 223.27,
+    "now": 376.31,
+    "name": "Toon Table of Contents",
+    "number": "TP6-EN002",
+    "rarity": "Super Rare",
     "sub": "Unlimited",
-    "set": "The Lost Millennium",
-    "productId": 58740,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/58740_in_1000x1000.jpg",
+    "set": "Tournament Pack 6",
+    "productId": 25313,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/25313_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 20.07,
-     "2026-11-19": 34.24,
-     "2026-11-21": 28.31,
-     "2026-11-23": 28.31,
-     "2026-11-24": 28.31
+     "2026-11-21": 223.27,
+     "2026-11-23": 223.27,
+     "2026-11-25": 259.91,
+     "2026-11-27": 376.31,
+     "2026-11-28": 376.31
     }
    }
   ],
   "Riftbound": [
    {
-    "pct": 74.9,
-    "before": 11.62,
-    "now": 20.32,
+    "pct": 31.5,
+    "before": 24.42,
+    "now": 32.12,
+    "name": "Jinx, Rebel",
+    "number": "202/298",
+    "rarity": "Promo",
+    "sub": "Foil",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "productId": 662882,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662882_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 24.42,
+     "2026-11-23": 23.53,
+     "2026-11-25": 23.35,
+     "2026-11-27": 23.33,
+     "2026-11-28": 32.12
+    }
+   },
+   {
+    "pct": 27.7,
+    "before": 12.8,
+    "now": 16.34,
+    "name": "Viktor, Leader",
+    "number": "246/298",
+    "rarity": "Promo",
+    "sub": "Foil",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "productId": 662881,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662881_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 12.8,
+     "2026-11-23": 13.02,
+     "2026-11-25": 13.15,
+     "2026-11-27": 13.8,
+     "2026-11-28": 16.34
+    }
+   },
+   {
+    "pct": 12.7,
+    "before": 17.56,
+    "now": 19.79,
     "name": "Pyke, Returned (Alternate Art)",
     "number": "145a/219",
     "rarity": "Showcase",
@@ -883,147 +921,91 @@
     "productId": 684608,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/684608_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 11.62,
-     "2026-11-19": 16.18,
      "2026-11-21": 17.56,
      "2026-11-23": 18.71,
-     "2026-11-24": 20.32
+     "2026-11-25": 21.07,
+     "2026-11-27": 22.03,
+     "2026-11-28": 19.79
     }
    },
    {
-    "pct": 43.7,
-    "before": 12.27,
-    "now": 17.63,
-    "name": "Kadregrin the Infernal",
-    "number": "038/298",
-    "rarity": "Epic",
-    "sub": "Foil",
-    "set": "Origins",
-    "productId": 652811,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652811_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 12.27,
-     "2026-11-19": 15.05,
-     "2026-11-21": 15.84,
-     "2026-11-23": 17.18,
-     "2026-11-24": 17.63
-    }
-   },
-   {
-    "pct": 27.4,
-    "before": 93.17,
-    "now": 118.7,
-    "name": "Sett, Kingpin (Heartsteel Overnumbered)",
-    "number": "183/167",
-    "rarity": "Showcase",
-    "sub": "Foil",
-    "set": "Radiance",
-    "productId": 721357,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/721357_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 93.17,
-     "2026-11-19": 109.13,
-     "2026-11-21": 115.7,
-     "2026-11-23": 117.8,
-     "2026-11-24": 118.7
-    }
-   },
-   {
-    "pct": 22.6,
-    "before": 34.14,
-    "now": 41.86,
-    "name": "Vex, Apathetic (Alternate Art)",
-    "number": "150a/219",
-    "rarity": "Showcase",
-    "sub": "Foil",
-    "set": "Unleashed",
-    "productId": 685950,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685950_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 34.14,
-     "2026-11-19": 36.33,
-     "2026-11-21": 39.57,
-     "2026-11-23": 41.59,
-     "2026-11-24": 41.86
-    }
-   },
-   {
-    "pct": 19.4,
-    "before": 21.65,
-    "now": 25.84,
-    "name": "Vex, Apathetic",
-    "number": "150/219",
-    "rarity": "Epic",
-    "sub": "Foil",
-    "set": "Unleashed",
-    "productId": 685949,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685949_in_1000x1000.jpg",
-    "series": {
-     "2026-11-17": 21.65,
-     "2026-11-19": 27.43,
-     "2026-11-21": 26.03,
-     "2026-11-23": 27.46,
-     "2026-11-24": 25.84
-    }
-   },
-   {
-    "pct": 14.0,
-    "before": 74.04,
-    "now": 84.41,
-    "name": "Sett, The Boss (Overnumbered)",
-    "number": "310/298",
+    "pct": 11.4,
+    "before": 1355.35,
+    "now": 1510.25,
+    "name": "Jinx, Loose Cannon (Signature)",
+    "number": "301*/298",
     "rarity": "Showcase",
     "sub": "Foil",
     "set": "Origins",
-    "productId": 653115,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/653115_in_1000x1000.jpg",
+    "productId": 653098,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/653098_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 74.04,
-     "2026-11-19": 78.5,
-     "2026-11-21": 81.02,
-     "2026-11-23": 84.18,
-     "2026-11-24": 84.41
+     "2026-11-21": 1355.35,
+     "2026-11-23": 1355.35,
+     "2026-11-25": 1355.35,
+     "2026-11-27": 1394.11,
+     "2026-11-28": 1510.25
     }
    },
    {
-    "pct": 11.8,
-    "before": 3390.69,
-    "now": 3791.37,
-    "name": "Ahri, Inquisitive (Signature)",
-    "number": "227*/221",
-    "rarity": "Showcase",
+    "pct": 10.2,
+    "before": 15.47,
+    "now": 17.05,
+    "name": "Seal of Focus",
+    "number": "081/298",
+    "rarity": "Epic",
     "sub": "Foil",
-    "set": "Spiritforged",
-    "productId": 664913,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/664913_in_1000x1000.jpg",
+    "set": "Origins",
+    "productId": 652861,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652861_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 3390.69,
-     "2026-11-19": 3451.4,
-     "2026-11-21": 3791.37,
-     "2026-11-23": 3791.37,
-     "2026-11-24": 3791.37
+     "2026-11-21": 15.47,
+     "2026-11-23": 16.86,
+     "2026-11-25": 16.13,
+     "2026-11-27": 16.67,
+     "2026-11-28": 17.05
     }
    },
    {
-    "pct": 8.8,
-    "before": 17.63,
-    "now": 19.19,
-    "name": "Pyke, Dockside Butcher (Alternate Art)",
-    "number": "028a/219",
+    "pct": 9.8,
+    "before": 22.25,
+    "now": 24.42,
+    "name": "Elder Dragon (Alternate Art)",
+    "number": "118a/219",
     "rarity": "Showcase",
     "sub": "Foil",
     "set": "Unleashed",
-    "productId": 685004,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685004_in_1000x1000.jpg",
+    "productId": 684656,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684656_in_1000x1000.jpg",
     "series": {
-     "2026-11-17": 17.63,
-     "2026-11-19": 18.84,
-     "2026-11-21": 18.94,
-     "2026-11-23": 19.6,
-     "2026-11-24": 19.19
+     "2026-11-21": 22.25,
+     "2026-11-23": 23.05,
+     "2026-11-25": 23.23,
+     "2026-11-27": 23.55,
+     "2026-11-28": 24.42
     }
    }
   ],
-  "Lorcana": []
+  "Lorcana": [
+   {
+    "pct": 8.2,
+    "before": 774.28,
+    "now": 837.8,
+    "name": "Ariel - Adventurous Collector (Enchanted)",
+    "number": "232/204",
+    "rarity": "Enchanted",
+    "sub": "Holofoil",
+    "set": "Fabled",
+    "productId": 651123,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/651123_in_1000x1000.jpg",
+    "series": {
+     "2026-11-21": 774.28,
+     "2026-11-23": 785.71,
+     "2026-11-25": 782.28,
+     "2026-11-27": 837.8,
+     "2026-11-28": 837.8
+    }
+   }
+  ]
  }
 }
