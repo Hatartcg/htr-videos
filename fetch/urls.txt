@@ -1,1 +1,3 @@
-t1130_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/HWu91RFSV44AbTJtySU1/f989ZiaBVanejygljtAg/content.mp3?Expires=1795939200&KeyName=assets-cdn-key-1&Signature=N2Oqfzw49M0ojZFZ_SIMej4JHew=
+fb12_banner.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-official-banner.jpg
+fb12_hero.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-hero.jpg
+fb12_box.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-booster-box-and-pack.jpg
