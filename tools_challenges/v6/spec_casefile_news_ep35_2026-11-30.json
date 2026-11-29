@@ -1,0 +1,913 @@
+{
+"dur": 42.32,
+"audio": "/home/claude/work/news/mix.wav",
+"scenes": [
+{
+"s": 0,
+"e": 0.95,
+"bg": "paper",
+"els": [
+{
+"k": "text",
+"s": "$180,000+",
+"y": 690,
+"size": 190,
+"f": "num",
+"c": "red",
+"fade_in": false
+},
+{
+"k": "text",
+"s": "لبس زي موظف مزيّف!",
+"y": 880,
+"size": 100,
+"f": "ar",
+"c": "ink",
+"fade_in": false
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1360,
+"h": 640,
+"rot": -4,
+"fade_in": false
+},
+{
+"k": "text",
+"s": "كولورادو · أمريكا",
+"y": 1800,
+"size": 52,
+"f": "tx",
+"c": "grey",
+"fade_in": false
+}
+],
+"zoom": 0.03
+},
+{
+"s": 0.95,
+"e": 3.03,
+"bg": "rose",
+"els": [
+{
+"k": "text",
+"s": "$180,000+",
+"y": 690,
+"size": 190,
+"f": "num",
+"c": "red",
+"fade_in": false
+},
+{
+"k": "text",
+"s": "لبس زي موظف مزيّف!",
+"y": 880,
+"size": 100,
+"f": "ar",
+"c": "ink",
+"fade_in": false
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1360,
+"h": 640,
+"rot": -4,
+"fade_in": false
+},
+{
+"k": "text",
+"s": "كولورادو · أمريكا",
+"y": 1800,
+"size": 52,
+"f": "tx",
+"c": "grey",
+"fade_in": false
+}
+],
+"flash_c": "rose",
+"zoom": 0.03
+},
+{
+"s": 3.03,
+"e": 5.65,
+"bg": "paper",
+"zoom": 0.03,
+"els": [
+{
+"k": "text",
+"s": "بدّل الغالي بالرخيص!",
+"y": 460,
+"size": 96,
+"f": "ar",
+"c": "ink"
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1080,
+"h": 600,
+"x": 300,
+"rot": -5
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1080,
+"h": 600,
+"x": 790,
+"rot": 5,
+"blur": 10,
+"t": 0.5,
+"pop": 3
+},
+{
+"k": "text",
+"s": "؟",
+"y": 1080,
+"size": 220,
+"f": "num",
+"c": "red",
+"x": 790,
+"t": 0.6,
+"pop": 3.5
+},
+{
+"k": "stamp",
+"s": "تبديل!",
+"c": "red",
+"y": 1560,
+"size": 110,
+"t": 1.1
+},
+{
+"k": "text",
+"s": "الأصلي",
+"y": 1500,
+"size": 56,
+"f": "tx",
+"c": "teal",
+"x": 300,
+"t": 0.3
+}
+]
+},
+{
+"s": 5.65,
+"e": 9.2,
+"bg": "mint",
+"zoom": 0.03,
+"els": [
+{
+"k": "img",
+"p": "/home/claude/htr-videos/brand/brand_htr_logo_sig.png",
+"y": 620,
+"h": 180,
+"shadow": false
+},
+{
+"k": "text",
+"s": "أخبار وأسعار TCG",
+"y": 900,
+"size": 130,
+"f": "ar",
+"c": "ink",
+"pop": 3
+},
+{
+"k": "text",
+"s": "الاثنين 30 نوفمبر 2026",
+"y": 1060,
+"size": 60,
+"f": "tx",
+"c": "grey",
+"t": 0.3
+},
+{
+"k": "line",
+"x0": 240,
+"x1": 840,
+"y": 1150,
+"c": "red",
+"t": 0.4
+},
+{
+"k": "text",
+"s": "Pokémon · One Piece · Lorcana",
+"y": 1260,
+"size": 54,
+"f": "tx",
+"c": "ink",
+"t": 0.6
+}
+]
+},
+{
+"s": 9.2,
+"e": 10.9,
+"bg": "paper",
+"zoom": 0.03,
+"els": [
+{
+"k": "folder",
+"w": 900,
+"h": 900,
+"s": "ملف القضية · Case File",
+"y": 1000
+},
+{
+"k": "text",
+"s": "كولورادو",
+"y": 900,
+"size": 150,
+"f": "ar",
+"c": "ink",
+"t": 0.1,
+"pop": 3
+},
+{
+"k": "text",
+"s": "أمريكا · نوفمبر 2026",
+"y": 1090,
+"size": 64,
+"f": "tx",
+"c": "grey",
+"t": 0.3
+}
+]
+},
+{
+"s": 10.9,
+"e": 13.4,
+"bg": "paper",
+"zoom": 0.03,
+"els": [
+{
+"k": "folder",
+"w": 900,
+"h": 900,
+"s": "ملف القضية · Case File",
+"y": 1000
+},
+{
+"k": "text",
+"s": "هو وشريكته",
+"y": 820,
+"size": 110,
+"f": "ar",
+"c": "ink",
+"t": 0.05
+},
+{
+"k": "text",
+"s": "انوجّهت لهم تهم رسمية",
+"y": 1000,
+"size": 76,
+"f": "tx",
+"c": "ink",
+"t": 0.6,
+"type": 0.6
+},
+{
+"k": "stamp",
+"s": "مُتّهَمين",
+"c": "red",
+"y": 1250,
+"size": 120,
+"t": 1.75
+}
+]
+},
+{
+"s": 13.4,
+"e": 16.3,
+"bg": "paper",
+"zoom": 0.03,
+"els": [
+{
+"k": "text",
+"s": "سرقات قيمتها فوق",
+"y": 700,
+"size": 90,
+"f": "ar",
+"c": "ink"
+},
+{
+"k": "text",
+"s": "$180,000",
+"y": 900,
+"size": 200,
+"f": "num",
+"c": "red",
+"t": 0.9,
+"pop": 3
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1380,
+"h": 420,
+"x": 300,
+"rot": -8,
+"t": 0.3
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/rel_pk_box.png",
+"y": 1380,
+"h": 460,
+"x": 780,
+"rot": 6,
+"t": 0.5
+},
+{
+"k": "stamp",
+"s": "إدانة؟ لسه",
+"c": "ink",
+"y": 1700,
+"size": 70,
+"t": 1.6
+}
+]
+},
+{
+"s": 16.3,
+"e": 19.1,
+"bg": "paper",
+"els": [
+{
+"k": "text",
+"s": "منها كروت بوكيمون",
+"y": 640,
+"size": 100,
+"f": "ar",
+"c": "ink"
+},
+{
+"k": "text",
+"s": "+$40,000",
+"y": 830,
+"size": 170,
+"f": "num",
+"c": "red",
+"t": 0.9,
+"pop": 3
+},
+{
+"k": "bar",
+"v": 40,
+"vmax": 180,
+"c": "red",
+"label": "كروت بوكيمون · $40K+",
+"y": 1080,
+"t": 0.3
+},
+{
+"k": "bar",
+"v": 180,
+"vmax": 180,
+"c": "ink",
+"label": "المجموع · $180K+",
+"y": 1220,
+"t": 0.5
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1560,
+"h": 420,
+"rot": -6,
+"t": 0.4
+}
+],
+"zoom": 0.03
+},
+{
+"s": 19.1,
+"e": 22.45,
+"bg": "mint",
+"els": [
+{
+"k": "text",
+"s": "سوق الأسعار · نوفمبر",
+"y": 560,
+"size": 100,
+"f": "ar",
+"c": "ink"
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/rel_pk_box.png",
+"y": 1040,
+"h": 520,
+"x": 330,
+"t": 0.2
+},
+{
+"k": "text",
+"s": "Pokémon",
+"y": 960,
+"size": 80,
+"f": "num",
+"c": "ink",
+"x": 770,
+"t": 0.5
+},
+{
+"k": "text",
+"s": "+2.2%",
+"y": 1130,
+"size": 150,
+"f": "num",
+"c": "teal",
+"x": 770,
+"t": 2.2,
+"pop": 3
+},
+{
+"k": "text",
+"s": "مؤشر 30 يوم",
+"y": 1290,
+"size": 48,
+"f": "tx",
+"c": "grey",
+"x": 770,
+"t": 0.6
+}
+],
+"zoom": 0.03
+},
+{
+"s": 22.45,
+"e": 24.6,
+"bg": "rose",
+"els": [
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/op18_box.webp",
+"y": 1000,
+"h": 520,
+"w": null,
+"x": 540,
+"t": 0
+},
+{
+"k": "text",
+"s": "One Piece",
+"y": 640,
+"size": 90,
+"f": "num",
+"c": "ink",
+"t": 0.1
+},
+{
+"k": "text",
+"s": "-4.9%",
+"y": 1400,
+"size": 170,
+"f": "num",
+"c": "red",
+"t": 1.4,
+"pop": 3
+}
+],
+"zoom": 0.03
+},
+{
+"s": 24.6,
+"e": 26.25,
+"bg": "rose",
+"els": [
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/n35_ariel.jpg",
+"y": 1000,
+"h": 560,
+"x": 540,
+"rot": -3
+},
+{
+"k": "text",
+"s": "Lorcana",
+"y": 600,
+"size": 90,
+"f": "num",
+"c": "ink"
+},
+{
+"k": "text",
+"s": "-6.0%",
+"y": 1450,
+"size": 170,
+"f": "num",
+"c": "red",
+"t": 1.1,
+"pop": 3
+},
+{
+"k": "text",
+"s": "المصدر: HobbyCardIndex · 1–26 Nov",
+"y": 1700,
+"size": 40,
+"f": "tx",
+"c": "grey"
+}
+],
+"zoom": 0.03
+},
+{
+"s": 26.25,
+"e": 28.75,
+"bg": "paper",
+"els": [
+{
+"k": "stamp",
+"s": "نصيحة",
+"c": "teal",
+"y": 620,
+"size": 120
+},
+{
+"k": "check",
+"x": 860,
+"y": 980,
+"t": 0.6
+},
+{
+"k": "text",
+"s": "اشتر باكاتك من متجر تثق فيه",
+"y": 980,
+"size": 75,
+"f": "tx",
+"c": "ink",
+"x": 450,
+"t": 0.6,
+"maxw": 700
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1450,
+"h": 520,
+"rot": 4,
+"t": 0.3
+}
+],
+"zoom": 0.03
+},
+{
+"s": 28.75,
+"e": 32.05,
+"bg": "paper",
+"zoom": 0.03,
+"els": [
+{
+"k": "check",
+"x": 860,
+"y": 700,
+"t": 0.1
+},
+{
+"k": "text",
+"s": "شيك الباك قبل تفتحه",
+"y": 700,
+"size": 80,
+"f": "tx",
+"c": "ink",
+"x": 450,
+"t": 0.1,
+"maxw": 700
+},
+{
+"k": "check",
+"x": 860,
+"y": 860,
+"t": 1.8
+},
+{
+"k": "text",
+"s": "مو مفتوح ومسكّر من جديد",
+"y": 860,
+"size": 71,
+"f": "tx",
+"c": "red",
+"x": 450,
+"t": 1.8,
+"maxw": 700
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1380,
+"h": 600,
+"rot": -3,
+"t": 0.2
+}
+]
+},
+{
+"s": 32.05,
+"e": 34.45,
+"bg": "rose",
+"els": [
+{
+"k": "text",
+"s": "صار لك باك",
+"y": 760,
+"size": 120,
+"f": "ar",
+"c": "ink"
+},
+{
+"k": "text",
+"s": "حسّيت إنه مفتوح قبل؟",
+"y": 940,
+"size": 100,
+"f": "ar",
+"c": "red",
+"t": 0.9,
+"pop": 3
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1400,
+"h": 500,
+"rot": 6,
+"t": 0.3
+}
+],
+"zoom": 0.03
+},
+{
+"s": 34.45,
+"e": 37.9,
+"bg": "paper",
+"els": [
+{
+"k": "text",
+"s": "اكتب قصتك بالتعليقات",
+"y": 640,
+"size": 96,
+"f": "ar",
+"c": "white",
+"box": "red",
+"pop": 3.5
+},
+{
+"k": "text",
+"s": "لايك · احفظ · تابع HTR",
+"y": 860,
+"size": 80,
+"f": "ar",
+"c": "white",
+"box": "ink",
+"t": 1.6,
+"pop": 3.5
+},
+{
+"k": "text",
+"s": "وأرسله لخويك اللي يشتري باكات من أي مكان",
+"y": 1060,
+"size": 50,
+"f": "tx",
+"c": "ink",
+"t": 2.2
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/ep20_lcpack.jpg",
+"y": 1450,
+"h": 480,
+"rot": -5,
+"t": 0.3
+}
+],
+"zoom": 0.03
+},
+{
+"s": 37.9,
+"e": 40.2,
+"bg": "mint",
+"zoom": 0.03,
+"els": [
+{
+"k": "text",
+"s": "زورونا",
+"y": 600,
+"size": 150,
+"f": "ar",
+"c": "red",
+"pop": 3
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/brand/brand_htr_logo_sig.png",
+"y": 860,
+"h": 150,
+"shadow": false,
+"t": 0.2
+},
+{
+"k": "text",
+"s": "معرض HTR",
+"y": 1040,
+"size": 100,
+"f": "ar",
+"c": "ink",
+"t": 0.4
+},
+{
+"k": "text",
+"s": "أبحر الجنوبية · العليا سكوير",
+"y": 1190,
+"size": 70,
+"f": "tx",
+"c": "ink",
+"t": 0.9
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/rel_pk_box.png",
+"y": 1560,
+"h": 420,
+"x": 330,
+"rot": -6,
+"t": 0.6
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/op18_box.webp",
+"y": 1600,
+"h": 250,
+"x": 770,
+"rot": 5,
+"t": 0.8
+}
+]
+},
+{
+"s": 40.2,
+"e": 42.32,
+"bg": "rose",
+"zoom": 0.05,
+"els": [
+{
+"k": "text",
+"s": "زورونا",
+"y": 600,
+"size": 150,
+"f": "ar",
+"c": "red",
+"t": 0,
+"fade_in": false
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/brand/brand_htr_logo_sig.png",
+"y": 860,
+"h": 150,
+"shadow": false,
+"t": 0,
+"fade_in": false
+},
+{
+"k": "text",
+"s": "معرض HTR",
+"y": 1040,
+"size": 100,
+"f": "ar",
+"c": "ink",
+"t": 0,
+"fade_in": false
+},
+{
+"k": "text",
+"s": "أبحر الجنوبية · العليا سكوير",
+"y": 1190,
+"size": 70,
+"f": "tx",
+"c": "ink",
+"t": 0,
+"fade_in": false
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/rel_pk_box.png",
+"y": 1560,
+"h": 420,
+"x": 330,
+"rot": -6,
+"t": 0,
+"fade_in": false
+},
+{
+"k": "img",
+"p": "/home/claude/htr-videos/fetch/op18_box.webp",
+"y": 1600,
+"h": 250,
+"x": 770,
+"rot": 5,
+"t": 0,
+"fade_in": false
+},
+{
+"k": "stamp",
+"s": "نشوفكم!",
+"c": "red",
+"y": 1820,
+"size": 90,
+"t": 0.2
+}
+],
+"flash_c": "dark"
+}
+],
+"flash": 0.22,
+"chip": "أخبار وأسعار TCG",
+"punch": [
+[
+1.5,
+0.0,
+0.0
+]
+],
+"subs": [
+{
+"s": 0,
+"e": 3.03,
+"t": "A man in a fake staff uniform walked into Walmart..."
+},
+{
+"s": 3.03,
+"e": 5.65,
+"t": "...and swapped pricey Pokemon packs for cheap ones!"
+},
+{
+"s": 5.65,
+"e": 9.2,
+"t": "TCG News & Prices with HTR"
+},
+{
+"s": 9.2,
+"e": 10.9,
+"t": "The story is from Colorado, USA"
+},
+{
+"s": 10.9,
+"e": 13.4,
+"t": "He and his partner face formal charges"
+},
+{
+"s": 13.4,
+"e": 16.3,
+"t": "for thefts worth over $180,000"
+},
+{
+"s": 16.3,
+"e": 19.1,
+"t": "including over $40,000 in Pokemon cards"
+},
+{
+"s": 19.1,
+"e": 22.45,
+"t": "Market this month: Pokemon index up 2.2%"
+},
+{
+"s": 22.45,
+"e": 24.6,
+"t": "One Piece down about 4.9%"
+},
+{
+"s": 24.6,
+"e": 26.25,
+"t": "Lorcana down 6%"
+},
+{
+"s": 26.25,
+"e": 28.75,
+"t": "Tip: buy your packs from a store you trust"
+},
+{
+"s": 28.75,
+"e": 32.05,
+"t": "and check the pack is not opened and resealed"
+},
+{
+"s": 32.05,
+"e": 34.45,
+"t": "Ever had a pack you felt was opened before?"
+},
+{
+"s": 34.45,
+"e": 37.9,
+"t": "Tell your story in the comments, like, save and follow"
+},
+{
+"s": 37.9,
+"e": 42.32,
+"t": "Visit our showroom: Abhur Al-Janubiyah, Olaya Square"
+}
+]
+}

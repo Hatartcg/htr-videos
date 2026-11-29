@@ -114,6 +114,6 @@ Format: date | game | item
 2026-11-29 | Prices | HOOK: 2004 EX Team Rocket Returns Torchic ☆ Gold Star 108/109 PSA 10 sold $2.7M at Alt (auction closed Sep 10, 2026) — Alt: record English-language Pokémon card sale at the time (ComicBook Sep 17 + Dork Sep 17 + TheGamer)
 2026-11-29 | Prices | Previous public Torchic Gold Star PSA 10 sale $25,400 (Dec 2020) → 100×+; PSA pop 19 in PSA 10 (ComicBook + Dork)
 2026-11-29 | Tips | Gold Star cards have a small ☆ after the Pokémon name — check your old cards
-2026-12-01 | News | HOOK: Colorado couple indicted (Oct 29, 2026): man posed as Walmart card-vendor (MJ Holding) worker in fake uniform, swapped valuable card packs for cheap ones; >$180,000 in trading cards + trailers (Denver Gazette Nov 25 + Colorado AG + Moneywise)
-2026-12-01 | Prices | Card market 30 days to Nov 26: Pokémon +2.2%, One Piece −4.9%, Lorcana −6.0% (HobbyCardIndex Nov 2026 report)
-2026-12-01 | Tips | Buy packs from a store you trust; check a pack isn't opened and resealed before opening
+2026-11-30 | Prices | HOOK: Colorado couple (Levi Barela, Sophia Leclair) indicted by state grand jury — he wore a fake vendor uniform to swap high-value Pokémon packs for low-value ones at Walmart; thefts "more than $180,000" (cards >$40,000, trailers >$140,000) (Denver Gazette Nov 25 + Fox21 + Chadron Radio)
+2026-11-30 | Prices | 30-day category indexes (Nov 1–26, 2026): Pokémon +2.2%, One Piece -4.9%, Disney Lorcana -6.0% (HobbyCardIndex November 2026 report, updated Nov 27)
+2026-11-30 | Tips | Buy packs from a store you trust and check the pack isn't opened and resealed

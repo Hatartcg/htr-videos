@@ -1,0 +1,324 @@
+{
+"dur": 36.0,
+"audio": "/home/claude/work/race/mix.wav",
+"cards": {
+"exodia": {
+"img": "/home/claude/htr-videos/fetch/t5r_exodia.jpg",
+"name": "Exodia the Forbidden One",
+"game": "Yu-Gi-Oh! · LOB 1st Edition",
+"before": 672.5,
+"now": 1349.99,
+"finish": 1.0
+},
+"koby": {
+"img": "/home/claude/work/koby_clean.png",
+"name": "Koby (Treasure Cup)",
+"game": "One Piece · Promo OP02-098",
+"before": 322.45,
+"now": 599.9,
+"finish": 0.78
+},
+"shinx": {
+"img": "/home/claude/htr-videos/fetch/t5r_shinx.jpg",
+"name": "Shinx 98/123",
+"game": "Pokémon · Countdown Calendar Promo",
+"before": 99.98,
+"now": 303.17,
+"finish": 0.66
+},
+"poly": {
+"img": "/home/claude/htr-videos/fetch/t5r_poly.jpg",
+"name": "Polymerization",
+"game": "Yu-Gi-Oh! · LOB 1st Edition",
+"before": 81.52,
+"now": 280.0,
+"finish": 0.62
+},
+"jinx": {
+"img": "/home/claude/htr-videos/fetch/t5r_jinx.jpg",
+"name": "Jinx, Loose Cannon",
+"game": "Riftbound · Origins · Signature",
+"before": 1355.35,
+"now": 1510.25,
+"finish": 0.5
+}
+},
+"lanes": [
+"koby",
+"jinx",
+"exodia",
+"shinx",
+"poly"
+],
+"race": {
+"go": 11.15,
+"end": 13.45
+},
+"face": {
+"src": "/home/claude/streams/c/s.mp4",
+"s0": 16.0,
+"crop": [
+0,
+0,
+720,
+450
+]
+},
+"scenes": [
+{
+"type": "hook",
+"s": 0,
+"e": 0.95,
+"big": "+$677",
+"sub": "ضعف سعره في أسبوع!",
+"card": "exodia",
+"src": "TCGplayer · سعر السوق · 21-28 Nov 2026"
+},
+{
+"type": "hook",
+"s": 0.95,
+"e": 3.05,
+"big": "+$677",
+"sub": "ضعف سعره في أسبوع!",
+"card": "exodia",
+"src": "TCGplayer · سعر السوق · 21-28 Nov 2026",
+"bg": [
+132,
+196,
+222
+],
+"flash": false
+},
+{
+"type": "pick",
+"s": 3.05,
+"e": 5.3,
+"l1": "سباق أكبر ٥ قفزات",
+"l2": "اختار مسار ١-٥ واكتب رقمك"
+},
+{
+"type": "pick",
+"s": 5.3,
+"e": 8.15,
+"l1": "سباق أكبر ٥ قفزات",
+"l2": "اختار مسار ١-٥ واكتب رقمك",
+"dark_flash": true
+},
+{
+"type": "count",
+"s": 8.15,
+"e": 11.15,
+"l1": "اكتب رقمك قبل لا يبدأ!",
+"flash": true,
+"dark_flash": true
+},
+{
+"type": "race",
+"s": 11.15,
+"e": 13.75,
+"l1": "مين بيوصل أول؟",
+"flash": true,
+"dark_flash": false
+},
+{
+"type": "rank",
+"s": 13.75,
+"e": 16.1,
+"card": "jinx",
+"n": 5
+},
+{
+"type": "rank",
+"s": 16.1,
+"e": 17.85,
+"card": "poly",
+"n": 4,
+"dark_flash": true
+},
+{
+"type": "rank",
+"s": 17.85,
+"e": 19.95,
+"card": "shinx",
+"n": 3
+},
+{
+"type": "rank",
+"s": 19.95,
+"e": 23.35,
+"card": "koby",
+"n": 2,
+"dark_flash": true
+},
+{
+"type": "rank",
+"s": 23.35,
+"e": 26.1,
+"card": "exodia",
+"n": 1,
+"tag": "المسار ٣ فاز!"
+},
+{
+"type": "big",
+"s": 26.1,
+"e": 28.75,
+"card": "exodia",
+"l1": "×2",
+"l2": "ضعف سعره في أسبوع واحد",
+"dark_flash": true
+},
+{
+"type": "cta",
+"s": 28.75,
+"e": 32.8,
+"lines": [
+[
+28.8,
+"كم كان رقمك؟",
+"tom",
+720,
+96
+],
+[
+29.9,
+"احفظه · لايك · تابع HTR",
+"inkb",
+900,
+76
+],
+[
+30.9,
+"سباق الأسبوع الجاي… لا يفوتك",
+"teal",
+1080,
+64
+]
+]
+},
+{
+"type": "cta",
+"s": 32.8,
+"e": 36.0,
+"shop": true,
+"dark_flash": true,
+"lines": [
+[
+32.85,
+"زورونا",
+"tom",
+800,
+110
+],
+[
+33.2,
+"افتح باكاتك معنا",
+"inkb",
+1790,
+64
+]
+]
+}
+],
+"punch": [
+[
+13.8,
+0.05,
+0.4
+],
+[
+23.4,
+0.06,
+0.5
+],
+[
+30.9,
+0.05,
+0.4
+],
+[
+34.2,
+0.05,
+0.4
+],
+[
+24.9,
+0.05,
+0.45
+],
+[
+9.15,
+0.06,
+0.35
+],
+[
+10.15,
+0.08,
+0.35
+]
+],
+"subs": [
+{
+"s": 0,
+"e": 2.55,
+"t": "Exodia doubled its price in one week!"
+},
+{
+"s": 2.6,
+"e": 8.1,
+"t": "Top 5 price jumps race - pick a lane 1-5 and comment your number!"
+},
+{
+"s": 8.15,
+"e": 11.15,
+"t": "3... 2... 1..."
+},
+{
+"s": 11.15,
+"e": 13.75,
+"t": "GO!"
+},
+{
+"s": 13.8,
+"e": 16.0,
+"t": "5th: Jinx from Riftbound"
+},
+{
+"s": 16.15,
+"e": 17.85,
+"t": "4th: Polymerization"
+},
+{
+"s": 17.9,
+"e": 19.9,
+"t": "3rd: Shinx from Pokemon"
+},
+{
+"s": 20.0,
+"e": 23.3,
+"t": "2nd: Koby from One Piece - almost double"
+},
+{
+"s": 23.4,
+"e": 28.7,
+"t": "1st: Exodia - from $672 to $1,350!"
+},
+{
+"s": 28.8,
+"e": 32.8,
+"t": "What was your number? Save it, like and follow us"
+},
+{
+"s": 32.85,
+"e": 35.9,
+"t": "Visit our showroom: Abhur Al-Janubiyah, Olaya Square"
+}
+],
+"reveal_order": [
+"jinx",
+"poly",
+"shinx",
+"koby",
+"exodia"
+],
+"face_freeze": 0
+}
