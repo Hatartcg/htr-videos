@@ -1,0 +1,235 @@
+{
+"dur": 35.4,
+"audio": "/home/claude/work/g1/r/mix2.wav",
+"source": "TCGplayer market price · 30 Oct vs 29 Nov 2026",
+"rounds": [
+{
+"img": "/home/claude/htr-videos/fetch/gj_blastoise.jpg",
+"name": "Blastoise 137/135",
+"set": "Pokémon · Plasma Storm · Secret Rare",
+"tag_date": "30 OCT",
+"before": "$428",
+"opts": [
+"$650",
+"$1,100",
+"$2,400"
+]
+},
+{
+"img": "/home/claude/htr-videos/fetch/gj_celebi.jpg",
+"name": "Celebi Star 100/100",
+"set": "Pokémon · EX Crystal Guardians",
+"tag_date": "30 OCT",
+"before": "$750",
+"opts": [
+"$1,300",
+"$980",
+"$2,100"
+]
+},
+{
+"img": "/home/claude/htr-videos/fetch/gj_deoxys.jpg",
+"name": "Deoxys (Shiny) SL1",
+"set": "Pokémon · Call of Legends · Shiny Holo",
+"tag_date": "30 OCT",
+"before": "$500",
+"opts": [
+"$640",
+"$1,450",
+"$850"
+]
+}
+],
+"scenes": [
+{
+"type": "round",
+"r": 0,
+"s": 0,
+"e": 10.45,
+"tag": 0,
+"opts": 4.85,
+"count": 7.35
+},
+{
+"type": "round",
+"r": 1,
+"s": 10.45,
+"e": 17.25,
+"flip": 0,
+"tag": 0.6,
+"opts": 2.8,
+"count": 3.7
+},
+{
+"type": "round",
+"r": 2,
+"s": 17.25,
+"e": 24.5,
+"flip": 0,
+"tag": 0.6,
+"opts": 2.45,
+"count": 4.15
+},
+{
+"type": "cta",
+"s": 24.5,
+"e": 31.3,
+"lines": [
+{
+"t": "أرسله لخويك اللي باع كرته بدري",
+"at": 0.9,
+"size": 58
+},
+{
+"t": "احفظه · تابعنا · لايك",
+"at": 3.9,
+"size": 60
+}
+]
+},
+{
+"type": "end",
+"s": 31.3,
+"e": 35.4
+}
+],
+"shots": [
+{
+"s": 0,
+"e": 1.9,
+"src": "/home/claude/htr-videos/op17_pack_opening.mp4",
+"src_s": 25.6,
+"speed": 0.6,
+"z0": 1.0,
+"z1": 1.03,
+"cy": 0.3
+},
+{
+"s": 1.9,
+"e": 7.35,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 13.0,
+"speed": 0.5,
+"z0": 1.02,
+"z1": 1.08
+},
+{
+"s": 7.35,
+"e": 10.45,
+"src": "/home/claude/htr-videos/op17_pack_opening.mp4",
+"src_s": 26.8,
+"speed": 0.5,
+"z0": 1.04,
+"z1": 1.08,
+"cy": 0.3
+},
+{
+"s": 10.45,
+"e": 14.15,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 5.0,
+"speed": 0.6,
+"z0": 1.0,
+"z1": 1.06
+},
+{
+"s": 14.15,
+"e": 17.25,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 8.0,
+"speed": 0.5,
+"z0": 1.03,
+"z1": 1.08
+},
+{
+"s": 17.25,
+"e": 21.4,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 2.0,
+"speed": 0.45,
+"z0": 1.0,
+"z1": 1.06
+},
+{
+"s": 21.4,
+"e": 24.5,
+"src": "/home/claude/htr-videos/op17_pack_opening.mp4",
+"src_s": 5.0,
+"speed": 0.65,
+"z0": 1.03,
+"z1": 1.07,
+"cy": 0.3
+},
+{
+"s": 24.5,
+"e": 28.4,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 5.0,
+"speed": 0.5,
+"z0": 1.0,
+"z1": 1.05
+},
+{
+"s": 28.4,
+"e": 31.3,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 13.0,
+"speed": 0.5,
+"z0": 1.0,
+"z1": 1.05
+},
+{
+"s": 31.3,
+"e": 35.4,
+"src": "/home/claude/htr-videos/videos/htr_local_onepiece_1018.mp4",
+"src_s": 17.0,
+"speed": 0.45,
+"z0": 1.06,
+"z1": 1.0
+}
+],
+"subs": [
+{
+"s": 0.15,
+"e": 4.85,
+"t": "This card was $428 a month ago."
+},
+{
+"s": 4.85,
+"e": 7.3,
+"t": "Today? A, B or C?"
+},
+{
+"s": 10.55,
+"e": 14.1,
+"t": "Celebi Star was $750. What's it worth now?"
+},
+{
+"s": 17.3,
+"e": 21.3,
+"t": "Last one: Shiny Deoxys was only $500!"
+},
+{
+"s": 24.55,
+"e": 28.2,
+"t": "Comment your 3 letters, answer in the first comment."
+},
+{
+"s": 28.35,
+"e": 31.3,
+"t": "Save it, follow us and come try your luck"
+},
+{
+"s": 31.4,
+"e": 34.4,
+"t": "at our showroom in South Obhur, Olaya Square"
+}
+],
+"punch": [
+[
+1.9,
+1.05,
+3.0
+]
+]
+}
