@@ -1,3 +1,1 @@
-fb12_banner.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-official-banner.jpg
-fb12_hero.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-hero.jpg
-fb12_box.jpg https://nerdsnack.com/wp-content/uploads/2026/11/fb12-reach-the-god-booster-box-and-pack.jpg
+ep36_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/haxnuow5D36s9VrFnB2X/ZjALRIEMnfCskMOsOcsR/content.mp3?Expires=1796022000&KeyName=assets-cdn-key-1&Signature=gB8dVzuR4GnU7MFdYwgZxDMacBA=
