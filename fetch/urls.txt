@@ -1,3 +1,1 @@
-im_84196.jpg https://tcgplayer-cdn.tcgplayer.com/product/84196_in_1000x1000.jpg
-im_85680.jpg https://tcgplayer-cdn.tcgplayer.com/product/85680_in_1000x1000.jpg
-im_58518.jpg https://tcgplayer-cdn.tcgplayer.com/product/58518_in_1000x1000.jpg
+oh1201_st25_np.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/bOanJY51tSQPAC5Hlxul/rfT8lJlcMuclyaYcHscA/content.mp3?Expires=1796022000&KeyName=assets-cdn-key-1&Signature=CkIGSoX0WtiD90ORM69x5f2LYHs=
