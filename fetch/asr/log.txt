@@ -1,3 +1,3 @@
-Mon Nov 30 06:37:09 UTC 2026
+Mon Nov 30 06:47:49 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-ep37_final.mp3 FAIL match 0.85 cps 9.9 unclear [('بلاك', np.float64(0.62)), ('تارجت', np.float64(0.78)), ('تو', np.float64(0.63)), ('بـ', np.float64(0.53)), ('40', np.float64(0.54)), ('بيعه', np.float64(0.79)), ('أصلاً،', np.float64(0.79)), ('شفته', np.float64(0.79)), ('واحفظ', np.float64(0.77)), ('هنا', np.float64(0.3))] banned [] diff [{'op': 'replace', 'expected': 'تارقت', 'heard': 'تارجت'}, {'op': 'replace', 'expected': 'وميوتو باربعين', 'heard': 'وميو تو ب 40'}, {'op': 'replace', 'expected': 'يبيعه بثلاثين', 'heard': 'بيعه ب 30'}, {'op': 'replace', 'expected': 'تارقت', 'heard': 'تارجت'}, {'op': 'replace', 'expected': 'بثنين وثلاثين', 'heard': 'ب 32'}, {'op': 'replace', 'expected': 'كمل', 'heard': 'كم من'}, {'op': 'insert', 'expected': '', 'heard': 'هنه'}]
+ep37_end.mp3 PASS match 0.91 cps 10.7 unclear [] banned [] diff [{'op': 'replace', 'expected': 'تلقاه', 'heard': 'تلقاء'}]
