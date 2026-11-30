@@ -1,1 +1,2 @@
-oh1201_st25.webp https://cdn.files.salla.network/products/1990851668/8c90034c-a82f-4799-a3d7-b218dfb1d5ff-original.webp
+oh1201_st25_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/HNJGTw2J93qVfcIyI8WC/xaDwf9pgri5ojOGvneFl/content.mp3?Expires=1796022000&KeyName=assets-cdn-key-1&Signature=4VzJsW1gTOySBBRmJiK2cSZ5Nv4=
+oh1201_st25_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/TXgyWRA7BVTWI6ntp1sF/FoaXO2UsQOTN7RaNlDWm/content.mp3?Expires=1796022000&KeyName=assets-cdn-key-1&Signature=DLY5QVzScWnlFUKYLqGWpKAP2tk=
