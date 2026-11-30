@@ -83,6 +83,14 @@ def is_motion(r):
     return (r.get("file") or "").replace("\\", "/").lower().startswith("ads/")
 
 
+def _dur_from_notes(notes):
+    """v13 (30 Nov 2026): most rows keep the length only in notes ("dur 52.0s"). Read it so length/completion rules
+    (short_max) can be tested walk-forward instead of silently seeing no duration."""
+    import re
+    m = re.search(r"\bdur (\d+(?:\.\d+)?)s", notes or "")
+    return float(m.group(1)) if m else None
+
+
 def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement=None):
     """fly = 3-second hold ≥ fly_hold when the platform gives it (Instagram), else views ≥ fly_views.
     fly_by="views": the owner's rule (16 Nov 2026) — a reel under fly_views (1,000) views is rejected,
@@ -106,7 +114,7 @@ def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement
         rows.append({"date": dt.date.fromisoformat(r["date"][:10]),
                      "format": (r.get("format") or guess_format(r["file"])).strip(),
                      "series": (r.get("series") or guess_series(r["file"])).strip(), "fly": fly,
-                     "dur": float(r.get("duration") or 0) or None, "placement": pl,
+                     "dur": float(r.get("duration") or 0) or _dur_from_notes(r.get("notes")), "placement": pl,
                      "hour": int(r["hour"]) if (r.get("hour") or "").strip() else None,
                      "motion": is_motion(r),
                      "topics": set((r.get("topic") or "").lower().split("|")) - {""} or topics_of((r.get("file") or "") + " " + (r.get("hook") or "")),

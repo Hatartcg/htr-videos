@@ -164,3 +164,28 @@ Heads-up: guess 29 Nov 21:00 is now 1 day after the stream guess → v12 says 23
 series label next run: if it flies, the stream clip should be its own series (stream-guess), not guess.
 Otaku IG n=40: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped.
 Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov.
+
+## 2026-11-30 — reel-coach (v13)
+Metricool pull 30 Nov 19:20 UTC. BIG update: stream last-pack guess 28 Nov 20:33 flew late — 562 at 26 h -> 1,463 at 2 d
+(3-s 55.6%, avg 12.4 s, reach 1,178, likes 14, comments 2, shares 0). The v11 check (83%) was RIGHT; v12 soft fatigue (38%) made it a miss.
+New HTR IG row: news_ep34 Torchic Gold Star PSA 10 $2.7M, 29 Nov 13:06 -> 361 at ~33 h (3-s 59.3%, shares 0, saves 1) — prelim, not a verdict.
+Updates: vs split 1,862 · top10 1,685 · top5 1,332 · Rayquaza vs 1,323 · news_ep32 1,222 · guess 25 Nov 1,617 · news_ep33 298 · Digimon 191 · OP-18 431.
+guess 29 Nov 21:00 (reel-checks 88%) was NOT posted — nothing to score.
+OH: Naruto Shippuden poster 29 Nov 19:07 -> 119 (3-s 41.3%) · SD-01 deck 14 -> 55 · Demon Slayer hoodie 116 · posters 131.
+
+Walk-forward HTR IG, n=66:
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v12 (with new rows) | 92.4% | 14/16 | 3 | misses 30th UPC 17 Nov + stream guess 28 Nov (0.38) |
+| A drop soft fatigue (back to fatigue_days=2 only) | 93.9% | 15/16 | 3 | SHIPPED v13 |
+| B soft x0.6 / x0.7 / x0.8 | 93.9% | 15/16 | 3 | same as A, adds a knob for nothing — rejected |
+| C fatigue_days 1, no soft | 92.4% | 15/16 | 4 | rejected (guess 28 Oct back as FA) |
+| D fatigue_days 1 + soft 2 d x0.5 | 93.9% | 15/16 | 3 | ties A, more complex — rejected |
+| F platform: completion / length (short_max 45/50/60, x1.3 short, x0.8 long) | 93.9% | 15/16 | 3 | no gain (elevator 65 s drops to 0.46, still FA; market 40 s rises to 0.72) — rejected |
+| G extreme_mega 2M -> 3M | 95.5% | 15/16 | 2 | NOT shipped: only gain is the Torchic $2.7M row, which is 33 h prelim (news_ep32 was 648 at 33 h and flew). Re-test at 7 d. |
+Tool fix shipped with A: predict.load_history now reads "dur NNs" from notes (24 rows had a length nobody could test before —
+F was silently a no-op). Platform basis for F: Instagram ranks Reels on watch time and how likely a viewer watches to the end
+(https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://creators.instagram.com/grow/reels-tips).
+Both 3-day repeats on record flew (vs 27 Nov, stream guess 28 Nov); every fatigued flop is 1–2 days apart. v12's two-case split was noise.
+Otaku IG n=41: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ refs: not refreshed this run.
+Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov, Torchic 29 Nov (prelim).
