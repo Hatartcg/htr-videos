@@ -1,11 +1,1 @@
-oh1201_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
-oh1201_st25.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-25/p1387755952
-oh1201_st28.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-28/p1170638738
-oh1201_sl16b.html https://otakkuhaveen.com/ar/one-piece-card-game-official-sleeve-16-b/p1693053034
-oh1201_sl16c.html https://otakkuhaveen.com/ar/one-piece-card-game-official-sleeve-16-c/p575483460
-oh1201_sl16d.html https://otakkuhaveen.com/ar/one-piece-card-game-official-sleeve-16-d/p250819917
-oh1201_heroines.html https://otakkuhaveen.com/ar/one-piece-card-game-heroines-special-set/p1805737046
-oh1201_nms1.html https://otakkuhaveen.com/ar/naruto-mythos-tcg-set-01/p1605634853
-oh1201_rift.html https://otakkuhaveen.com/ar/riftbound-spiritforged-booster-box/p338739419
-oh1201_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
-oh1201_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
+oh1201_st25.webp https://cdn.files.salla.network/products/1990851668/8c90034c-a82f-4799-a3d7-b218dfb1d5ff-original.webp
