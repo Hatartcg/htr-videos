@@ -2,3 +2,7 @@ gj1201_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f892
 gj_blastoise.jpg https://tcgplayer-cdn.tcgplayer.com/product/83897_in_1000x1000.jpg
 gj_celebi.jpg https://tcgplayer-cdn.tcgplayer.com/product/84149_in_1000x1000.jpg
 gj_horus.jpg https://tcgplayer-cdn.tcgplayer.com/product/58816_in_1000x1000.jpg
+n37_p24722.json https://tcgcsv.com/tcgplayer/3/24722/products
+n37_pr24722.json https://tcgcsv.com/tcgplayer/3/24722/prices
+n37_p2374.json https://tcgcsv.com/tcgplayer/3/2374/products
+n37_p24688.json https://tcgcsv.com/tcgplayer/3/24688/products
