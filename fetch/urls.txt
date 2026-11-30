@@ -1,9 +1,2 @@
-gj1201_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/lgyk0JKGAoQt24JLWaVt/Zqhb2ifOhWt9hgfkGk3k/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=L0X6ed2yXCOaW7UXbTIRKMaDSZU=
-gj_blastoise.jpg https://tcgplayer-cdn.tcgplayer.com/product/83897_in_1000x1000.jpg
-gj_celebi.jpg https://tcgplayer-cdn.tcgplayer.com/product/84149_in_1000x1000.jpg
-gj_horus.jpg https://tcgplayer-cdn.tcgplayer.com/product/58816_in_1000x1000.jpg
-n37_p24722.json https://tcgcsv.com/tcgplayer/3/24722/products
-n37_pr24722.json https://tcgcsv.com/tcgplayer/3/24722/prices
-n37_p2374.json https://tcgcsv.com/tcgplayer/3/2374/products
-n37_p24688.json https://tcgcsv.com/tcgplayer/3/24688/products
-ep37_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/lyc7zlACb7Tr25SRaJLj/XYJA9Xi5wmo33bXXq12c/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=ppbTEWt9PMmmZGL_C3pLIpfjCXk=
+gj1201_L3.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/cd0qmGz7qXsD3F9cm6FM/jR9iHzIlNxOpB8sRViDL/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=qAdci7MRO4T1EQC48UMHK_hC0Mc=
+gj_deoxys.jpg https://tcgplayer-cdn.tcgplayer.com/product/84758_in_1000x1000.jpg
