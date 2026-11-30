@@ -122,3 +122,6 @@ Format: date | game | item
 2026-12-03 | Pokémon | PSA stopped grading English Mega Hyper Rares from Nov 25, 2026 — manufacturing issue, gold foil may deteriorate; 9 cards incl. Mega Charizard X ex, Mega Greninja ex; Japanese not affected (LV1 Gaming Nov 25 + PreGradeCards Nov 27 + Resell Calendar Nov 30)
 2026-12-03 | Prices | Same card ungraded ~$200 (PriceCharting $234 / TCGplayer $203)
 2026-12-03 | Tips | Don't buy in the hype — check recent sales of the same grade first
+2026-12-01 | Prices | HOOK (10:00, ep37): Black Friday weekend myth — Target's Pokémon TCG drop was Sat Nov 28 (not Black Friday Nov 27); 30th Celebration Figure Collection (Mew/Mewtwo) $39.99 at Target vs $29.99 at Best Buy (LV1 Gaming Nov 18 + Resell.ing Nov 18 / Target Nov 17 press release)
+2026-12-01 | Prices | 30th Celebration Booster Bundle $31.99 at Target (Resell.ing Nov 18 + LV1 Gaming Nov 18); TCGplayer market $62.66 (tcgcsv 30 Nov)
+2026-12-01 | Tips | Before buying any "deal", compare with the original price (MSRP)

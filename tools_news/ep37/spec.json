@@ -1,0 +1,754 @@
+{
+ "total": 34.8,
+ "scenes": [
+  {
+   "s": 0,
+   "e": 3.1,
+   "els": [
+    {
+     "k": "text",
+     "t": "BLACK FRIDAY",
+     "f": "num",
+     "size": 150,
+     "col": "ink",
+     "y": 330,
+     "pop": false
+    },
+    {
+     "k": "text",
+     "t": "يرخّص كروت بوكيمون؟",
+     "f": "ar",
+     "size": 104,
+     "col": "ink",
+     "y": 500
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "w": 900,
+     "h": 560,
+     "y": 930,
+     "pop": false,
+     "push": 0.04
+    },
+    {
+     "k": "tag",
+     "t": "$39.99",
+     "col": "red",
+     "sub": "Target",
+     "x": 330,
+     "y": 1360,
+     "rot": -4
+    },
+    {
+     "k": "tag",
+     "t": "$29.99",
+     "col": "teal",
+     "sub": "Best Buy",
+     "x": 760,
+     "y": 1360,
+     "rot": 3
+    },
+    {
+     "k": "stamp",
+     "kind": "myth",
+     "x": 540,
+     "y": 1640,
+     "at": 1.98,
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "s": 3.1,
+   "e": 4.75,
+   "els": [
+    {
+     "k": "text",
+     "t": "أخبار وأسعار",
+     "f": "ar",
+     "size": 150,
+     "col": "ink",
+     "y": 760
+    },
+    {
+     "k": "text",
+     "t": "TCG",
+     "f": "num",
+     "size": 230,
+     "col": "violet",
+     "y": 990,
+     "at": 0.25
+    },
+    {
+     "k": "line",
+     "w": 520,
+     "y": 1150,
+     "col": "ink",
+     "at": 0.4
+    },
+    {
+     "k": "text",
+     "t": "١ ديسمبر ٢٠٢٦",
+     "f": "tx",
+     "size": 54,
+     "col": "grey",
+     "y": 1240,
+     "at": 0.6
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 300,
+     "w": 300,
+     "x": 230,
+     "y": 1550,
+     "at": 1.0,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "s": 4.75,
+   "e": 6.5,
+   "cut": 1,
+   "els": [
+    {
+     "k": "text",
+     "t": "TCG",
+     "f": "num",
+     "size": 300,
+     "col": "violet",
+     "y": 560,
+     "pop": false
+    },
+    {
+     "k": "text",
+     "t": "مع HTR",
+     "f": "ar",
+     "size": 140,
+     "box": "ink",
+     "y": 820,
+     "at": 0.3
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 420,
+     "w": 360,
+     "x": 250,
+     "y": 1330,
+     "pop": false,
+     "rot": -6
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704193.jpg",
+     "h": 300,
+     "w": 480,
+     "x": 700,
+     "y": 1240,
+     "at": 0.2
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "h": 300,
+     "w": 480,
+     "x": 720,
+     "y": 1560,
+     "at": 0.5,
+     "rot": 5
+    }
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 8.33,
+   "els": [
+    {
+     "k": "text",
+     "t": "TARGET  vs  BEST BUY",
+     "f": "num",
+     "size": 96,
+     "col": "ink",
+     "y": 330
+    },
+    {
+     "k": "text",
+     "t": "نفس البوكس… بسعرين",
+     "f": "ar",
+     "size": 84,
+     "col": "grey",
+     "y": 460,
+     "at": 0.2
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "w": 960,
+     "h": 560,
+     "y": 860,
+     "push": 0.04
+    },
+    {
+     "k": "tag",
+     "t": "$39.99",
+     "col": "red",
+     "sub": "Target",
+     "x": 300,
+     "y": 1330,
+     "at": 1.83,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 8.33,
+   "e": 11.03,
+   "cut": 1,
+   "els": [
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "w": 1040,
+     "h": 620,
+     "y": 700,
+     "pop": false,
+     "push": 0.05
+    },
+    {
+     "k": "tag",
+     "t": "$39.99",
+     "col": "red",
+     "sub": "Target",
+     "x": 300,
+     "y": 1180,
+     "rot": -4,
+     "pop": false
+    },
+    {
+     "k": "tag",
+     "t": "$29.99",
+     "col": "teal",
+     "sub": "Best Buy",
+     "x": 780,
+     "y": 1180,
+     "at": 2.0999999999999996,
+     "rot": 3
+    },
+    {
+     "k": "text",
+     "t": "+$10 بالبلاك فرايدي!",
+     "f": "ar",
+     "size": 96,
+     "box": "red",
+     "y": 1560,
+     "at": 2.3200000000000003,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "s": 11.03,
+   "e": 13.57,
+   "els": [
+    {
+     "k": "text",
+     "t": "تنزيلة Target للكروت؟",
+     "f": "ar",
+     "size": 100,
+     "col": "ink",
+     "y": 360
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704193.jpg",
+     "w": 860,
+     "h": 500,
+     "y": 900,
+     "at": 0.2,
+     "push": 0.05
+    },
+    {
+     "k": "text",
+     "t": "BLACK FRIDAY = FRI 27",
+     "f": "num",
+     "size": 90,
+     "col": "grey",
+     "y": 1400,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "s": 13.57,
+   "e": 15.49,
+   "cut": 1,
+   "els": [
+    {
+     "k": "text",
+     "t": "تنزيلة Target للكروت؟",
+     "f": "ar",
+     "size": 100,
+     "col": "ink",
+     "y": 360,
+     "pop": false
+    },
+    {
+     "k": "cal",
+     "day": "FRI",
+     "n": "27",
+     "col": "grey",
+     "x": 300,
+     "y": 860,
+     "cross": true,
+     "rot": -4,
+     "pop": false
+    },
+    {
+     "k": "cal",
+     "day": "SAT",
+     "n": "28",
+     "col": "teal",
+     "x": 780,
+     "y": 860,
+     "circle": true,
+     "at": 0.9000000000000004,
+     "rot": 4
+    },
+    {
+     "k": "text",
+     "t": "مو يوم الجمعة… السبت!",
+     "f": "ar",
+     "size": 92,
+     "box": "teal",
+     "y": 1260,
+     "at": 1.4000000000000004
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704193.jpg",
+     "w": 560,
+     "h": 330,
+     "y": 1640,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "s": 15.49,
+   "e": 19.25,
+   "els": [
+    {
+     "k": "text",
+     "t": "بس مو كل شي فخ",
+     "f": "ar",
+     "size": 104,
+     "col": "ink",
+     "y": 360
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 760,
+     "w": 640,
+     "x": 400,
+     "y": 960,
+     "push": 0.05
+    },
+    {
+     "k": "stamp",
+     "kind": "fact",
+     "x": 820,
+     "y": 640,
+     "at": 0.25,
+     "rot": 8,
+     "size": 0.85
+    },
+    {
+     "k": "tag",
+     "t": "$31.99",
+     "col": "teal",
+     "sub": "Booster Bundle",
+     "x": 800,
+     "y": 1150,
+     "at": 2.5999999999999996,
+     "rot": 3
+    },
+    {
+     "k": "text",
+     "t": "سعره بالسوق اليوم $62.66 (TCGplayer)",
+     "f": "tx",
+     "size": 46,
+     "col": "grey",
+     "y": 1500,
+     "at": 3.1599999999999984
+    }
+   ]
+  },
+  {
+   "s": 19.25,
+   "e": 22.89,
+   "els": [
+    {
+     "k": "text",
+     "t": "نصيحة",
+     "f": "ar",
+     "size": 120,
+     "box": "violet",
+     "y": 400
+    },
+    {
+     "k": "text",
+     "t": "قبل لا تشتري أي «عرض»",
+     "f": "ar",
+     "size": 96,
+     "col": "ink",
+     "y": 620,
+     "at": 0.7600000000000016
+    },
+    {
+     "k": "text",
+     "t": "قارن بالسعر الأصلي MSRP",
+     "f": "ar",
+     "size": 96,
+     "col": "teal",
+     "y": 780,
+     "at": 2.34
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "w": 560,
+     "h": 330,
+     "x": 320,
+     "y": 1220,
+     "at": 0.3,
+     "rot": -4
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 420,
+     "w": 340,
+     "x": 800,
+     "y": 1240,
+     "at": 0.6,
+     "rot": 4
+    },
+    {
+     "k": "text",
+     "t": "✓",
+     "f": "tx",
+     "size": 150,
+     "col": "teal",
+     "x": 540,
+     "y": 1600,
+     "at": 3.1999999999999993
+    }
+   ]
+  },
+  {
+   "s": 22.89,
+   "e": 26.07,
+   "els": [
+    {
+     "k": "text",
+     "t": "كمّل الجملة بالتعليقات",
+     "f": "ar",
+     "size": 92,
+     "col": "ink",
+     "y": 360
+    },
+    {
+     "k": "text",
+     "t": "أغلى «عرض» شفته كان…",
+     "f": "ar",
+     "size": 110,
+     "box": "ink",
+     "y": 560,
+     "at": 1.7199999999999989
+    },
+    {
+     "k": "line",
+     "w": 760,
+     "y": 720,
+     "col": "red",
+     "at": 2.759999999999998
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704193.jpg",
+     "w": 820,
+     "h": 480,
+     "y": 1060,
+     "at": 0.2,
+     "push": 0.06
+    }
+   ]
+  },
+  {
+   "s": 26.07,
+   "e": 28.93,
+   "cut": 1,
+   "els": [
+    {
+     "k": "text",
+     "t": "أغلى «عرض» شفته كان…",
+     "f": "ar",
+     "size": 96,
+     "box": "ink",
+     "y": 360,
+     "pop": false
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 560,
+     "w": 420,
+     "x": 540,
+     "y": 820,
+     "pop": false,
+     "push": 0.06
+    },
+    {
+     "k": "text",
+     "t": "احفظ الفيديو",
+     "f": "ar",
+     "size": 84,
+     "box": "teal",
+     "x": 320,
+     "y": 1300,
+     "rot": -3
+    },
+    {
+     "k": "text",
+     "t": "تابعنا",
+     "f": "ar",
+     "size": 84,
+     "box": "violet",
+     "x": 800,
+     "y": 1300,
+     "at": 1.4600000000000009,
+     "rot": 3
+    },
+    {
+     "k": "text",
+     "t": "عشان ما تنغش!",
+     "f": "ar",
+     "size": 100,
+     "box": "red",
+     "y": 1520,
+     "at": 2.280000000000001
+    }
+   ]
+  },
+  {
+   "s": 28.93,
+   "e": 31.07,
+   "els": [
+    {
+     "k": "text",
+     "t": "والسعر الصح؟",
+     "f": "ar",
+     "size": 120,
+     "col": "ink",
+     "y": 380
+    },
+    {
+     "k": "text",
+     "t": "تلقاه في معرضنا",
+     "f": "ar",
+     "size": 100,
+     "box": "teal",
+     "y": 560,
+     "at": 1.1799999999999997
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 520,
+     "w": 380,
+     "x": 250,
+     "y": 1000,
+     "at": 0.2,
+     "rot": -6
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "h": 330,
+     "w": 560,
+     "x": 720,
+     "y": 900,
+     "at": 0.4,
+     "rot": 4
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704193.jpg",
+     "h": 330,
+     "w": 560,
+     "x": 720,
+     "y": 1180,
+     "at": 0.6,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "s": 31.07,
+   "e": 33.0,
+   "cut": 1,
+   "els": [
+    {
+     "k": "text",
+     "t": "معرض HTR",
+     "f": "ar",
+     "size": 130,
+     "col": "violet",
+     "y": 420
+    },
+    {
+     "k": "text",
+     "t": "أبحر الجنوبية",
+     "f": "ar",
+     "size": 110,
+     "box": "ink",
+     "y": 640,
+     "at": 0.5799999999999983
+    },
+    {
+     "k": "text",
+     "t": "العليا سكوير · جدة",
+     "f": "ar",
+     "size": 100,
+     "box": "teal",
+     "y": 820,
+     "at": 1.0
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704171.jpg",
+     "h": 560,
+     "w": 420,
+     "x": 540,
+     "y": 1330,
+     "pop": false,
+     "push": 0.06
+    }
+   ]
+  },
+  {
+   "s": 33.0,
+   "e": 34.8,
+   "cut": 1,
+   "els": [
+    {
+     "k": "text",
+     "t": "كمّل الجملة",
+     "f": "ar",
+     "size": 120,
+     "col": "ink",
+     "y": 520
+    },
+    {
+     "k": "text",
+     "t": "أغلى «عرض» شفته كان…",
+     "f": "ar",
+     "size": 104,
+     "box": "red",
+     "y": 720
+    },
+    {
+     "k": "img",
+     "src": "/home/claude/work/ep37/n37_704194.jpg",
+     "w": 820,
+     "h": 480,
+     "y": 1160,
+     "pop": false,
+     "push": 0.18
+    },
+    {
+     "k": "text",
+     "t": "تابع HTR",
+     "f": "ar",
+     "size": 90,
+     "box": "violet",
+     "y": 1560,
+     "at": 0.3,
+     "pulse": 0.08,
+     "wob": 4
+    }
+   ]
+  }
+ ],
+ "subs": [
+  {
+   "s": 0,
+   "e": 3.1,
+   "t": "Black Friday makes Pokémon cards cheaper? MYTH!"
+  },
+  {
+   "s": 3.1,
+   "e": 6.5,
+   "t": "This is TCG News & Prices with HTR"
+  },
+  {
+   "s": 6.5,
+   "e": 9.25,
+   "t": "Target priced the Mew & Mewtwo box at $39.99…"
+  },
+  {
+   "s": 9.25,
+   "e": 11.03,
+   "t": "…and Best Buy sells it for $29.99!"
+  },
+  {
+   "s": 11.03,
+   "e": 12.89,
+   "t": "Target's card drop?"
+  },
+  {
+   "s": 12.89,
+   "e": 15.49,
+   "t": "It wasn't even on Friday… it was Saturday."
+  },
+  {
+   "s": 15.49,
+   "e": 16.87,
+   "t": "But not everything is a trap:"
+  },
+  {
+   "s": 16.87,
+   "e": 19.25,
+   "t": "the Booster Bundle was $31.99."
+  },
+  {
+   "s": 19.25,
+   "e": 22.89,
+   "t": "My tip: before buying any deal, compare it to the original price."
+  },
+  {
+   "s": 22.89,
+   "e": 26.07,
+   "t": "Finish the sentence in the comments: the priciest \"deal\" I saw was…"
+  },
+  {
+   "s": 26.07,
+   "e": 28.93,
+   "t": "Save the video and follow us so you don't get fooled."
+  },
+  {
+   "s": 28.93,
+   "e": 30.85,
+   "t": "The right price? You will find it"
+  },
+  {
+   "s": 30.85,
+   "e": 34.8,
+   "t": "at our showroom in South Obhur, Olaya Square"
+  }
+ ]
+}
