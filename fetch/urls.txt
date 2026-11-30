@@ -1,11 +1,4 @@
-oh1201_st25_np2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/NRJYnGVB5Y0kGnE9hnzL/058mH2xBHmslloQ84ekh/content.mp3?Expires=1796022000&KeyName=assets-cdn-key-1&Signature=AqRpoPwwXh3ill8ky1RZzJe4Bco=
-oh1201_st25_np3.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/PxQilpybzWc83semevhM/6BWERVXjBNBoiciKnu6B/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=UFqvF70rpJ0MUEG7J6xLVW8hl6w=
-oh1201_st25_np4.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/6IhesQXYy6Np84p0ubsv/7ufx27G3NmAprry8ira9/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=XQcbCvUg9Gdlg66HHyh99Z9dyO8=
-n37_tgt_cut.html https://www.dexerto.com/entertainment/pokemon-scalpers-are-so-bad-target-is-now-cutting-open-sealed-booster-boxes-3370633/
-n37_tgt_lv1.html https://lv1gaming.com/target-black-friday-pokemon-tcg-drop-2026/
-n37_tgt_resell.html https://www.resell.ing/blog/target-pokemon-black-friday-2026-price
-n37_tgt_dex.html https://www.dexerto.com/pokemon/pokemon-tcg-players-left-empty-handed-as-scalpers-clear-targets-black-friday-sale-2989877/
-n37_cb_legcol.html https://comicbook.com/collectibles/news/3-psa-10-legendary-collection-pokemon-card-bangers-pull-in-nearly-1-4-million-at-auction/
-n37_cb_3m.html https://comicbook.com/collectibles/news/one-ultra-rare-psa-10-graded-pokemon-card-sold-for-nearly-3-million-at-auction-and-five-others-combined-for-over-1-4-million/
-n37_ultraball.html https://ultraball.com/news/data/biggest-pokemon-card-sales-2026
-n37_lv1bf.html https://lv1gaming.com/pokemon-tcg-black-friday-2026-deals-restocks/
+gj1201_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/lgyk0JKGAoQt24JLWaVt/Zqhb2ifOhWt9hgfkGk3k/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=L0X6ed2yXCOaW7UXbTIRKMaDSZU=
+gj_blastoise.jpg https://tcgplayer-cdn.tcgplayer.com/product/83897_in_1000x1000.jpg
+gj_celebi.jpg https://tcgplayer-cdn.tcgplayer.com/product/84149_in_1000x1000.jpg
+gj_horus.jpg https://tcgplayer-cdn.tcgplayer.com/product/58816_in_1000x1000.jpg
