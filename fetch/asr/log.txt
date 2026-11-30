@@ -1,4 +1,5 @@
-Mon Nov 30 19:29:07 UTC 2026
+Mon Nov 30 19:36:11 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-vs1201_L1n.mp3 FAIL match 0.0 cps 0.0 unclear [] banned [] diff [{'op': 'delete', 'expected': 'الجوله الاولي من بوكيمون Charizard وله Gengar', 'heard': ''}]
-vs1201_L5n.mp3 FAIL match 0.0 cps 0.0 unclear [] banned [] diff [{'op': 'delete', 'expected': 'الجواب باول تعليق تابعنه احفظ الفيديو واكتب اختياراتك الثلاث بالتعليقات', 'heard': ''}]
+vs1201_L1n.mp3 FAIL match 0.57 cps 10.9 unclear [('من', np.float64(0.5)), ('شاريزارد', np.float64(0.72)), ('ولا', np.float64(0.32)), ('جينجار؟', np.float64(0.67))] banned [] diff [{'op': 'replace', 'expected': 'بوكيمون Charizard', 'heard': 'فوكيمون شاريزارد'}, {'op': 'replace', 'expected': 'Gengar', 'heard': 'جينجار'}]
+vs1201_L5n.mp3 PASS match 1.0 cps 10.9 unclear [] banned [] diff []
+# retry 1796067148 PASS match None cps 0.0 unclear [] banned [] diff None
