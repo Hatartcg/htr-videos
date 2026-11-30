@@ -118,3 +118,7 @@ Format: date | game | item
 2026-12-01 | Prices | Card market 30 days to Nov 26: Pokémon +2.2%, One Piece −4.9%, Lorcana −6.0% (HobbyCardIndex Nov 2026 report)
 2026-12-01 | Tips | Buy packs from a store you trust; check a pack isn't opened and resealed before opening
 2026-11-30 | Note | content-maker also built a Mon 30 Nov 10:00 version of the SAME story (reels/htr_news_ep35_2026-11-30.mp4, case-file look, "$40K Pokémon cards" line removed). Post only ONE of the two (Mon 10:00 or Tue 1 Dec 13:00).
+2026-12-03 | Prices | HOOK: Mega Rayquaza ex gold Mega Hyper Rare 141/103 PSA 10 "$13,000+" — was ~$2,000 before PSA's decision (PriceCharting sold Nov 18–25 $971–2,125 → Nov 26–29 $13,200–18,400 + Resell Calendar Nov 30)
+2026-12-03 | Pokémon | PSA stopped grading English Mega Hyper Rares from Nov 25, 2026 — manufacturing issue, gold foil may deteriorate; 9 cards incl. Mega Charizard X ex, Mega Greninja ex; Japanese not affected (LV1 Gaming Nov 25 + PreGradeCards Nov 27 + Resell Calendar Nov 30)
+2026-12-03 | Prices | Same card ungraded ~$200 (PriceCharting $234 / TCGplayer $203)
+2026-12-03 | Tips | Don't buy in the hype — check recent sales of the same grade first
