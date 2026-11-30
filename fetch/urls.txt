@@ -6,3 +6,4 @@ n37_p24722.json https://tcgcsv.com/tcgplayer/3/24722/products
 n37_pr24722.json https://tcgcsv.com/tcgplayer/3/24722/prices
 n37_p2374.json https://tcgcsv.com/tcgplayer/3/2374/products
 n37_p24688.json https://tcgcsv.com/tcgplayer/3/24688/products
+ep37_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/lyc7zlACb7Tr25SRaJLj/XYJA9Xi5wmo33bXXq12c/content.mp3?Expires=1796025600&KeyName=assets-cdn-key-1&Signature=ppbTEWt9PMmmZGL_C3pLIpfjCXk=
