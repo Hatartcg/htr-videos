@@ -15,9 +15,9 @@ CFG = {
                      labels=['ST-25 BUGGY', 'ST-27 TEACH', 'ST-28 YAMATO'], game='ONE PIECE CARD GAME',
                      hook=['أي ستارتر ديك', 'تبدأ فيه؟'], punch=[0.25, 0.47, 0.7, 0.94, 4.3, 4.65, 6.0, 6.5, 7.0, 7.5, 9.0, 9.5, 10.0, 11.2, 11.7, 12.2, 12.6], ask='علّق برقم: ١ ولا ٢ ولا ٣؟', send='أرسله لخويك اللي يلعب ون بيس',
                      follow='تابعنا.. بكرة تحدي جديد'),
-    'blur1202': dict(mode='blur', TOTAL=13.0, B=60 / 140, seed=1202,
-                     imgs=['fetch/oh1201_ygomm_main.jpg'], game='YU-GI-OH!', title='MAGNIFICENT MONSTERS', sub='BOOSTER BOX',
-                     hook=['خمّن البوكس', 'قبل يبان!'], punch=[0.25, 0.43, 0.65, 0.86, 2.2, 3.6, 5.0, 6.4, 7.8, 9.4, 9.9, 11.1, 11.5, 12.0, 12.4], hint='تلميح: وحوش أيقونية', ask='صدت ولا لا؟ علّق', send='أرسله لخويك اللي يلعب يوغي أوو',
+    'blur1202': dict(mode='blur', TOTAL=13.0, B=60 / 140, seed=1202, pw=700,
+                     imgs=['/home/claude/work/blur1202/box.png'], game='YU-GI-OH!', title='MAGNIFICENT MONSTERS', sub='BOOSTER BOX',
+                     hook=['خمّن البوكس', 'قبل يبان!'], punch=[0.25, 0.43, 0.86, 1.1, 2.2, 2.6, 3.6, 3.9, 4.3, 5.0, 6.4, 7.8, 9.0, 9.4, 9.9, 11.1, 11.5, 12.0, 12.4], hint='تلميح: وحوش أيقونية', ask='صدت ولا لا؟ علّق', send='أرسله لخويك اللي يلعب يوغي أوو',
                      follow='تابعنا.. بكرة تحدي جديد'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
@@ -65,12 +65,12 @@ if C['mode'] == 'pick3':
     CNT = [T(s, FA(420), glow=PINK, gr=30) for s in ('3', '2', '1')]
     QUICK = T('اختار بسرعة!', FL(120), glow=CYAN)
 else:
-    P0 = RAW[0].convert('RGB'); PW = 960; PH = int(P0.height * PW / P0.width); P0 = P0.resize((PW, PH), Image.LANCZOS)
+    P0 = RAW[0].convert('RGB'); PW = C.get('pw', 960); PH = int(P0.height * PW / P0.width); P0 = P0.resize((PW, PH), Image.LANCZOS)
     def pix(px):
         if px <= 1: return card_img(P0, PW, PINK)
         sm = P0.resize((max(4, PW // px), max(3, PH // px)), Image.BILINEAR).resize((PW, PH), Image.NEAREST)
         return card_img(sm, PW, VIOLET)
-    STEPS = [96, 64, 44, 30, 20, 14]; PIX = {p: pix(p) for p in STEPS + [1]}
+    STEPS = [96, 64, 44, 30, 20, 14]; PIX = {p: pix(p) for p in STEPS + [1, 140]}
     CNT = [T(str(n), FA(300), glow=PINK, gr=26) for n in (5, 4, 3, 2, 1)]
     HINT = T(C['hint'], fitf(C['hint'], FL, 900, 92), glow=CYAN, gr=14)
     TTL = T(C['title'], fitf(C['title'], FA, 1000, 130), glow=PINK, gr=16); SUB = T(C['sub'], FA(80), fill=(210, 240, 255), glow=VIOLET, gr=10)
@@ -146,9 +146,11 @@ def render_blur(t):
     blit(f, LOGO_WM, 120, 110, 1, .95)
     t1, tr, t5, t6 = 1.5, 8.5, 10.6, 13.0
     if t < tr:
-        if t < t1: px = STEPS[0]
+        if t < .7: px = 140
+        elif t < t1: px = STEPS[0]
         else: px = STEPS[min(5, int((t - t1) / ((tr - t1) / 6)))]
-        blit(f, PIX[px], W / 2, H * .50, 1 + .03 * bp + .04 * (t / tr), 1)
+        si = 0 if t < t1 else min(5, int((t - t1) / ((tr - t1) / 6))) + 1; sg = 1 if si % 2 else -1
+        blit(f, PIX[px], W / 2 + 70 * sg * (si > 0), H * .50, 1 + .03 * bp + .04 * (t / tr) + .1 * (si % 3 == 2), 1, 5 * sg * (si > 0))
         blit(f, QM, W / 2, H * .50, 1 + .06 * bp, .55 if t > t1 else .8)
         for i, y in enumerate((H * .14, H * .22)): blit(f, S['hook'][i], W / 2, y, 1 + .05 * bp + .12 * (1 - eo(t / .25)), 1)
         if t >= t1:
@@ -157,21 +159,22 @@ def render_blur(t):
             blit(f, ASK2 if (t - t1) < 3.0 else HINT, W / 2, H * .935, 1 + .03 * bp, 1)
     elif t < t5:
         lt = t - tr
-        blit(f, PIX[1], W / 2, H * .43, 1.25 - .25 * eo(lt / .4) + .02 * bp, 1)
-        blit(f, S['game'], W / 2, H * .68, ebk((lt - .1) / .3), 1)
-        blit(f, TTL, W / 2, H * .75, ebk((lt - .2) / .3), 1)
-        blit(f, SUB, W / 2, H * .81, ebk((lt - .3) / .3), 1)
-        blit(f, S['ask'], W / 2, H * .17, ebk((lt - .5) / .3) + .04 * bp, 1)
-        blit(f, S['send'], W / 2, H * .9, ebk((lt - .9) / .3), 1)
+        blit(f, PIX[1], W / 2, H * .425, 1.0 - .2 * eo(lt / .4) + .02 * bp, 1)
+        blit(f, S['game'], W / 2, H * .72, ebk((lt - .1) / .3), 1)
+        blit(f, TTL, W / 2, H * .78, ebk((lt - .2) / .3), 1)
+        blit(f, SUB, W / 2, H * .835, ebk((lt - .3) / .3), 1)
+        blit(f, S['ask'], W / 2, H * .1, ebk((lt - .5) / .3) + .04 * bp, 1)
+        blit(f, S['send'], W / 2, H * .91, ebk((lt - .9) / .3), 1)
     else:
         lt = t - t5
         blit(f, LOGO_BIG, W / 2, H * .2, ebk(lt / .35) * (1 + .03 * bp), 1)
         blit(f, S['follow'], W / 2, H * .36, ebk((lt - .1) / .3), 1)
-        blit(f, SM1, W / 2 + 60 * math.sin(t * 6), H * .58, .95 * ebk((lt - .2) / .35) * (1 + .05 * bp), 1, 6 * math.sin(t * 5))
+        for i in range(3): blit(f, SM1, (W * .55 * i + lt * 600) % (W * 1.65) - W * .3, H * .58 + 30 * math.sin(t * 7 + i), .75 * ebk((lt - .2 - .1 * i) / .35), 1, 8 * math.sin(t * 5 + i))
         blit(f, S['order'], W / 2, H * .78, ebk((lt - .35) / .3), 1)
         blit(f, S['url'], W / 2, H * .86, ebk((lt - .5) / .3), 1)
-    cuts = [0, t1] + [t1 + i * (tr - t1) / 6 for i in range(1, 6)] + [tr, t5]
-    fl = max([env(t, c, .12) * (1.0 if c in (tr, t5, t1) else .35) for c in cuts[1:]] + [0])
+    if t >= t5: f = f + (255 - f) * .22 * bp
+    cuts = [0, .7, t1] + [t1 + i * (tr - t1) / 6 for i in range(1, 6)] + [tr, t5]
+    fl = max([env(t, c, .12) for c in cuts[1:]] + [0])
     if fl > .01: f = f + (255 - f) * fl * .7
     f = shake(np.clip(f, 0, 255), 12 * max([env(t, c, .22) for c in (t1, tr, t5)] + [0]), t)
     z = 1 + .08 * max([env(t, c, .3) for c in cuts] + [0])
