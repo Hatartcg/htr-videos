@@ -1,7 +1,1 @@
-sd_p3_2848.json https://tcgcsv.com/tcgplayer/3/2848/products
-sd_r3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
-sd_p2_23233.json https://tcgcsv.com/tcgplayer/2/23233/products
-sd_r2_23233.json https://tcgcsv.com/tcgplayer/2/23233/prices
-sd_p89_24344.json https://tcgcsv.com/tcgplayer/89/24344/products
-sd_r89_24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
-sd_last.txt https://tcgcsv.com/last-updated.txt
+sealed1202_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/geFMNjj5EvUlT2Riw4xZ/2fEZ3w2OfubeeBrZDgwA/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=07TbzZuFUQIvgiLRRDxL9lMJ5H8=
