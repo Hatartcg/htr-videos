@@ -37,6 +37,11 @@ CFG = {
                game='NARUTO SHIPPUDEN', name=['NARUTO POSTER'], hook='جدارك يبي لمسة نينجا؟', big='SHINOBI',
                stats=[('ستايل ياباني', 1.0)], uses=['يضيف لمسة أنمي', 'لغرفتك من أول نظرة'], price='200', seed=1129, chk_dx=330, stat_fs=66, use_fs=68, stat_dx=190,
                alt_w=520, alt_pos=(W / 2, H * .76, .8), hook_fs=72, h0=True, bar_w=300, impact=[0.58, 1.74, 2.5, 3.86, 4.3, 5.18, 6.3, 7.62, 8.34, 9.38, 10.1, 11.46], punch=[(0.0, .12, .6), (0.58, .08, .4), (1.1, .08, .4), (11.8, .1, .3), (12.1, .1, .3), (12.35, .1, .25), (4.3, .07, .5), (4.7, .06, .4), (9.38, .07, .5), (9.7, .06, .4), (5.18, .07, .6), (6.02, .06, .5), (6.3, .07, .8), (7.06, .05, .5), (7.62, .08, .6), (8.98, .05, .5), (9.38, .06, .5), (10.82, .05, .5)]),
+    'nar2': dict(TOTAL=15.0, T_GAME=1.58, T_PROD=3.32, T_NAME=4.54, T_F1=5.65, T_F1b=99, T_F2=7.39, T_PRICE=9.23, T_CTA=11.14, T_END2=12.33,
+               game='NARUTO MYTHOS', name=['BOX 2ND EDITION'], hook='24 باك في بوكس واحد!', big='24 PACKS',
+               stats=[('ندرة متعددة', 1.0)], uses=['SECRET RARE', 'PARALLEL'], price='???', sar='الكمية محدودة جدًا', order='تعالوا اطلبوه', seed=1202, chk_dx=330, stat_fs=70, use_fs=76, stat_dx=190,
+               mh=760, alt_w=520, alt_pos=(W / 2, H * .77, .75), hook_fs=74, h0=True, h0s=.85, h0y=.70, endflash=150, bar_w=300,
+               impact=[0.62, 1.58, 3.32, 4.54, 5.65, 7.39, 8.36, 9.23, 11.14, 12.33], punch=[(0.0, .12, .6), (0.62, .08, .4), (1.1, .08, .4), (2.3, .07, .5), (2.8, .06, .4), (4.0, .06, .4), (2.4, .07, .4), (6.1, .07, .4), (8.6, .07, .4), (10.6, .07, .4), (6.4, .07, .6), (6.9, .06, .5), (7.9, .07, .5), (10.0, .07, .5), (10.5, .06, .5), (12.9, .1, .3), (13.3, .1, .3), (13.7, .1, .3), (14.1, .1, .3), (14.5, .1, .3)]),
 }[KEY]
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
 TOTAL = CFG['TOTAL']; rng = np.random.default_rng(CFG['seed'])
@@ -96,9 +101,9 @@ W_STAT = window(900, 1180, '[ STATUS ]'); W_SHOP = window(860, 1000, '[ SHOP ]')
 S = dict(ya=G(CFG.get('hook', 'حس إنك صياد من رتبة'), FC(CFG.get('hook_fs', 80))), game=G(CFG.get('big', 'S-RANK'), FA(190), glow=CY, gr=28),
          name=G(CFG['name'][0], FA(110 if len(CFG['name'][0]) < 12 else 84), glow=CY), gname=G(CFG['game'], FA(64), fill=(200, 235, 255)),
          stats=[G(s, FC(CFG.get('stat_fs', 84))) for s, _ in CFG['stats']], uses=[G(u, FC(CFG.get('use_fs', 80))) for u in CFG['uses']],
-         price=G(CFG['price'], FA(330), glow=CY, gr=30), sar=G('ريال', FC(100)),
+         price=G(CFG['price'], FA(330), glow=CY, gr=30), sar=G(CFG.get('sar', 'ريال'), FC(100 if 'sar' not in CFG else 78)),
          stock=pill('متوفر الآن', FC(52), (10, 40, 80), border=CY + (255,)),
-         order=G('اطلبه الحين', FC(130, b'Black'), glow=PINK), url=pill('otakkuhaveen.com', FA(54), (20, 60, 130), border=CY + (255,)),
+         order=G(CFG.get('order', 'اطلبه الحين'), FC(130 if 'order' not in CFG else 112, b'Black'), glow=PINK), url=pill('otakkuhaveen.com', FA(54), (20, 60, 130), border=CY + (255,)),
          lvl=G('LEVEL UP!', FA(90), fill=CY, glow=BLUE), check=G('✓', FC(80), fill=CY))
 MAXSTAT = [G(f'{int(v * 100)}', FA(70), fill=CY) for _, v in CFG['stats']]
 
@@ -157,7 +162,7 @@ def render(t):
     if (VO <= t or H0) and t < T_PROD:
         lt = t - VO if not H0 else t + .5
         if H0:  # product on screen from frame 1, slow push-in
-            blit(f, ITEM, W / 2, H * .73 + 6 * math.sin(t * 2), .62 * (1.0 + .12 * t / T_PROD) * (1 + .15 * env(t, T_GAME, .3)), 1)
+            blit(f, ITEM, W / 2, H * CFG.get('h0y', .73) + 6 * math.sin(t * 2), CFG.get('h0s', .62) * (1.0 + .12 * t / T_PROD) * (1 + .15 * env(t, T_GAME, .3)), 1)
         blit(f, win_open(W_NOTE, lt / .3), W / 2, H * .42, 1, 1)
         if lt > .2: blit(f, typed(S['ya'], (lt - .2) / .3), W / 2, H * .42 - 90, 1, 1)
         if t > T_GAME:
@@ -229,10 +234,12 @@ def render(t):
     if t < CFG.get('T_END2', 99): return _render0(t)
     lt = t - CFG['T_END2']
     f = background(t)
-    blit(f, ITEM, W / 2, H * .40, (.8 + .22 * eo(lt / 1.5)) * (1 + .02 * math.sin(t * 9)), 1)
+    sw = 110 * math.sin(t * 6) if CFG.get('endflash') else 0
+    blit(f, ITEM, W / 2 + sw, H * .40, (.8 + .22 * eo(lt / 1.5)) * (1 + .02 * math.sin(t * 9)), 1, sw / 25)
     blit(f, S['order'], W / 2, H * .73, 1 + .04 * math.sin(t * 7), eo(lt / .2))
     blit(f, S['url'], W / 2, H * .81, 1, eo((lt - .1) / .25))
     blit(f, LOGO_WM, 115, 100, 1, .9)
+    if CFG.get('endflash'): bt = 60 / CFG['endflash']; f = f + (255 - f) * .22 * math.exp(-((t % bt) / bt) * 6)
     f = glitch(np.clip(f, 0, 255), env(t, CFG['T_END2'], .25), t)
     f = np.clip(f, 0, 255).astype(np.uint8)
     if t > TOTAL - .25: f = (f * max(0, (TOTAL - t) / .25)).astype(np.uint8)
