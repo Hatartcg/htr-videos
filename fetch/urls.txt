@@ -1,2 +1,7 @@
-news1202_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/SSmUfa1bvSdMhTqiwcol/SeCoqMJs0Z9zaHJKGTeI/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=PMIgMu0oVo0ooqa0qMkscV6ykdo=
-vs1202_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/0nPcJwjPNlDbThnYz6NH/0DpfoAkXRHRBkBO08DF0/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=IXC0Q9hkYloWmsp59QKhsbeUGh4=
+n1202_713238.jpg https://tcgplayer-cdn.tcgplayer.com/product/713238_in_1000x1000.jpg
+n1202_714486.jpg https://tcgplayer-cdn.tcgplayer.com/product/714486_in_1000x1000.jpg
+n1202_704169.jpg https://tcgplayer-cdn.tcgplayer.com/product/704169_in_1000x1000.jpg
+n1202_704151.jpg https://tcgplayer-cdn.tcgplayer.com/product/704151_in_1000x1000.jpg
+n1202_704149.jpg https://tcgplayer-cdn.tcgplayer.com/product/704149_in_1000x1000.jpg
+n1202_704150.jpg https://tcgplayer-cdn.tcgplayer.com/product/704150_in_1000x1000.jpg
+tc_p_63_24865.json https://tcgcsv.com/tcgplayer/63/24865/products
