@@ -1,2 +1,4 @@
-n1202_714850.jpg https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg
-# retry 1
+n1202_714848.jpg https://tcgplayer-cdn.tcgplayer.com/product/714848_in_1000x1000.jpg
+n1202_714850w.jpg https://tcgplayer-cdn.tcgplayer.com/product/714850_400w.jpg
+n1202_714848w.jpg https://tcgplayer-cdn.tcgplayer.com/product/714848_400w.jpg
+n1202_714851.jpg https://tcgplayer-cdn.tcgplayer.com/product/714851_in_1000x1000.jpg
