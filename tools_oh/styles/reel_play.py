@@ -1,0 +1,198 @@
+"""Play-along ENGAGEMENT reel (no voice): kinetic-type look, deep purple + pink/violet/cyan, diagonal stripes, hard cuts.
+Modes:  pick3 -> 'اختار ١ ولا ٢ ولا ٣'   |   blur -> pixelated box un-blurs with a countdown, then reveal.
+Usage:  OH=<key> python3 reel_play.py stills t1 t2 ...   |   OH=<key> python3 reel_play.py a b out.mp4
+Images: CFG imgs = paths (relative to repo root). Music: music_play.py (same key).
+"""
+import sys, os, subprocess, math, numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helpers import *
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+KEY = os.environ['OH']; D = f'/home/claude/work/{KEY}/'; os.makedirs(D, exist_ok=True)
+CFG = {
+    'pick1201': dict(mode='pick3', TOTAL=13.0, B=60 / 128, seed=1201,
+                     imgs=['fetch/oh1201_st25.webp', 'fetch/oh1130_st27_og.webp', 'fetch/oh1130_st28_og.webp'],
+                     labels=['ST-25 BUGGY', 'ST-27 TEACH', 'ST-28 YAMATO'], game='ONE PIECE CARD GAME',
+                     hook=['أي ستارتر ديك', 'تبدأ فيه؟'], punch=[0.25, 0.47, 0.7, 0.94, 4.3, 4.65, 6.0, 6.5, 7.0, 7.5, 9.0, 9.5, 10.0, 11.2, 11.7, 12.2, 12.6], ask='علّق برقم: ١ ولا ٢ ولا ٣؟', send='أرسله لخويك اللي يلعب ون بيس',
+                     follow='تابعنا.. بكرة تحدي جديد'),
+    'blur1202': dict(mode='blur', TOTAL=13.0, B=60 / 140, seed=1202,
+                     imgs=['fetch/oh1201_ygomm_main.jpg'], game='YU-GI-OH!', title='MAGNIFICENT MONSTERS', sub='BOOSTER BOX',
+                     hook=['خمّن البوكس', 'قبل يبان!'], punch=[0.25, 0.43, 0.65, 0.86, 2.2, 3.6, 5.0, 6.4, 7.8, 9.4, 9.9, 11.1, 11.5, 12.0, 12.4], hint='تلميح: وحوش أيقونية', ask='صدت ولا لا؟ علّق', send='أرسله لخويك اللي يلعب يوغي أوو',
+                     follow='تابعنا.. بكرة تحدي جديد'),
+}[KEY]
+C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
+FD = '/home/claude/fonts/'
+def FA(s): return ImageFont.truetype(FD + 'font_anton.ttf', s)
+def T(s, f, fill=WHITE, glow=PINK, gr=18, stroke=0): return text_sprite(s, f, fill=fill, glow=glow, glow_r=gr, stroke=stroke)
+
+def fitf(s, mk, maxw, start):
+    sz = start
+    while sz > 30:
+        f = mk(sz); bb = ImageDraw.Draw(Image.new('RGB', (4, 4))).textbbox((0, 0), s, font=f)
+        if bb[2] - bb[0] <= maxw: return f
+        sz -= 4
+    return mk(sz)
+
+def card_img(im, w, border=PINK):
+    h = int(im.height * w / im.width); im = im.convert('RGB').resize((w, h), Image.LANCZOS)
+    pad = 50; c = Image.new('RGBA', (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
+    g = Image.new('RGBA', c.size, border + (0,)); m = Image.new('L', c.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((pad - 8, pad - 8, pad + w + 8, pad + h + 8), 40, fill=255); g.putalpha(m.filter(ImageFilter.GaussianBlur(24)))
+    c.alpha_composite(g); ImageDraw.Draw(c).rounded_rectangle((pad - 7, pad - 7, pad + w + 7, pad + h + 7), 38, fill=border + (255,))
+    mm = Image.new('L', (w, h), 0); ImageDraw.Draw(mm).rounded_rectangle((0, 0, w - 1, h - 1), 32, fill=255)
+    p = im.convert('RGBA'); p.putalpha(mm); c.alpha_composite(p, (pad, pad)); return to_bgra(c)
+
+def badge(n, col):
+    s = 190; im = Image.new('RGBA', (s + 60, s + 60), (0, 0, 0, 0)); g = Image.new('RGBA', im.size, col + (0,)); m = Image.new('L', im.size, 0)
+    ImageDraw.Draw(m).ellipse((30, 30, 30 + s, 30 + s), fill=255); g.putalpha(m.filter(ImageFilter.GaussianBlur(16))); im.alpha_composite(g)
+    d = ImageDraw.Draw(im); d.ellipse((30, 30, 30 + s, 30 + s), fill=col + (255,), outline=WHITE, width=8)
+    d.text((30 + s / 2, 30 + s / 2 + 4), str(n), font=FA(130), fill=WHITE, anchor='mm'); return to_bgra(im)
+
+logo = Image.open(os.path.join(ROOT, 'fetch/bn_ohlogo.png')).convert('RGBA')
+def logo_spr(w): return to_bgra(logo.resize((w, int(logo.height * w / logo.width)), Image.LANCZOS))
+LOGO_WM, LOGO_BIG = logo_spr(170), logo_spr(420)
+RAW = [Image.open(os.path.join(ROOT, p)) for p in C['imgs']]
+COLS = [PINK, CYAN, VIOLET]
+S = dict(hook=[T(h, fitf(h, FL, 980, 150), glow=PINK, gr=22) for h in C['hook']],
+         ask=T(C['ask'], fitf(C['ask'], FL, 1000, 104), glow=VIOLET), send=T(C['send'], fitf(C['send'], FL, 980, 70), glow=CYAN, gr=12),
+         follow=T(C['follow'], fitf(C['follow'], FL, 980, 92), glow=PINK), order=T('تعالوا اطلبوه من أوتاكو هيفن!', fitf('تعالوا اطلبوه من أوتاكو هيفن!', FL, 1000, 96), glow=VIOLET),
+         url=pill('otakkuhaveen.com', FA(64), (150, 20, 90), border=WHITE + (255,)), game=T(C['game'], fitf(C['game'], FA, 960, 90), glow=VIOLET, gr=12))
+if C['mode'] == 'pick3':
+    BIG = [card_img(r, 720, COLS[i]) for i, r in enumerate(RAW)]; SM = [card_img(r, 300, COLS[i]) for i, r in enumerate(RAW)]
+    BADGE = [badge(i + 1, COLS[i]) for i in range(3)]
+    LAB = [T(l, fitf(l, FA, 980, 120), glow=COLS[i], gr=14) for i, l in enumerate(C['labels'])]
+    LAB_SM = [T(l, fitf(l, FA, 330, 54), glow=COLS[i], gr=8) for i, l in enumerate(C['labels'])]
+    CNT = [T(s, FA(420), glow=PINK, gr=30) for s in ('3', '2', '1')]
+    QUICK = T('اختار بسرعة!', FL(120), glow=CYAN)
+else:
+    P0 = RAW[0].convert('RGB'); PW = 960; PH = int(P0.height * PW / P0.width); P0 = P0.resize((PW, PH), Image.LANCZOS)
+    def pix(px):
+        if px <= 1: return card_img(P0, PW, PINK)
+        sm = P0.resize((max(4, PW // px), max(3, PH // px)), Image.BILINEAR).resize((PW, PH), Image.NEAREST)
+        return card_img(sm, PW, VIOLET)
+    STEPS = [96, 64, 44, 30, 20, 14]; PIX = {p: pix(p) for p in STEPS + [1]}
+    CNT = [T(str(n), FA(300), glow=PINK, gr=26) for n in (5, 4, 3, 2, 1)]
+    HINT = T(C['hint'], fitf(C['hint'], FL, 900, 92), glow=CYAN, gr=14)
+    TTL = T(C['title'], fitf(C['title'], FA, 1000, 130), glow=PINK, gr=16); SUB = T(C['sub'], FA(80), fill=(210, 240, 255), glow=VIOLET, gr=10)
+    QM = T('?', FA(520), glow=PINK, gr=34); ASK2 = T('علّق باسمه قبل يبان!', fitf('علّق باسمه قبل يبان!', FL, 1000, 100), glow=VIOLET)
+    SM1 = card_img(RAW[0], 520, PINK)
+
+# ---------- background: deep purple, moving diagonal stripes, glows ----------
+yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+BASE = np.zeros((H, W, 3), np.float32); BASE[:] = DEEP[::-1]; BASE += (yy / H)[..., None] * np.array((50, 6, 30), np.float32)
+G1 = np.exp(-((xx - W * .1) ** 2 + (yy - H * .15) ** 2) / 700 ** 2)[..., None] * np.array(PINK[::-1], np.float32) * .45
+G2 = np.exp(-((xx - W * .95) ** 2 + (yy - H * .6) ** 2) / 800 ** 2)[..., None] * np.array(VIOLET[::-1], np.float32) * .55
+DIAG = (xx + yy * .55)
+def background(t, hue=0):
+    off = (t * 240) % 414
+    st = (((DIAG + off) // 46) % 9 == 0)
+    f = BASE + G1 * (1 + .25 * math.sin(t * 4)) + G2 + st[..., None] * (24 + 10 * math.sin(t * 8))
+    return f
+
+def beat_pulse(t): x = (t % B) / B; return math.exp(-x * 6)
+def shake(f, amt, t):
+    if amt < .5: return f
+    M = np.float32([[1, 0, amt * math.sin(t * 91)], [0, 1, amt * math.cos(t * 77)]]); return cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+
+def render_pick(t):
+    f = background(t); bp = beat_pulse(t)
+    blit(f, LOGO_WM, 120, 110, 1, .95)
+    t1, t2, t3, t4, t5, t6 = 1.4, 2.6, 3.8, 5.0, 8.0, 10.6
+    if t < t1:
+        for i, y in enumerate((H * .19, H * .27)): blit(f, S['hook'][i], W / 2, y, 1 + .05 * bp + .12 * (1 - eo(t / .25)), 1)
+        for i in range(3):
+            x = W * (.2 + .3 * i); blit(f, SM[i], x + 25 * math.sin(t * 9 + i), H * .58 + 40 * math.sin(t * 7 + i), (1.0 + .06 * bp) * (.75 + .25 * eo((t - .05 * i) / .3)), 1)
+            blit(f, BADGE[i], x, H * .58 - 290, .6 * max(.6, ebk((t - .1 * i) / .3)), 1)
+        blit(f, S['game'], W / 2, H * .80, 1, max(.5, eo(t / .3)))
+    elif t < t4:
+        i = 0 if t < t2 else 1 if t < t3 else 2; lt = t - (t1, t2, t3)[i]
+        blit(f, BIG[i], W / 2 + (1 - eo(lt / .2)) * 400 * (1 if i % 2 else -1), H * .46, 1 + .05 * eo(lt / 1.2) + .03 * bp, 1, (1 - eo(lt / .2)) * 8 * (1 if i % 2 else -1))
+        blit(f, BADGE[i], W / 2 - 330, H * .2, ebk(lt / .3), 1, -10)
+        blit(f, LAB[i], W / 2, H * .83, ebk((lt - .1) / .3), 1)
+    elif t < t5:
+        lt = t - t4; k = min(2, int(lt / 1.0)); hl = int(lt / (B / 2)) % 3
+        for i in range(3):
+            x = W * (.2 + .3 * i); on = (i == hl)
+            blit(f, SM[i], x, H * .40, 1.0 + (.12 if on else 0) + .04 * bp, 1 if on else .55)
+            blit(f, BADGE[i], x, H * .40 - 300, .55, 1)
+            blit(f, LAB_SM[i], x, H * .40 + 270, 1, 1)
+        kl = lt - k * 1.0
+        blit(f, CNT[k], W / 2, H * .72, 1.4 - .4 * eo(kl / .25), 1 - max(0, (kl - .75) / .25))
+        blit(f, QUICK, W / 2, H * .87, 1 + .05 * bp, 1)
+    elif t < t6:
+        lt = t - t5
+        blit(f, S['ask'], W / 2, H * .18, ebk(lt / .3) + .04 * bp, 1)
+        for i in range(3):
+            x = W * (.2 + .3 * i); blit(f, SM[i], x, H * .47 + 15 * math.sin(t * 6 + i * 2), 1 + .08 * (int(t / B) % 3 == i), 1)
+            blit(f, BADGE[i], x, H * .47 - 300, .55 + .1 * bp * (int(t / B) % 3 == i), 1)
+        blit(f, S['send'], W / 2, H * .76, ebk((lt - .5) / .3), 1)
+        blit(f, S['follow'], W / 2, H * .86, ebk((lt - 1.0) / .3), 1)
+    else:
+        lt = t - t6
+        blit(f, LOGO_BIG, W / 2, H * .22, ebk(lt / .35) * (1 + .03 * bp), 1)
+        blit(f, S['order'], W / 2, H * .42, ebk((lt - .15) / .3), 1)
+        blit(f, S['url'], W / 2, H * .51, ebk((lt - .3) / .3), 1)
+        for i in range(4): blit(f, SM[i % 3], (W * (.3 * i) + lt * 520) % (W * 1.2) - W * .1, H * .72 + 30 * math.sin(t * 7 + i), .9 * ebk((lt - .4 - .1 * i) / .3), 1, 8 * math.sin(t * 5 + i))
+    cuts = [0, t1, t2, t3, t4, t5, t6]
+    fl = max([env(t, c, .12) for c in cuts[1:]] + [0])
+    if fl > .01: f = f + (255 - f) * fl * .6
+    f = shake(np.clip(f, 0, 255), 10 * max([env(t, c, .2) for c in cuts[1:]] + [0]), t)
+    z = 1 + .08 * max([env(t, c, .3) for c in cuts] + [0])
+    if z > 1.001: M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z); f = cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+    return f
+
+def render_blur(t):
+    f = background(t); bp = beat_pulse(t)
+    blit(f, LOGO_WM, 120, 110, 1, .95)
+    t1, tr, t5, t6 = 1.5, 8.5, 10.6, 13.0
+    if t < tr:
+        if t < t1: px = STEPS[0]
+        else: px = STEPS[min(5, int((t - t1) / ((tr - t1) / 6)))]
+        blit(f, PIX[px], W / 2, H * .50, 1 + .03 * bp + .04 * (t / tr), 1)
+        blit(f, QM, W / 2, H * .50, 1 + .06 * bp, .55 if t > t1 else .8)
+        for i, y in enumerate((H * .14, H * .22)): blit(f, S['hook'][i], W / 2, y, 1 + .05 * bp + .12 * (1 - eo(t / .25)), 1)
+        if t >= t1:
+            k = min(4, int((t - t1) / 1.4)); kl = (t - t1) - k * 1.4
+            blit(f, CNT[k], W / 2, H * .84, 1.4 - .4 * eo(kl / .25), 1)
+            blit(f, ASK2 if (t - t1) < 3.0 else HINT, W / 2, H * .935, 1 + .03 * bp, 1)
+    elif t < t5:
+        lt = t - tr
+        blit(f, PIX[1], W / 2, H * .43, 1.25 - .25 * eo(lt / .4) + .02 * bp, 1)
+        blit(f, S['game'], W / 2, H * .68, ebk((lt - .1) / .3), 1)
+        blit(f, TTL, W / 2, H * .75, ebk((lt - .2) / .3), 1)
+        blit(f, SUB, W / 2, H * .81, ebk((lt - .3) / .3), 1)
+        blit(f, S['ask'], W / 2, H * .17, ebk((lt - .5) / .3) + .04 * bp, 1)
+        blit(f, S['send'], W / 2, H * .9, ebk((lt - .9) / .3), 1)
+    else:
+        lt = t - t5
+        blit(f, LOGO_BIG, W / 2, H * .2, ebk(lt / .35) * (1 + .03 * bp), 1)
+        blit(f, S['follow'], W / 2, H * .36, ebk((lt - .1) / .3), 1)
+        blit(f, SM1, W / 2 + 60 * math.sin(t * 6), H * .58, .95 * ebk((lt - .2) / .35) * (1 + .05 * bp), 1, 6 * math.sin(t * 5))
+        blit(f, S['order'], W / 2, H * .78, ebk((lt - .35) / .3), 1)
+        blit(f, S['url'], W / 2, H * .86, ebk((lt - .5) / .3), 1)
+    cuts = [0, t1] + [t1 + i * (tr - t1) / 6 for i in range(1, 6)] + [tr, t5]
+    fl = max([env(t, c, .12) * (1.0 if c in (tr, t5, t1) else .35) for c in cuts[1:]] + [0])
+    if fl > .01: f = f + (255 - f) * fl * .7
+    f = shake(np.clip(f, 0, 255), 12 * max([env(t, c, .22) for c in (t1, tr, t5)] + [0]), t)
+    z = 1 + .08 * max([env(t, c, .3) for c in cuts] + [0])
+    if z > 1.001: M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z); f = cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+    return f
+
+def render(t):
+    f = render_pick(t) if C['mode'] == 'pick3' else render_blur(t)
+    pz = max([env(t, c, .25) for c in C.get('punch', [])] + [0])
+    if pz > .01: M = cv2.getRotationMatrix2D((W / 2, H / 2), 1.5 * pz * (1 if int(t / B) % 2 else -1), 1 + .07 * pz); f = cv2.warpAffine(np.clip(f, 0, 255).astype(np.float32), M, (W, H), borderMode=cv2.BORDER_REFLECT)
+    f = np.clip(f, 0, 255).astype(np.uint8)
+    if t > TOTAL - .2: f = (f * max(.3, (TOTAL - t) / .2)).astype(np.uint8)
+    return f
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'stills':
+        ts = [float(x) for x in sys.argv[2:]]; ims = [cv2.resize(render(t), (270, 480)) for t in ts]
+        rows = [np.hstack(ims[i:i + 6] + [np.zeros((480, 270, 3), np.uint8)] * (6 - len(ims[i:i + 6]))) for i in range(0, len(ims), 6)]
+        cv2.imwrite(D + 'sts.jpg', np.vstack(rows))
+    else:
+        a, b, out = float(sys.argv[1]), float(sys.argv[2]), sys.argv[3]
+        p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+        for i in range(int(round(a * FPS)), int(round(b * FPS))): p.stdin.write(render(i / FPS).tobytes())
+        p.stdin.close(); p.wait()

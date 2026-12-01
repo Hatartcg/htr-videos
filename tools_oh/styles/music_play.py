@@ -1,0 +1,50 @@
+"""Voice-free music bed for engagement reels (reel_play.py). Bouncy future-funk / hyperpop: four-on-floor, plucky arps,
+supersaw stabs on cuts, ticks on countdowns, risers into reveals.  Usage: OH=<key> python3 music_play.py out.wav
+Vary per key: bpm, root/progression, arp pattern, swing."""
+import os, sys, numpy as np
+SRC = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'music_jpop.py')).read()
+exec(SRC.split('# A major royal road')[0])  # SR, helpers
+KEY = os.environ['OH']
+P = {
+    # bpm, chords (midi), bass roots, cuts, countdown ticks, reveal
+    'pick1201': dict(bpm=128, DUR=13.0, seed=11,
+                     CH=[[64, 67, 71, 76], [60, 64, 67, 72], [62, 66, 69, 74], [59, 62, 66, 71]], BS=[40, 36, 38, 35],  # E minor: Em C D Bm
+                     cuts=[1.4, 2.6, 3.8, 5.0, 8.0, 10.6], ticks=[5.0, 6.0, 7.0], reveal=None, arp=(0, 2, 1, 3, 2, 1, 3, 0)),
+    'blur1202': dict(bpm=140, DUR=13.0, seed=12,
+                     CH=[[62, 65, 69, 74], [58, 62, 65, 70], [60, 64, 67, 72], [57, 61, 64, 69]], BS=[38, 34, 36, 33],  # D minor: Dm Bb C A
+                     cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(0, 1, 2, 3, 3, 2, 1, 2)),
+}[KEY]
+globals().update(DUR=P['DUR']); N = int(SR * DUR); rng = np.random.default_rng(P['seed'])
+mus = np.zeros((N, 2)); drm = np.zeros((N, 2)); sfx = np.zeros((N, 2)); kenv = np.zeros(N)
+globals().update(N=N, mus=mus, drm=drm, sfx=sfx, kenv=kenv, rng=rng)
+B = 60 / P['bpm']; CH, BS = P['CH'], P['BS']
+# intro hit from frame 1 (no silent start)
+kk(0.0); add(sfx, 0.0, impact(1.2), .7); add(mus, 0.0, supersaw(CH[0], 4 * B, fc=3000), .5)
+t = 0.0; k = 0
+rv = P['reveal']
+while t < DUR - 1.0:
+    bar = (k // 4) % 4; beat = k % 4
+    build = rv is not None and rv - 4 * B <= t < rv
+    if beat == 0 and not build: add(mus, t, supersaw(CH[bar], 4 * B * .95, fc=5000), .42)
+    kk(t, .9 if not build else .6)
+    if beat in (1, 3): add(drm, t, clap(), .5)
+    add(drm, t + B / 2, hat(True), .14, pan=.3); add(drm, t + B / 4, hat(), .07, pan=-.3); add(drm, t + 3 * B / 4, hat(), .07, pan=-.3)
+    for h in range(2):
+        add(mus, t + h * B / 2, bass(BS[bar] + (12 if (k + h) % 4 == 3 else 0), B / 2 * .85), .5)
+        a = P['arp'][(beat * 2 + h) % 8]; add(mus, t + h * B / 2, pluck(CH[bar][a] + 12), .17, pan=(.45 if h else -.45))
+    t += B; k += 1
+# outro ring
+add(mus, DUR - 1.0, supersaw([c + 0 for c in CH[0]] + [CH[0][0] - 12], 1.0, fc=4000), .55); kk(DUR - 1.0)
+for c in P['cuts']: add(sfx, c - .25, whoosh(.3), .5); add(sfx, c, impact(1.0), .55); add(sfx, c + .02, pop(), .3)
+for c in P['ticks']:
+    for j in range(4): add(sfx, c + j * .25, tick(2600 if j == 0 else 1800), .5 if j == 0 else .25)
+if rv:
+    add(sfx, rv - 4 * B, riser(4 * B), .7); add(sfx, rv, impact(1.8), 1.0); add(sfx, rv + .03, ding(), .45); add(sfx, rv + .1, chime(86), .5)
+mus *= (1 - .45 * kenv[:, None])
+ir = rng.standard_normal(int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR / .28) * .01
+for c in range(2): mus[:, c] += fftconvolve(mus[:, c], ir)[:N] * .5; sfx[:, c] += fftconvolve(sfx[:, c], ir)[:N] * .3
+def norm(x): return x / (np.abs(x).max() + 1e-9)
+out = norm(mus) * .55 + norm(drm) * .65 + norm(sfx) * .5
+fo = int(.25 * SR); out[-fo:] *= np.linspace(1, .2, fo)[:, None]
+out = np.tanh(out * 1.3) / np.tanh(1.3); out = out / np.abs(out).max() * .5
+wavfile.write(sys.argv[1], SR, (out * 32767).astype(np.int16)); print('ok', sys.argv[1])
