@@ -1,1 +1,7 @@
-news1202_L5n.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/4m1XtDY2tHKTPLLpR7S4/hzEa0MOdgMFIt9pZlHLB/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=PyE_hUI9QRBPNWS9B5LE_iGXHH4=
+sd_p3_2848.json https://tcgcsv.com/tcgplayer/3/2848/products
+sd_r3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
+sd_p2_23233.json https://tcgcsv.com/tcgplayer/2/23233/products
+sd_r2_23233.json https://tcgcsv.com/tcgplayer/2/23233/prices
+sd_p89_24344.json https://tcgcsv.com/tcgplayer/89/24344/products
+sd_r89_24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
+sd_last.txt https://tcgcsv.com/last-updated.txt
