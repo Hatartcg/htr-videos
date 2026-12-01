@@ -1,7 +1,1 @@
-n1202_713238.jpg https://tcgplayer-cdn.tcgplayer.com/product/713238_in_1000x1000.jpg
-n1202_714486.jpg https://tcgplayer-cdn.tcgplayer.com/product/714486_in_1000x1000.jpg
-n1202_704169.jpg https://tcgplayer-cdn.tcgplayer.com/product/704169_in_1000x1000.jpg
-n1202_704151.jpg https://tcgplayer-cdn.tcgplayer.com/product/704151_in_1000x1000.jpg
-n1202_704149.jpg https://tcgplayer-cdn.tcgplayer.com/product/704149_in_1000x1000.jpg
-n1202_704150.jpg https://tcgplayer-cdn.tcgplayer.com/product/704150_in_1000x1000.jpg
-tc_p_63_24865.json https://tcgcsv.com/tcgplayer/63/24865/products
+sb1202_hook.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/Pn0f0UEqth11F9Xv3ltw/LPZNHzFjKYoMKhcdof76/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=lRvVnTBerdtpqEtb_5y9_tcGIX8=
