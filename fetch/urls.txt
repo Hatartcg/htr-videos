@@ -1,2 +1,1 @@
-oh1202_nar_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/Xk0z2C8pf6uiMhP3Qnx6/k53M7znhdFcSNfTruX2R/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=AXg2qALsKKwtMcGm24PFKMJwTkI=
-oh1202_nar_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/V4UiSRQNEKVqxHyunavu/F79qddZt9JHDDYIohKAt/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=rrAB2zIR7jgwd8rFnITpyywZ63A=
+news1202_L5n.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/4m1XtDY2tHKTPLLpR7S4/hzEa0MOdgMFIt9pZlHLB/content.mp3?Expires=1796108400&KeyName=assets-cdn-key-1&Signature=PyE_hUI9QRBPNWS9B5LE_iGXHH4=
