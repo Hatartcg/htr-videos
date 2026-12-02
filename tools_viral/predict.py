@@ -172,6 +172,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     big = rules.get("extreme_usd")
     extreme = bool(big and hook_usd and hook_usd >= big)
     mega = rules.get("extreme_mega")
+    # v14 (2 Dec 2026): HTR IG mega raised $2M -> $3M (Torchic $2.7M bare price 469 views; Pikachu $5M flew).
     if extreme and mega and hook_usd < mega and not story:
         # v10 (27 Nov 2026): below `mega` a big number alone is not enough — it needs a story hook. Instagram ranks
         # Reels on sends and likes per reach; a bare price gets watched (Charizard $990K hold 51.8%) but not sent.

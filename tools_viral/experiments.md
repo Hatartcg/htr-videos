@@ -189,3 +189,26 @@ F was silently a no-op). Platform basis for F: Instagram ranks Reels on watch ti
 Both 3-day repeats on record flew (vs 27 Nov, stream guess 28 Nov); every fatigued flop is 1–2 days apart. v12's two-case split was noise.
 Otaku IG n=41: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ refs: not refreshed this run.
 Still missed: 30th UPC news 17 Nov ($300). Still false alarms: elevator 31 Oct, market 4 Nov, Torchic 29 Nov (prelim).
+
+## 2026-12-02 — reel-coach (v14)
+Metricool pull 2 Dec 19:20 UTC. New HTR IG rows (prelim 24–36 h):
+- vs 1 Dec 18:12 (Charizard/Gengar · Blue-Eyes/Stardust · Elsa/Mickey) -> 2,258 at ~25 h, 3-s 66.6%, avg 18.3 s, 31 likes, 6 comments — FLEW, account best. Check 85% RIGHT.
+- race top5 +$677, posted 1 Dec 15:33 (planned 30 Nov 18:30) -> 201 at ~30 h, 3-s 62.6% but reach 164. Check 87% was for 18:30; the tool at the real hour 15 gives 31% -> RIGHT so far. The slot, not the video, lost it.
+- news_ep35 fake-employee pack swap $180K, 1 Dec 10:08 -> 185, 3-s 23.4% (account worst), 0 likes. Check 1% RIGHT.
+Torchic $2.7M bare price (29 Nov 13:06): 469 at 3.4 d, 0 shares — did NOT fly (48 h+ row, so G from 30 Nov is now testable).
+OH: ST-27 Teach 110 · starter pick 1-2-3 (12:10) 29 · ST-25 Buggy 22 (2nd OP deck in 7 h) · Naruto poster 158 final.
+
+Walk-forward HTR IG, n=69:
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v13 (with new rows) | 94.2% | 16/17 | 3 | FA elevator 31 Oct, market 4 Nov, Torchic 29 Nov; miss 30th UPC 17 Nov |
+| A extreme_mega $2M -> $3M (= $5M on this data) | 95.7% | 16/17 | 2 | SHIPPED v14 |
+| B platform: caption send trigger («أرسله لخويك») x1.2 / x1.4 bonus | 94.2% | 16/17 | 3 | rejected — only adds to Torchic (had a send trigger, flopped) |
+| B' no send trigger x0.6 / x0.8 | 94.2% | 16/17 | 3 | rejected — caption text is logged on 12 rows only; news_ep32 flew without one |
+| C drop mega path (story-only floor) | 94.2% | 15/17 | 2 | rejected (loses Pikachu $5M) |
+| D A + evening_from 17 | 95.7% | 16/17 | 2 | no gain over A |
+Platform basis: Instagram ranks Reels on watch time, likes/sends per reach and original content
+(https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://creators.instagram.com/grow/reels-tips).
+A bare price is a number, not a story; zero sends on every bare $990K–$2.7M hook says viewers don't forward it.
+Otaku IG n=44: 100% / 0 of 0 / FA 0 (no flyer yet — nothing to tune). Meta ads: not reachable read-only this run — skipped.
+vidIQ refs: not refreshed (outlier search returned 'Not enough credits' on 1 Dec; no paid calls).
