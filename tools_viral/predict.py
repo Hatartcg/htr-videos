@@ -70,7 +70,17 @@ def guess_format(path):
 
 
 def guess_series(path):
-    return os.path.basename(path).split("_")[0].lower()
+    """v15 (3 Dec 2026): HTR reel files start with "htr_" (reels/htr_race_top5_...), which made every reel's fallback
+    series "htr". Skip that prefix, and keep the weekly price-jump report ("top5", "race_top5") apart from the
+    hidden-#1 "top10" game: race top5 1 Dec flopped (275) and top10 2 Dec flew (1,444) one day later — they are not
+    the same series, so one must not fatigue the other."""
+    b = os.path.basename(path).lower()
+    if "top5" in b:
+        return "top5"
+    parts = b.split("_")
+    if parts[0] in ("htr", "oh") and len(parts) > 1:
+        parts = parts[1:]
+    return parts[0]
 
 
 def is_motion(r):

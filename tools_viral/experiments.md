@@ -212,3 +212,30 @@ Platform basis: Instagram ranks Reels on watch time, likes/sends per reach and o
 A bare price is a number, not a story; zero sends on every bare $990K–$2.7M hook says viewers don't forward it.
 Otaku IG n=44: 100% / 0 of 0 / FA 0 (no flyer yet — nothing to tune). Meta ads: not reachable read-only this run — skipped.
 vidIQ refs: not refreshed (outlier search returned 'Not enough credits' on 1 Dec; no paid calls).
+
+## 2026-12-03 — reel-coach (v15)
+Metricool pull 3 Dec 19:20 UTC. DATA FIX: the 2 Dec run wrote the 1 Dec hours in UTC. IGRE02 is UTC (+3 h):
+news_ep35 13:08 (not 10:08), race top5 18:33 (not 15:33 — it WAS posted in the evening slot as planned), vs 21:12.
+So «the slot lost the race top5» was wrong: it flopped at 18:33 with a 58.7% hold (275 at 2 d, reach 218).
+New HTR IG rows (prelim ~25–27 h):
+- guess (Giratina V / Mickey / Summoned Skull), 2 Dec 18:49 -> 1,882, 3-s 56.7%, avg 18.0 s, SHARES 11, saves 6 — FLEW. Check 88% RIGHT.
+- top10 Magnificent Monsters (Yu-Gi-Oh, #1 hidden), 2 Dec 21:12 -> 1,444, 3-s 59.9%, avg 14.7 s, 29 likes — FLEW. Check 87% RIGHT.
+Update: vs 1 Dec 7,280 at 2 d (2,258 -> 7,280, reach 5,104, 3-s 70.8%, 87 likes) — account record by 4x.
+OH: Metricool returned 0 rows for brand 7513169 (3 tries, 12 Nov–3 Dec and 25 Nov–3 Dec) — no OH update this run.
+
+Walk-forward HTR IG, n=71:
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v14 (new rows + hour fix) | 93.0% | 17/19 | 3 | miss top10 2 Dec (25%, fatigued by race top5 1 day before) + 30th UPC 17 Nov; FA elevator, market, race top5 |
+| A series label: weekly price-jump report = "top5", hidden-#1 list = "top10" | 94.4% | 18/19 | 3 | SHIPPED v15 (+ guess_series skips "htr_" prefix, maps *top5* -> top5) |
+| B fatigue only counts a same-series FLYER (a flop saturates nobody) | 91.5% | 18/19 | 5 | rejected (guess 28 Oct + tips 21 Oct back as FA) |
+| C fatigue_days 1 / 3 | 91.5% / 90.1% | 17/19 / 15/19 | 4 / 3 | rejected |
+| D no fatigue | 88.7% | 17/19 | 6 | rejected — fatigue still earns its place |
+| E platform: length/completion short_max 45/50/60 (x1.3 short, x0.8 long), on A labels | 94.4% | 18/19 | 3 | no change (only 25 rows carry a length) — rejected |
+| F evening_from 19 (A labels) | 88.7% | 13/19 | 2 | rejected (18:xx flyers lost) |
+Platform basis: Instagram/Mosseri — Reels rank on watch time, likes per reach and SENDS per reach; sends weigh most for reach
+to non-followers (https://about.instagram.com/blog/announcements/instagram-ranking-explained,
+https://creators.instagram.com/grow/reels-tips, https://www.socialmediatoday.com/news/instagram-chief-post-share-rates-key-driver-reach/716540/).
+The account matches it: guess 2 Dec (11 sends) and vs 1 Dec (87 likes) flew; race top5 (1 send, 8 likes) did not.
+Still FA: elevator 31 Oct, market 4 Nov, race top5 1 Dec (79% as top5: one fresh flyer in the series). Still missed: 30th UPC 17 Nov.
+Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
