@@ -101,9 +101,9 @@ S = dict(
     game=[T(g, FC(CFG.get('hook_fs', 160), b'Black')) for g in CFG['hook']],
     name0=(lambda sp: cv2.resize(sp, (960, int(sp.shape[0] * 960 / sp.shape[1])), interpolation=cv2.INTER_AREA) if sp.shape[1] > 960 else sp)(T(CFG['name'][0], FA(130), track=6)), name1=T(CFG['name'][1], FA(70), fill=(240, 220, 230), glow=VIOLET, track=26),
     caps=[T(c or ' ', FC(92)) for c in CFG['caps']], cap2=T(CFG['cap2'], FC(96)),
-    price=T(CFG['price'], FA(380), track=10), sar=T('ريال', FC(110), glow=VIOLET),
+    price=T(CFG['price'], FA(380), track=10), sar=T(CFG.get('sar', 'ريال'), FC(110 if 'sar' not in CFG else 76), glow=VIOLET),
     stock=T('متوفر الآن', FC(60, b'SemiBold'), fill=(220, 210, 230), glow=VIOLET, gr=12),
-    order=T('اطلبه الحين', FC(130, b'Black')), url=T('otakkuhaveen.com', FA(66), fill=WHITE, glow=VIOLET, track=4),
+    order=T(CFG.get('order', 'اطلبه الحين'), FC(130 if 'order' not in CFG else 108, b'Black')), url=T('otakkuhaveen.com', FA(66), fill=WHITE, glow=VIOLET, track=4),
     game_sm=T(CFG.get('game_sm', ' '.join(CFG['game'])), FA(64), fill=(230, 220, 235), glow=RED, gr=12, track=8),
 )
 

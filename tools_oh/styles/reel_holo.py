@@ -113,9 +113,9 @@ H_NAME = [Holo(CFG['name'][0], FA(150), stroke=6), Holo(CFG['name'][1], FA(170),
 S = dict(
     ya=white_text(CFG['hook'], FC(CFG.get('hookfs', 86))), label=pill(CFG['label'], FA(52), (40, 30, 80), border=(180, 160, 255, 255)),
     cap1=white_text(CFG['cap1'], FC(CFG.get('cap1fs', 96))), cap2=pill(CFG['cap2'], FA(66), (30, 20, 60), border=(255, 120, 220, 255)),
-    extra=pill(CFG['extra'], FA(60), (255, 61, 154)), sar=white_text('ريال', FC(120)),
+    extra=pill(CFG['extra'], FA(60), (255, 61, 154)), sar=white_text(CFG.get('sar', 'ريال'), FC(120 if 'sar' not in CFG else 80)),
     stock=pill('متوفر الآن', FC(54, b'Bold'), (20, 16, 40), border=(56, 225, 255, 255)),
-    order=white_text('اطلبه الحين', FC(140)), url=pill('otakkuhaveen.com', FA(54), (139, 92, 246)),
+    order=white_text(CFG.get('order', 'اطلبه الحين'), FC(140 if 'order' not in CFG else 110)), url=pill('otakkuhaveen.com', FA(54), (139, 92, 246)),
 )
 H_SM = Holo(CFG['game'], FA(80), stroke=4)
 
