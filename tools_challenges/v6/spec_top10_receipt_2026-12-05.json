@@ -1,0 +1,145 @@
+{
+"audio": "/home/claude/work/t10/final.wav",
+"dur": 34.72,
+"cd": 24.82,
+"end": 27.87,
+"hook_end": 3.92,
+"hook1": "أغلى ١٠ كروت في",
+"hook2": "Delta Reign",
+"set_en": "DELTA REIGN · TOP 10",
+"title_ar": "أغلى ١٠ كروت في السيت الجديد",
+"source": "TCGplayer market price · 2 Dec 2026",
+"items": [
+{
+"rank": 10,
+"name": "Growlithe",
+"sub": "Illustration Rare · 106/103",
+"price": "$15.26",
+"img": "/home/claude/work/img/im1203_726559.jpg",
+"t": 3.92,
+"en": "#10 Growlithe — $15.26"
+},
+{
+"rank": 9,
+"name": "Groudon",
+"sub": "Illustration Rare · 111/103",
+"price": "$17.50",
+"img": "/home/claude/work/img/im1203_726563.jpg",
+"t": 5.52,
+"en": "#9 Groudon — $17.50"
+},
+{
+"rank": 8,
+"name": "Aarune",
+"sub": "Special Illustration Rare · 139/103",
+"price": "$18.06",
+"img": "/home/claude/work/img/im1203_726575.jpg",
+"t": 7.08,
+"en": "#8 Aarune — $18.06"
+},
+{
+"rank": 7,
+"name": "Eevee",
+"sub": "Illustration Rare · 114/103",
+"price": "$20.70",
+"img": "/home/claude/work/img/im1203_726565.jpg",
+"t": 8.6,
+"en": "#7 Eevee — $20.70"
+},
+{
+"rank": 6,
+"name": "Kecleon",
+"sub": "Illustration Rare · 117/103",
+"price": "$21.43",
+"img": "/home/claude/work/img/im1203_726567.jpg",
+"t": 10.12,
+"en": "#6 Kecleon — $21.43"
+},
+{
+"rank": 5,
+"name": "Zinnia's Trust",
+"sub": "Special Illustration Rare · 140/103",
+"price": "$32.17",
+"img": "/home/claude/work/img/im1203_726576.jpg",
+"t": 11.66,
+"en": "#5 Zinnia's Trust — $32.17"
+},
+{
+"rank": 4,
+"name": "Mega Golurk ex",
+"sub": "Special Illustration Rare · 137/103",
+"price": "$35.03",
+"img": "/home/claude/work/img/im1203_728060.jpg",
+"t": 13.53,
+"en": "#4 Mega Golurk ex — $35.03"
+},
+{
+"rank": 3,
+"name": "Mega Golisopod ex",
+"sub": "Special Illustration Rare · 135/103",
+"price": "$42.50",
+"img": "/home/claude/work/img/im1203_727592.jpg",
+"t": 15.37,
+"en": "#3 Mega Golisopod ex — $42.50"
+},
+{
+"rank": 2,
+"name": "Mega Rayquaza ex (MHR)",
+"sub": "Mega Hyper Rare · 141/103",
+"price": "$210.54",
+"img": "/home/claude/work/img/im1203_728062.jpg",
+"t": 17.52,
+"en": "#2 Mega Rayquaza ex — $210.54"
+},
+{
+"rank": 1,
+"name": "?",
+"price": "?",
+"hidden": true,
+"t": 21.23
+}
+],
+"end_lines": [
+[
+"اكتب اسم الأول بالتعليقات",
+[
+214,
+44,
+60
+],
+215,
+0.0
+],
+[
+"في معرضنا في أبحر الجنوبية · العليا سكوير",
+[
+40,
+70,
+200
+],
+300,
+2.9
+],
+[
+"الجواب بأول تعليق",
+[
+30,
+30,
+34
+],
+860,
+0.4
+],
+[
+"احفظه قبل لا يتغير السعر · تابعنا",
+[
+0,
+150,
+140
+],
+945,
+0.8
+]
+],
+"end_en": "Name #1 — answer in 1st comment"
+}

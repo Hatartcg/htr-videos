@@ -1,0 +1,131 @@
+{
+"audio": "/home/claude/work/eg/final.wav",
+"dur": 35.08,
+"source": "سعر السوق في TCGplayer · 2 ديسمبر 2026",
+"timing": {
+"q": [
+{
+"in": 3.12,
+"opts": 5.0,
+"cd": 8.63
+},
+{
+"in": 11.68,
+"opts": 12.68,
+"cd": 15.47
+},
+{
+"in": 18.52,
+"opts": 19.52,
+"cd": 22.31
+}
+],
+"end": 25.36
+},
+"rounds": [
+{
+"img": "/home/claude/work/img/im1203_183830.jpg",
+"game": "بوكيمون",
+"name_lines": [
+"GENGAR &",
+"MIMIKYU GX"
+],
+"set_lines": [
+"Team Up · 165/181",
+"Alternate Full Art"
+],
+"options": [
+"$980",
+"$2,668",
+"$6,100"
+],
+"answer": 1,
+"rot": -3,
+"en": "Q1 · Pokémon: Gengar & Mimikyu GX"
+},
+{
+"img": "/home/claude/work/img/im1203_647663.jpg",
+"game": "لوركانا",
+"name_lines": [
+"MICKEY MOUSE",
+"BRAVE LITTLE",
+"PRINCE"
+],
+"set_lines": [
+"Fabled · 242/204",
+"Iconic"
+],
+"options": [
+"$4,167",
+"$1,650",
+"$9,300"
+],
+"answer": 0,
+"rot": 3,
+"en": "Q2 · Lorcana: Mickey Mouse (Iconic)"
+},
+{
+"img": "/home/claude/work/img/im1203_653102.jpg",
+"game": "Riftbound",
+"name_lines": [
+"AHRI",
+"NINE-TAILED FOX"
+],
+"set_lines": [
+"Origins · 303*/298",
+"Signature"
+],
+"options": [
+"$1,480",
+"$8,900",
+"$4,004"
+],
+"answer": 2,
+"rot": -2,
+"en": "Q3 · Riftbound: Ahri (Signature)"
+}
+],
+"end_lines": [
+[
+"اكتب درجتك بالتعليقات",
+[
+214,
+40,
+57
+],
+1290,
+0.3
+],
+[
+"الجواب بأول تعليق",
+[
+27,
+42,
+74
+],
+1420,
+0.7
+],
+[
+"احفظه · لايك · تابعنا",
+[
+27,
+42,
+74
+],
+1550,
+1.1
+],
+[
+"في معرضنا في أبحر الجنوبية · العليا سكوير",
+[
+255,
+92,
+138
+],
+1680,
+4.6
+]
+],
+"end_en": "Your score? Answers in the 1st comment"
+}

@@ -1,0 +1,108 @@
+{
+"audio": "/home/claude/work/ag/final.wav",
+"dur": 34.29,
+"source": "سعر السوق في TCGplayer · 2 ديسمبر 2026",
+"hook1": "تقدر تعرف أي سعر",
+"hook2": "هو الصح؟",
+"timing": {
+"q": [
+{
+"in": 3.65,
+"opts": 4.65,
+"cd": 7.3
+},
+{
+"in": 10.35,
+"opts": 11.35,
+"cd": 13.69
+},
+{
+"in": 16.74,
+"opts": 17.74,
+"cd": 21.53
+}
+],
+"end": 24.58
+},
+"rounds": [
+{
+"img": "/home/claude/work/img/im1203_107010.jpg",
+"game": "بوكيمون",
+"label": "VENUSAUR · Base Set · 1st Edition",
+"options": [
+"$2,450",
+"$380",
+"$1,000"
+],
+"answer": 2,
+"en": "Lot 1 · Venusaur, Base Set 1st Edition"
+},
+{
+"img": "/home/claude/work/img/im1203_653110.jpg",
+"game": "Riftbound",
+"label": "TEEMO, SWIFT SCOUT · Origins · Signature",
+"options": [
+"$1,143",
+"$3,100",
+"$520"
+],
+"answer": 0,
+"en": "Lot 2 · Teemo, Swift Scout (Signature)"
+},
+{
+"img": "/home/claude/work/img/im1203_89165.jpg",
+"game": "بوكيمون",
+"label": "SHINING KABUTOPS · Neo Destiny · 1st Edition",
+"options": [
+"$640",
+"$1,400",
+"$3,900"
+],
+"answer": 1,
+"en": "Lot 3 · Shining Kabutops, Neo Destiny 1st Ed."
+}
+],
+"end_lines": [
+[
+"أرسله لخويك اللي يقول إنه يفهم بالأسعار",
+[
+236,
+84,
+84
+],
+560,
+0.2
+],
+[
+"اكتب حروفك الثلاثة بالتعليقات",
+[
+0,
+150,
+140
+],
+680,
+0.8
+],
+[
+"الجواب بأول تعليق · لايك · تابعنا",
+[
+30,
+20,
+24
+],
+800,
+1.4
+],
+[
+"في معرضنا في أبحر الجنوبية · العليا سكوير",
+[
+40,
+110,
+220
+],
+920,
+5.76
+]
+],
+"end_en": "Send it to a friend — answers in 1st comment"
+}

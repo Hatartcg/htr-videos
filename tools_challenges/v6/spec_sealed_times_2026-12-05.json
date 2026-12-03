@@ -1,0 +1,115 @@
+{
+"audio": "/home/claude/work/sb/final.wav",
+"dur": 33.85,
+"end": 23.41,
+"edition": "SATURDAY 5 DEC 2026 · SEALED EDITION",
+"source": "TCGplayer market · 2 Dec 2026",
+"hook1": "بوكس كان بـ ١٤٤ دولار…",
+"hook_img": "/home/claude/work/img/im1203_181698.jpg",
+"hook_price": "$143.64",
+"stories": [
+{
+"headline": "من ١٤٤ دولار… لـ ٢٬٨١٩!",
+"img": "/home/claude/work/img/im1203_123446.jpg",
+"caption": "XY Evolutions Booster Box · 2016 · 36 باك",
+"year": "2016",
+"then": "$143.64",
+"then_note": "36 باك × $3.99 (السعر الرسمي)",
+"now": "$2,819",
+"mult": "×19",
+"t": 3.7,
+"t_then": 5.44,
+"t_now": 7.68,
+"en": "XY Evolutions Booster Box (2016): $143.64 → $2,819"
+},
+{
+"headline": "علبة بـ ٤٠ دولار… صارت ٤٬٧٥٠!",
+"img": "/home/claude/work/img/im1203_181704.jpg",
+"caption": "Team Up Elite Trainer Box · 2019",
+"year": "2019",
+"then": "$39.99",
+"then_note": "السعر الرسمي وقت نزوله",
+"now": "$4,750",
+"mult": "×118",
+"t": 10.06,
+"t_then": 13.04,
+"t_now": 15.04,
+"en": "Team Up Elite Trainer Box (2019): $39.99 → $4,750"
+},
+{
+"headline": "من ١٤٤ دولار… لـ ١١٬٩٥٠!",
+"img": "/home/claude/work/img/im1203_181698.jpg",
+"caption": "Team Up Booster Box · 2019 · 36 باك",
+"year": "2019",
+"then": "$143.64",
+"then_note": "36 باك × $3.99 (السعر الرسمي)",
+"now": "$11,950",
+"mult": "×83",
+"t": 17.36,
+"t_then": 19.11,
+"t_now": 20.51,
+"en": "Team Up Booster Box (2019): $143.64 → $11,950"
+}
+],
+"blank_cycle": [
+"______",
+"بوكس Team Up",
+"XY Evolutions",
+"Team Up ETB",
+"______"
+],
+"end_lines": [
+[
+"اكتبها بالتعليقات",
+[
+200,
+30,
+45
+],
+820,
+0.3
+],
+[
+"احفظ الفيديو · تابعنا",
+[
+24,
+24,
+26
+],
+930,
+0.8
+],
+[
+"في معرضنا في أبحر الجنوبية · العليا سكوير",
+[
+40,
+70,
+200
+],
+1050,
+6.49
+]
+],
+"end_en": "Finish it: If I could go back, I would buy...",
+"end_spins": [
+6.49
+],
+"end_punch": [
+[
+3.2,
+1.05
+],
+[
+6.49,
+1.0
+],
+[
+8.09,
+1.04
+],
+[
+9.39,
+1.0
+]
+]
+}
