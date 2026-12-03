@@ -1,2 +1,6 @@
-oh1203_st24_t3.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/wBhvdSpRIRziuqjYRLKB/9KphFWMH7qDIAYFBC1sL/content.mp3?Expires=1796281200&KeyName=assets-cdn-key-1&Signature=yzh3eYuDJ0FYwp2CyxLm9NFgQog=
-oh1203_st24_t4.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/otsGbBEctA5yl6SE1GXo/iZZWXFIisnqQwvriKJ6j/content.mp3?Expires=1796281200&KeyName=assets-cdn-key-1&Signature=gR2svlwXhzAto7Z5nFIXssjvqto=
+g3_1203.json https://tcgcsv.com/tcgplayer/3/groups
+g2_1203.json https://tcgcsv.com/tcgplayer/2/groups
+g71_1203.json https://tcgcsv.com/tcgplayer/71/groups
+g89_1203.json https://tcgcsv.com/tcgplayer/89/groups
+g86_1203.json https://tcgcsv.com/tcgplayer/86/groups
+lu_1203.txt https://tcgcsv.com/last-updated.txt
