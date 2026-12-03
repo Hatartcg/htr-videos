@@ -1,11 +1,2 @@
-im_517045.jpg https://tcgplayer-cdn.tcgplayer.com/product/517045_in_1000x1000.jpg
-im_451834.jpg https://tcgplayer-cdn.tcgplayer.com/product/451834_in_1000x1000.jpg
-im_235736.jpg https://tcgplayer-cdn.tcgplayer.com/product/235736_in_1000x1000.jpg
-im_269576.jpg https://tcgplayer-cdn.tcgplayer.com/product/269576_in_1000x1000.jpg
-im_562021.jpg https://tcgplayer-cdn.tcgplayer.com/product/562021_in_1000x1000.jpg
-im_539276.jpg https://tcgplayer-cdn.tcgplayer.com/product/539276_in_1000x1000.jpg
-sb_231515.jpg https://tcgplayer-cdn.tcgplayer.com/product/231515_in_1000x1000.jpg
-sb_531521.jpg https://tcgplayer-cdn.tcgplayer.com/product/531521_in_1000x1000.jpg
-sb_277324.jpg https://tcgplayer-cdn.tcgplayer.com/product/277324_in_1000x1000.jpg
-sb_236258.jpg https://tcgplayer-cdn.tcgplayer.com/product/236258_in_1000x1000.jpg
-sb_283389.jpg https://tcgplayer-cdn.tcgplayer.com/product/283389_in_1000x1000.jpg
+ch_sealed1204.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/JPfydZ5C8EcNCt5hKHLu/QWvNsxr2uJDzx0bstqOH/content.mp3?Expires=1796284800&KeyName=assets-cdn-key-1&Signature=6v1LEOovVW2qd7cksleAeeIqfMk=
+ch_vs1205.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/JDaF4hNeVI95x2mV9KSs/o9BO88juSCwEeQNDB4wO/content.mp3?Expires=1796284800&KeyName=assets-cdn-key-1&Signature=6Q-SzHuavNyr07YoRONhSQkapS0=
