@@ -1,0 +1,368 @@
+{
+ "file": "videos/challenges/vs_2026-12-04.mp4",
+ "brand": "HTR",
+ "platform": "instagram",
+ "duration": 40.0,
+ "prediction": {
+  "fly_probability": 0.9,
+  "verdict": "بيفلير",
+  "format": "challenge",
+  "series": "vs",
+  "history_n": 71,
+  "why": [
+   "نوع الفكرة «تحدي/لعبة يشارك فيها المشاهد»: طار 15 من 20 (بدون الحلقات المكررة ورا بعض) في هالحساب",
+   "سلسلة «vs» نفسها: طارت 4 من 4 لما نزلت بعد راحة كافية"
+  ],
+  "to_make_it_fly": [
+   "تحدي: لا تعطي الجواب في الفيديو — يا تحطه في التعليقات (تعليق مثبّت/رد)، يا تنهي بدون جواب وتطلب «اكتب جوابك وأرسله لخويك»"
+  ],
+  "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"
+ },
+ "score_estimate": 61,
+ "breakdown": {
+  "hook/35": 21,
+  "pacing/25": 0,
+  "audio/15": 15,
+  "length/15": 15,
+  "ending/10": 10
+ },
+ "cuts": [
+  4.0,
+  11.3,
+  21.3,
+  28.7
+ ],
+ "cuts_per_sec": 0.1,
+ "first_word_at": null,
+ "loudness_db": -12.2,
+ "timeline": [
+  {
+   "sec": 0,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 1,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 2,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 3,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 4,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 5,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 6,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 7,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 8,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 9,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 10,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 11,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 12,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 13,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 14,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 15,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 16,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 17,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 18,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (8 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 19,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (9 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 20,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (10 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 21,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 22,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 23,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 24,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 25,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 26,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 27,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 28,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 29,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 30,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 31,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 32,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (4 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 33,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 34,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 35,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 36,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (8 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 37,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (9 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 38,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (10 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 39,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (11 ث)"
+   ],
+   "cut": false
+  }
+ ],
+ "fix_first": [
+  "ما فيه قطع في أول ٣ ثواني — أضف قطع/زووم/نص كبير يتحرك",
+  "ث 15: لقطة طويلة بدون قطع (5 ث)، حركة قليلة",
+  "ث 16: لقطة طويلة بدون قطع (6 ث)، حركة قليلة",
+  "ث 18: لقطة طويلة بدون قطع (8 ث)، حركة قليلة",
+  "ث 19: لقطة طويلة بدون قطع (9 ث)، حركة قليلة",
+  "ث 26: لقطة طويلة بدون قطع (6 ث)، حركة قليلة"
+ ],
+ "hook_features": {
+  "mot_0_1": 0.666,
+  "mot_1_3": 0.664,
+  "mot_rest": 1.62,
+  "cuts_0_3": 0.0,
+  "first_cut": 4.0,
+  "cps": 0.1,
+  "audio_onset": 0.0,
+  "loud_0_1": 9.03,
+  "loud_rel": -12.196,
+  "bright0": 0.224,
+  "contrast0": 0.175,
+  "sat0": 0.543,
+  "edges0": 0.023,
+  "color0": 0.184,
+  "face0": 0.0,
+  "face_0_3": 0.0,
+  "dur": 39.967,
+  "text0": 0.014,
+  "change_0_1": 0.028
+ },
+ "note": "score_estimate = جودة المونتاج (للمقارنة بين النسخ). القرار من prediction.verdict. كله تقدير، مو ضمان."
+}
