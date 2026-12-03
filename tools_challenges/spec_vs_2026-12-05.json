@@ -1,0 +1,80 @@
+{
+ "source": "سعر السوق في TCGplayer · 2 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يجمع كروت وتحدّاه!",
+ "titles": {
+  "sub": "أغلب الناس يغلطون!"
+ },
+ "rounds": [
+  {
+   "game": "POKÉMON",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/im_517045.jpg",
+    "name": "CHARIZARD ex",
+    "set": "151 · Special Illustration",
+    "price": "$292",
+    "p": 292.23
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/im_451834.jpg",
+    "name": "LUGIA V",
+    "set": "Silver Tempest · Alt Art",
+    "price": "$419",
+    "p": 418.78
+   }
+  },
+  {
+   "game": "YU-GI-OH!",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/im_235736.jpg",
+    "name": "DARK MAGICIAN",
+    "set": "Ghost Rare · 1st",
+    "price": "$632",
+    "p": 631.56
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/im_269576.jpg",
+    "name": "BLUE-EYES",
+    "set": "Ghost Rare · 1st",
+    "price": "$310",
+    "p": 309.9
+   }
+  },
+  {
+   "game": "LORCANA",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/im_562021.jpg",
+    "name": "MUFASA",
+    "set": "Ruler of Pride Rock · Enchanted",
+    "price": "$300",
+    "p": 299.94
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/im_539276.jpg",
+    "name": "MICKEY MOUSE",
+    "set": "Trumpeter · Enchanted",
+    "price": "$217",
+    "p": 217.17
+   }
+  }
+ ],
+ "timing": {
+  "intro": 4.266666666666667,
+  "ask": [
+   4.166666666666667,
+   6.5,
+   3.8333333333333335
+  ],
+  "rev": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "outro": 6.733333333333333
+ }
+}

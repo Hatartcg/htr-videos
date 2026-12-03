@@ -89,7 +89,8 @@ def render(t):
     i, lt = beat(t); D = B[i]; p = lt / D
     beat_kind = SPEC['beats'][i]
     if beat_kind == 'lineup':
-        f = bg(t, WARM, 900, .5)
+        f = bg(0 if SPEC.get('static_intro') else t, WARM, 900, .5)
+        if SPEC.get('static_intro'): p = 0
         for j in range(len(BOX)):
             on = True
             x = W / 2 + (j - (len(BOX) - 1) / 2) * 330
@@ -166,7 +167,7 @@ def render(t):
     if t < T_MAIN: blit(f, WMG, W - 130, 245, .85, 1)
     fl = sum(env(t, BS[j], .12) * .35 for j in range(1, len(B)))
     f = f + (255 - f) * fl
-    f = finish(f, t)
+    f = finish(f, 0 if (beat_kind == 'lineup' and SPEC.get('static_intro')) else t)
     return np.clip(f, 0, 255).astype(np.uint8)
 def voice_offsets(): return [BS[i] + .12 for i in range(len(B))]
 def cues():
