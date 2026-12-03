@@ -1,5 +1,1 @@
-gq1204_L2b.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/6v0wCtehJUdQEcdWz9IV/0KnldxSa8soUvBKO23tU/content.mp3?Expires=1796281200&KeyName=assets-cdn-key-1&Signature=h6AyNZGP0eFJSQsQfNa6WEh9szs=
-im1203_183830.jpg https://tcgplayer-cdn.tcgplayer.com/product/183830_in_1000x1000.jpg
-im1203_181698.jpg https://tcgplayer-cdn.tcgplayer.com/product/181698_in_1000x1000.jpg
-im1203_181704.jpg https://tcgplayer-cdn.tcgplayer.com/product/181704_in_1000x1000.jpg
-im1203_123446.jpg https://tcgplayer-cdn.tcgplayer.com/product/123446_in_1000x1000.jpg
+gs1204_cta.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/6WmfcEbgTFPk0vkSOylD/PL8xBbbMNMqKEGpM3xod/content.mp3?Expires=1796281200&KeyName=assets-cdn-key-1&Signature=gUwK4lcliOS9hfZ3jzWE6vqJZYg=
