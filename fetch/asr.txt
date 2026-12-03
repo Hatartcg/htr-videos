@@ -1,2 +1,3 @@
 chk_t10_names.mp3 | Growlithe Groudon Aarune Eevee Kecleon Zinnia's Trust Mega Golurk Mega Golisopod Mega Rayquaza Mega Hyper Rare
 vs1204_new.mp3 | الجولة الأولى من بوكيمون Charizard ولا Lugia الجواب بأول تعليق اكتب اختياراتك الثلاث وأرسله لخويك وشوف مين يجيبها كلها صح وتابعنا
+# retry vs1204_new
