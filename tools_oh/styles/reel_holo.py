@@ -28,6 +28,10 @@ CFG = {
                 game='ONE PIECE', hook='جاهز تتحدّى خويك؟', big='LUFFY VS ACE', label='ONE PIECE CARD GAME', name=['SET SAIL DECK SET', 'SD-01'], n1=2, cap1='ديكين جاهزين', n2=51, cap2='CARDS PER DECK',
                 extra='+10 DON!! + OP-17 PACK', price='150', seed=1128, f1='deck', hookfs=86, h0=True, card_full=True,
                 punch=[(2.34, .07, .5), (3.46, .06, .5), (4.58, .08, .5), (5.78, .07, .5), (6.46, .06, .5), (7.78, .05, .5), (8.66, .07, .5), (9.46, .10, .5), (10.34, .06, .5), (12.26, .05, .5), (13.2, .05, .4)], impact=[1.38, 2.34, 4.58, 5.78, 6.98, 8.66, 9.46, 11.38, 12.74]),
+    'st28': dict(TOTAL=16.2, T_GAME=2.62, T_PROD=3.56, T_NAME=5.25, T_F1=6.5, T_F2=8.19, T_F2b=9.34, T_PRICE=12.31, T_CTA=13.56, T_END2=15.45,
+                game='ONE PIECE', hook='ياماتو جاية بالأخضر والأصفر!', big='YAMATO', label='ONE PIECE CARD GAME', name=['STARTER DECK', 'ST-28'], n1=51, cap1='كرت مع الليدر', n2=10, cap2='DON!! CARDS',
+                extra='+1 OP-11 BOOSTER PACK', price='???', sar='وش بيطلع لك في الباك؟', order='تعالوا اطلبوه!', seed=1203, f1='deck', hookfs=74, h0=True,
+                punch=[(1.69, .07, .5), (3.56, .08, .5), (5.25, .06, .5), (6.5, .08, .5), (7.4, .05, .5), (8.19, .08, .5), (9.34, .08, .5), (10.2, .06, .5), (11.2, .05, .5), (12.31, .10, .5), (13.56, .07, .5), (14.6, .05, .5)], impact=[1.69, 2.62, 3.56, 5.25, 6.5, 8.19, 9.34, 10.2, 12.31, 13.56, 15.45]),
 }[KEY]
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
 TOTAL = CFG['TOTAL']; rng = np.random.default_rng(CFG['seed'])
