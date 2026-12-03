@@ -1,0 +1,17 @@
+{
+ "file": "vs1204_new.mp3",
+ "words": [],
+ "heard": "",
+ "unclear": [],
+ "banned": [],
+ "chars_per_sec": 0.0,
+ "match": 0.0,
+ "diff": [
+  {
+   "op": "delete",
+   "expected": "الجوله الاولي من بوكيمون Charizard وله Lugia الجواب باول تعليق اكتب اختياراتك الثلاث وارسله لخويك وشوف مين يجيبهه كلهه صح وتابعنه",
+   "heard": ""
+  }
+ ],
+ "verdict": "FAIL"
+}
