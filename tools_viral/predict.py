@@ -247,6 +247,15 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # while every motion explainer (OP-18 dead boxes 364) did not. Fatigued repeats get no floor.
         p = max(p, erp)
         why.append(f"شرح بتصوير حقيقي بوقت المساء: انستقرام يكافئ الحفظ ووقت المشاهدة، فحده الأدنى {erp:.0%}")
+    mu = rules.get("modest_usd")
+    if mu and fmt == "challenge" and hook_usd and hook_usd < mu:
+        # v16 (4 Dec 2026): a play-along whose on-screen hook number is small (< modest_usd) is halved. HTR IG: the
+        # race top5 «+$677 in one week» (1 Dec 18:33, hold 58.7%) got 290 views and 8 likes while «+$950» with Hadi's
+        # face (26 Nov) flew 1,352; the owner's own pattern list says modest numbers ($200–$1,200) lose. Instagram
+        # ranks Reels on likes and sends per reach — a small number gives no reason to react or forward it.
+        # Walk-forward n=72: 94.4% 18/19 FA3 -> 95.8% 18/19 FA2 (any limit 678–950 gives the same; 1,000+ loses +$950).
+        p *= rules.get("modest_x", 0.5)
+        why.append(f"الرقم على الشاشة صغير (${hook_usd:,.0f}): التحديات برقم تحت ${mu:,.0f} ما تجيب لايكات ولا إرسال — كبّر الرقم أو حط وجه هادي/قصة")
     if extreme:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"

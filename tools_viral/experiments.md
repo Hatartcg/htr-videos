@@ -239,3 +239,24 @@ https://creators.instagram.com/grow/reels-tips, https://www.socialmediatoday.com
 The account matches it: guess 2 Dec (11 sends) and vs 1 Dec (87 likes) flew; race top5 (1 send, 8 likes) did not.
 Still FA: elevator 31 Oct, market 4 Nov, race top5 1 Dec (79% as top5: one fresh flyer in the series). Still missed: 30th UPC 17 Nov.
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
+
+## 2026-12-04 — reel-coach (v16)
+Metricool pull 4 Dec 19:20 UTC (IGRE02 is UTC, +3 h). New HTR IG row (prelim ~33 h):
+- news_ep36 Mega Rayquaza gold PSA 10 $2,000 -> $13,000+ after a PSA decision, 3 Dec 13:07 -> 608, 3-s 60.6%, avg 7.9 s, 5 likes, 0 shares, 0 saves. Not flying yet (news_ep32 was 648 at 33 h and flew). No reel-checks doc — posted without a check.
+Updates: guess 2 Dec 2,208 (11 sends, 7 saves); top10 Yu-Gi-Oh 2 Dec 1,658; vs 1 Dec 7,554 (3 d); race top5 290 final; news_ep35 211 final.
+OH: Metricool brand 7513169 is no longer in getBrandSettings (only hatar_tcg 7321148) — 0 rows, no OH update.
+
+Walk-forward HTR IG, n=72 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v15 (new row) | 94.4% | 18/19 | 3 | FA elevator 31 Oct, market 4 Nov, race top5 1 Dec; miss 30th UPC 17 Nov |
+| A challenge hook number < $800 x0.5 (modest number) | 95.8% | 18/19 | 2 | SHIPPED v16 (limit 678–950 identical; 1,000/1,500 lose +$950 kinetic -> 93.1% 17/19) |
+| B platform: previous same-series episode likes/reach < 1.1% x0.5 | 95.8% | 18/19 | 2 | rejected — knife-edge: 1.2% loses guess 28 Nov + guess 2 Dec (93.1% 16/19) |
+| C platform: previous same-series episode 0 sends x0.5 / x0.45 | 90.3% / 88.9% | 14/19 / 13/19 | 2 | rejected — guess series flies with 0 sends |
+| D brand-new challenge series x0.7 / x0.65 | 93.1% / 90.3% | 15/19 / 13/19 | 1 | rejected — loses first vs/top10/sealed |
+Platform basis: Instagram ranks Reels on watch time, likes per reach and sends per reach
+(https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://creators.instagram.com/grow/reels-tips,
+https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/).
+Per-episode likes/sends from the account are too sparse/noisy to use as a series prior yet (B, C).
+Still FA: elevator 31 Oct, market 4 Nov (new challenge series, 0.56–0.57). Still missed: 30th UPC 17 Nov.
+Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
