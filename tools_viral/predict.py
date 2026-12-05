@@ -256,6 +256,18 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # Walk-forward n=72: 94.4% 18/19 FA3 -> 95.8% 18/19 FA2 (any limit 678–950 gives the same; 1,000+ loses +$950).
         p *= rules.get("modest_x", 0.5)
         why.append(f"الرقم على الشاشة صغير (${hook_usd:,.0f}): التحديات برقم تحت ${mu:,.0f} ما تجيب لايكات ولا إرسال — كبّر الرقم أو حط وجه هادي/قصة")
+    md = rules.get("momentum_days")
+    if md:
+        # v17 (5 Dec 2026): account momentum (platform signal). Instagram ranks a reel for each viewer partly on
+        # "your history of interacting with the person who posted" (about.instagram.com/blog/announcements/
+        # instagram-ranking-explained). When the account's last play-alongs (same format, last `md` days, >= 2 posts)
+        # mostly flopped, the followers in the first test pool have just skipped it, so the next one starts cold.
+        # HTR IG: elevator 31 Oct (after fight 30 Oct + 2 guess flops) 614 views. Walk-forward n=73:
+        # 95.9% 19/20 FA2 -> 97.3% 19/20 FA1; same result for days 3-4, rate < 0.4-0.6, x 0.6-0.7 (min 2 posts).
+        rec = [h for h in past if h["format"] == fmt and 0 < (post_date - h["date"]).days <= md]
+        if len(rec) >= 2 and sum(h["fly"] for h in rec) / len(rec) < rules.get("momentum_rate", 0.5):
+            p *= rules.get("momentum_x", 0.65)
+            why.append(f"آخر {len(rec)} {LABELS.get(fmt, fmt)} بآخر {md} أيام طار منها {sum(h['fly'] for h in rec)} بس: المتابعين تجاهلوا الحساب مؤخراً فالريل يبدأ بارد — انشر أقوى حلقة مجرّبة أو استنى")
     if extreme:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"

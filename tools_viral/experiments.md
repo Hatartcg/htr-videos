@@ -260,3 +260,23 @@ https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-m
 Per-episode likes/sends from the account are too sparse/noisy to use as a series prior yet (B, C).
 Still FA: elevator 31 Oct, market 4 Nov (new challenge series, 0.56–0.57). Still missed: 30th UPC 17 Nov.
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
+
+## 2026-12-05 — reel-coach (v17)
+Metricool pull 5 Dec 19:20 UTC (IGRE02 is UTC, +3 h). New HTR IG row (prelim ~25 h):
+- vs 4 Dec (vintage Charizard vs Lugia · Dark Magician vs Blue-Eyes · Mufasa vs Mickey), 21:13 -> 1,548, 3-s 57.3%, avg 15.3 s, 14 likes, 0 shares — FLEW. Check 90% RIGHT. Not the 7,280 repeat (vs 1 Dec was 2,258 at the same age).
+Updates: news_ep36 701 at 2.4 d — final, did NOT fly (no check doc; tool ~2% right). guess 2 Dec 2,256; top10 2 Dec 1,669; vs 1 Dec 7,722.
+OH: brand 7513169 still missing from Metricool getBrandSettings — no OH data.
+
+Walk-forward HTR IG, n=73 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v16 (new row) | 95.9% | 19/20 | 2 | FA elevator 31 Oct, market 4 Nov; miss 30th UPC 17 Nov |
+| A platform: account momentum — same format in last 4 d (>=2 posts) fly rate < 50% x0.65 | 97.3% | 19/20 | 1 | SHIPPED v17 (stable: days 3–4, rate 0.4–0.6, x 0.6–0.7; min 1 post loses flyers 93.2%) |
+| B label: market 4 Nov = weekly top-5 risers -> series top5 | 94.5% | 18/20 | 2 | rejected (top5 26 Nov +$950 drops to 0.39) |
+| C platform: previous same-series episode 3-s hold < 45/40/30% x0.5 | 90.4/91.8/94.5% | 15–18/20 | 2 | rejected — guess 1 Nov followed 15% holds and flew |
+| D fatigue_days 3 · modest $1,000 · extreme_mega $2M · fly_p 0.35/0.5 | 91.8/94.5/94.5/94.5/93.2% | 16–19/20 | 2–3 | rejected |
+| E SERIES_M 2–6 · new_series_prior 0.4–0.6 · evening_from 17 · short_max 45–65 | 95.9% | 19/20 | 2 | no change |
+Platform basis: Instagram ranks each post for a viewer partly on "your history of interacting with the person who posted",
+plus watch time, likes and sends per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
+Still FA: market 4 Nov (0.56 — new series one day after the guess 1 Nov flyer). Still missed: 30th UPC 17 Nov (news $300 at 13:00).
+Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
