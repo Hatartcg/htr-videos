@@ -131,3 +131,6 @@ Format: date | game | item
 2026-12-06 | Prices | Previous sealed Pokémon box auction record: $750,000 Base Set 1st Edition box, Heritage, Sep 18, 2026 (ICv2 + Polkastarter)
 2026-12-06 | Prices | Same product at Goldin March 2026: $427,000 (ended Mar 9, 18 bids) → more than doubled in under a year (PokeZentrum + Polkastarter)
 2026-12-06 | Tips | Buy an old expensive sealed box only with an authentication letter that it's factory-sealed
+2026-12-08 | Prices | HOOK (ep40): PSA reopened Bulk grading Dec 1, 2026 at $31.99 per card (was $24.99), cheapest PSA tier; Collectors Club members only (Heavy Dec 2 + PreGradeCards Dec 1)
+2026-12-08 | News | PSA Bulk: max 50 cards per member per month, minimum 15 per submission, 90–110 business days, max insured value $500 per card (Heavy + PreGradeCards)
+2026-12-08 | Tips | Before grading, check the card's graded value covers the cost and the 4–5 month wait
