@@ -1,1 +1,2 @@
-g1207_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/rp31hcjfvsmh7sDEojmr/pp2Zcl2Hc802julELdDL/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=EjGntBuK6y3vMwybB_-ubNL9j2k=
+imph_foil.png https://cdn.ygorganization.com/2026/09/IMPH_foil_550.png
+imph_01.png https://cdn.ygorganization.com/2026/09/imph_01.png
