@@ -1,0 +1,60 @@
+{
+ "title1": "تقدر تخمّن",
+ "title2": "كم تسوى هالكروت؟",
+ "subtitle": "٣ ألعاب · ٣ جولات",
+ "source": "سعر السوق في TCGplayer · 5 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك وشوف مين يجيبها كلها!",
+ "rounds": [
+  {
+   "img": "/home/claude/htr-videos/fetch/im_246758.jpg",
+   "name": "DRAGONITE V",
+   "set": "POKÉMON · Evolving Skies · Alt Art",
+   "options": [
+    "$180",
+    "$434",
+    "$950"
+   ],
+   "answer": 1
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/im_527802.jpg",
+   "name": "CINDERELLA",
+   "set": "LORCANA · Rise of the Floodborn · Enchanted",
+   "options": [
+    "$620",
+    "$95",
+    "$248"
+   ],
+   "answer": 2
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/im_22111.jpg",
+   "name": "JINZO",
+   "set": "YU-GI-OH! · Pharaoh's Servant · 1st Edition",
+   "options": [
+    "$676",
+    "$1,600",
+    "$230"
+   ],
+   "answer": 0
+  }
+ ],
+ "timing": {
+  "intro": 3.3,
+  "think": [
+   6.7,
+   4.433333333333334,
+   4.6
+  ],
+  "rlen": [
+   10.6,
+   8.333333333333334,
+   8.5
+  ],
+  "outro": 6.833333333333333,
+  "end": 2.0
+ }
+}
