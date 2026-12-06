@@ -1,3 +1,9 @@
-oh1206_ygo_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/DOEFL5NfI8jk93PPbUB5/LNkyBjkUDanMiR7gNKfr/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=0B4ZGsYCZevxCFDmAsnRJSOyGSQ=
-oh1206_ygo_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/lBSp87jK6vxBIkNcwjWI/OaY4PXLmAa4CCMd5lfPu/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=uvb1S9_QfCBrAhFXyazDe4NqjF8=
-oh1206_ygomm_1000.jpg https://cdn.salla.sa/NKNagy/42de5929-3507-42b6-bac1-f05cb8a76776-1000x558.59375-uRBenc3ht9tm8Xr6i5rcqXp7YlDgtjZhh5H8HCzn.jpg
+g1207_p2848.json https://tcgcsv.com/tcgplayer/3/2848/products
+g1207_r2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
+g1207_p23303.json https://tcgcsv.com/tcgplayer/71/23303/products
+g1207_r23303.json https://tcgcsv.com/tcgplayer/71/23303/prices
+g1207_p259.json https://tcgcsv.com/tcgplayer/2/259/products
+g1207_r259.json https://tcgcsv.com/tcgplayer/2/259/prices
+g1207_p237.json https://tcgcsv.com/tcgplayer/2/237/products
+g1207_r237.json https://tcgcsv.com/tcgplayer/2/237/prices
+g1207_last.txt https://tcgcsv.com/last-updated.txt
