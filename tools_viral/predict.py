@@ -272,7 +272,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     ff = rules.get("face_floor")
     if ff and face:
         # v18 (6 Dec 2026): a real person (Hadi's face/character/genuine reaction) on screen in the first 3 s.
-        # Instagram says it favours original content over reposts/aggregated clips (creators.instagram.com, "original
+        # Instagram says it favours original content over reposts/aggregated clips (creators.instagram.com/recommendations-and-originality, "original
         # content" update Apr 2024) and ranks on watch time + sends per reach; the public TCG outliers we log
         # (platform_refs.csv: split-screen reaction 828K, talking head + listing 276K, genuine scream 825K) are
         # face-led. HTR IG: 5 of 6 face-led reels flew, incl. the 30th UPC news at 13:06 (1,488) that every

@@ -298,6 +298,6 @@ Walk-forward HTR IG, n=73 (FLY_P 0.4):
 New CSV column `face` (yes = Hadi's real face/character or a genuine reaction in the first 3 s): 5 of 6 face-led reels flew.
 New FA from H: OP-18 news 19 Nov (Hadi character, +$200, 285) — same template as the UPC that flew; watch the next face-led news.
 Platform basis: Instagram favours original content over reposts and ranks Reels on watch time, likes and sends per reach
-(https://creators.instagram.com/blog/original-content-reels-update, https://about.instagram.com/blog/announcements/instagram-ranking-explained);
+(https://creators.instagram.com/recommendations-and-originality, https://techcrunch.com/2024/04/30/instagram-is-updating-its-ranking-systems-to-surface-more-content-from-smaller-original-creators, https://about.instagram.com/blog/announcements/instagram-ranking-explained);
 public TCG outliers in platform_refs.csv are face-led (split-screen reaction 828K, genuine scream 825K, talking head 276K).
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
