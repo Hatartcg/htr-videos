@@ -280,3 +280,24 @@ Platform basis: Instagram ranks each post for a viewer partly on "your history o
 plus watch time, likes and sends per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
 Still FA: market 4 Nov (0.56 — new series one day after the guess 1 Nov flyer). Still missed: 30th UPC 17 Nov (news $300 at 13:00).
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
+
+## 2026-12-06 — reel-coach (v18)
+Metricool pull 6 Dec 19:20 UTC. NO new HTR IG reel since vs 4 Dec (the reel-checks for 5–7 Dec are not posted yet). Updates:
+vs 4 Dec 1,658 at 2 d (0 sends, flew); news_ep36 709 final (did not fly); guess 2 Dec 2,304; top10 2 Dec 1,674; vs 1 Dec 8,023 (+301/day); race top5 310; news_ep35 221.
+OH: brand 7513169 still missing from Metricool getBrandSettings — no OH data.
+
+Walk-forward HTR IG, n=73 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v17 | 97.3% | 19/20 | 1 | FA market 4 Nov (0.56); miss 30th UPC 17 Nov (0.03) |
+| A recency-weighted format rate, half-life 14/21/30/45 d | 94.5/95.9/95.9/95.9% | 18–19/20 | 2 | rejected |
+| D positive momentum (same format last 4 d fly rate >= 75%) x1.2 / x1.4 | 95.9% | 19/20 | 2 | rejected — lifts race top5 1 Dec into FA |
+| E platform watch-time: mean 3-s hold of last 3 same-format reels < 40/45/50% x0.7/0.8 | 90.4–94.5% | 15–18/20 | 2 | rejected |
+| H platform original content: face-led floor 0.40/0.45/0.50 (learned once >= 3 face rows) | 97.3% | 20/20 | 2 | SHIPPED v18 at 0.45 (any 0.40–0.50 same; x1.5/x3 multiplier no gain) |
+| H as a multiplier x1.5 / x3 | 97.3% | 19/20 | 1 | no change |
+New CSV column `face` (yes = Hadi's real face/character or a genuine reaction in the first 3 s): 5 of 6 face-led reels flew.
+New FA from H: OP-18 news 19 Nov (Hadi character, +$200, 285) — same template as the UPC that flew; watch the next face-led news.
+Platform basis: Instagram favours original content over reposts and ranks Reels on watch time, likes and sends per reach
+(https://creators.instagram.com/blog/original-content-reels-update, https://about.instagram.com/blog/announcements/instagram-ranking-explained);
+public TCG outliers in platform_refs.csv are face-led (split-screen reaction 828K, genuine scream 825K, talking head 276K).
+Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).

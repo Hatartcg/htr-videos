@@ -129,6 +129,7 @@ def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement
                      "motion": is_motion(r),
                      "topics": set((r.get("topic") or "").lower().split("|")) - {""} or topics_of((r.get("file") or "") + " " + (r.get("hook") or "")),
                      "story": is_story((r.get("file") or "") + " " + (r.get("hook") or "")),
+                     "face": (r.get("face") or "").strip().lower() in ("yes", "1", "true"),
                      "hook_usd": float(r["hook_usd"]) if (r.get("hook_usd") or "").strip() else None})
     return rows
 
@@ -142,7 +143,7 @@ def best_formats(history):
 
 
 def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None, dur=None, post_hour=None,
-            motion=None, hook_usd=None, topics=None, story=None):
+            motion=None, hook_usd=None, topics=None, story=None, face=None):
     rules = rules or {"fatigue": True, "calm": True}
     past = [h for h in history if h["date"] < post_date]
     same = [h for h in past if h["format"] == fmt]
@@ -268,6 +269,21 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if len(rec) >= 2 and sum(h["fly"] for h in rec) / len(rec) < rules.get("momentum_rate", 0.5):
             p *= rules.get("momentum_x", 0.65)
             why.append(f"آخر {len(rec)} {LABELS.get(fmt, fmt)} بآخر {md} أيام طار منها {sum(h['fly'] for h in rec)} بس: المتابعين تجاهلوا الحساب مؤخراً فالريل يبدأ بارد — انشر أقوى حلقة مجرّبة أو استنى")
+    ff = rules.get("face_floor")
+    if ff and face:
+        # v18 (6 Dec 2026): a real person (Hadi's face/character/genuine reaction) on screen in the first 3 s.
+        # Instagram says it favours original content over reposts/aggregated clips (creators.instagram.com, "original
+        # content" update Apr 2024) and ranks on watch time + sends per reach; the public TCG outliers we log
+        # (platform_refs.csv: split-screen reaction 828K, talking head + listing 276K, genuine scream 825K) are
+        # face-led. HTR IG: 5 of 6 face-led reels flew, incl. the 30th UPC news at 13:06 (1,488) that every
+        # account-history rule missed. Learned walk-forward: past face rows' rate once there are >= 3, else the
+        # platform prior. Applied after the hour penalty (UPC flew at 13:00). Walk-forward n=73:
+        # 97.3% 19/20 FA1 -> 97.3% 20/20 FA2 (new FA: OP-18 news 19 Nov, same template, 285).
+        fr = [h for h in past if h.get("face")]
+        fp = (sum(h["fly"] for h in fr) + 1) / (len(fr) + 2) if len(fr) >= 3 else ff
+        if fp > p:
+            p = fp
+            why.append(f"وجه هادي/ردة فعل حقيقية بأول ٣ ثواني: انستقرام يقدّم المحتوى الأصلي، والريلز بوجه في هالحساب طار منها {sum(h['fly'] for h in fr)} من {len(fr)} — حدها الأدنى {fp:.0%}")
     if extreme:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"
@@ -300,7 +316,8 @@ def walk_forward(history, rules=None):
         # v5 (18 Nov 2026): the posting hour (Riyadh, column "hour") is now part of the honest test, so the
         # evening rule is checked on history like the other rules (HTR IG: 87.8% → 89.8%, no flyer lost).
         r = predict(h["format"], h["series"], h["date"], None, hs[:i], rules=rules, dur=h.get("dur"), post_hour=h.get("hour"),
-                    motion=h.get("motion"), hook_usd=h.get("hook_usd"), topics=h.get("topics"), story=h.get("story"))
+                    motion=h.get("motion"), hook_usd=h.get("hook_usd"), topics=h.get("topics"), story=h.get("story"),
+                    face=h.get("face"))
         pf = r["verdict"] == "بيفلير"
         ok += pf == h["fly"]; caught += pf and h["fly"]; fa += pf and not h["fly"]
     return ok / max(1, len(hs)), caught, sum(h["fly"] for h in hs), fa, len(hs)
