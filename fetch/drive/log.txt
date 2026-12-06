@@ -1,6 +1,6 @@
-Mon Nov 30 06:57:32 UTC 2026
+Sun Dec  6 04:01:57 UTC 2026
 Selecting previously unselected package libva2:amd64.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214389 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 214387 files and directories currently installed.)
 Preparing to unpack .../00-libva2_2.23.0-1ubuntu1_amd64v3.deb ...
 Unpacking libva2:amd64 (2.23.0-1ubuntu1) ...
 Selecting previously unselected package libva-drm2:amd64.
@@ -217,8 +217,8 @@ Selecting previously unselected package libflac14:amd64.
 Preparing to unpack .../71-libflac14_1.5.0+ds-5_amd64v3.deb ...
 Unpacking libflac14:amd64 (1.5.0+ds-5) ...
 Selecting previously unselected package libsndfile1:amd64.
-Preparing to unpack .../72-libsndfile1_1.2.2-4_amd64v3.deb ...
-Unpacking libsndfile1:amd64 (1.2.2-4) ...
+Preparing to unpack .../72-libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
 Selecting previously unselected package libpulse0:amd64.
 Preparing to unpack .../73-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
 Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
@@ -344,7 +344,7 @@ Setting up libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
 Setting up libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
 Setting up libsord-0-0:amd64 (0.16.20-1) ...
 Setting up libsratom-0-0:amd64 (0.6.20-1) ...
-Setting up libsndfile1:amd64 (1.2.2-4) ...
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
 Setting up liblilv-0-0:amd64 (0.26.2-1) ...
 Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
 Setting up libspa-0.2-modules:amd64 (1.6.2-1ubuntu1.3) ...
@@ -374,23 +374,29 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 /usr/bin/ffmpeg
 Downloading...
-From (original): https://drive.google.com/uc?id=19Z1ccQPyuggq4XNbXdbQCa9gbtDh0pK5
-From (redirected): https://drive.google.com/uc?id=19Z1ccQPyuggq4XNbXdbQCa9gbtDh0pK5&confirm=t&uuid=20522a5d-0a3a-447f-bfbe-0cfd40c68fb9
-To: /tmp/dl/s0036.src
-  0%|          | 0.00/174M [00:00<?, ?B/s]  1%|          | 2.10M/174M [00:00<00:08, 20.8MB/s]  3%|▎         | 4.72M/174M [00:00<00:07, 23.2MB/s]  9%|▉         | 15.2M/174M [00:00<00:03, 43.4MB/s] 14%|█▎        | 23.6M/174M [00:00<00:03, 50.0MB/s] 16%|█▋        | 28.3M/174M [00:00<00:02, 49.0MB/s] 21%|██        | 36.2M/174M [00:00<00:02, 57.0MB/s] 25%|██▍       | 43.0M/174M [00:00<00:02, 60.0MB/s] 28%|██▊       | 49.3M/174M [00:00<00:02, 59.7MB/s] 32%|███▏      | 55.6M/174M [00:01<00:02, 51.9MB/s] 37%|███▋      | 64.0M/174M [00:01<00:01, 60.0MB/s] 40%|████      | 70.3M/174M [00:01<00:02, 45.3MB/s] 47%|████▋     | 82.3M/174M [00:01<00:01, 51.8MB/s] 56%|█████▌    | 97.0M/174M [00:01<00:01, 56.4MB/s] 63%|██████▎   | 110M/174M [00:01<00:00, 69.4MB/s]  68%|██████▊   | 117M/174M [00:02<00:00, 60.2MB/s] 75%|███████▌  | 131M/174M [00:02<00:00, 63.5MB/s] 80%|████████  | 139M/174M [00:02<00:00, 65.3MB/s] 88%|████████▊ | 154M/174M [00:02<00:00, 76.2MB/s] 93%|█████████▎| 162M/174M [00:02<00:00, 63.8MB/s] 99%|█████████▉| 172M/174M [00:02<00:00, 71.1MB/s]100%|██████████| 174M/174M [00:02<00:00, 60.2MB/s]
-total 169524
-drwxr-xr-x  2 runner runner      4096 Nov 30 06:58 .
-drwxrwxrwt 12 root   root        4096 Nov 30 06:57 ..
--rw-------  1 runner runner 173583432 Oct 22 11:08 s0036.src
+From (original): https://drive.google.com/uc?id=1nmp1c0iU0OoSj8-yVxTttdgfx74Z2xi5
+From (redirected): https://drive.google.com/uc?id=1nmp1c0iU0OoSj8-yVxTttdgfx74Z2xi5&confirm=t&uuid=3a68d19f-ae7a-4ee7-af7f-8e9a0fda1ada
+To: /tmp/dl/s2254.src
+  0%|          | 0.00/266M [00:00<?, ?B/s]  4%|▍         | 10.5M/266M [00:00<00:02, 104MB/s]  8%|▊         | 21.0M/266M [00:00<00:02, 102MB/s] 12%|█▏        | 32.5M/266M [00:00<00:02, 106MB/s] 18%|█▊        | 46.7M/266M [00:00<00:01, 120MB/s] 23%|██▎       | 62.4M/266M [00:00<00:01, 129MB/s] 28%|██▊       | 75.5M/266M [00:00<00:01, 113MB/s] 34%|███▍      | 91.2M/266M [00:00<00:01, 125MB/s] 40%|███▉      | 106M/266M [00:00<00:01, 131MB/s]  45%|████▌     | 120M/266M [00:00<00:01, 132MB/s] 51%|█████▏    | 136M/266M [00:01<00:00, 140MB/s] 58%|█████▊    | 153M/266M [00:01<00:00, 148MB/s] 64%|██████▍   | 170M/266M [00:01<00:00, 154MB/s] 70%|███████   | 186M/266M [00:01<00:00, 147MB/s] 76%|███████▌  | 202M/266M [00:01<00:00, 139MB/s] 81%|████████▏ | 216M/266M [00:01<00:00, 123MB/s] 86%|████████▋ | 229M/266M [00:01<00:00, 115MB/s] 91%|█████████ | 242M/266M [00:01<00:00, 112MB/s] 96%|█████████▌| 255M/266M [00:02<00:00, 116MB/s]100%|██████████| 266M/266M [00:02<00:00, 125MB/s]
+total 259408
+drwxr-xr-x  2 runner runner      4096 Dec  6 04:02 .
+drwxrwxrwt 12 root   root        4096 Dec  6 04:02 ..
+-rw-------  1 runner runner 265623404 Oct 22 11:05 s2254.src
 stream|codec_name=h264|width=720|height=1280
 stream|codec_name=aac
-format|duration=225.173000
-total 78548
-drwxr-xr-x 2 runner runner     4096 Nov 30 06:59 .
-drwxr-xr-x 9 runner runner    77824 Nov 30 06:57 ..
--rw-r--r-- 1 runner runner 19812947 Nov 30 06:57 img9704_00.mp4
--rw-r--r-- 1 runner runner    23485 Nov 30 06:58 log.txt
--rw-r--r-- 1 runner runner 18854451 Nov 30 06:59 s0036_00.mp4
--rw-r--r-- 1 runner runner 15620314 Nov 30 06:59 s0036_01.mp4
--rw-r--r-- 1 runner runner 16025151 Nov 30 06:59 s0036_02.mp4
--rw-r--r-- 1 runner runner  9997435 Nov 30 06:59 s0036_03.mp4
+format|duration=344.666667
+total 162604
+drwxr-xr-x 2 runner runner     4096 Dec  6 04:03 .
+drwxr-xr-x 9 runner runner    98304 Dec  6 04:01 ..
+-rw-r--r-- 1 runner runner 19812947 Dec  6 04:01 img9704_00.mp4
+-rw-r--r-- 1 runner runner    23403 Dec  6 04:02 log.txt
+-rw-r--r-- 1 runner runner 18854451 Dec  6 04:01 s0036_00.mp4
+-rw-r--r-- 1 runner runner 15620314 Dec  6 04:01 s0036_01.mp4
+-rw-r--r-- 1 runner runner 16025151 Dec  6 04:01 s0036_02.mp4
+-rw-r--r-- 1 runner runner  9997435 Dec  6 04:01 s0036_03.mp4
+-rw-r--r-- 1 runner runner 14878373 Dec  6 04:03 s2254_00.mp4
+-rw-r--r-- 1 runner runner 14415960 Dec  6 04:03 s2254_01.mp4
+-rw-r--r-- 1 runner runner 15816685 Dec  6 04:03 s2254_02.mp4
+-rw-r--r-- 1 runner runner 16123570 Dec  6 04:03 s2254_03.mp4
+-rw-r--r-- 1 runner runner 17209580 Dec  6 04:03 s2254_04.mp4
+-rw-r--r-- 1 runner runner  7596142 Dec  6 04:03 s2254_05.mp4
