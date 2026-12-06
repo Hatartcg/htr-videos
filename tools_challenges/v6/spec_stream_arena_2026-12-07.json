@@ -1,0 +1,242 @@
+{
+"src": "/home/claude/work/st/s.mp4",
+"audio": "/home/claude/work/st/mix.wav",
+"dur": 34.8,
+"clock0": 82442,
+"segments": [
+{
+"o0": 0,
+"o1": 2.4,
+"layout": "hook",
+"freeze": 227.0,
+"blur_cards": true,
+"drift": 0.012,
+"lt": "باك ورا باك.. وفجأة"
+},
+{
+"o0": 2.4,
+"o1": 8.4,
+"layout": "speed",
+"s0": 180.0,
+"speed": 6.0,
+"lt": "باك ورا باك.."
+},
+{
+"o0": 8.4,
+"o1": 10.7,
+"layout": "real",
+"s0": 221.6,
+"drift": 0.02,
+"lt": "والباك هذا.."
+},
+{
+"o0": 10.7,
+"o1": 13.0,
+"layout": "real",
+"s0": 223.9,
+"drift": 0.015,
+"lt": "والباك هذا..",
+"crop": [
+72,
+256,
+576,
+1024
+]
+},
+{
+"o0": 13.0,
+"o1": 13.6,
+"layout": "freeze",
+"freeze": 226.2
+},
+{
+"o0": 13.6,
+"o1": 15.8,
+"layout": "replay",
+"s0": 225.9,
+"speed": 0.5,
+"crop": [
+72,
+256,
+576,
+1024
+],
+"drift": 0.03
+},
+{
+"o0": 15.8,
+"o1": 18.0,
+"layout": "replay",
+"s0": 227.0,
+"speed": 0.5,
+"crop": [
+160,
+420,
+400,
+711
+],
+"drift": 0.02
+},
+{
+"o0": 18.0,
+"o1": 19.95,
+"layout": "face",
+"s0": 230.9,
+"crop": [
+90,
+0,
+540,
+960
+],
+"drift": 0.015,
+"lt": "«صمنا وفطرنا على بصلة»"
+},
+{
+"o0": 19.95,
+"o1": 22.4,
+"layout": "face",
+"s0": 232.85,
+"crop": [
+150,
+0,
+400,
+711
+],
+"drift": 0.015,
+"lt": "«صمنا وفطرنا على بصلة»"
+},
+{
+"o0": 22.4,
+"o1": 24.4,
+"layout": "sleeve",
+"s0": 236.0,
+"drift": 0.02,
+"lt": "ومع كذا.. دخل السليف"
+},
+{
+"o0": 24.4,
+"o1": 26.3,
+"layout": "cta",
+"s0": 241.8,
+"dim": 0.35,
+"drift": 0.01,
+"lt": "HTR ARENA",
+"blur": 10,
+"base": 24.4
+},
+{
+"o0": 26.3,
+"o1": 28.6,
+"layout": "cta",
+"s0": 243.9,
+"dim": 0.35,
+"blur": 10,
+"crop": [
+150,
+380,
+400,
+711
+],
+"base": 24.4,
+"lt": "HTR ARENA"
+},
+{
+"o0": 28.6,
+"o1": 31.4,
+"layout": "cta",
+"s0": 243.70000000000002,
+"dim": 0.35,
+"drift": 0.01,
+"lt": "HTR ARENA",
+"blur": 10,
+"crop": [
+90,
+320,
+540,
+960
+],
+"base": 24.4
+},
+{
+"o0": 31.4,
+"o1": 34.3,
+"layout": "show",
+"s0": 246.8,
+"dim": 0.35,
+"drift": 0.02,
+"lt": "زورونا",
+"blur": 10,
+"crop": [
+150,
+380,
+400,
+711
+]
+},
+{
+"o0": 34.3,
+"o1": 34.8,
+"layout": "loop",
+"freeze": 227.0,
+"blur_cards": true
+}
+],
+"texts": [],
+"subs": [
+{
+"s": 0,
+"e": 2.4,
+"en": "Come on... please!"
+},
+{
+"s": 2.4,
+"e": 4.6,
+"en": "Pack after pack..."
+},
+{
+"s": 4.6,
+"e": 8.4,
+"en": "\"Did we jinx ourselves?\""
+},
+{
+"s": 8.4,
+"e": 13.0,
+"en": "This pack..."
+},
+{
+"s": 13.6,
+"e": 18.0,
+"en": "Instant replay"
+},
+{
+"s": 18.0,
+"e": 22.4,
+"en": "\"All that wait... for an onion!\" (Saudi saying)"
+},
+{
+"s": 22.4,
+"e": 24.4,
+"en": "...but it still went in a sleeve"
+},
+{
+"s": 24.4,
+"e": 25.9,
+"en": "Write your guess: what will we pull next stream?"
+},
+{
+"s": 25.9,
+"e": 27.9,
+"en": "Send it to your friend who opens packs"
+},
+{
+"s": 27.9,
+"e": 31.4,
+"en": "Follow, like & save"
+},
+{
+"s": 31.4,
+"e": 34.3,
+"en": "Visit our showroom: Abhur Al-Janubiyah, Olaya Square"
+}
+]
+}

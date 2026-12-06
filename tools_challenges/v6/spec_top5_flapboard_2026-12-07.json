@@ -1,0 +1,262 @@
+{
+"dur": 34.6,
+"audio": "/home/claude/work/t5/mix.wav",
+"order": [
+"lugia",
+"gengar",
+"ahri",
+"gyarados",
+"blaziken"
+],
+"cards": {
+"lugia": {
+"img": "/home/claude/htr-videos/fetch/t5w_86905.jpg",
+"short": "LUGIA",
+"delta": "+$3,000",
+"was": "$500",
+"now": "$3,500",
+"name": "Lugia · Aquapolis 149/147",
+"game": "Pokémon"
+},
+"gengar": {
+"img": "/home/claude/htr-videos/fetch/t5w_85680.jpg",
+"short": "GENGAR EX",
+"delta": "+$2,050",
+"was": "$1,469.99",
+"now": "$3,519.99",
+"name": "Gengar ex · FireRed & LeafGreen",
+"game": "Pokémon"
+},
+"ahri": {
+"img": "/home/claude/htr-videos/fetch/t5w_664913.jpg",
+"short": "AHRI",
+"delta": "+$1,917",
+"was": "$3,791.37",
+"now": "$5,708.20",
+"name": "Ahri, Inquisitive (Signature) · Riftbound",
+"game": "Riftbound"
+},
+"gyarados": {
+"img": "/home/claude/htr-videos/fetch/t5w_86003.jpg",
+"short": "GYARADOS",
+"delta": "+$1,700",
+"was": "$1,300.35",
+"now": "$2,999.99",
+"name": "Gyarados Star · Holon Phantoms",
+"game": "Pokémon"
+},
+"blaziken": {
+"img": "/home/claude/htr-videos/fetch/t5w_83912.jpg",
+"short": "BLAZIKEN EX",
+"delta": "+$1,055",
+"was": "$244.99",
+"now": "$1,299.99",
+"name": "Blaziken ex · Team Magma vs Team Aqua",
+"game": "Pokémon"
+}
+},
+"reveal": {
+"5": 7.1,
+"4": 11.35,
+"3": 14.5,
+"2": 17.95,
+"1": 999
+},
+"scenes": [
+{
+"type": "hook",
+"s": 0,
+"e": 2.2,
+"ar": "سعره صار ٧ أضعاف!",
+"drift": 0.016
+},
+{
+"type": "hook",
+"s": 2.2,
+"e": 3.8,
+"ar": "في أسبوع واحد!",
+"zoomall": 1.16,
+"drift": 0.016,
+"base": 0
+},
+{
+"type": "title",
+"s": 3.8,
+"e": 6.95
+},
+{
+"type": "rank",
+"rank": 5,
+"s": 6.95,
+"e": 10.2
+},
+{
+"type": "rank",
+"rank": 5,
+"s": 10.2,
+"e": 11.25,
+"base": 6.95,
+"focus": true
+},
+{
+"type": "rank",
+"rank": 4,
+"s": 11.25,
+"e": 13.1
+},
+{
+"type": "rank",
+"rank": 4,
+"s": 13.1,
+"e": 14.42,
+"base": 11.25,
+"focus": true
+},
+{
+"type": "rank",
+"rank": 3,
+"s": 14.42,
+"e": 16.45
+},
+{
+"type": "rank",
+"rank": 3,
+"s": 16.45,
+"e": 17.85,
+"base": 14.42,
+"focus": true
+},
+{
+"type": "rank",
+"rank": 2,
+"s": 17.85,
+"e": 19.75
+},
+{
+"type": "rank",
+"rank": 2,
+"s": 19.75,
+"e": 20.6,
+"base": 17.85,
+"focus": true
+},
+{
+"type": "guess",
+"s": 20.6,
+"e": 21.8
+},
+{
+"type": "guess",
+"s": 21.8,
+"e": 24.85,
+"base": 20.6,
+"focus": true
+},
+{
+"type": "cta",
+"s": 24.85,
+"e": 27.5,
+"drift": 0.035
+},
+{
+"type": "cta",
+"s": 27.5,
+"e": 30.55,
+"base": 24.85,
+"focus": true,
+"drift": 0.035
+},
+{
+"type": "show",
+"s": 30.55,
+"e": 32.45,
+"drift": 0.035
+},
+{
+"type": "show",
+"s": 32.45,
+"e": 34.15,
+"base": 30.55,
+"focus": true,
+"drift": 0.035
+},
+{
+"type": "loop",
+"s": 34.15,
+"e": 34.6,
+"drift": 0.006
+}
+],
+"subs": [
+{
+"s": 0,
+"e": 1.3,
+"en": "An old Pokémon card..."
+},
+{
+"s": 1.3,
+"e": 3.8,
+"en": "its price went up 7x in ONE week!"
+},
+{
+"s": 3.8,
+"e": 6.95,
+"en": "The 5 biggest price jumps this week (TCGplayer)"
+},
+{
+"s": 6.95,
+"e": 11.25,
+"en": "#5 Blaziken ex: $245 → $1,300!"
+},
+{
+"s": 11.25,
+"e": 14.42,
+"en": "#4 Gyarados Star: up $1,700"
+},
+{
+"s": 14.42,
+"e": 17.85,
+"en": "#3 Ahri (Riftbound): now $5,700!"
+},
+{
+"s": 17.85,
+"e": 20.6,
+"en": "#2 Gengar ex: up $2,000"
+},
+{
+"s": 20.6,
+"e": 21.75,
+"en": "Now guess #1!"
+},
+{
+"s": 21.75,
+"e": 24.85,
+"en": "Old Pokémon card, x7 — write its name in the comments"
+},
+{
+"s": 24.85,
+"e": 27.45,
+"en": "Own one of these? Sell now or keep it?"
+},
+{
+"s": 27.45,
+"e": 29.15,
+"en": "Comment SELL or KEEP"
+},
+{
+"s": 29.15,
+"e": 30.0,
+"en": "Save this video"
+},
+{
+"s": 30.0,
+"e": 31.2,
+"en": "Follow us and visit"
+},
+{
+"s": 31.2,
+"e": 34.15,
+"en": "our showroom in Abhur Al-Janubiyah, Olaya Square"
+}
+]
+}
