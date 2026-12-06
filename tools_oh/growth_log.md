@@ -11,3 +11,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 3 Dec run (Thu → covers Thu–Sun): carousel Thu 10:00 «ستارتر ديك ولا بوستر بوكس؟» (6 slides); 12 stories (11/15/21 × 3–6 Dec); engagement reels 12:00 (box battle pick3, SD-01 blur, leaders pick3, IB-07 blur); product reels 18:00 (ST-28 Yamato holo, ST-24 Bonney cine, ST-30 Luffy&Ace manga, ST-36 Kid sys).
 - Stock: only One Piece starter decks/IB-07/SD-01, Naruto Mythos 2nd and YGO MM are in stock TCG; OP-14 EN went OUT of stock. No real offers on any TCG page. Product reels are now all One Piece starter decks (no other game available).
 - Pace honesty: net 0 followers in 7 days; at this trend Dec 31 ≈ 110–130, not 1,000. Stories metrics not returned by Metricool yet.
+
+2026-12-06 | n/a (Metricool analytics returned NO rows for brand 7513169 — evolution + reels, any range; brand 7513169 also missing from getBrandSettings list, scheduling still accepted) | n/a | ~35/day if still ~107 (893 to go in 25 days) | n/a this run
+- 6 Dec run (Sun → fills Mon 7 Dec): carousel 10:00 «٥ أشياء لازم تعرفها قبل تبدأ One Piece TCG» (7 slides, facts from en.onepiece-cardgame.com/play-guide); stories 11/15/21 (YGO teaser, ST-24 vs ST-28, ST-33 offer spotlight); 12:00 pick3 colours reel (ST-25/27/36); 18:00 YGO Magnificent Monsters cine reel with REAL offer -11%.
+- REAL OFFERS appeared 6 Dec on TCG pages (YGO MM -11%, ST-33 -15%, Naruto Mythos 2nd -5%) → product reels/stories now lead with the offer while it lasts.
+- Weekly format comparison (Sunday): NOT possible this week — no analytics data. Keep the mix (engagement reel + product reel + 3 stories + Mon/Thu carousel); last data point (3 Dec) had the engagement reel beating the product reel. Re-check next run.
