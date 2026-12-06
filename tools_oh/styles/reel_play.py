@@ -37,6 +37,11 @@ CFG = {
                      imgs=['/home/claude/work/assets/ib07_box.png'], game='ONE PIECE CARD GAME', title='ILLUSTRATION BOX', sub='IB-07',
                      hook=['بوكس رسومات..', 'خمّن مين عليه!'], punch=[0.25, 0.41, 0.82, 1.1, 2.1, 2.5, 3.5, 3.9, 4.4, 5.0, 6.3, 7.7, 8.9, 9.3, 9.8, 11.0, 11.4, 11.9, 12.3], hint='تلميح: أسطورة من الماضي', ask='صدت؟ اكتب اسمهم', send='أرسله لخويك اللي يحب ون بيس',
                      follow='تابعنا.. وخلك جاهز للجاي'),
+    'pick1207': dict(mode='pick3', TOTAL=13.0, B=60 / 136, seed=1207,
+                     imgs=['fetch/oh1201_st25.webp', 'fetch/oh1130_st27_og.webp', 'fetch/oh1203_st36_og.webp'],
+                     labels=['ST-25 BLUE', 'ST-27 BLACK', 'ST-36 YELLOW'], game='ONE PIECE CARD GAME',
+                     hook=['ثلاث ألوان..', 'أي واحد لونك؟'], punch=[0.25, 0.47, 0.69, 0.91, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق بلونك: ١ ولا ٢ ولا ٣', send='أرسله لخويك وشوف لونه وش',
+                     follow='تابعنا.. وبكرة تحدي أصعب'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'
