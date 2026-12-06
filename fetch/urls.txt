@@ -1,3 +1,1 @@
-im_246758.jpg https://tcgplayer-cdn.tcgplayer.com/product/246758_in_1000x1000.jpg
-im_527802.jpg https://tcgplayer-cdn.tcgplayer.com/product/527802_in_1000x1000.jpg
-im_22111.jpg https://tcgplayer-cdn.tcgplayer.com/product/22111_in_1000x1000.jpg
+g1207_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/rp31hcjfvsmh7sDEojmr/pp2Zcl2Hc802julELdDL/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=EjGntBuK6y3vMwybB_-ubNL9j2k=
