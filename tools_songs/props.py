@@ -58,3 +58,14 @@ def build():
     for k in ("sleeves_pack", "toploader_pack", "box_op"):              # trim transparent margins
         P[k] = P[k].crop(P[k].getbbox())
     return {k: shadow(v) for k, v in P.items()}
+
+import json, os
+POOL = [f"fetch/cards/{c[0]}.png" for c in json.load(open(R + "tools_songs/card_pool.json")) if os.path.exists(R + f"fetch/cards/{c[0]}.png")]
+_k = {}
+def card_prop(kind, f):
+    key = (kind, f)
+    if key not in _k:
+        b = {"card": card, "sleeve": sleeve, "toploader": toploader}.get(kind)
+        im = b(f) if b else slab(f, 9 if kind == "slab9" else 10)
+        _k[key] = shadow(im)
+    return _k[key]

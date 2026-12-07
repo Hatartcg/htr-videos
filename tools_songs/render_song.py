@@ -82,9 +82,23 @@ def caption(img, text, spans, t):
             x += d.textlength(w + " ", font=FONT)
         y += 64
 
+CARD_IT = iter(range(10 ** 6)); _slot = {}
+def resolve(name, i, j):
+    if name == "dup":                                                  # the "seven of the same guy" joke: same card on purpose
+        if ("dup",) not in _slot: _slot[("dup",)] = PR.POOL[next(CARD_IT) % len(PR.POOL)]
+        return PR.card_prop("card", _slot[("dup",)])
+    kind = name.split("_")[0]
+    if kind in ("card", "sleeve", "toploader") or name.startswith("slab"):
+        if name.startswith("slab"): kind = name; key = ("slab",)          # one graded card per song (the 9/10 story)
+        else: key = (i, j)
+        if key not in _slot: _slot[key] = PR.POOL[next(CARD_IT) % len(PR.POOL)]
+        return PR.card_prop(kind, _slot[key])
+    return PROPS_S[name]
+
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
 
 def main(name, mp3, lyrics, poses, out, title="", intro_pose="jump", line_props=None):
+    _slot.clear()
     words = json.load(open(R + f"fetch/asr/{mp3}.json"))
     dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",R+"fetch/"+mp3],capture_output=True,text=True).stdout)
     cut, spans = line_times(lyrics, words, dur)
@@ -117,7 +131,7 @@ def main(name, mp3, lyrics, poses, out, title="", intro_pose="jump", line_props=
             k0 = cut[len(lyrics) - 2] if tag else cut[i]
             slots = {1: [(W - 10, 290, 7)], 2: [(10, 280, -8), (W - 10, 300, 8)], 3: [(10, 270, -9), (W - 10, 290, 9), (10, 820, -6)]}[len(pl)]
             for j, name in enumerate(pl):
-                pk = PROPS_S[name]; p = ease((t - k0 - 0.12 * j) / 0.3)
+                pk = resolve(name, i, j); p = ease((t - k0 - 0.12 * j) / 0.3)
                 if p <= 0: continue
                 bob = 8 * math.sin(2 * math.pi * (t * 1.1 + j / 3))
                 xr, y0, rot = slots[j]
