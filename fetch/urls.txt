@@ -1,2 +1,3 @@
-imph_foil.png https://cdn.ygorganization.com/2026/09/IMPH_foil_550.png
-imph_01.png https://cdn.ygorganization.com/2026/09/imph_01.png
+g1208_88796.jpg https://tcgplayer-cdn.tcgplayer.com/product/88796_in_1000x1000.jpg
+g1208_673300.jpg https://tcgplayer-cdn.tcgplayer.com/product/673300_in_1000x1000.jpg
+g1208_23152.jpg https://tcgplayer-cdn.tcgplayer.com/product/23152_in_1000x1000.jpg
