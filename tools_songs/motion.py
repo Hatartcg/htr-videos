@@ -15,33 +15,37 @@ import os, subprocess, numpy as np
 import scipy.ndimage as ndi
 A = "/home/claude/htr-videos/tools_songs/anim/"
 _a = {}
+CACHE = "/tmp/claude-0/-home-claude-htr-videos/9d6fd533-8364-5cec-896e-00ead2807074/scratchpad/animcache/"
 def anim_frames(name):
-    """Gemini-animated pose clip -> list of RGBA cutouts (lavender keyed out), cached."""
+    """Gemini-animated pose clip -> list of keyed RGBA PNG paths (12 fps), built once on disk."""
     if name in _a: return _a[name]
     f = A + name + ".mp4"
     if not os.path.exists(f): _a[name] = None; return None
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
-    n = len(raw) // (720 * 1280 * 3); arr = np.frombuffer(raw, np.uint8)[:n * 720 * 1280 * 3].reshape(n, 1280, 720, 3)
-    bg = np.median(arr[0, :60, :60].reshape(-1, 3), axis=0)
-    out = []
-    for fr in arr:
-        d = np.abs(fr.astype(np.int16) - bg).sum(axis=2)
-        a = np.clip((d - 14) * 18, 0, 255).astype(np.uint8)
-        a[1100:, :] = 0                                         # drop marks below the shadow (watermark area)
-        lab, n = ndi.label(a > 40)
-        for k, sl in enumerate(ndi.find_objects(lab), 1):       # drop Gemini's thin watermark tick, keep hearts/halo/sparkles
-            h, w = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
-            if h > 2.5 * w and w < 14 and h < 90:
-                a[sl][lab[sl] == k] = 0
-        im = Image.fromarray(np.dstack([fr, a]), "RGBA")
-        out.append(im)
-    bb = out[0].getbbox()
-    for im in out[1:]:
-        b2 = im.getbbox()
-        if b2: bb = (min(bb[0], b2[0]), min(bb[1], b2[1]), max(bb[2], b2[2]), max(bb[3], b2[3]))
-    out = [im.crop(bb) for im in out]
-    s = min(660 / out[0].width, 730 / out[0].height)
-    _a[name] = [im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS) for im in out]
+    d = CACHE + name + "/"
+    if not os.path.exists(d + "done"):
+        os.makedirs(d, exist_ok=True)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-vf", "fps=12", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+        n = len(raw) // (720 * 1280 * 3); arr = np.frombuffer(raw, np.uint8)[:n * 720 * 1280 * 3].reshape(n, 1280, 720, 3)
+        bg = np.median(arr[0, :60, :60].reshape(-1, 3), axis=0)
+        alphas = []
+        for fr in arr:
+            dd = np.abs(fr.astype(np.int16) - bg).sum(axis=2)
+            a = np.clip((dd - 14) * 18, 0, 255).astype(np.uint8)
+            a[1100:, :] = 0
+            lab, _ = ndi.label(a > 40)
+            for k, sl in enumerate(ndi.find_objects(lab), 1):   # drop Gemini's thin watermark tick
+                h, w = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
+                if h > 2.5 * w and w < 14 and h < 90:
+                    a[sl][lab[sl] == k] = 0
+            alphas.append(a)
+        ys, xs = np.where(np.max(np.stack(alphas), axis=0) > 0)
+        bb = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
+        sc = min(660 / (bb[2] - bb[0]), 730 / (bb[3] - bb[1]))
+        for i, (fr, a) in enumerate(zip(arr, alphas)):
+            im = Image.fromarray(np.dstack([fr, a]), "RGBA").crop(bb)
+            im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS).save(d + f"{i:03d}.png")
+        open(d + "done", "w").write("1")
+    _a[name] = sorted(d + x for x in os.listdir(d) if x.endswith(".png"))
     return _a[name]
 
 def ease_back(x):
@@ -72,8 +76,8 @@ def background(t, hype, flash_color=None):
 def place(fr, name, t, local, idx, beat0, bpm=120):
     af = anim_frames(name)
     if af:                                                       # real character animation from Gemini
-        k = int(local * 24) % (2 * len(af) - 2); k = k if k < len(af) else 2 * len(af) - 2 - k   # ping-pong loop
-        g = af[k]; e = ease_back(local / 0.32); sc = 0.7 + 0.3 * e
+        k = int(local * 12) % (2 * len(af) - 2); k = k if k < len(af) else 2 * len(af) - 2 - k   # ping-pong loop
+        g = Image.open(af[k]); e = ease_back(local / 0.32); sc = 0.7 + 0.3 * e
         im = g.resize((max(1, int(g.width * sc)), max(1, int(g.height * sc))), Image.BILINEAR)
         dx = (1 - min(1, local / 0.32)) * (160 if idx % 2 else -160)
         fr.alpha_composite(im, (int(W / 2 - im.width / 2 + dx), int(H - 90 - im.height)))
