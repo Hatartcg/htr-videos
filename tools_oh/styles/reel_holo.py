@@ -32,6 +32,10 @@ CFG = {
                 game='ONE PIECE', hook='ياماتو جاية بالأخضر والأصفر!', big='YAMATO', label='ONE PIECE CARD GAME', name=['STARTER DECK', 'ST-28'], n1=51, cap1='كرت مع الليدر', n2=10, cap2='DON!! CARDS',
                 extra='+1 OP-11 BOOSTER PACK', price='???', sar='وش بيطلع لك في الباك؟', order='تعالوا اطلبوه!', seed=1203, f1='deck', hookfs=74, h0=True,
                 punch=[(1.69, .07, .5), (3.56, .08, .5), (5.25, .06, .5), (6.5, .08, .5), (7.4, .05, .5), (8.19, .08, .5), (9.34, .08, .5), (10.2, .06, .5), (11.2, .05, .5), (12.31, .10, .5), (13.56, .07, .5), (14.6, .05, .5)], impact=[1.69, 2.62, 3.56, 5.25, 6.5, 8.19, 9.34, 10.2, 12.31, 13.56, 15.45]),
+    'nar1208': dict(TOTAL=14.2, T_GAME=1.99, T_PROD=3.4, T_NAME=4.65, T_F1=6.3, T_F2=6.83, T_F2b=7.48, T_PRICE=8.57, T_CTA=11.34, T_END2=13.3,
+                game='NARUTO', hook='مين بيطلع لك من ٢٤ باك؟', big='NARUTO', label='NARUTO MYTHOS', name=['MYTHOS BOX', '2ND EDITION'], n1=24, cap1='باك في البوكس', n2=1, cap2='& PARALLEL CHANCES',
+                extra='SEALED  |  LIMITED QTY', price='-5%', sar='عرض على البوكس الحين', order='تعالوا اطلبوه!', seed=1208, f1='deck', hookfs=84, h0=True, f2txt='SECRET RARE', card_full=True,
+                punch=[(1.99, .07, .5), (3.4, .08, .5), (4.65, .07, .5), (5.5, .05, .5), (6.3, .08, .4), (6.83, .08, .4), (7.48, .07, .5), (8.57, .10, .5), (9.6, .06, .5), (10.6, .06, .5), (11.34, .07, .5), (12.4, .05, .5)], impact=[1.99, 3.4, 4.65, 6.3, 6.83, 7.48, 8.57, 10.0, 11.34, 13.3]),
 }[KEY]
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
 TOTAL = CFG['TOTAL']; rng = np.random.default_rng(CFG['seed'])

@@ -42,6 +42,10 @@ CFG = {
                      labels=['ST-25 BLUE', 'ST-27 BLACK', 'ST-36 YELLOW'], game='ONE PIECE CARD GAME',
                      hook=['ثلاث ألوان..', 'أي واحد لونك؟'], punch=[0.25, 0.47, 0.69, 0.91, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق بلونك: ١ ولا ٢ ولا ٣', send='أرسله لخويك وشوف لونه وش',
                      follow='تابعنا.. وبكرة تحدي أصعب'),
+    'blur1208': dict(mode='blur', TOTAL=13.0, B=60 / 122, seed=1208, pw=640,
+                     imgs=['/home/claude/work/blur1208/box.png'], game='ONE PIECE CARD GAME', title='STARTER DECK KUZAN', sub='ST-33  OFFER -15%',
+                     hook=['مين الليدر', 'ورا البكسلات؟'], punch=[0.25, 0.49, 0.98, 1.47, 2.2, 2.7, 3.6, 4.1, 4.6, 5.0, 6.4, 7.8, 8.5, 9.0, 9.5, 10.0, 11.1, 11.6, 12.1], hint='تلميح: ليدر أزرق', ask='صدت؟ اكتب كم ثانية احتجت', send='أرسله لخويك اللي يلعب أزرق',
+                     follow='تابعنا.. وبكرة نكشف غيره'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'
