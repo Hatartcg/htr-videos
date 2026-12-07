@@ -23,6 +23,11 @@ def pack(f, h):
     sh = Image.new("RGBA", (im.width + 24, im.height + 24), (0, 0, 0, 0))
     sh.paste((0, 0, 0, 90), (12, 16, 12 + im.width, 16 + im.height), im.split()[3])
     sh = sh.filter(ImageFilter.GaussianBlur(7)); sh.alpha_composite(im, (12, 8)); return sh
+import props as PR
+import motion as MO
+LOGO = Image.open(R + "tools_songs/cut/logo.png").convert("RGBA")
+PROPS = PR.build()
+PROPS_S = {k: v for k, v in PROPS.items()}
 PACKS = [pack("ep20_lcpack.jpg", 230), pack("eb05en_pb1.webp", 230), pack("digimon_bt27_box.png", 230)]
 BOX = pack("eb05en_pb2.webp", 150)
 
@@ -79,16 +84,18 @@ def caption(img, text, spans, t):
 
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
 
-def main(name, mp3, lyrics, poses, out, title="", intro_pose="jump"):
+def main(name, mp3, lyrics, poses, out, title="", intro_pose="jump", line_props=None):
     words = json.load(open(R + f"fetch/asr/{mp3}.json"))
     dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",R+"fetch/"+mp3],capture_output=True,text=True).stdout)
     cut, spans = line_times(lyrics, words, dur)
     first = min(w["s"] for w in words[:3]) if words else 0
     if first > 2.5:                       # long music intro: open on a title hook instead of a static first line
         lyrics = [title] + lyrics; poses = [intro_pose] + poses
+        if line_props: line_props = [None] + line_props
         cut = [0.0] + [max(c, first - 0.12) if k == 0 else c for k, c in enumerate(cut)]
         spans = [[None] * len(title.split())] + spans
     end = min(dur, 40.0)
+    beat0 = words[0]["s"] if words else 0.0
     ff = subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-",
         "-i",R+"fetch/"+mp3,"-filter:a","loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st="+str(end-0.6)+":d=0.6",
         "-t",str(end),"-c:v","libx264","-preset","veryfast","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-shortest",out],stdin=subprocess.PIPE)
@@ -97,27 +104,31 @@ def main(name, mp3, lyrics, poses, out, title="", intro_pose="jump"):
         i = max(k for k in range(len(cut)) if cut[k] <= t)
         nxt = cut[i + 1] if i + 1 < len(cut) else end
         local = t - cut[i]; span = nxt - cut[i]
-        base = pose_img(poses[i])
-        z = 1.0 + 0.07 * (1 - ease(local / 0.22)) + 0.03 * (local / max(span, 0.1))   # punch-in on the cut, slow push
-        dx = (1 if i % 2 else -1) * 10 * (local / max(span, 0.1))
-        bw, bh = int(W * z), int(H * z)
-        fr = base.resize((bw, bh), Image.BILINEAR).crop((int((bw - W) / 2 + dx), int((bh - H) * 0.62), int((bw - W) / 2 + dx) + W, int((bh - H) * 0.62) + H)).convert("RGBA")
+        off = 1 if lyrics[0] == title else 0
+        hype = i in (6 + off, 7 + off) or i >= len(lyrics) - 2 or (off and i == 0)
+        fr = MO.background(t, hype)
+        MO.place(fr, poses[i], t, local, i, beat0)
         L = lyrics[i].lower()
-        if i >= len(lyrics) - 2 or "pack" in L or (i == 0 and L == title.lower()):          # real packs pop in on the tag / pack lines
-            k0 = cut[i] if i < len(lyrics) - 2 else cut[len(lyrics) - 2]
-            for j, pk in enumerate(PACKS):
-                p = ease((t - k0 - 0.12 * j) / 0.3)
+        pl = line_props[i] if line_props and i < len(line_props) else None
+        tag = i >= len(lyrics) - 2
+        if pl is None and (tag or "pack" in L or (i == 0 and L == title.lower())):
+            pl = ["pack_pk", "pack_op", "pack_dg"]
+        if pl:
+            k0 = cut[len(lyrics) - 2] if tag else cut[i]
+            slots = {1: [(W - 10, 290, 7)], 2: [(10, 280, -8), (W - 10, 300, 8)], 3: [(10, 270, -9), (W - 10, 290, 9), (10, 820, -6)]}[len(pl)]
+            for j, name in enumerate(pl):
+                pk = PROPS_S[name]; p = ease((t - k0 - 0.12 * j) / 0.3)
                 if p <= 0: continue
-                bob = 8 * math.sin(2 * math.pi * (t * 1.2 + j / 3))
-                xs = [24, W - pk.width - 24, 24][j]
-                ys = [300, 330, 720][j] + int((1 - p) * 300) + bob
-                q = pk.rotate([-10, 0, 10][j], expand=True, resample=Image.BICUBIC)
-                fr.alpha_composite(q, (int(xs), int(ys)))
-        elif "box" in L:
-            p = ease((t - cut[i]) / 0.3)
-            fr.alpha_composite(BOX, (W - BOX.width - 20, int(300 + (1 - p) * 300)))
+                bob = 8 * math.sin(2 * math.pi * (t * 1.1 + j / 3))
+                xr, y0, rot = slots[j]
+                q = pk.rotate(rot, expand=True, resample=Image.BICUBIC)
+                sc = 0.6 + 0.4 * p
+                if sc < 1: q = q.resize((max(1, int(q.width * sc)), max(1, int(q.height * sc))), Image.BILINEAR)
+                xs = xr - q.width / 2 if xr == W // 2 + 1 else (xr if xr < W / 2 else xr - q.width)
+                fr.alpha_composite(q, (int(xs), int(y0 + (1 - p) * 120 + bob)))
+        fr.alpha_composite(LOGO, (W - LOGO.width, H - LOGO.height))
         fr = fr.convert("RGB")
-        if local < 2 / FPS and i in (6, len(lyrics) - 2): fr = Image.blend(fr, Image.new("RGB", (W, H), "white"), 0.55)
+        if local < 2 / FPS and hype: fr = Image.blend(fr, Image.new("RGB", (W, H), "white"), 0.5)
         caption(fr, lyrics[i], spans[i], t)
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait()
@@ -127,5 +138,5 @@ if __name__ == "__main__":
     cfg = json.load(open(sys.argv[1]))
     for s in cfg:
         if len(sys.argv) > 2 and s["id"] not in sys.argv[2:]: continue
-        c = main(s["id"], s["mp3"], s["lyrics"], s["poses"], R + "videos/songs/" + s["out"], s["title"])
+        c = main(s["id"], s["mp3"], s["lyrics"], s["poses"], R + "videos/songs/" + s["out"], s["title"], line_props=s.get("props"))
         print(s["id"], "cuts", [round(x, 2) for x in c])

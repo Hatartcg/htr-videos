@@ -35,7 +35,38 @@
    "jump"
   ],
   "out": "HTR_girl_song02_please_be_a_ten_draft.mp4",
-  "title": "PLEASE BE A TEN!"
+  "title": "PLEASE BE A TEN!",
+  "props": [
+   [
+    "card_char"
+   ],
+   [
+    "sleeve_char",
+    "toploader"
+   ],
+   [
+    "toploader"
+   ],
+   [],
+   [],
+   [],
+   [
+    "slab10"
+   ],
+   [],
+   null,
+   [
+    "slab9"
+   ],
+   [
+    "slab9"
+   ],
+   [
+    "pack_pk"
+   ],
+   null,
+   null
+  ]
  },
  {
   "id": "03",
@@ -73,7 +104,41 @@
    "jump"
   ],
   "out": "HTR_girl_song03_bad_trade_draft.mp4",
-  "title": "BAD TRADE!"
+  "title": "BAD TRADE!",
+  "props": [
+   [
+    "card_pika2"
+   ],
+   [
+    "card_pika",
+    "card_pika2",
+    "card_char"
+   ],
+   [
+    "card_char"
+   ],
+   [],
+   [
+    "card_char"
+   ],
+   [],
+   [],
+   [],
+   [
+    "card_pika",
+    "card_pika2",
+    "card_char"
+   ],
+   [
+    "card_char"
+   ],
+   [
+    "sleeves_pack"
+   ],
+   [],
+   null,
+   null
+  ]
  },
  {
   "id": "04",
@@ -111,7 +176,33 @@
    "jump"
   ],
   "out": "HTR_girl_song04_release_day_draft.mp4",
-  "title": "RELEASE DAY!"
+  "title": "RELEASE DAY!",
+  "props": [
+   [
+    "box_op"
+   ],
+   [],
+   [
+    "pack_op"
+   ],
+   [],
+   [],
+   [],
+   [
+    "box_op"
+   ],
+   [],
+   [],
+   [],
+   [
+    "box_op"
+   ],
+   [
+    "pack_dg"
+   ],
+   null,
+   null
+  ]
  },
  {
   "id": "05",
@@ -149,7 +240,36 @@
    "jump"
   ],
   "out": "HTR_girl_song05_lost_round_one_draft.mp4",
-  "title": "LOST ROUND ONE!"
+  "title": "LOST ROUND ONE!",
+  "props": [
+   [
+    "card_pika",
+    "card_pika2",
+    "card_char"
+   ],
+   [
+    "card_pika",
+    "card_char"
+   ],
+   [],
+   [],
+   [],
+   [
+    "card_char"
+   ],
+   [],
+   [],
+   [
+    "card_pika",
+    "card_pika2",
+    "card_char"
+   ],
+   [],
+   [],
+   null,
+   null,
+   null
+  ]
  },
  {
   "id": "06",
@@ -187,7 +307,43 @@
    "jump"
   ],
   "out": "HTR_girl_song06_hands_off_my_cards_draft.mp4",
-  "title": "HANDS OFF MY CARDS!"
+  "title": "HANDS OFF MY CARDS!",
+  "props": [
+   [
+    "card_pika"
+   ],
+   [
+    "card_pika",
+    "card_pika2"
+   ],
+   [],
+   [
+    "card_pika2"
+   ],
+   [
+    "card_char"
+   ],
+   [],
+   [
+    "card_pika"
+   ],
+   [],
+   [
+    "sleeves_pack",
+    "sleeve"
+   ],
+   [
+    "toploader"
+   ],
+   [
+    "card_char"
+   ],
+   [
+    "toploader_pack"
+   ],
+   null,
+   null
+  ]
  },
  {
   "id": "07",
@@ -225,7 +381,42 @@
    "jump"
   ],
   "out": "HTR_girl_song07_one_missing_card_draft.mp4",
-  "title": "ONE MISSING CARD!"
+  "title": "ONE MISSING CARD!",
+  "props": [
+   [
+    "card_pika",
+    "card_char"
+   ],
+   [
+    "card_pika2"
+   ],
+   null,
+   [
+    "card_pika",
+    "card_pika",
+    "card_pika"
+   ],
+   [],
+   [],
+   [
+    "card_pika2"
+   ],
+   [],
+   [
+    "sleeve"
+   ],
+   [
+    "sleeve"
+   ],
+   [
+    "card_pika2"
+   ],
+   [
+    "toploader_pika"
+   ],
+   null,
+   null
+  ]
  },
  {
   "id": "08",
@@ -263,7 +454,38 @@
    "jump"
   ],
   "out": "HTR_girl_song08_price_check_draft.mp4",
-  "title": "PRICE CHECK!"
+  "title": "PRICE CHECK!",
+  "props": [
+   [
+    "card_char"
+   ],
+   [
+    "card_char"
+   ],
+   [],
+   [],
+   [],
+   [
+    "card_char"
+   ],
+   [
+    "card_char"
+   ],
+   [
+    "sleeve_char"
+   ],
+   [],
+   [],
+   [
+    "toploader"
+   ],
+   [
+    "card_char",
+    "card_pika"
+   ],
+   null,
+   null
+  ]
  },
  {
   "id": "09",
@@ -301,6 +523,38 @@
    "jump"
   ],
   "out": "HTR_girl_song09_keep_it_sealed_draft.mp4",
-  "title": "KEEP IT SEALED!"
+  "title": "KEEP IT SEALED!",
+  "props": [
+   [
+    "box_op"
+   ],
+   [
+    "box_op"
+   ],
+   [
+    "box_op"
+   ],
+   [
+    "box_op"
+   ],
+   [],
+   null,
+   [
+    "box_op"
+   ],
+   [],
+   [
+    "box_op"
+   ],
+   null,
+   [
+    "box_op"
+   ],
+   [
+    "box_op"
+   ],
+   null,
+   null
+  ]
  }
 ]
