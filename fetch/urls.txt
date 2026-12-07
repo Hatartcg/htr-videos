@@ -1,6 +1,2 @@
-oh1207_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
-oh1207_cat_tcg.html https://otakkuhaveen.com/ar/tcg/c1719697930
-oh1207_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
-oh1207_st33.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-33/p444269311
-oh1207_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
-oh1207_op14en.html https://otakkuhaveen.com/ar/one-piece-tcg-op14-english-edition/p1074354574
+oh1208_nar_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/kmEOhK63ggw3ZqiQaLn3/umTR3RMFH5dm0PBQeEHC/content.mp3?Expires=1796626800&KeyName=assets-cdn-key-1&Signature=OIO1hCjGdJkb3RGupJy9DMF8B4U=
+oh1208_nar_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/HmErZMc82YjFp4ybKupM/C7VTmCxP28mOlIhNQ7Q7/content.mp3?Expires=1796626800&KeyName=assets-cdn-key-1&Signature=5lAUPCrMswqFUmXZgvihO3uEYec=
