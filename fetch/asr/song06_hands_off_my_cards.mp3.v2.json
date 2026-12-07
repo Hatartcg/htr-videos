@@ -1,0 +1,54 @@
+{
+ "file": "song06_hands_off_my_cards.mp3",
+ "words": [
+  {
+   "w": "اشتركوا",
+   "s": 12.26,
+   "e": 13.1,
+   "p": 0.84
+  },
+  {
+   "w": "في",
+   "s": 13.1,
+   "e": 13.52,
+   "p": 1.0
+  },
+  {
+   "w": "القناة",
+   "s": 13.52,
+   "e": 13.58,
+   "p": 1.0
+  },
+  {
+   "w": "اشتركوا",
+   "s": 30.02,
+   "e": 31.42,
+   "p": 0.93
+  },
+  {
+   "w": "في",
+   "s": 31.42,
+   "e": 32.38,
+   "p": 1.0
+  },
+  {
+   "w": "القناة",
+   "s": 32.38,
+   "e": 33.24,
+   "p": 1.0
+  }
+ ],
+ "heard": "اشتركوا في القناة اشتركوا في القناة",
+ "unclear": [],
+ "banned": [],
+ "chars_per_sec": 6.6,
+ "match": 0.0,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "My best friend came over Hey show me your cards I opened up my binder like a treasure under guard He reached right in with a pizza slice in hand Greasy little fingerprints that was NOT the plan He bent a shiny corner I screamed so loud The whole street heard it and it gathered a crowd Hands off my cards Not with pizza fingers you re breaking my heart Now every single card is double sleeved tight In a tiny glass museum with a velvet rope and light Now he wears white gloves just to take a peek And he wants his own binder by the end of the week Come on let s go to HTR and rip a pack",
+   "heard": "اشتركوه في القناه اشتركوه في القناه"
+  }
+ ],
+ "verdict": "FAIL"
+}

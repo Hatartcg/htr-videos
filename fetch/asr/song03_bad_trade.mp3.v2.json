@@ -1,0 +1,67 @@
+{
+ "file": "song03_bad_trade.mp3",
+ "words": [
+  {
+   "w": "اشتركوا",
+   "s": 11.76,
+   "e": 13.16,
+   "p": 0.78
+  },
+  {
+   "w": "في",
+   "s": 13.16,
+   "e": 14.26,
+   "p": 1.0
+  },
+  {
+   "w": "القناة",
+   "s": 14.26,
+   "e": 15.56,
+   "p": 1.0
+  },
+  {
+   "w": "اشتركوا",
+   "s": 30.0,
+   "e": 31.06,
+   "p": 0.77
+  },
+  {
+   "w": "في",
+   "s": 31.06,
+   "e": 31.18,
+   "p": 1.0
+  },
+  {
+   "w": "القناة",
+   "s": 31.18,
+   "e": 32.28,
+   "p": 1.0
+  }
+ ],
+ "heard": "اشتركوا في القناة اشتركوا في القناة",
+ "unclear": [
+  {
+   "w": "اشتركوا",
+   "s": 11.76,
+   "e": 13.16,
+   "p": 0.78
+  },
+  {
+   "w": "اشتركوا",
+   "s": 30.0,
+   "e": 31.06,
+   "p": 0.77
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 4.9,
+ "match": 0.0,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "My buddy flipped his binder Hey wanna trade Three shiny little cards look at the glow they made I handed him my best one didn t think it twice Shook hands and yelled Deal never checked the price He ran out the door with the biggest grin I looked it up at home and my soul caved in Trade Bad trade The worst deal that I have ever made My three shiny cards Worth less than a dime He s flexing my old card online all the time Now my binder s locked with a padlock and a chain I ll check the price before I ever trade again Come on let s go to HTR and rip a pack",
+   "heard": "اشتركوه في القناه اشتركوه في القناه"
+  }
+ ],
+ "verdict": "FAIL"
+}
