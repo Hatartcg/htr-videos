@@ -1,1 +1,3 @@
-st1208_cta.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/cMZmTImpdi8V97wcAwLe/hvWeSJQIocgzXKZpElxl/content.mp3?Expires=1796623200&KeyName=assets-cdn-key-1&Signature=yJNIgtAcxewoMNX7FbDAKRqSkxE=
+ep41_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/ZJazBL2LfnRchTFXwmbT/G0Te1apVKWzx2jcP37Np/content.mp3?Expires=1796626800&KeyName=assets-cdn-key-1&Signature=pBeWdK9IMQ-VMU3z8gZKcX1tYs8=
+ep41_sq_slab.webp https://cdn.prod.website-files.com/69d4d6e98d9aefcfbc9dba56/6b0d84890038ab3bdb665b47_6b0d8424301d4558e1b35a7b_mario-stadium-best-photo-squirtle-cgc-9-2440000-goldin_ASSET_1_HERO.webp
+ep41_sq_ha.jpg https://dyn1.heritagestatic.com/ha?p=3-3-5-2-1-33521330&it=product
