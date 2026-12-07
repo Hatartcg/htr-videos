@@ -11,6 +11,33 @@ def girl(name):
         im = Image.open(R + name + ".png").convert("RGBA")
         s = min(660 / im.width, 730 / im.height); _c[name] = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
     return _c[name]
+import os, subprocess, numpy as np
+A = "/home/claude/htr-videos/tools_songs/anim/"
+_a = {}
+def anim_frames(name):
+    """Gemini-animated pose clip -> list of RGBA cutouts (lavender keyed out), cached."""
+    if name in _a: return _a[name]
+    f = A + name + ".mp4"
+    if not os.path.exists(f): _a[name] = None; return None
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    n = len(raw) // (720 * 1280 * 3); arr = np.frombuffer(raw, np.uint8)[:n * 720 * 1280 * 3].reshape(n, 1280, 720, 3)
+    bg = np.median(arr[0, :60, :60].reshape(-1, 3), axis=0)
+    out = []
+    for fr in arr:
+        d = np.abs(fr.astype(np.int16) - bg).sum(axis=2)
+        a = np.clip((d - 14) * 18, 0, 255).astype(np.uint8)
+        a[1100:, :] = 0                                         # drop marks below the shadow (watermark area)
+        im = Image.fromarray(np.dstack([fr, a]), "RGBA")
+        out.append(im)
+    bb = out[0].getbbox()
+    for im in out[1:]:
+        b2 = im.getbbox()
+        if b2: bb = (min(bb[0], b2[0]), min(bb[1], b2[1]), max(bb[2], b2[2]), max(bb[3], b2[3]))
+    out = [im.crop(bb) for im in out]
+    s = min(660 / out[0].width, 730 / out[0].height)
+    _a[name] = [im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS) for im in out]
+    return _a[name]
+
 def ease_back(x):
     x = max(0.0, min(1.0, x)); c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
 
@@ -37,6 +64,14 @@ def background(t, hype, flash_color=None):
     return bg.convert("RGBA")
 
 def place(fr, name, t, local, idx, beat0, bpm=120):
+    af = anim_frames(name)
+    if af:                                                       # real character animation from Gemini
+        k = int(local * 24) % (2 * len(af) - 2); k = k if k < len(af) else 2 * len(af) - 2 - k   # ping-pong loop
+        g = af[k]; e = ease_back(local / 0.32); sc = 0.7 + 0.3 * e
+        im = g.resize((max(1, int(g.width * sc)), max(1, int(g.height * sc))), Image.BILINEAR)
+        dx = (1 - min(1, local / 0.32)) * (160 if idx % 2 else -160)
+        fr.alpha_composite(im, (int(W / 2 - im.width / 2 + dx), int(H - 90 - im.height)))
+        return
     g = girl(name); st = STYLE.get(name, "bop")
     bp = 60 / bpm; b = ((t - beat0) / bp) % 1 if t >= beat0 else (t / bp) % 1
     sx = sy = 1.0; dx = dy = rot = 0.0
