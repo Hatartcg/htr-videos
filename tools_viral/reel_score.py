@@ -157,8 +157,10 @@ def main():
     tps = set(A.topic.lower().split("|")) if A.topic else topics_of(A.video)
     from predict import is_story
     sto = is_story(A.video + " " + (A.hook_text or ""))
+    from predict import is_sealed
+    sea = is_sealed(A.video + " " + (A.hook_text or ""))
     pred = predict(fmt_, ser_, pdate, feats["mot_1_3"], hist(), prof.get("fly_hold_pct", 45), prof.get("rules"), dur, ph,
-                   motion=mo, hook_usd=A.hook_usd, topics=tps, story=sto, face=A.face)
+                   motion=mo, hook_usd=A.hook_usd, topics=tps, story=sto, face=A.face, sealed=sea)
     if prof.get("placements"):
         # Paid Meta video: Instagram and Facebook audiences behave differently (Delta Reign ad, 15 Nov 2026:
         # 3-s hook 33–44% on Instagram vs 10–11% on Facebook; FB "reel overlay" never plays the video).
@@ -170,7 +172,7 @@ def main():
             own = [x for x in own if x["placement"]]
             h = own
             byp[pl] = dict(predict(fmt_, ser_, pdate, feats["mot_1_3"], h if len(own) >= 3 else hist(),
-                                   prof.get("fly_hold_pct", 45), prof.get("rules"), dur, ph, motion=mo, hook_usd=A.hook_usd, topics=tps, story=sto, face=A.face), name=name, own_rows=len(own))
+                                   prof.get("fly_hold_pct", 45), prof.get("rules"), dur, ph, motion=mo, hook_usd=A.hook_usd, topics=tps, story=sto, face=A.face, sealed=sea), name=name, own_rows=len(own))
         pred["by_placement"] = {k: {"name": v["name"], "fly_probability": v["fly_probability"], "verdict": v["verdict"],
                                     "own_rows": v["own_rows"]} for k, v in byp.items()}
         weak = [v["name"] for v in byp.values() if v["verdict"] != "بيفلير"]

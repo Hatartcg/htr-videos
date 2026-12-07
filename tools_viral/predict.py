@@ -53,6 +53,15 @@ def topics_of(text):
             if any(re.search(r"(?<![a-z])" + re.escape(w.strip().replace("-", " ")) + r"(?![a-z])", t) for w in kws)}
 
 
+# v19 (7 Dec 2026): sealed product (booster box / ETB / UPC) — what a TCG store sells and what followers own.
+SEALED_KW = ("box", "بوكس", "sealed", "مقفول", "etb", "upc", "booster display")
+
+
+def is_sealed(text):
+    t = (text or "").lower()
+    return any(k in t for k in SEALED_KW)
+
+
 def is_story(text):
     t = (text or "").lower()
     return any(k in t for k in STORY_KW)
@@ -129,6 +138,7 @@ def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement
                      "motion": is_motion(r),
                      "topics": set((r.get("topic") or "").lower().split("|")) - {""} or topics_of((r.get("file") or "") + " " + (r.get("hook") or "")),
                      "story": is_story((r.get("file") or "") + " " + (r.get("hook") or "")),
+                     "sealed": is_sealed((r.get("file") or "") + " " + (r.get("hook") or "")),
                      "face": (r.get("face") or "").strip().lower() in ("yes", "1", "true"),
                      "hook_usd": float(r["hook_usd"]) if (r.get("hook_usd") or "").strip() else None})
     return rows
@@ -143,7 +153,7 @@ def best_formats(history):
 
 
 def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None, dur=None, post_hour=None,
-            motion=None, hook_usd=None, topics=None, story=None, face=None):
+            motion=None, hook_usd=None, topics=None, story=None, face=None, sealed=None):
     rules = rules or {"fatigue": True, "calm": True}
     past = [h for h in history if h["date"] < post_date]
     same = [h for h in past if h["format"] == fmt]
@@ -284,6 +294,20 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if fp > p:
             p = fp
             why.append(f"وجه هادي/ردة فعل حقيقية بأول ٣ ثواني: انستقرام يقدّم المحتوى الأصلي، والريلز بوجه في هالحساب طار منها {sum(h['fly'] for h in fr)} من {len(fr)} — حدها الأدنى {fp:.0%}")
+    sf = rules.get("sealed_news_floor")
+    if sf and fmt == "news" and sealed:
+        # v19 (7 Dec 2026): news about a SEALED box (booster box / ETB / UPC). HTR IG: 30th UPC 180->300 (17 Nov
+        # 13:06, 1,488) and the $1,171,200 sealed-box auction record (6 Dec 13:07, 1,430 at 33 h, 5 sends, 3 saves)
+        # both flew at 13:00, while card-price news at the same hour flopped ($990K Charizard 306, $2.7M Torchic 475).
+        # Instagram ranks Reels on sends and saves per reach (about.instagram.com/blog/announcements/
+        # instagram-ranking-explained; creators.instagram.com/grow/reels-tips): a box price is something a
+        # follower owns or is about to buy, so it gets kept and forwarded. Learned walk-forward: past sealed-news
+        # rate once >= 3 rows, else the floor. n=74: 95.9% 20/21 FA2 -> 97.3% 21/21 FA2 (any floor 0.40-0.50).
+        sr = [h for h in past if h["format"] == "news" and h.get("sealed")]
+        sp = (sum(h["fly"] for h in sr) + 1) / (len(sr) + 2) if len(sr) >= 3 else sf
+        if sp > p:
+            p = sp
+            why.append(f"خبر عن بوكس مقفول: الأخبار عن البوكسات في هالحساب طار منها {sum(h['fly'] for h in sr)} من {len(sr)} حتى الساعة 1 الظهر — الناس تحفظها وترسلها لأنها شي يملكونه أو بيشترونه (حدها الأدنى {sp:.0%})")
     if extreme:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"
@@ -317,7 +341,7 @@ def walk_forward(history, rules=None):
         # evening rule is checked on history like the other rules (HTR IG: 87.8% → 89.8%, no flyer lost).
         r = predict(h["format"], h["series"], h["date"], None, hs[:i], rules=rules, dur=h.get("dur"), post_hour=h.get("hour"),
                     motion=h.get("motion"), hook_usd=h.get("hook_usd"), topics=h.get("topics"), story=h.get("story"),
-                    face=h.get("face"))
+                    face=h.get("face"), sealed=h.get("sealed"))
         pf = r["verdict"] == "بيفلير"
         ok += pf == h["fly"]; caught += pf and h["fly"]; fa += pf and not h["fly"]
     return ok / max(1, len(hs)), caught, sum(h["fly"] for h in hs), fa, len(hs)

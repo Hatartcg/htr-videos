@@ -301,3 +301,23 @@ Platform basis: Instagram favours original content over reposts and ranks Reels 
 (https://creators.instagram.com/recommendations-and-originality, https://techcrunch.com/2024/04/30/instagram-is-updating-its-ranking-systems-to-surface-more-content-from-smaller-original-creators, https://about.instagram.com/blog/announcements/instagram-ranking-explained);
 public TCG outliers in platform_refs.csv are face-led (split-screen reaction 828K, genuine scream 825K, talking head 276K).
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls (credits out since 1 Dec).
+
+## 2026-12-07 — reel-coach (v19)
+Metricool pull 7 Dec 19:20 UTC (IGRE02 is UTC, +3 h). New HTR IG row (prelim ~33 h):
+- sealed-box news «بوكس بوكيمون مقفول انباع بـ $1,171,200 — أغلى بوكس مقفول ينباع في مزاد», 6 Dec 13:07 -> 1,430, 3-s 61.5%, avg 14.0 s, 13 likes, 5 sends, 3 saves — FLEW at 13:00. No reel-checks doc (posted without a check). v18 said ~0.09 (bare $1.17M, no story, < $3M) -> MISSED.
+Updates: vs 1 Dec 8,403 (+380/day, still growing); guess 2 Dec 2,339; vs 4 Dec 1,684 final; top10 2 Dec 1,684 final; news_ep36 717 final; race top5 315; news_ep35 226.
+Data fix: hook text filled for 30th UPC news 17 Nov and OP-18 news 19 Nov from the Metricool captions (both sealed-box news).
+OH: brand 7513169 still missing from Metricool getBrandSettings — no OH data.
+
+Walk-forward HTR IG, n=74 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v18 (new row) | 95.9% | 20/21 | 2 | miss sealed-box news 6 Dec; FA market 4 Nov, OP-18 news 19 Nov |
+| A platform: sealed-box news floor 0.40/0.45/0.50 (learned once >= 3 rows) | 97.3% | 21/21 | 2 | SHIPPED v19 at 0.45 |
+| A2 sealed + Pokémon only | 97.3% | 21/21 | 2 | same — kept the simpler A (OP-18 is already an FA via face floor) |
+| B record/«أغلى» superlative news floor 0.40–0.50 | 97.3% | 21/21 | 2 | rejected — same numbers but one row of evidence |
+Platform basis: Instagram ranks Reels on sends and saves per reach and watch time
+(https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://creators.instagram.com/grow/reels-tips).
+Sealed news: 2 of 3 flew at 13:00 (UPC 1,488; $1.17M box 1,430 with 5 sends); card-price news at 13:00 flopped ($990K 306, $2.7M 475, $13K 717).
+Heads-up: news ep41 (10 Dec 13:00, $2.44M Mario Stadium Squirtle, bare price) -> v19 9% — under $3M with no story and not a box.
+Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls.
