@@ -134,3 +134,6 @@ Format: date | game | item
 2026-12-08 | Prices | HOOK (ep40): PSA reopened Bulk grading Dec 1, 2026 at $31.99 per card (was $24.99), cheapest PSA tier; Collectors Club members only (Heavy Dec 2 + PreGradeCards Dec 1)
 2026-12-08 | News | PSA Bulk: max 50 cards per member per month, minimum 15 per submission, 90–110 business days, max insured value $500 per card (Heavy + PreGradeCards)
 2026-12-08 | Tips | Before grading, check the card's graded value covers the cost and the 4–5 month wait
+2026-12-10 | Prices | HOOK (ep41): 1999 Japanese 64 Mario Stadium Best Photo Contest Squirtle CGC 9 sold $2,440,000 (incl. premium) at Goldin Fall TCG Elite Auction, completed Nov 29/30, 2026 (ICv2 Nov 30 + Polkastarter Nov 30 quoting Goldin lot)
+2026-12-10 | Pokémon | Card = a player's Pokémon Snap photo (1999) that won a contest in Japan; 15 cards printed of each winning photo, given to the winners (Heritage lot description + Polkastarter)
+2026-12-10 | Tips | Check the price of odd-looking old Japanese cards before selling
