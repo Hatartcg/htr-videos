@@ -1,0 +1,87 @@
+{
+ "set_title": "ATTACK OF THE VINE!",
+ "set_short": "ATTACK OF THE VINE!",
+ "game": "DISNEY LORCANA",
+ "source": "سعر السوق في TCGplayer · 6 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "cards": [
+  {
+   "price": 99.02,
+   "name": "MIKE WAZOWSKI - HEROIC CLIMBER",
+   "rarity": "Enchanted · 226/207",
+   "img": "/home/claude/t10/img/av_704717.jpg"
+  },
+  {
+   "price": 115.14,
+   "name": "SULLEY & BOO - SCARE BUDDIES",
+   "rarity": "Enchanted · 229/207",
+   "img": "/home/claude/t10/img/av_704720.jpg"
+  },
+  {
+   "price": 119.19,
+   "name": "RAPUNZEL & FLYNN RIDER - UNLIKELY PAIR",
+   "rarity": "Enchanted · 239/207",
+   "img": "/home/claude/t10/img/av_704730.jpg"
+  },
+  {
+   "price": 120.66,
+   "name": "ALADDIN & GENIE - MISCHIEVOUS PALS",
+   "rarity": "Enchanted · 232/207",
+   "img": "/home/claude/t10/img/av_704723.jpg"
+  },
+  {
+   "price": 131.73,
+   "name": "PETER PAN & TINKER BELL - FAST FRIENDS",
+   "rarity": "Enchanted · 233/207",
+   "img": "/home/claude/t10/img/av_704724.jpg"
+  },
+  {
+   "price": 286.63,
+   "name": "WOODY & BUZZ LIGHTYEAR - BEST BUDDIES",
+   "rarity": "Enchanted · 228/207",
+   "img": "/home/claude/t10/img/av_704719.jpg"
+  },
+  {
+   "price": 299.77,
+   "name": "MICKEY & MINNIE MOUSE - ADVENTURING DUO",
+   "rarity": "Enchanted · 238/207",
+   "img": "/home/claude/t10/img/av_704729.jpg"
+  },
+  {
+   "price": 529.69,
+   "name": "WINNIE THE POOH & PIGLET - HUNNY MAGES",
+   "rarity": "Enchanted · 234/207",
+   "img": "/home/claude/t10/img/av_704725.jpg"
+  },
+  {
+   "price": 1354.26,
+   "name": "LILO & STITCH - FUN-LOVING FRIENDS",
+   "rarity": "Iconic · 244/207",
+   "img": "/home/claude/t10/img/av_702666.jpg"
+  },
+  {
+   "price": 1608.2,
+   "name": "BELLE & BEAST - CERTAIN AS THE SUN",
+   "rarity": "Iconic · 245/207",
+   "img": "/home/claude/t10/img/av_702667.jpg"
+  }
+ ],
+ "timing": {
+  "intro": 5.466666666666667,
+  "dur": [
+   3.8333333333333335,
+   3.8666666666666667,
+   4.6,
+   4.366666666666666,
+   4.633333333333334,
+   4.766666666666667,
+   3.6,
+   4.333333333333333,
+   4.666666666666667
+  ],
+  "mystery": 8.0,
+  "cta": 6.233333333333333,
+  "end": 2.8,
+  "ib": 2.85
+ }
+}
