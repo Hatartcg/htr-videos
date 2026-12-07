@@ -1,2 +1,1 @@
-tc_pr24666.json https://tcgcsv.com/tcgplayer/71/24666/prices
-tc_lu1207.txt https://tcgcsv.com/last-updated.txt
+t10_1208.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/81oKsgsdco9q2RQE8WG9/YBLpp2zsPDM15tw3tsro/content.mp3?Expires=1796626800&KeyName=assets-cdn-key-1&Signature=W29HhdJ-Rg74O0V310lwmFyq9xo=
