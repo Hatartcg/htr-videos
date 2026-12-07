@@ -12,6 +12,7 @@ def girl(name):
         s = min(660 / im.width, 730 / im.height); _c[name] = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
     return _c[name]
 import os, subprocess, numpy as np
+import scipy.ndimage as ndi
 A = "/home/claude/htr-videos/tools_songs/anim/"
 _a = {}
 def anim_frames(name):
@@ -27,6 +28,11 @@ def anim_frames(name):
         d = np.abs(fr.astype(np.int16) - bg).sum(axis=2)
         a = np.clip((d - 14) * 18, 0, 255).astype(np.uint8)
         a[1100:, :] = 0                                         # drop marks below the shadow (watermark area)
+        lab, n = ndi.label(a > 40)
+        for k, sl in enumerate(ndi.find_objects(lab), 1):       # drop Gemini's thin watermark tick, keep hearts/halo/sparkles
+            h, w = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
+            if h > 2.5 * w and w < 14 and h < 90:
+                a[sl][lab[sl] == k] = 0
         im = Image.fromarray(np.dstack([fr, a]), "RGBA")
         out.append(im)
     bb = out[0].getbbox()
