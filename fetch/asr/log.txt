@@ -1,3 +1,5 @@
-Tue Dec  8 03:53:32 UTC 2026
+Tue Dec  8 04:15:35 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-st0325b_200.mp3 FAIL match None cps 13.1 unclear [('ايثر', np.float64(0.52)), ('هذا', np.float64(0.25)), ('يملي.', np.float64(0.4)), ('دمنيوا', np.float64(0.52))] banned [] diff None
+cm1209_st_final.mp3 FAIL match 0.74 cps 9.0 unclear [('أقوى', np.float64(0.72)), ('هت', np.float64(0.67)), ('لي', np.float64(0.6)), ('تتوقعوا', np.float64(0.73)), ('إيثن', np.float64(0.6)), ('معاكم', np.float64(0.41)), ('معاهم', np.float64(0.78)), ('1', np.float64(0.71)), ('ل', np.float64(0.51)), ('هتر', np.float64(0.73))] banned [] diff [{'op': 'replace', 'expected': 'تتوقع وش هو قيم رده', 'heard': 'تتوقعوه شو ايثن معاكم معاهم ردت'}, {'op': 'replace', 'expected': 'واحد لعشره', 'heard': '1 ل 10'}]
+cm1209_st_cta.mp3 FAIL match 0.81 cps 10.4 unclear [('إلى', np.float64(0.37)), ('وتابع', np.float64(0.79))] banned [] diff [{'op': 'replace', 'expected': 'واحد لعشره', 'heard': '1 الي 10'}]
+cm1209_st_hook.mp3 FAIL match 0.29 cps 10.6 unclear [('أقوى', np.float64(0.77)), ('هات', np.float64(0.57)), ('طلعلي', np.float64(0.75))] banned [] diff [{'op': 'replace', 'expected': 'هت طلع لي', 'heard': 'هات طلعلي'}, {'op': 'replace', 'expected': 'تتوقع وش هو', 'heard': 'تتوقعوه شو'}]
