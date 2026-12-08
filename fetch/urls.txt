@@ -1,9 +1,1 @@
-s1209_p23656.json https://tcgcsv.com/tcgplayer/2/23656/products
-s1209_r23656.json https://tcgcsv.com/tcgplayer/2/23656/prices
-s1209_p22937.json https://tcgcsv.com/tcgplayer/71/22937/products
-s1209_r22937.json https://tcgcsv.com/tcgplayer/71/22937/prices
-s1209_p2906.json https://tcgcsv.com/tcgplayer/3/2906/products
-s1209_r2906.json https://tcgcsv.com/tcgplayer/3/2906/prices
-s1209_r3170.json https://tcgcsv.com/tcgplayer/3/3170/prices
-s1209_r2807.json https://tcgcsv.com/tcgplayer/3/2807/prices
-s1209_r24519.json https://tcgcsv.com/tcgplayer/89/24519/prices
+sb1209_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/jZM6O8GkBmWZ5pEYcECr/RR37n4aTie6sRDQYROEW/content.mp3?Expires=1796713200&KeyName=assets-cdn-key-1&Signature=1tg2F6YOBVcEG-BTcfKLSwk3z9k=
