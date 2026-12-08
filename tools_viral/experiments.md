@@ -321,3 +321,18 @@ Platform basis: Instagram ranks Reels on sends and saves per reach and watch tim
 Sealed news: 2 of 3 flew at 13:00 (UPC 1,488; $1.17M box 1,430 with 5 sends); card-price news at 13:00 flopped ($990K 306, $2.7M 475, $13K 717).
 Heads-up: news ep41 (10 Dec 13:00, $2.44M Mario Stadium Squirtle, bare price) -> v19 9% — under $3M with no story and not a box.
 Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only this run — skipped. vidIQ: no paid calls.
+
+## 2026-12-08 — reel-coach (v20)
+Metricool pull 8 Dec 19:20 UTC (IGRE02 is UTC, +3 h). NO new HTR IG reel since the sealed-box news 6 Dec (the reel-checks for 7–9 Dec are not posted yet).
+Updates: sealed-box news 6 Dec 1,493 at 2.4 d (5 sends, 4 saves — flew, v19 right); vs 1 Dec 8,756 at 7 d (+353/day); guess 2 Dec 2,441 final; vs 4 Dec 1,695 final; top10 2 Dec 1,688 final; news_ep36 721; race top5 324; news_ep35 232.
+OH: brand 7513169 returns no rows in Metricool — no OH data.
+
+Walk-forward HTR IG, n=74 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v19 | 97.3% | 21/21 | 2 | FA market 4 Nov (0.56), OP-18 news 19 Nov (0.45) |
+| A platform: template-repeat gate — skip face/sealed floors when same format + same flag posted in last 1/2/3/4 d | 97.3/98.6/98.6/98.6% | 21/21 | 2/1/1/1 | SHIPPED v20 at 3 d |
+| B new_series_prior 0.35 / 0.39 / 0.42 / 0.50 | 95.9/95.9/97.3/97.3% | 20–21/21 | 2 | rejected (0.35–0.39 lose vs 23 Oct) |
+| C fly_p 0.35 / 0.38 / 0.42 / 0.45 | 94.6/95.9/97.3/95.9% | 20–21/21 | 2–4 | rejected |
+Platform basis: "we try to avoid showing too many posts from the same person in a row"; Reels predictions "how likely you are to reshare a reel, watch a reel all the way through, like it" (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
+Still FA: market 4 Nov (0.56, new series). Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only — skipped. vidIQ: no paid calls (credits out since 1 Dec).

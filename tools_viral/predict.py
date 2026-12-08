@@ -62,6 +62,21 @@ def is_sealed(text):
     return any(k in t for k in SEALED_KW)
 
 
+def _template_repeat(fmt, flag, post_date, past, rules):
+    """v20 (8 Dec 2026): the same TEMPLATE (same format AND the same face/sealed flag) was posted within
+    `template_repeat_days`. Then the face-led / sealed-news floors are NOT applied: the audience just saw that template.
+    HTR IG: the face-led sealed-box news template flew with the 30th UPC (17 Nov 13:06, 1,488) and flopped two days
+    later as OP-18 (19 Nov 13:04, 285) — same Hadi character, same "official price -> market price" box hook.
+    Instagram: "we try to avoid showing too many posts from the same person in a row" and Reels rank on the chance
+    you "reshare a reel, watch a reel all the way through, like it" (about.instagram.com/blog/announcements/
+    instagram-ranking-explained) — a near-repeat gets watched less and reshared less. Walk-forward n=74:
+    97.3% 21/21 FA2 -> 98.6% 21/21 FA1 (same for 2, 3 and 4 days; 1 day no change)."""
+    td = (rules or {}).get("template_repeat_days")
+    if not td:
+        return False
+    return any(h["format"] == fmt and h.get(flag) and 0 < (post_date - h["date"]).days <= td for h in past)
+
+
 def is_story(text):
     t = (text or "").lower()
     return any(k in t for k in STORY_KW)
@@ -291,7 +306,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # 97.3% 19/20 FA1 -> 97.3% 20/20 FA2 (new FA: OP-18 news 19 Nov, same template, 285).
         fr = [h for h in past if h.get("face")]
         fp = (sum(h["fly"] for h in fr) + 1) / (len(fr) + 2) if len(fr) >= 3 else ff
-        if fp > p:
+        if fp > p and not _template_repeat(fmt, "face", post_date, past, rules):
             p = fp
             why.append(f"وجه هادي/ردة فعل حقيقية بأول ٣ ثواني: انستقرام يقدّم المحتوى الأصلي، والريلز بوجه في هالحساب طار منها {sum(h['fly'] for h in fr)} من {len(fr)} — حدها الأدنى {fp:.0%}")
     sf = rules.get("sealed_news_floor")
@@ -305,7 +320,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # rate once >= 3 rows, else the floor. n=74: 95.9% 20/21 FA2 -> 97.3% 21/21 FA2 (any floor 0.40-0.50).
         sr = [h for h in past if h["format"] == "news" and h.get("sealed")]
         sp = (sum(h["fly"] for h in sr) + 1) / (len(sr) + 2) if len(sr) >= 3 else sf
-        if sp > p:
+        if sp > p and not _template_repeat(fmt, "sealed", post_date, past, rules):
             p = sp
             why.append(f"خبر عن بوكس مقفول: الأخبار عن البوكسات في هالحساب طار منها {sum(h['fly'] for h in sr)} من {len(sr)} حتى الساعة 1 الظهر — الناس تحفظها وترسلها لأنها شي يملكونه أو بيشترونه (حدها الأدنى {sp:.0%})")
     if extreme:
