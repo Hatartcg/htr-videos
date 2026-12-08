@@ -20,3 +20,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 2026-12-07 | n/a (Metricool analytics still returns NO rows for brand 7513169 — IGEV01/43/44, 30 Nov–7 Dec; vidIQ backup out of credits) | n/a | ~36/day if still ~107 (893 to go in 25 days) | n/a
 - 7 Dec run (Mon → fills Tue 8 Dec): stories 11/15/21 (Naruto teaser, ST-33 vs YGO MM offers, Naruto Mythos 2nd -5% spotlight); 12:00 ST-33 Kuzan blur-reveal (offer -15%); 18:00 Naruto Mythos Box 2nd holo reel with REAL offer -5%. 7 Dec slots (carousel, stories, 2 reels) were already scheduled.
 - Offers still live on 7 Dec fetch: YGO MM 179→159, ST-33 105→89, Naruto Mythos 2nd 600→570. Sitemap unchanged (no new TCG products). OP-14 EN still OUT of stock.
+
+2026-12-08 | n/a (Metricool analytics still returns NO rows for brand 7513169 — IGEV01/43/44, 30 Nov–8 Dec) | n/a | ~38/day if still ~107 (893 to go in 24 days) | n/a
+- 8 Dec run (Tue → fills Wed 9 Dec): stories 11/15/21 (ST-35 teaser, ST-34 vs ST-35 both -15%, IB-07 -5% spotlight); 12:00 pick3 'ثلاث عروض' (YGO MM / ST-34 / Naruto 2nd); 18:00 ST-35 Sabo manga reel with REAL offer -15%. 8 Dec slots were already scheduled.
+- More offers went live 8 Dec (ST-34/35 -15%, IB-07/SD-01 -5%) → every product post leads with a real offer while they last.
+- Calibration skipped again: no Metricool reel stats available.

@@ -46,6 +46,11 @@ CFG = {
                      imgs=['/home/claude/work/blur1208/box.png'], game='ONE PIECE CARD GAME', title='STARTER DECK KUZAN', sub='ST-33  OFFER -15%',
                      hook=['مين الليدر', 'ورا البكسلات؟'], punch=[0.25, 0.49, 0.98, 1.47, 2.2, 2.7, 3.6, 4.1, 4.6, 5.0, 6.4, 7.8, 8.5, 9.0, 9.5, 10.0, 11.1, 11.6, 12.1], hint='تلميح: ليدر أزرق', ask='صدت؟ اكتب كم ثانية احتجت', send='أرسله لخويك اللي يلعب أزرق',
                      follow='تابعنا.. وبكرة نكشف غيره'),
+    'pick1209': dict(mode='pick3', TOTAL=13.0, B=60 / 130, seed=1209,
+                     imgs=['fetch/oh1201_ygomm_box_crop.png', 'fetch/oh1203_st34_og.webp', '/home/claude/work/assets/naruto2_box.png'],
+                     labels=['YU-GI-OH!  -11%', 'ST-34  -15%', 'NARUTO  -5%'], game='TCG OFFERS',
+                     hook=['ثلاث عروض..', 'أي واحد تمسك؟'], punch=[0.25, 0.48, 0.71, 0.94, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقمك: ١ ولا ٢ ولا ٣', send='أرسله لخويك اللي يدور عرض',
+                     follow='تابعنا.. العروض ما تطول'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'
