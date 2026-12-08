@@ -1,1 +1,6 @@
-cm1209_st_hook.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/yUQH1QhER5Oce3N4OBD6/BMxDL2eeoC4yND1Tacpp/content.mp3?Expires=1796713200&KeyName=assets-cdn-key-1&Signature=NaxL99TgxNlGcn-pq3KqXVfyJoI=
+cm_img_42382.jpg https://tcgplayer-cdn.tcgplayer.com/product/42382_in_1000x1000.jpg
+cm_img_84599.jpg https://tcgplayer-cdn.tcgplayer.com/product/84599_in_1000x1000.jpg
+cm_img_22233.jpg https://tcgplayer-cdn.tcgplayer.com/product/22233_in_1000x1000.jpg
+cm_img_22341.jpg https://tcgplayer-cdn.tcgplayer.com/product/22341_in_1000x1000.jpg
+cm_img_510154.jpg https://tcgplayer-cdn.tcgplayer.com/product/510154_in_1000x1000.jpg
+cm_img_510152.jpg https://tcgplayer-cdn.tcgplayer.com/product/510152_in_1000x1000.jpg
