@@ -1,0 +1,238 @@
+{
+"dur": 34.05,
+"audio": "/home/claude/work/t5/final.wav",
+"src": "/home/claude/work/st/a.mp4",
+"face": {
+"s0": 40.0,
+"crop": [
+80,
+0,
+560,
+460
+]
+},
+"title": "أكبر قفزات الأسعار هالأسبوع",
+"window": "TCGPLAYER · 1 → 8 DEC",
+"hidden_card": "kaisa",
+"hidden_was": "$3,131",
+"hidden_name": "Kai'Sa, Daughter of the Void · Riftbound Signature",
+"cards": {
+"venusaur": {
+"img": "/home/claude/htr-videos/fetch/t5h_107010.jpg",
+"was": "$750",
+"now": "$1,000",
+"delta_n": 250,
+"pct": "+33%",
+"level": 0.55,
+"name": "Venusaur · Base Set 1st Edition"
+},
+"jinx": {
+"img": "/home/claude/htr-videos/fetch/t5h_653098.jpg",
+"was": "$1,510",
+"now": "$1,779",
+"delta_n": 269,
+"pct": "+18%",
+"level": 0.3,
+"name": "Jinx, Loose Cannon · Riftbound Signature"
+},
+"steelix": {
+"img": "/home/claude/htr-videos/fetch/t5h_89170.jpg",
+"was": "$562",
+"now": "$875",
+"delta_n": 312,
+"pct": "+56%",
+"level": 0.93,
+"name": "Shining Steelix · Neo Destiny"
+},
+"ahri": {
+"img": "/home/claude/htr-videos/fetch/t5h_653102.jpg",
+"was": "$4,004",
+"now": "$4,331",
+"delta_n": 326,
+"pct": "+8%",
+"level": 0.14,
+"name": "Ahri, Nine-Tailed Fox · Riftbound Signature"
+},
+"kaisa": {
+"img": "/home/claude/htr-videos/fetch/t5h_653094.jpg"
+}
+},
+"sections": [
+{
+"t0": 0.0,
+"kind": "rank",
+"rank": 5,
+"card": "venusaur",
+"instant": true,
+"cap": "في أسبوع واحد!",
+"cap_at": -1,
+"reframe": [
+[
+0.93,
+1.05
+],
+[
+3.3,
+1.04
+]
+]
+},
+{
+"t0": 5.55,
+"kind": "rank",
+"rank": 4,
+"card": "jinx",
+"flash": true,
+"reframe": [
+[
+2.2,
+1.04
+]
+]
+},
+{
+"t0": 9.92,
+"kind": "rank",
+"rank": 3,
+"card": "steelix",
+"flash": true,
+"reframe": [
+[
+2.2,
+1.04
+]
+]
+},
+{
+"t0": 14.0,
+"kind": "rank",
+"rank": 2,
+"card": "ahri",
+"flash": true,
+"reframe": [
+[
+2.0,
+1.04
+]
+]
+},
+{
+"t0": 17.5,
+"kind": "hidden",
+"rank": 1,
+"card": "kaisa",
+"flash": true,
+"reframe": [
+[
+2.4,
+1.04
+],
+[
+4.6,
+1.04
+]
+]
+},
+{
+"t0": 24.0,
+"kind": "count",
+"flash": true
+},
+{
+"t0": 27.0,
+"kind": "cta",
+"flash": true,
+"reframe": [
+[
+2.4,
+1.04
+],
+[
+4.4,
+1.04
+],
+[
+6.0,
+1.03
+]
+],
+"lines": [
+[
+"احفظه قبل لا يتغير السعر",
+"h2",
+"W",
+0.1
+],
+[
+"تابع HTR · لايك",
+"h2",
+[
+214,
+32,
+58
+],
+0.9
+],
+[
+"زورونا: أبحر الجنوبية · العليا سكوير",
+"h3",
+[
+34,
+16,
+24
+],
+3.3
+]
+]
+}
+],
+"subs": [
+{
+"s": 0,
+"e": 5.55,
+"en": "#5 Venusaur: +$250 in one week!"
+},
+{
+"s": 5.55,
+"e": 9.92,
+"en": "#4 Jinx (Riftbound): +$269"
+},
+{
+"s": 9.92,
+"e": 14.0,
+"en": "#3 Shining Steelix: +$312"
+},
+{
+"s": 14.0,
+"e": 17.5,
+"en": "#2 Ahri: +$326"
+},
+{
+"s": 17.5,
+"e": 24.0,
+"en": "#1: how much? Comment your number!"
+},
+{
+"s": 24.0,
+"e": 27.0,
+"en": "Lock in your number!"
+},
+{
+"s": 27.0,
+"e": 30.2,
+"en": "Save it before prices change & follow"
+},
+{
+"s": 30.2,
+"e": 34.05,
+"en": "Showroom: Abhur Al-Janubiyah, Olaya Square"
+}
+],
+"row": [
+"venusaur",
+"jinx",
+"steelix",
+"ahri",
+"kaisa"
+]
+}
