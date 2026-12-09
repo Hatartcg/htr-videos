@@ -51,6 +51,10 @@ CFG = {
                      labels=['YU-GI-OH!  -11%', 'ST-34  -15%', 'NARUTO  -5%'], game='TCG OFFERS',
                      hook=['ثلاث عروض..', 'أي واحد تمسك؟'], punch=[0.25, 0.48, 0.71, 0.94, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقمك: ١ ولا ٢ ولا ٣', send='أرسله لخويك اللي يدور عرض',
                      follow='تابعنا.. العروض ما تطول'),
+    'blur1210': dict(mode='blur', TOTAL=13.0, B=60 / 134, seed=1210, pw=600,
+                     imgs=['/home/claude/work/blur1210/box.png'], game='ONE PIECE CARD GAME', title='LUFFY & ACE  STARTER DECK EX', sub='ST-30  OFFER -36%',
+                     hook=['ديك ورا البكسلات..', 'تعرفه قبل الثانية ٥؟'], punch=[0.25, 0.47, 0.92, 1.37, 2.2, 2.7, 3.6, 4.1, 4.6, 5.0, 6.4, 7.8, 8.5, 9.0, 9.5, 10.0, 11.1, 11.6, 12.1], hint='تلميح: أخوين بديك واحد', ask='صدت؟ علّق بالثانية', send='أرسله لخويك اللي يحب إيس',
+                     follow='تابعنا.. كل يوم تحدي'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'

@@ -1,0 +1,30 @@
+[
+{
+"name": "s1_teaser",
+"kind": "teaser",
+"img": "/home/claude/work/assets/st34.png",
+"top": "الساعة ٦ ننزل شي يجنن",
+"big": "يشوف المستقبل.. وعليه خصم!",
+"sub": "عرفته؟ رد علينا بالرسائل"
+},
+{
+"name": "s2_versus",
+"kind": "versus",
+"imgA": "fetch/oh1130_st27_og.webp",
+"nameA": "ST-27 TEACH",
+"imgB": "fetch/oh1203_st36_og.webp",
+"nameB": "ST-36 KID",
+"top": "عروض جديدة نزلت على الستارتر ديكات",
+"big": "تيتش ولا كيد؟",
+"sub": "رد علينا بالرسائل"
+},
+{
+"name": "s3_spotlight",
+"kind": "spotlight",
+"img": "fetch/oh1203_st30_og.webp",
+"game": "ONE PIECE CARD GAME",
+"title": "LUFFY & ACE -36%",
+"top": "أقوى عرض على الموقع الحين",
+"sub": "otakkuhaveen.com"
+}
+]

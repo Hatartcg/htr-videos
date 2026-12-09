@@ -25,3 +25,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 8 Dec run (Tue → fills Wed 9 Dec): stories 11/15/21 (ST-35 teaser, ST-34 vs ST-35 both -15%, IB-07 -5% spotlight); 12:00 pick3 'ثلاث عروض' (YGO MM / ST-34 / Naruto 2nd); 18:00 ST-35 Sabo manga reel with REAL offer -15%. 8 Dec slots were already scheduled.
 - More offers went live 8 Dec (ST-34/35 -15%, IB-07/SD-01 -5%) → every product post leads with a real offer while they last.
 - Calibration skipped again: no Metricool reel stats available.
+
+2026-12-09 | n/a (Metricool analytics still returns NO rows for brand 7513169 — IGEV01/43/44, 25 Nov–9 Dec) | n/a | ~40/day if still ~107 (893 to go in 22 days) | n/a
+- 9 Dec run (Wed → fills Thu 10 Dec): carousel 10:00 «عروض TCG هالأسبوع» (7 slides, % only from page StrikethroughPrice); stories 11/15/21 (ST-34 teaser, ST-27 vs ST-36, ST-30 -36% spotlight); 12:00 ST-30 Luffy & Ace blur reveal (-36%); 18:00 ST-34 Katakuri cinematic with -15%. 9 Dec slots were already scheduled.
+- NEW offers 9 Dec: ST-30 250→159 (-36%, biggest so far), ST-36 -15%, ST-27 -5%. Still live: ST-33/34/35 -15%, YGO MM -11%, Naruto 2nd / IB-07 / SD-01 -5%. Sitemap-2 unchanged (736 urls, no new products).
+- Rotation: only YGO MM (used 7 Dec) and Naruto 2nd (8 Dec) outside One Piece → both blocked by the 14-day rule, so One Piece again.

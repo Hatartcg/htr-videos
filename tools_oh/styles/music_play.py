@@ -34,6 +34,9 @@ P = {
     'pick1209': dict(bpm=130, DUR=13.0, seed=19,
                      CH=[[62, 66, 69, 74], [57, 61, 64, 69], [59, 62, 66, 71], [55, 59, 62, 67]], BS=[38, 33, 35, 31],  # D major: D A Bm G
                      cuts=[1.4, 2.6, 3.8, 5.0, 8.0, 10.6], ticks=[5.0, 6.0, 7.0], reveal=None, arp=(2, 0, 3, 1, 2, 3, 0, 1)),
+    'blur1210': dict(bpm=134, DUR=13.0, seed=20,
+                     CH=[[65, 68, 72, 77], [61, 65, 68, 73], [63, 67, 70, 75], [60, 64, 67, 72]], BS=[41, 37, 39, 36],  # F minor: Fm Db Eb C
+                     cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(3, 1, 0, 2, 1, 3, 2, 0)),
 }[KEY]
 globals().update(DUR=P['DUR']); N = int(SR * DUR); rng = np.random.default_rng(P['seed'])
 mus = np.zeros((N, 2)); drm = np.zeros((N, 2)); sfx = np.zeros((N, 2)); kenv = np.zeros(N)
