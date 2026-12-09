@@ -1,3 +1,4 @@
-Wed Dec  9 03:50:48 UTC 2026
+Wed Dec  9 04:03:10 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-st1210_a0_40.mp3 FAIL match None cps 7.8 unclear [('هيا.', np.float64(0.56)), ('هيا', np.float64(0.67)), ('يا', np.float64(0.76)), ('نتصل', np.float64(0.52)), ('بك.', np.float64(0.72)), ('من', np.float64(0.74)), ('اوه', np.float64(0.61)), ('جيد.', np.float64(0.6)), ('ميجا', np.float64(0.65)), ('سينجل.', np.float64(0.66)), ('سينجل.', np.float64(0.72)), ('سينجل.', np.float64(0.67)), ('جولد', np.float64(0.62)), ('يلا', np.float64(0.55)), ('ماشي', np.float64(0.71)), ('بس', np.float64(0.78)), ('ما', np.float64(0.78)), ('ما', np.float64(0.24))] banned [] diff None
+rw1210_cta.mp3 FAIL match 0.94 cps 9.6 unclear [('هالكرت', np.float64(0.78)), ('ولا', np.float64(0.78)), ('هاتر', np.float64(0.65))] banned [] diff [{'op': 'delete', 'expected': 'زورونه', 'heard': ''}, {'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}]
+rw1210_final.mp3 FAIL match None cps 1.6 unclear [('اشتركوا', np.float64(0.41)), ('في', np.float64(0.73)), ('هتر', np.float64(0.69))] banned [] diff None
