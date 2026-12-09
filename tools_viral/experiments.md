@@ -336,3 +336,24 @@ Walk-forward HTR IG, n=74 (FLY_P 0.4):
 | C fly_p 0.35 / 0.38 / 0.42 / 0.45 | 94.6/95.9/97.3/95.9% | 20–21/21 | 2–4 | rejected |
 Platform basis: "we try to avoid showing too many posts from the same person in a row"; Reels predictions "how likely you are to reshare a reel, watch a reel all the way through, like it" (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
 Still FA: market 4 Nov (0.56, new series). Otaku IG n=44: 100% / 0 of 0 / FA 0. Meta ads: not reachable read-only — skipped. vidIQ: no paid calls (credits out since 1 Dec).
+
+## 2026-12-09 — reel-coach (v20 kept; new live_accuracy.py)
+Metricool pull 9 Dec 19:30 UTC (IGRE02 is UTC, +3 h). 2 new HTR IG reels (both ~33–36 h):
+- song #2 «Please Be a Ten» (EN, AI motion) 8 Dec 10:40 — 225 views, 3-s 55%, 0 sends; reel-check 33% -> right.
+- PSA bulk grading $24.99 -> $31.99 news 8 Dec 13:05 — 197 views, 3-s 40.1%, 2 sends, 1 save; no reel-check; v20 low -> right.
+Updates: vs 1 Dec 9,142; guess 2 Dec 2,629; sealed-box news 6 Dec 1,497; vs 4 Dec 1,699.
+OH: brand 7513169 still returns no rows — no OH data. Meta ads: not reachable read-only — skipped. vidIQ: no paid calls.
+
+Walk-forward HTR IG, n=76 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v20 | 98.7% | 21/21 | 1 | only miss: market 4 Nov (0.56, new series, nothing pre-post separates it) |
+| A platform: English-only reel on an Arabic account x0.5 / x0.7 | 98.7% | 21/21 | 1 | rejected — no change (songs already low) |
+| B platform (consistency): <2/<3/<4 reels in last 7 d x0.7–0.85 | 98.7% | 21/21 | 1 | rejected — no change |
+| C modest-number rule extended to news (<$800 x0.5) | 97.4% | 20/21 | 1 | rejected — loses 30th UPC 17 Nov ($300) |
+| D last-3-reels mean 3-s rate <45/48/50 x0.8 | 98.7% | 21/21 | 1 | null — history rows carry no hold field in load_history; retest after wiring |
+Also checked: reel_score score_estimate does NOT separate flyers (flyers median 63, flops 61, n=41) — do not use it as a fly signal.
+Walk-forward is saturated (20 versions on 76 rows = overfit risk). SHIPPED live_accuracy.py: the % given BEFORE posting vs the result.
+Live HTR IG: 18 checked reels · 88.9% · 10/11 flyers · FA 1 (misses: news_ep32 2% -> 1,227; race top5 87% -> 331). 58 rows posted without a check.
+Platform basis: sends per reach + watch-through + likes per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/).
+Otaku IG n=44: 100% / 0 of 0 / FA 0.
