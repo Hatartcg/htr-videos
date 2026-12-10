@@ -32,9 +32,30 @@ def live(profile_path, since=None):
             "unchecked": unchecked, "wrong": wrong}
 
 
+def slots(profile_path):
+    """Evidence behind the hour cap: reels per posting window (Riyadh), median views, how many flew, the best one."""
+    import statistics
+    P = json.load(open(profile_path, encoding="utf-8"))
+    hp = P["history"] if os.path.isabs(P["history"]) else os.path.join(os.path.dirname(os.path.abspath(profile_path)), P["history"])
+    fv = P.get("fly_views", 1000)
+    rows = [r for r in csv.DictReader(open(hp, encoding="utf-8")) if (r.get("hour") or "").strip()]
+    out = []
+    for lab, lo, hi in (("before 12:00", 0, 12), ("12:00-17:59", 12, 18), ("18:00+", 18, 24)):
+        s = [r for r in rows if lo <= int(r["hour"]) < hi]
+        if not s:
+            continue
+        v = [int(float(r["views"] or 0)) for r in s]
+        b = max(s, key=lambda r: float(r["views"] or 0))
+        out.append(f"{lab}: {len(s)} reels · median {statistics.median(v):.0f} · flew {sum(x >= fv for x in v)} · "
+                   f"best {b['views']} ({b['date']} {b['series']}) · formats {sorted(set(r['format'] for r in s))}")
+    return out
+
+
 if __name__ == "__main__":
     R = live(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
     print(f"live: {R['n']} checked reels · accuracy {R['accuracy']:.1%} · flyers caught {R['caught']}/{R['flyers']} · "
           f"false alarms {R['false_alarms']} · posted without a check {R['unchecked']}")
     for w in R["wrong"]:
         print("  wrong:", w)
+    for line in slots(sys.argv[1]):
+        print("slot", line)

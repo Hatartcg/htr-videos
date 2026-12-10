@@ -260,8 +260,21 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     # reels posted before 17:00 flew 1 of ~25 (the showroom audience is online in the evening).
     late = rules.get("evening_from")
     if late and post_hour is not None and post_hour < late:
-        p *= 0.35
-        why.append(f"وقت النشر {post_hour}:00 — في هالحساب الريلز اللي نزلت قبل {late}:00 طار منها 1 من 25، واللي نزلت من 6 المغرب طار 7 من 17")
+        # v21 (10 Dec 2026): the reason line now counts the evidence from past rows (it was a fixed "1 of 25 / 7 of 17"
+        # written on 15 Nov), so the owner sees how many reels the hour cap rests on.
+        ear = [h for h in past if h.get("hour") is not None and h["hour"] < late]
+        eve = [h for h in past if h.get("hour") is not None and h["hour"] >= late]
+        ke, ne = sum(h["fly"] for h in ear), len(ear)
+        hx = rules.get("hour_x", 0.35)
+        if rules.get("hour_learn") and ne and eve:
+            hx = min(1.0, max(0.2, ((ke + 1) / (ne + 2)) / ((sum(h["fly"] for h in eve) + 1) / (len(eve) + 2))))
+        fm = rules.get("hour_fmt_min")
+        if fm:
+            ef = [h for h in ear if h["format"] == fmt]
+            if len(ef) < fm:
+                hx = max(hx, rules.get("hour_x_untested", 0.6))
+        p *= hx
+        why.append(f"وقت النشر {post_hour}:00 — في هالحساب الريلز اللي نزلت قبل {late}:00 طار منها {ke} من {ne}، واللي نزلت من {late}:00 وبعد طار {sum(h['fly'] for h in eve)} من {len(eve)}")
     calm_hit = rules.get("calm") and mot_1_3 is not None and mot_1_3 > CALM_LIMIT
     if calm_hit:
         p *= CALM_X

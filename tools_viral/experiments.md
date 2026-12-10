@@ -357,3 +357,24 @@ Walk-forward is saturated (20 versions on 76 rows = overfit risk). SHIPPED live_
 Live HTR IG: 18 checked reels · 88.9% · 10/11 flyers · FA 1 (misses: news_ep32 2% -> 1,227; race top5 87% -> 331). 58 rows posted without a check.
 Platform basis: sends per reach + watch-through + likes per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained, https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/).
 Otaku IG n=44: 100% / 0 of 0 / FA 0.
+
+## 2026-12-10 — reel-coach (v21: evidence fix, no new rule)
+Metricool pull 10 Dec 19:20 UTC (IGRE02 is UTC, +3 h). NO new HTR IG reel since 8 Dec (the 18:30 challenges from 4 Dec are still waiting for approval; nothing posted 9–10 Dec).
+Updates (10 rows): vs 1 Dec 9,248 · guess 2 Dec 2,669 · vs 4 Dec 1,706 · top10 2 Dec 1,693 · sealed-box news 6 Dec 1,507 · news_ep36 732 · race top5 332 · song #2 235 (final, did not fly) · PSA bulk news 207 (did not fly) · news_ep35 234.
+Hour check: the October 10:00 news rows read 07:0x UTC in Metricool = 10:0x Riyadh — hours in the CSV are right.
+OH: brand 7513169 absent from getBrandSettings (only hatar_tcg) — no OH data. Meta ads: not reachable read-only — skipped. vidIQ balance 0 (resets 17 Dec) — no platform refs.
+
+Live (saved % before posting, since 10 Nov): 18 checked · 88.9% · 10/11 flyers · FA 1 (race top5 87% -> 332). 13 reels posted without a check in that window.
+
+Walk-forward HTR IG, n=76 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v20 | 98.7% | 21/21 | 1 | |
+| hour cap off (evening_from None) | 94.7% | 20/21 | 3 | the hour cap carries real weight |
+| evening_from 17 / 14 / 12 | 98.7 / 96.1 / 96.1% | 21/21 | 1 / 3 / 3 | morning-only cap is worse (midday news FA) |
+| A platform: learned hour multiplier (smoothed early/late fly-rate ratio, walk-forward; today ~0.26) | 98.7% | 21/21 | 1 | no change — option `hour_learn` left OFF |
+| B untested format in that window (< 1/2/3 past rows) -> x0.5/0.6/0.8 | 98.7 / 97.4 / 97.4% | 21/21 | 1 / 2 / 2 | rejected (FA +1, and rests on 0 morning challenges) |
+| C hour_x 0.30 / 0.40 / 0.45 / 0.50 | 98.7 / 98.7 / 98.7 / 97.4% | 21/21 | 1/1/1/2 | no change 0.30–0.45 (plateau, not knife-edge) — kept 0.35 |
+SHIPPED (not a rule): the hour reason line now counts its evidence from past rows (it said a fixed «1 of 25 / 7 of 17» from 15 Nov; today «4 of 40 / 17 of 36»); live_accuracy.py now prints the slot evidence.
+Slot evidence: before 12:00 16 reels (15 at 04–10 h: 10 news, 3 songs, opening, promo, arrival; + the 00:46 fight), median 260, 0 flew, best 856 (news 21 Oct). 12–18 h: 24, median 367, 4 flew. 18 h+: 36, median 524, 17 flew. No play-along challenge has ever been posted in the morning — the morning cap is proven for news/songs only.
+Otaku IG n=44: 100% / 0 of 0 / FA 0 — meaningless (no flyers, no new data).
