@@ -1,3 +1,3 @@
-Thu Dec 10 05:06:04 UTC 2026
+Thu Dec 10 05:14:17 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-v1213_take.mp3 FAIL match 0.92 cps 9.2 unclear [('أيهم', np.float64(0.64)), ('ولا', np.float64(0.54)), ('أو', np.float64(0.59)), ('ولوق', np.float64(0.7))] banned [] diff [{'op': 'replace', 'expected': 'اوو', 'heard': 'او'}, {'op': 'replace', 'expected': 'ولو بنقطه', 'heard': 'ولوق نقطه'}]
+v1213_final.mp3 FAIL match 0.95 cps 8.9 unclear [('أيهم', np.float64(0.54)), ('الجولة', np.float64(0.68)), ('ولا', np.float64(0.4)), ('أو', np.float64(0.44)), ('رجلها', np.float64(0.78))] banned [] diff [{'op': 'replace', 'expected': 'اوو', 'heard': 'او'}, {'op': 'replace', 'expected': 'رجله', 'heard': 'رجلهه'}]
