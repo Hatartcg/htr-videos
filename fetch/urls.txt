@@ -1,1 +1,6 @@
-g1211_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/VrhvTKGRcd2himAC8oR6/0TTC7dfNE3iO0e8QPtvv/content.mp3?Expires=1796882400&KeyName=assets-cdn-key-1&Signature=zgrjxx2LaeYjZwu6pZ2Fo2a5mHQ=
+ep42_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/IYqmYZ8dnMZAstupMi0i/qaCKiN0PkHuaxSARVGVt/content.mp3?Expires=1796882400&KeyName=assets-cdn-key-1&Signature=b5GELDkulythHg0bvakpE_g2zGU=
+ep42_xime1.jpg https://d2tt46f3mh26nl.cloudfront.net/0662cf2f-d007-4acb-a606-e4666aea7b52@1x
+ep42_xime2.jpg https://d2tt46f3mh26nl.cloudfront.net/0662cf2f-d007-4acb-a606-e4666aea7b52@2x
+ep42_gn.jpg https://images-geeknative-com.exactdn.com/wp-content/uploads/2026/12/08215850/pikachu-comp-b.jpg
+ep42_goldin.html https://goldin.co/item/2015-pokemon-art-academy-competition-xime-pikachu-psa-gem-mt-10vsu5a
+ep42_thegamer.html https://www.thegamer.com/a-2015-pikachu-card-just-sold-for-over-4-million/
