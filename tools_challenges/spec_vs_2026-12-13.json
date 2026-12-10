@@ -1,0 +1,80 @@
+{
+ "source": "سعر السوق في TCGplayer · 9 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يجمع كروت وتحدّاه!",
+ "titles": {
+  "sub": "أغلب الناس يغلطون!"
+ },
+ "rounds": [
+  {
+   "game": "POKÉMON",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/v1213_246756.jpg",
+    "name": "GLACEON VMAX",
+    "set": "Evolving Skies · Alt Art",
+    "price": "$273",
+    "p": 273.26
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/v1213_246696.jpg",
+    "name": "LEAFEON VMAX",
+    "set": "Evolving Skies · Alt Art",
+    "price": "$348",
+    "p": 347.68
+   }
+  },
+  {
+   "game": "YU-GI-OH!",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/v1213_21954.jpg",
+    "name": "EXODIA",
+    "set": "The Forbidden One · LOB 1st",
+    "price": "$673",
+    "p": 673.33
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/v1213_22150.jpg",
+    "name": "LEFT LEG",
+    "set": "of the Forbidden One · LOB 1st",
+    "price": "$260",
+    "p": 260.0
+   }
+  },
+  {
+   "game": "LORCANA",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/v1213_651108.jpg",
+    "name": "SCAR",
+    "set": "Finally King · Enchanted",
+    "price": "$382",
+    "p": 381.73
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/v1213_651119.jpg",
+    "name": "DUMBO",
+    "set": "Ninth Wonder of the Universe · Enchanted",
+    "price": "$518",
+    "p": 517.55
+   }
+  }
+ ],
+ "timing": {
+  "intro": 4.266666666666667,
+  "ask": [
+   3.7333333333333334,
+   4.333333333333333,
+   3.6
+  ],
+  "rev": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "outro": 7.133333333333334
+ }
+}
