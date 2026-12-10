@@ -18,3 +18,5 @@
 2026-03-17 03-16-59.mp4 | 40.0-74.1 (face cam only, muted, top band) | reels/htr_top5_heat_2026-12-10.mp4 | 2026-12-09
 2026-07-02 22-14-54.mp4 | 51.4-54.7 (+audio, hook), 17.4-18.8 (+audio), 19.3-22.6 (+audio), 27.4-28.0, 28.9-29.8, 30.65-31.7 (+audio), 31.7-41.1 (speed-run x3.3), 41.0-41.85 (slow 0.5x), 42.85-44.9 (+audio, Golden DON), 48.35-51.2 (+audio), 56.0-70.0 (face+hands, muted, CTA bg) | reels/htr_stream_lab_2026-12-11.mp4 | 2026-12-10
 2026-07-02 21-55-53.mp4 | 0.0-40.0 (face cam only, muted, monitor) | reels/htr_guess_vault_2026-12-11.mp4 | 2026-12-10
+2026-07-02 22-14-54.mp4 | 70.0-109.0 (face cam only, muted, top window) | reels/htr_top10_chart_2026-12-12.mp4 | 2026-12-10
+6b0d570cae1cd4c7b68f90d0_1796036377128.mp4 (showroom POV) | 0.0-35.0 (hands opening, muted, top window) | reels/htr_sealed_rocket_2026-12-12.mp4 | 2026-12-10
