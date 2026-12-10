@@ -55,6 +55,20 @@ CFG = {
                      imgs=['/home/claude/work/blur1210/box.png'], game='ONE PIECE CARD GAME', title='LUFFY & ACE  STARTER DECK EX', sub='ST-30  OFFER -36%',
                      hook=['ديك ورا البكسلات..', 'تعرفه قبل الثانية ٥؟'], punch=[0.25, 0.47, 0.92, 1.37, 2.2, 2.7, 3.6, 4.1, 4.6, 5.0, 6.4, 7.8, 8.5, 9.0, 9.5, 10.0, 11.1, 11.6, 12.1], hint='تلميح: أخوين بديك واحد', ask='صدت؟ علّق بالثانية', send='أرسله لخويك اللي يحب إيس',
                      follow='تابعنا.. كل يوم تحدي'),
+    'pick1211': dict(mode='pick3', TOTAL=13.0, B=60 / 126, seed=1211,
+                     imgs=['fetch/oh1203_st24_og.webp', 'fetch/oh1201_st25.webp', 'fetch/oh1203_st28_og.webp'],
+                     labels=['ST-24 BONNEY', 'ST-25 BUGGY', 'ST-28 YAMATO'], game='ONE PIECE CARD GAME',
+                     hook=['ليدر الويكند..', 'مين تختار؟'], punch=[0.25, 0.49, 0.73, 0.97, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقمه: ١ ولا ٢ ولا ٣', send='أرسله لخويك اللي ما يعرف يختار',
+                     follow='تابعنا.. بكرة تحدي البكسلات'),
+    'blur1212': dict(mode='blur', TOTAL=13.0, B=60 / 116, seed=1212, pw=620,
+                     imgs=['fetch/oh1130_st27_og.webp'], game='ONE PIECE CARD GAME', title='ST-27 TEACH', sub='STARTER DECK  OFFER -5%',
+                     hook=['ليدر غامض..', 'تعرفه قبل الثانية ٤؟'], punch=[0.25, 0.51, 1.03, 1.55, 2.2, 2.7, 3.6, 4.1, 4.6, 5.0, 6.4, 7.8, 8.5, 9.0, 9.5, 10.0, 11.1, 11.6, 12.1], hint='تلميح: ليدر أسود', ask='عرفته؟ اكتب اسمه', send='أرسله لخويك اللي يحب الأشرار',
+                     follow='تابعنا.. وبكرة سؤال جديد'),
+    'pick1213': dict(mode='pick3', TOTAL=13.0, B=60 / 138, seed=1213,
+                     imgs=['/home/claude/work/assets/sd01_box.png', 'fetch/ohp_st30_main.webp', 'fetch/oh1203_st36_og.webp'],
+                     labels=['SD-01  2 DECKS', 'ST-30  -36%', 'ST-36  -15%'], game='ONE PIECE CARD GAME',
+                     hook=['آخر الويكند..', 'أي واحد تاخذ؟'], punch=[0.25, 0.47, 0.69, 0.91, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقمك وخلنا نشوف', send='أرسله لخويك اللي بتلعب ضده',
+                     follow='تابعنا.. الأسبوع الجاي أقوى'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'

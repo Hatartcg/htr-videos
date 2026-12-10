@@ -37,6 +37,15 @@ P = {
     'blur1210': dict(bpm=134, DUR=13.0, seed=20,
                      CH=[[65, 68, 72, 77], [61, 65, 68, 73], [63, 67, 70, 75], [60, 64, 67, 72]], BS=[41, 37, 39, 36],  # F minor: Fm Db Eb C
                      cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(3, 1, 0, 2, 1, 3, 2, 0)),
+    'pick1211': dict(bpm=126, DUR=13.0, seed=21,
+                     CH=[[57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67], [52, 56, 59, 64]], BS=[33, 29, 31, 28],  # A minor: Am F G E
+                     cuts=[1.4, 2.6, 3.8, 5.0, 8.0, 10.6], ticks=[5.0, 6.0, 7.0], reveal=None, arp=(1, 3, 0, 2, 3, 1, 2, 0)),
+    'blur1212': dict(bpm=116, DUR=13.0, seed=22,
+                     CH=[[64, 67, 71, 76], [60, 64, 67, 72], [62, 66, 69, 74], [59, 63, 66, 71]], BS=[40, 36, 38, 35],  # E minor: Em C D B
+                     cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(0, 3, 1, 2, 0, 2, 3, 1)),
+    'pick1213': dict(bpm=138, DUR=13.0, seed=23,
+                     CH=[[67, 71, 74, 79], [64, 67, 71, 76], [60, 64, 67, 72], [62, 66, 69, 74]], BS=[43, 40, 36, 38],  # G major: G Em C D
+                     cuts=[1.4, 2.6, 3.8, 5.0, 8.0, 10.6], ticks=[5.0, 6.0, 7.0], reveal=None, arp=(3, 0, 2, 1, 0, 3, 1, 2)),
 }[KEY]
 globals().update(DUR=P['DUR']); N = int(SR * DUR); rng = np.random.default_rng(P['seed'])
 mus = np.zeros((N, 2)); drm = np.zeros((N, 2)); sfx = np.zeros((N, 2)); kenv = np.zeros(N)

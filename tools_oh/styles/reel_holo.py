@@ -36,6 +36,10 @@ CFG = {
                 game='NARUTO', hook='مين بيطلع لك من ٢٤ باك؟', big='NARUTO', label='NARUTO MYTHOS', name=['MYTHOS BOX', '2ND EDITION'], n1=24, cap1='باك في البوكس', n2=1, cap2='& PARALLEL CHANCES',
                 extra='SEALED  |  LIMITED QTY', price='-5%', sar='عرض على البوكس الحين', order='تعالوا اطلبوه!', seed=1208, f1='deck', hookfs=84, h0=True, f2txt='SECRET RARE', card_full=True,
                 punch=[(1.99, .07, .5), (3.4, .08, .5), (4.65, .07, .5), (5.5, .05, .5), (6.3, .08, .4), (6.83, .08, .4), (7.48, .07, .5), (8.57, .10, .5), (9.6, .06, .5), (10.6, .06, .5), (11.34, .07, .5), (12.4, .05, .5)], impact=[1.99, 3.4, 4.65, 6.3, 6.83, 7.48, 8.57, 10.0, 11.34, 13.3]),
+    'st30h1211': dict(TOTAL=14.6, T_GAME=1.45, T_PROD=2.53, T_NAME=3.21, T_F1=4.81, T_F2=6.72, T_F2b=7.92, T_PRICE=8.9, T_CTA=10.84, T_END2=12.9,
+                game='ONE PIECE', hook='خصم ٣٦٪ على الأخوين!', big='LUFFY & ACE', label='STARTER DECK EX', name=['LUFFY & ACE', 'ST-30'], n1=2, cap1='لونين بليدر واحد', n2=51, cap2='CARDS IN THE DECK',
+                extra='+10 DON!! + BONUS PACK', price='-36%', sar='أقوى خصم عندنا الحين', order='تعالوا اطلبوه!', seed=1211, f1='deck', hookfs=80, h0=True, card_full=True,
+                punch=[(0.0, 0.07, 0.4), (0.8, 0.07, 0.4), (1.45, 0.1, 0.5), (2.53, 0.1, 0.5), (3.21, 0.1, 0.5), (4.0, 0.07, 0.4), (4.81, 0.1, 0.5), (5.6, 0.07, 0.4), (6.4, 0.07, 0.4), (6.72, 0.1, 0.5), (7.2, 0.07, 0.4), (7.92, 0.1, 0.5), (8.9, 0.1, 0.5), (9.6, 0.07, 0.4), (10.4, 0.07, 0.4), (10.84, 0.1, 0.5), (11.2, 0.07, 0.4), (12.0, 0.07, 0.4), (12.9, 0.1, 0.5), (13.6, 0.07, 0.4)], impact=[1.45, 2.53, 3.21, 4.81, 6.72, 7.92, 8.9, 10.84, 12.9]),
 }[KEY]
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
 TOTAL = CFG['TOTAL']; rng = np.random.default_rng(CFG['seed'])
