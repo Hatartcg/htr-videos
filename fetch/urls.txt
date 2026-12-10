@@ -1,3 +1,12 @@
-t1212_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/JuRj5msVqusTRYb9Ld1y/H3ZIVLqhKE64Z5cUulXs/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=cADOqDv8TuXoLr4j_yjtT8tCOC4=
-s1212_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/un2bG0fMAO9HA2t0IAde/5MAPrbrdCdB0Llxzua1A/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=CjTT5PCjhOSh52xtBpdrDtez2qc=
-st1211_cta.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/JX8ltzPeo4Xa4GRSCTFz/IU1kIm3OouVK3CLRgkEn/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=Y0XVq9MQUxBttbM6xtUu1cZmtgQ=
+oh1210r_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
+oh1210r_st30.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-30/p1884409316
+oh1210r_ib07.html https://otakkuhaveen.com/ar/one-piece-card-game-illustration-box-07/p1037678566
+oh1210r_sd01.html https://otakkuhaveen.com/ar/one-piece-card-game-set-sail-deck-set-sd-01/p2055881822
+oh1210r_st33.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-33/p444269311
+oh1210r_st27.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-27/p297530509
+oh1210r_st25.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-25/p1387755952
+oh1210r_st28.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-28/p1170638738
+oh1210r_st24.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-24/p1880793433
+oh1210r_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
+oh1210r_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
+oh1210r_st36.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-36/p1923102929
