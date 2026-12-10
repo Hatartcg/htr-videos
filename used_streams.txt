@@ -21,3 +21,4 @@
 2026-07-02 22-14-54.mp4 | 70.0-109.0 (face cam only, muted, top window) | reels/htr_top10_chart_2026-12-12.mp4 | 2026-12-10
 6b0d570cae1cd4c7b68f90d0_1796036377128.mp4 (showroom POV) | 0.0-35.0 (hands opening, muted, top window) | reels/htr_sealed_rocket_2026-12-12.mp4 | 2026-12-10
 2026-07-02 21-55-53.mp4 | 45.0-85.0 (face cam only, muted, HOST window) | reels/htr_guess_hilo_2026-12-13.mp4 | 2026-12-10
+2026-03-18 04-21-27.mp4 | 78.05-80.6 (+audio, hook), 77.8-81.1 (face), 66.0-69.0 (hands, 0.9x), 30.0-64.0 (speed-run x6), 64.0-65.4 (slow 0.7x), 65.4-69.4 (+audio), 69.4-73.0 (hands), 93.3-96.9 (+audio, face), 100.0-113.5 (face+hands, muted, CTA bg) | reels/htr_stream_call_2026-12-13.mp4 | 2026-12-10
