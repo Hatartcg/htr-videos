@@ -1,6 +1,10 @@
-oh1211_st30_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/iSYj1ZyNPEdCguplso8S/BAMtgzMSDvQgADLELUoN/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=qEP6VJll7-X9ZndxlARrPP9H2LA=
-oh1211_st30_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/VNA022igIwWEud6dzlKe/HgSrZCeqrY5exOwQM0em/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=pfxyBrg8gt4KAIlAw9WduOAORds=
-oh1212_st33_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/xmGjPhtqlkCtGWSSgk2I/tA4UAK4JQDYUPEPLVk7T/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=UFg2HBgpUQlLFd6dMTYRDWakBBg=
-oh1212_st33_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/bNj5RZRhmHhaqOTWaEb8/tN3wHbnxBjKzXax32y2O/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=1D1biE7-bUWyONY-bhbL26h3G4w=
-oh1213_sd01_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/2O7n9un5Jcyu15RUWmbf/7ZUUmbGnn3be8NpgDxBN/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=ODP0dannEvzvGkB6aHoePhnF29k=
-oh1213_sd01_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/FYYZB2pjY5Jndzu2GsBT/LnbVHopCeLTeDksn8nDa/content.mp3?Expires=1796886000&KeyName=assets-cdn-key-1&Signature=WPyTTnOaHwEUk2_Iyh5zGu8ZJdI=
+v1213_pr3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
+v1213_pr2_330.json https://tcgcsv.com/tcgplayer/2/330/prices
+v1213_pr71_24348.json https://tcgcsv.com/tcgplayer/71/24348/prices
+v1213_lastupd.txt https://tcgcsv.com/last-updated.txt
+v1213_246756.jpg https://tcgplayer-cdn.tcgplayer.com/product/246756_in_1000x1000.jpg
+v1213_246696.jpg https://tcgplayer-cdn.tcgplayer.com/product/246696_in_1000x1000.jpg
+v1213_21954.jpg https://tcgplayer-cdn.tcgplayer.com/product/21954_in_1000x1000.jpg
+v1213_22149.jpg https://tcgplayer-cdn.tcgplayer.com/product/22149_in_1000x1000.jpg
+v1213_651108.jpg https://tcgplayer-cdn.tcgplayer.com/product/651108_in_1000x1000.jpg
+v1213_651119.jpg https://tcgplayer-cdn.tcgplayer.com/product/651119_in_1000x1000.jpg
