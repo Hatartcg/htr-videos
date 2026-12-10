@@ -137,3 +137,7 @@ Format: date | game | item
 2026-12-10 | Prices | HOOK (ep41): 1999 Japanese 64 Mario Stadium Best Photo Contest Squirtle CGC 9 sold $2,440,000 (incl. premium) at Goldin Fall TCG Elite Auction, completed Nov 29/30, 2026 (ICv2 Nov 30 + Polkastarter Nov 30 quoting Goldin lot)
 2026-12-10 | Pokémon | Card = a player's Pokémon Snap photo (1999) that won a contest in Japan; 15 cards printed of each winning photo, given to the winners (Heritage lot description + Polkastarter)
 2026-12-10 | Tips | Check the price of odd-looking old Japanese cards before selling
+2026-12-13 | Prices | HOOK (ep42): 2015 Pokémon Art Academy Competition "Xime" Pikachu PSA 10 sold $4,026,000 (incl. 22% premium; $3.3M bid) at Goldin's Fall Goldin 100, closed Dec 6, 2026 (CardWire Dec 7 + Auction Report Dec 7 + GeekNative Dec 8)
+2026-12-13 | Pokémon | Art Academy = Pokémon fan-art contest (2015); winning drawings printed as cards, 100 copies per winning drawing; PSA 10 pop 4 (TheGamer + CardWire/Goldin lot)
+2026-12-13 | Prices | Fall Goldin 100 total ≈ $30M (CardWire $29.58M + GeekNative)
+2026-12-13 | Tips | Check the graded population (how many copies have the same grade) before buying a slab — fewer = higher price
