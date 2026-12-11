@@ -1,5 +1,5 @@
 {
- "source": "سعر السوق في TCGplayer · 9 ديسمبر 2026",
+ "source": "سعر السوق في TCGplayer · 10 ديسمبر 2026",
  "tease": "تابعنا عشان التحدي الجاي!",
  "no_reveal": true,
  "static_intro": true,
@@ -22,8 +22,8 @@
     "img": "/home/claude/htr-videos/fetch/v1213_246696.jpg",
     "name": "LEAFEON VMAX",
     "set": "Evolving Skies · Alt Art",
-    "price": "$348",
-    "p": 347.68
+    "price": "$345",
+    "p": 344.79
    }
   },
   {
@@ -33,8 +33,8 @@
     "img": "/home/claude/htr-videos/fetch/v1213_21954.jpg",
     "name": "EXODIA",
     "set": "The Forbidden One · LOB 1st",
-    "price": "$673",
-    "p": 673.33
+    "price": "$1,369",
+    "p": 1369.0
    },
    "b": {
     "img": "/home/claude/htr-videos/fetch/v1213_22150.jpg",
@@ -51,15 +51,15 @@
     "img": "/home/claude/htr-videos/fetch/v1213_651108.jpg",
     "name": "SCAR",
     "set": "Finally King · Enchanted",
-    "price": "$382",
-    "p": 381.73
+    "price": "$389",
+    "p": 389.43
    },
    "b": {
     "img": "/home/claude/htr-videos/fetch/v1213_651119.jpg",
     "name": "DUMBO",
     "set": "Ninth Wonder of the Universe · Enchanted",
-    "price": "$518",
-    "p": 517.55
+    "price": "$473",
+    "p": 472.84
    }
   }
  ],

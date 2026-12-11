@@ -1,5 +1,5 @@
 {
- "file": "vs_p.mp4",
+ "file": "vs_p2.mp4",
  "brand": "HTR",
  "platform": "instagram",
  "duration": 36.0,
@@ -312,9 +312,9 @@
   "ث 35: لقطة طويلة بدون قطع (5 ث)، صمت"
  ],
  "hook_features": {
-  "mot_0_1": 0.614,
-  "mot_1_3": 0.614,
-  "mot_rest": 2.313,
+  "mot_0_1": 0.616,
+  "mot_1_3": 0.615,
+  "mot_rest": 2.319,
   "cuts_0_3": 0.0,
   "first_cut": 4.0,
   "cps": 0.472,
