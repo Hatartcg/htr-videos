@@ -170,6 +170,38 @@ def speech_checks(words, brand, kind):
         issues.append((0, "major", f"الصوت يبدأ متأخر ({words[0]['s']:.1f}ث) — لازم ≤ 1ث"))
     return issues
 
+def zoom_checks(p):
+    """Owner lesson (11 Dec 2026, «الزوم ان واوت ... كأنها مهتزة»): hard punch-ins/outs and in-out
+    zoom reversals read as shaky. Zoom must be eased + sub-pixel, or a motivated cut instead."""
+    import cv2
+    f = frames(p, fps=25, w=180, h=320).astype(np.float32)
+    if len(f) < 3:
+        return []
+    ys, xs = np.mgrid[0:320, 0:180].astype(np.float32)
+    X = np.stack([(xs - 90).ravel(), (ys - 160).ravel()], 1)
+    sc = []
+    for i in range(len(f) - 1):
+        fl = cv2.calcOpticalFlowFarneback(f[i], f[i + 1], None, 0.5, 3, 15, 3, 5, 1.2, 0)
+        u = fl.reshape(-1, 2); u = u - u.mean(0)
+        s_ = float((u * X).sum() / (X ** 2).sum())   # relative scale change per frame
+        if np.abs(f[i + 1] - f[i]).mean() > 18:
+            # big change: a real cut (flow doesn't fit a zoom) or a hard punch (same shot, scaled)
+            r = np.linalg.norm(u - s_ * X) / (np.linalg.norm(u) + 1e-6)
+            if r > 0.82:
+                sc.append(0.0); continue
+        sc.append(s_)
+    sc = np.array(sc)
+    out, punches = [], [i for i, v in enumerate(sc) if abs(v) > 0.025]
+    for i in punches:
+        out.append((int((i + 1) / 25), "major", f"زوم قافز/مهتز ({sc[i]:+.1%} بفريم واحد) — خله زوم ناعم متدرّج أو قطع له سبب"))
+    sm = np.convolve(sc, np.ones(5) / 5, "same")
+    flips = [i for i in range(1, len(sm)) if sm[i - 1] * sm[i] < 0 and max(abs(sm[i - 1]), abs(sm[i])) > 0.004]
+    for i in flips[:5]:
+        out.append((int(i / 25), "major", "زوم داخل ثم طالع بسرعة (in/out) — يبان مهتز"))
+    if len(punches) + len(flips) >= 3:
+        out.append((-1, "critical", f"الزوم مهتز بأكثر من مكان ({len(punches)} قفزة، {len(flips)} رجعة) — درس هادي ١١ ديسمبر"))
+    return out
+
 # ---------- main ----------
 LEN = {"htr": (20, 35), "otaku": (10, 20)}
 
@@ -256,6 +288,7 @@ def main():
         issues += speech_checks(words, a.brand, a.kind)
     else:
         issues.append((-1, "critical", "ما فيه فحص نطق (ASR) — شغّل fetch/asr وأعد الفحص بـ --words"))
+    issues += zoom_checks(a.video)
     if not a.no_ocr:
         issues += ocr_checks(a.video, dur)
 
