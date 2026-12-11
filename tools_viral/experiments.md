@@ -378,3 +378,24 @@ Walk-forward HTR IG, n=76 (FLY_P 0.4):
 SHIPPED (not a rule): the hour reason line now counts its evidence from past rows (it said a fixed «1 of 25 / 7 of 17» from 15 Nov; today «4 of 40 / 17 of 36»); live_accuracy.py now prints the slot evidence.
 Slot evidence: before 12:00 16 reels (15 at 04–10 h: 10 news, 3 songs, opening, promo, arrival; + the 00:46 fight), median 260, 0 flew, best 856 (news 21 Oct). 12–18 h: 24, median 367, 4 flew. 18 h+: 36, median 524, 17 flew. No play-along challenge has ever been posted in the morning — the morning cap is proven for news/songs only.
 Otaku IG n=44: 100% / 0 of 0 / FA 0 — meaningless (no flyers, no new data).
+
+## 2026-12-11 — reel-coach (v21 kept; no new rule; data + live-report fix)
+Metricool pull 11 Dec 19:20 UTC (IGRE02 is UTC, +3 h). Metricool account limit: the 10 Dec 18:30 + 20:30 reels failed (ERROR, never posted); the 11 Dec 18:30 vault + 20:30 lab DID publish (< 24 h, next run).
+New HTR IG row (~33 h): Squirtle news «كرت سكويرتل واحد انباع بـ $2,440,000 😳 وما ينطلع من أي باكت!» 10 Dec 13:04 -> 176 views, 3-s 29.9%, reach 134, 0 sends, 0 saves. No reel-checks doc (posted without a check); heads-up 7 Dec said 9% -> right.
+Updates (10 rows): vs 1 Dec 9,303 · guess 2 Dec 2,678 · vs 4 Dec 1,709 · top10 2 Dec 1,697 · sealed-box news 6 Dec 1,513 · news_ep36 736 · race top5 342 · song #2 244 · PSA bulk news 219 · news_ep35 235.
+Otaku Haven: brand 7513169 is BACK in Metricool (getBrandSettings + reels). Added 6 OH rows (2–4 Dec; best: SD-01 guess-the-seconds 422 views, 3-s 52.1%) and final views for 2 rows of 1 Dec. No OH reel after 4 Dec. OH n=50: 0 flyers -> its 100% still means nothing.
+
+Live (saved % before posting, since 11 Nov): 18 checked · 88.9% · 10/11 flyers · FA 1 · 14 posted without a check. Gate 70%: 11 checked reels scored 70%+, 1 did not fly (race top5 87% -> 342).
+
+Walk-forward HTR IG, n=77 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 | 98.7% | 21/21 | 1 | (only miss: market 4 Nov) |
+| A platform (wired the 3-s hold of past rows): mean 3-s of last 1/2/3 reels (account or same format) < 45/50/55% -> x0.7/x0.8 | 89.6–97.4% | 13–20/21 | 0–1 | REJECTED — every setting loses flyers (a flop before a flyer is normal here) |
+| B platform (sends): caption without a send trigger x0.7 / x0.85 | 89.6 / 93.5% | 13 / 17 | 0 / 1 | REJECTED — and the trigger is only written in notes since late Nov (10 rows, 3 weeks): confounded with time |
+| B2 challenge WITH a send trigger floor 0.5 / 0.6 | 98.7% | 21/21 | 1 | no change — no ship |
+SHIPPED (not a rule): live_accuracy.py now prints the makers' 70% gate (how many checked reels scored 70%+ and how many of those did not fly); 1 new + 10 updated HTR rows; 6 new + 2 updated OH rows.
+Observation (1 row, not a rule): the extreme-number floor ($3M+ -> 50%) lifts a reel over the hour cap, but it rests on ONE reel ($5M Pikachu, 8 Nov, 13:00) and no extreme reel was ever posted before 12:00. The 13 Dec 10:00 news (Pikachu fan art $4,026,000, no reel-checks doc) scores 50% only through that floor. Record its result before touching the rule.
+Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 36 · median 524 · 17 flew.
+Platform basis for A/B: Instagram ranks Reels on watch-through, sends per reach and likes per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
+Meta ads: not reachable read-only this run — skipped. vidIQ: balance 0 until 17 Dec — no platform refs.

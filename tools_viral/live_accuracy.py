@@ -14,7 +14,7 @@ def live(profile_path, since=None):
     P = json.load(open(profile_path, encoding="utf-8"))
     hp = P["history"] if os.path.isabs(P["history"]) else os.path.join(os.path.dirname(os.path.abspath(profile_path)), P["history"])
     fv, fp = P.get("fly_views", 1000), P.get("rules", {}).get("fly_p", 0.4) * 100
-    ok = c = f = fa = n = unchecked = 0
+    ok = c = f = fa = n = unchecked = g70 = g70_flop = 0
     wrong = []
     for r in csv.DictReader(open(hp, encoding="utf-8")):
         if since and r["date"] < since:
@@ -25,11 +25,12 @@ def live(profile_path, since=None):
             unchecked += 1
             continue
         p = int(m.group(1)); fly = int(float(r["views"] or 0)) >= fv; pf = p >= fp
+        g70 += p >= 70; g70_flop += p >= 70 and not fly  # the makers' 70% gate
         n += 1; ok += pf == fly; f += fly; c += pf and fly; fa += pf and not fly
         if pf != fly:
             wrong.append(f"{r['date']} {r['series']} {p}% -> {r['views']}")
     return {"n": n, "accuracy": ok / max(1, n), "caught": c, "flyers": f, "false_alarms": fa,
-            "unchecked": unchecked, "wrong": wrong}
+            "unchecked": unchecked, "wrong": wrong, "gate70": g70, "gate70_flop": g70_flop}
 
 
 def slots(profile_path):
@@ -55,6 +56,7 @@ if __name__ == "__main__":
     R = live(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
     print(f"live: {R['n']} checked reels · accuracy {R['accuracy']:.1%} · flyers caught {R['caught']}/{R['flyers']} · "
           f"false alarms {R['false_alarms']} · posted without a check {R['unchecked']}")
+    print(f"gate 70%: {R['gate70']} checked reels scored 70%+ · {R['gate70_flop']} of them did not fly")
     for w in R["wrong"]:
         print("  wrong:", w)
     for line in slots(sys.argv[1]):
