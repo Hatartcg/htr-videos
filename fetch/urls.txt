@@ -1,4 +1,1 @@
-v1213r_pr3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
-v1213r_pr2_330.json https://tcgcsv.com/tcgplayer/2/330/prices
-v1213r_pr71_24348.json https://tcgcsv.com/tcgplayer/71/24348/prices
-v1213r_lastupd.txt https://tcgcsv.com/last-updated.txt
+salltak_vo_1211.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/tl4LoyfTl5mGRA0VwZOS/oqElf9dxjwjc9U12IchQ/content.mp3?Expires=1796994000&KeyName=assets-cdn-key-1&Signature=w2eNv5vI5JZ2K_xa1KBbdOqAdRM=
