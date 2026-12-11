@@ -1,3 +1,3 @@
-Fri Dec 11 10:40:45 UTC 2026
+Fri Dec 11 11:16:39 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-salltak_vo_olaya4.mp3 FAIL match 0.91 cps 10.7 unclear [('اول', np.float64(0.76)), ('اخر', np.float64(0.57)), ('سكوير', np.float64(0.71)), ('لي', np.float64(0.56))] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'اخر'}, {'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}, {'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}]
+salltak_vo_htr5.mp3 FAIL match 0.91 cps 10.7 unclear [('اول', np.float64(0.73)), ('اخر', np.float64(0.69)), ('سكوير', np.float64(0.71)), ('لي', np.float64(0.62))] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'اخر'}, {'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}, {'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}]
