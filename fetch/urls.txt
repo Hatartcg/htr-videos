@@ -1,1 +1,4 @@
-st1213_cta.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/jtdnK35ImbRmDqRjm4A5/CG0cHCdLe02v15yuhyFv/content.mp3?Expires=1796889600&KeyName=assets-cdn-key-1&Signature=etDm3NfohCX81yChhKIqD_3XXDk=
+v1213r_pr3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
+v1213r_pr2_330.json https://tcgcsv.com/tcgplayer/2/330/prices
+v1213r_pr71_24348.json https://tcgcsv.com/tcgplayer/71/24348/prices
+v1213r_lastupd.txt https://tcgcsv.com/last-updated.txt
