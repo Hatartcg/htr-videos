@@ -1,0 +1,24 @@
+{
+ "file": "salltak_v10_tabi.mp3",
+ "words": [
+  {
+   "w": "وتابع",
+   "s": 0.0,
+   "e": 0.58,
+   "p": 0.89
+  }
+ ],
+ "heard": "وتابع",
+ "unclear": [],
+ "banned": [],
+ "chars_per_sec": 8.6,
+ "match": 0.5,
+ "diff": [
+  {
+   "op": "delete",
+   "expected": "هتر عشان",
+   "heard": ""
+  }
+ ],
+ "verdict": "FAIL"
+}
