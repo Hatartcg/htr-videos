@@ -399,3 +399,25 @@ Observation (1 row, not a rule): the extreme-number floor ($3M+ -> 50%) lifts a 
 Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 36 · median 524 · 17 flew.
 Platform basis for A/B: Instagram ranks Reels on watch-through, sends per reach and likes per reach (https://about.instagram.com/blog/announcements/instagram-ranking-explained).
 Meta ads: not reachable read-only this run — skipped. vidIQ: balance 0 until 17 Dec — no platform refs.
+
+## 2026-12-12 — reel-coach (v21 kept; no new rule; 2 new rows + live report defaults to 30 days)
+Metricool pull 12 Dec 19:20 UTC (IGRE02 is UTC, +3 h). The 12 Dec 18:30 top10 chart + 20:30 sealed rocket published (< 24 h, next run).
+New HTR IG rows (prelim 24h):
+- vault guess 11 Dec 18:35 «تقدر تفتح الخزنة؟» (Hadi's face on CAM 01) -> 1,273 at ~28 h, 3-s 55.0%, reach 1,051, 0 sends, 0 saves; reel-check 82% -> RIGHT (flew).
+- HTR LAB myth/fact 11 Dec 20:31 «إذا جاب جولدن دون ما بيكون فيه مانجا؟» -> 320 at ~26 h, 3-s 49.6%, reach 254, 1 send; reel-check 71% -> WRONG so far (2 h after the vault, One Piece myth, not a price game).
+Updates (11 rows): vs 1 Dec 9,385 · guess 2 Dec 2,682 · vs 4 Dec 1,713 · top10 2 Dec 1,699 · sealed-box news 6 Dec 1,516 · news_ep36 739 · race top5 345 · song #2 248 · PSA bulk 223 · news_ep35 235 · Squirtle 10 Dec 196 (final, did not fly).
+OH: 1 new row (ST-30 Luffy & Ace 36% discount, 11 Dec 18:07, 42 views, 3-s 31.6%) — first OH reel in 7 days. OH n=51, 0 flyers: its 100% means nothing.
+
+Walk-forward HTR IG, n=79 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 | 97.5% | 22/22 | 2 | FA market 4 Nov (0.56), HTR LAB 11 Dec (0.71 = plain challenge format rate 17/24) |
+| A new_series_prior only for price-guess series (other new series 0.2/0.3/0.35/none) | 97.5% | 22/22 | 2 | no change — the lab's 71% is the format rate, not the prior; rejected |
+| B platform: 2nd reel the same evening (<= 2/3/4 h after another) x0.5/0.7/0.85 | 96.2–97.5% | 21–22/22 | 2 | rejected — x0.5 at 3–4 h loses top10 26 Nov (3 h after top5, flew); every other setting no change. Same-evening pairs on record: 26 Nov, 1 Dec, 2 Dec both reels flew; only 11 Dec failed |
+| C cap 0.35 on a NEW play-along that is not a price game | 98.7% | 22/22 | 1 | NOT SHIPPED — fails the three-reel test: fight 30 Oct and elevator 31 Oct turned out to be price games (scripts in git 2a96200d), so the only non-price first episode is the lab (1 reel), and the stream last-pack hit/no-hit game (28 Nov, 1,502) was non-price and flew |
+Observation (1 reel, not a rule): HTR LAB myth/fact flopped as the 2nd play-along of the evening. 13 Dec has the same shape: higher-lower 18:30 then the stream POV call 20:30 (non-price, new series, check 71%). Record its result before any rule.
+SHIPPED (not a rule): live_accuracy.py now uses the last 30 days by default ("all" for every row) and prints the window.
+Live (saved % before posting, since 12 Nov): 20 checked · 85.0% (17/20) · 11/12 flyers · FA 2 · 14 posted without a check. Gate 70%: 13 scored 70%+, 2 did not fly (race top5 87% -> 345; HTR LAB 71% -> 320 prelim).
+Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 38 · median 524 · 18 flew.
+13 Dec 10:00 news (Pikachu fan art $4,026,000) is scheduled with no reel-checks doc; v21 gives it 50% only through the $3M+ floor, which rests on one reel ($5M Pikachu, 8 Nov, 13:00) and no extreme reel was ever posted before 12:00.
+Meta ads: not reachable read-only — skipped. vidIQ: balance 0 until 17 Dec — no platform refs.

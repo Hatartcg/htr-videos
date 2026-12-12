@@ -53,7 +53,11 @@ def slots(profile_path):
 
 
 if __name__ == "__main__":
-    R = live(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    import datetime as _dt
+    # 12 Dec 2026: the owner's report counts the LAST 30 DAYS by default (pass a date to change it, "all" for everything)
+    since = sys.argv[2] if len(sys.argv) > 2 else (_dt.date.today() - _dt.timedelta(days=30)).isoformat()
+    R = live(sys.argv[1], None if since == "all" else since)
+    print(f"window: {'all rows' if since == 'all' else 'posted since ' + since}")
     print(f"live: {R['n']} checked reels · accuracy {R['accuracy']:.1%} · flyers caught {R['caught']}/{R['flyers']} · "
           f"false alarms {R['false_alarms']} · posted without a check {R['unchecked']}")
     print(f"gate 70%: {R['gate70']} checked reels scored 70%+ · {R['gate70_flop']} of them did not fly")
