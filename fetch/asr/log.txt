@@ -1,7 +1,8 @@
-Fri Dec 11 13:32:15 UTC 2026
+Sat Dec 12 19:20:22 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-salltak_v11_full.mp3 FAIL match 0.91 cps 10.9 unclear [('اول', np.float64(0.73)), ('اخر', np.float64(0.72)), ('سكوير', np.float64(0.72)), ('لي', np.float64(0.63)), ('عشان', np.float64(0.76))] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'اخر'}, {'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}, {'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}]
-salltak_v13_tail.mp3 FAIL match 0.88 cps 11.4 unclear [('وقل', np.float64(0.74)), ('لي', np.float64(0.79)), ('وش', np.float64(0.59)), ('تبهوا', np.float64(0.71)), ('واحفظ', np.float64(0.67))] banned [] diff [{'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}, {'op': 'replace', 'expected': 'اكتبه', 'heard': 'تبهوه'}]
-salltak_v13_full.mp3 FAIL match 0.92 cps 10.6 unclear [('اول', np.float64(0.75)), ('اخر', np.float64(0.52)), ('سكوير', np.float64(0.74)), ('لي', np.float64(0.54)), ('تبهوا', np.float64(0.77))] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'هاتر'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'اخر'}, {'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}, {'op': 'replace', 'expected': 'اكتبه', 'heard': 'تبهوه'}]
-salltak_v13b_tail.mp3 FAIL match 0.94 cps 11.3 unclear [('وقل', np.float64(0.73)), ('وش', np.float64(0.61))] banned [] diff [{'op': 'replace', 'expected': 'وقول', 'heard': 'وقل'}]
-salltak_v13b_line.mp3 PASS match 1.0 cps 10.1 unclear [] banned [] diff []
+p200_L1.mp3 PASS match 0.9 cps 8.4 unclear [] banned [] diff [{'op': 'replace', 'expected': 'ميتين', 'heard': '200'}]
+p200_L2.mp3 FAIL match 0.75 cps 7.6 unclear [('مائة', np.float64(0.59))] banned [] diff [{'op': 'replace', 'expected': 'ميه', 'heard': 'مايه'}, {'op': 'replace', 'expected': 'ستين', 'heard': 'ستون'}, {'op': 'replace', 'expected': 'وعشرين', 'heard': 'وعشرون'}]
+p200_L3.mp3 FAIL match 0.56 cps 6.0 unclear [('ب140', np.float64(0.76)), ('ل200', np.float64(0.42))] banned [] diff [{'op': 'replace', 'expected': 'بميه واربعين', 'heard': 'ب140'}, {'op': 'replace', 'expected': 'ميه وسبعين', 'heard': '170'}, {'op': 'replace', 'expected': 'الميتين', 'heard': 'ل200'}]
+p200_L4.mp3 PASS match 1.0 cps 9.1 unclear [] banned [] diff []
+p200_L5.mp3 PASS match 1.0 cps 9.8 unclear [] banned [] diff []
+p200_L6.mp3 PASS match 1.0 cps 7.1 unclear [] banned [] diff []
