@@ -1,6 +1,2 @@
-ep43_icv2a.jpg https://icv2.com/images/article_thumbs/650x650_c9dc0810b12b4f53c9ffd332e3633244ed1a99cb9183e07257b8631b.jpg
-ep43_icv2b.jpg https://icv2.com/images/article_thumbs/650x650_b2cd5ac3e912b261f60bcef5eb8023e9ed0bab42a9e4b33af6a9fa3f.jpg
-ep43_icv2c.jpg https://icv2.com/images/article_thumbs/650x650_ed3b012d0fa814b53263e8f1df4c78c0100dbfed9139a59fe48021ec.jpg
-ep43_si_tag.jpg https://images2.minutemediacdn.com/image/upload/images/voltaxMediaLibrary/mmsport/si_collects/01kp11e5vhs7nxm23g1r.jpg
-ep43_si_psa.jpg https://images2.minutemediacdn.com/image/upload/images/voltaxMediaLibrary/mmsport/si_collects/01kncaypnvgjqvbwp5kh.jpg
-ep43_goldin.html https://goldin.co/item/1998-pokemon-japanese-corocoro-comics-prize-promo-holo-pokemon-illustrg0gi6
+vo1214_all.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/U6HPs6IHHNYazmbr8LSO/Hcla02AHHOQu6rszuHtR/content.mp3?Expires=1797141600&KeyName=assets-cdn-key-1&Signature=KRTyH_q-MXiJ3A0Y0Kh72yfd7zs=
+t5i_pika.webp https://cdn.prod.website-files.com/69d4d6e98d9aefcfbc9dba56/6af6f20ab2c102f5c4aaac7f_6af6f1a9aad4fe191f2170b7_pikachu-ilustrador-subasta-goldin_ASSET_1_HERO.webp
