@@ -421,3 +421,28 @@ Live (saved % before posting, since 12 Nov): 20 checked · 85.0% (17/20) · 11/1
 Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 38 · median 524 · 18 flew.
 13 Dec 10:00 news (Pikachu fan art $4,026,000) is scheduled with no reel-checks doc; v21 gives it 50% only through the $3M+ floor, which rests on one reel ($5M Pikachu, 8 Nov, 13:00) and no extreme reel was ever posted before 12:00.
 Meta ads: not reachable read-only — skipped. vidIQ: balance 0 until 17 Dec — no platform refs.
+
+## 2026-12-13 — reel-coach (v21 kept; no new rule; 2 HTR + 2 OH rows, 6 platform refs)
+Metricool pull 13 Dec 19:15 UTC (IGRE02 is UTC, +3 h). Today's 10:00 Pikachu fan-art news, 18:30 higher-lower and 20:30 stream call published (< 24 h, next run). Trial Reels 13 Dec: 9 of 10 PUBLISHED (22:30 still pending at pull time), all < 24 h — no stats yet.
+New HTR IG rows (prelim 24h):
+- top10 chart 12 Dec 18:32 «$2,500?» + Hadi face (Magnificent Maestros) -> 480 at ~28 h, 3-s 57.1%, reach 381, 0 sends, 3 saves; reel-check 88% -> WRONG so far.
+- sealed rocket 12 Dec 20:31 «لو اشتريتها بـ 144 دولار؟» -> 425 at ~26 h, 3-s 60.5%, reach 316, 0 sends, 1 save; reel-check 81% -> WRONG so far.
+Updates: HTR LAB 11 Dec 320 -> 763 (day 2, still < 1,000) · vault 1,355 · vs 1 Dec 9,485 · guess 2 Dec 2,685 · others final.
+OH: 2 new rows (pixel leader guess 12 Dec 12:07 122 views 3-s 30.2%; ST-33 Kuzan promo 18:07 42 views); ST-30 108 final. OH n=53, 0 flyers: its 100% means nothing.
+
+Walk-forward HTR IG, n=81 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 | 95.1% | 22/22 | 4 | FA market 4 Nov, HTR LAB 11 Dec, top10 chart 12 Dec, sealed rocket 12 Dec |
+| A platform (sends need a fresh audience): 2nd reel of the evening <= 2 h after another x0.5 | 97.5% | 22/22 | 2 | NOT SHIPPED — fails the three-reel test: it moves only HTR LAB 11 Dec + sealed rocket 12 Dec (2 reels, ONE week). Re-test when the 13 Dec stream call (20:30, 2 h after higher-lower) is final |
+| A2 same at <= 3 h x0.5 | 95.1% | 20/22 | 2 | rejected — loses vs 24 Nov + top10 26 Nov (3 h gaps flew) |
+| A3 <= 2/3 h x0.7 | 95.1% | 22/22 | 4 | no change |
+| B platform (account momentum by views): median views of last 2/3/5 reels < 500/700 -> x0.6/0.8 | 84.0–92.6% | 13–20/22 | 3–4 | REJECTED — every setting loses flyers |
+| weekday look (evening reels): Sat 2/7, Sun 2/7, Thu 5/8, Fri 4/6 | — | — | — | not tested as a rule (small cells) |
+Observation (2 reels, not a rule): both 12 Dec reels began as motion-only renders (first_render 18–20%) and were lifted to 81–88% by adding a real window/face; both flopped with flyer-level 3-s (57–61%) but reach 316–381. A bolted-on real inset may not count as "real footage". Needs a third reel and a column before testing.
+Observation: the 2 h same-evening gap (18:30 + 20:30 schedule) — pairs at 3 h (26 Nov, 1 Dec, 2 Dec) both flew; pairs at 2 h (11 Dec, 12 Dec) the 2nd flopped.
+SHIPPED (not a rule): 2 new + 12 updated HTR rows; 2 new + 1 updated OH rows (OH series oh_guess -> ohguess label fix); 6 platform reference rows (vidIQ, balance 2,050).
+Platform refs (Instagram TCG outliers last 30 days): 6 of 6 are real footage, 4 of 6 open on a person/hand with a number or a POV line; none is a motion graphic.
+Live (saved % before posting, last 30 days): 22 checked · 77.3% (17/22) · 11/12 flyers · FA 4 · 12 posted without a check. Gate 70%: 15 scored 70%+, 4 did not fly.
+Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 40 · median 547 · 18 flew.
+Meta ads: not reachable read-only — skipped. Otaku Haven: connected again (brand 7513169 returns reels).
