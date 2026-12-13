@@ -1,2 +1,2 @@
-vo1214_all.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/U6HPs6IHHNYazmbr8LSO/Hcla02AHHOQu6rszuHtR/content.mp3?Expires=1797141600&KeyName=assets-cdn-key-1&Signature=KRTyH_q-MXiJ3A0Y0Kh72yfd7zs=
-t5i_pika.webp https://cdn.prod.website-files.com/69d4d6e98d9aefcfbc9dba56/6af6f20ab2c102f5c4aaac7f_6af6f1a9aad4fe191f2170b7_pikachu-ilustrador-subasta-goldin_ASSET_1_HERO.webp
+ep43_lot.jpg https://d2tt46f3mh26nl.cloudfront.net/1c4bbe37-fc06-4aed-b409-c5d231312c64@1x
+ep43_lot2.jpg https://d2tt46f3mh26nl.cloudfront.net/1c4bbe37-fc06-4aed-b409-c5d231312c64@2x
