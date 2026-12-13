@@ -141,3 +141,6 @@ Format: date | game | item
 2026-12-13 | Pokémon | Art Academy = Pokémon fan-art contest (2015); winning drawings printed as cards, 100 copies per winning drawing; PSA 10 pop 4 (TheGamer + CardWire/Goldin lot)
 2026-12-13 | Prices | Fall Goldin 100 total ≈ $30M (CardWire $29.58M + GeekNative)
 2026-12-13 | Tips | Check the graded population (how many copies have the same grade) before buying a slab — fewer = higher price
+2026-12-14 | Prices | HOOK (ep43): 1998 Japanese CoroCoro Comics Prize Illustrator Pikachu TAG 8 — "nearly 4x in under 8 months": $488,000 at Goldin April 2026 (SI Apr 12 + Polkastarter) -> $1,830,012 incl. premium, 45 bids, Goldin Fall TCG Elite closed Nov 29/30, 2026 (Polkastarter Nov 30 + ICv2 Nov 30)
+2026-12-14 | Pokémon | Pikachu Illustrator was released only as a prize in a 1998 CoroCoro Comics illustration contest (Polkastarter citing Guinness + TAG label); this copy TAG 8 = not the top grade
+2026-12-14 | Tips | Before buying a rare card, check the last sale of the same card in the same grade
