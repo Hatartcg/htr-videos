@@ -1,2 +1,1 @@
-ep43_lot.jpg https://d2tt46f3mh26nl.cloudfront.net/1c4bbe37-fc06-4aed-b409-c5d231312c64@1x
-ep43_lot2.jpg https://d2tt46f3mh26nl.cloudfront.net/1c4bbe37-fc06-4aed-b409-c5d231312c64@2x
+ep43_hook.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/dDd8UynnH4XRvjdUHik5/k39wWwQVM0hRMcgGCNSm/content.mp3?Expires=1797145200&KeyName=assets-cdn-key-1&Signature=_p24fp0RQufWNoAkHTACkE65wsY=
