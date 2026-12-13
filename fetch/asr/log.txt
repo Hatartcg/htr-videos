@@ -1,5 +1,3 @@
-Sun Dec 13 09:54:12 UTC 2026
+Sun Dec 13 13:29:35 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-ol13_F.mp3 PASS match 1.0 cps 10.9 unclear [] banned [] diff []
-ol13_J.mp3 PASS match 1.0 cps 11.6 unclear [] banned [] diff []
-ol13_K.mp3 PASS match 1.0 cps 9.6 unclear [] banned [] diff []
+miro_school.mp3 FAIL match None cps 10.1 unclear [('إنها', np.float64(0.72)), ('K', np.float64(0.48)), ('plus', np.float64(0.61)), ('برا', np.float64(0.78))] banned [] diff None
