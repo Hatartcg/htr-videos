@@ -1,0 +1,61 @@
+{
+ "file": "vo1214_30th.mp3",
+ "words": [
+  {
+   "w": "New",
+   "s": 0.0,
+   "e": 0.32,
+   "p": 0.33
+  },
+  {
+   "w": "Minas",
+   "s": 0.32,
+   "e": 0.6,
+   "p": 0.26
+  },
+  {
+   "w": "Tirathian",
+   "s": 0.6,
+   "e": 1.02,
+   "p": 0.49
+  },
+  {
+   "w": "Celebration",
+   "s": 1.02,
+   "e": 1.68,
+   "p": 0.82
+  }
+ ],
+ "heard": "New Minas Tirathian Celebration",
+ "unclear": [
+  {
+   "w": "New",
+   "s": 0.0,
+   "e": 0.32,
+   "p": 0.33
+  },
+  {
+   "w": "Minas",
+   "s": 0.32,
+   "e": 0.6,
+   "p": 0.26
+  },
+  {
+   "w": "Tirathian",
+   "s": 0.6,
+   "e": 1.02,
+   "p": 0.49
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 16.7,
+ "match": 0.25,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "Mew from thirtieth",
+   "heard": "New Minas Tirathian"
+  }
+ ],
+ "verdict": "FAIL"
+}
