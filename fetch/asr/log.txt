@@ -1,5 +1,5 @@
-Sun Dec 13 09:46:34 UTC 2026
+Sun Dec 13 09:54:12 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-ol13_A.mp3 FAIL match 0.78 cps 12.0 unclear [('أبطر', np.float64(0.75))] banned [] diff [{'op': 'replace', 'expected': 'معرضنه', 'heard': 'معرقنه'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'ابطر'}]
-ol13_B.mp3 PASS match 1.0 cps 11.8 unclear [] banned [] diff []
-ol13_E.mp3 PASS match 0.86 cps 11.0 unclear [('دلعليا', np.float64(0.64))] banned [] diff [{'op': 'replace', 'expected': 'بالعليه', 'heard': 'دلعليه'}]
+ol13_F.mp3 PASS match 1.0 cps 10.9 unclear [] banned [] diff []
+ol13_J.mp3 PASS match 1.0 cps 11.6 unclear [] banned [] diff []
+ol13_K.mp3 PASS match 1.0 cps 9.6 unclear [] banned [] diff []
