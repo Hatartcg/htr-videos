@@ -446,3 +446,29 @@ Platform refs (Instagram TCG outliers last 30 days): 6 of 6 are real footage, 4 
 Live (saved % before posting, last 30 days): 22 checked · 77.3% (17/22) · 11/12 flyers · FA 4 · 12 posted without a check. Gate 70%: 15 scored 70%+, 4 did not fly.
 Slot evidence: before 12:00 16 reels · median 260 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 40 · median 547 · 18 flew.
 Meta ads: not reachable read-only — skipped. Otaku Haven: connected again (brand 7513169 returns reels).
+
+## 2026-12-14 — reel-coach (v21 kept; no new rule; 3 HTR + 1 OH rows, 12 updates, 6 platform refs, first Trial Reel read)
+Metricool pull 14 Dec 19:20 UTC (IGRE02 is UTC, +3 h). 14 Dec reels (10:00 ep43, trial batch from 15:45) are < 24 h — next run. vs_2026-12-13 (21:00) never posted (still pending owner approval).
+New HTR IG rows (prelim 24h):
+- news 13 Dec 10:04 «رسمة معجب لبيكاتشو انباعت بـ $4,026,000» -> 224, 3-s 59.8%, reach 176, 0 sends; NO reel-checks doc; v21 50% (only via the $3M+ floor) -> WRONG.
+- higher-lower 13 Dec 18:32 (new series, $879 + Hadi face) -> 2,091, 3-s 69.1%, reach 1,610, 3 sends; reel-check 71% -> RIGHT.
+- stream call 13 Dec 20:33 (non-price stream story) -> 565, 3-s 57.9%, reach 449, 0 sends; reel-check 71% -> WRONG so far.
+Updates: top10 chart 12 Dec 480 -> 1,344 and sealed rocket 12 Dec 425 -> 1,528 FLEW on day 2 (both checks RIGHT after all; both 24-h reads were wrong). HTR LAB 11 Dec 794 (final-ish, did not fly).
+OH: 1 new row (weekend pick-3 promo 13 Dec 12:06, 83 views, 3-s 30.4%); Kuzan 42 -> 108. OH n=54, 0 flyers: its 100% means nothing. SD-01 13 Dec 18:07 (11 views) is < 24 h.
+
+Walk-forward HTR IG, n=84 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 | 95.2% | 25/25 | 4 | FA market 4 Nov, HTR LAB 11 Dec, news 13 Dec ($4M fan art 10:04), stream call 13 Dec |
+| A extreme $ floor only at 12:00+ | 96.4% | 25/25 | 3 | NOT SHIPPED — moves ONE reel (13 Dec fan-art news); no other extreme number was ever posted before 12:00. Observation, wait for more |
+| B platform (fresh audience): 2nd evening reel <= 2 h after another x0.5 | 97.6% | 25/25 | 2 | REJECTED — moves only HTR LAB 11 Dec + stream call 13 Dec; the third same-shape reel (sealed rocket 12 Dec, 2 h after top10) FLEW 1,528, so the 2-h observation is dead |
+| B2 same at <= 3 h x0.5 | 95.2% | 23/25 | 2 | rejected — loses vs 24 Nov + top10 26 Nov |
+| B3 <= 2/3 h x0.7 | 95.2% | 25/25 | 4 | no change |
+| C non-price stream reel (series stream-*, no number on screen) x0.5 | 97.6% | 25/25 | 2 | NOT SHIPPED — only 2 rows exist (11 + 13 Dec, one week); the stream last-pack hit/no-hit 28 Nov (non-price, flew 1,533) is labelled another series. Observation: the 2 non-price stream stories flopped, the 2 price games that week flew |
+| C2 x0.6 / x0.8 | 95.2% | 25/25 | 4 | no change |
+Lesson for the 24-h read: 2 of the last 5 evening reels crossed 1,000 only on day 2. A 24-h «wrong» is not final until 48 h.
+SHIPPED (not a rule): 3 new + 12 updated HTR rows; 1 new + 3 updated OH rows; 6 platform reference rows (vidIQ, 5 credits; 6 of 6 real footage, 4 of 6 open on a $ number or price gap in frame 1).
+Live (saved % before posting, last 30 days): 24 checked · 83.3% (20/24) · 14/15 flyers · FA 3 · 13 posted without a check. Gate 70%: 17 scored 70%+, 3 did not fly.
+Slot evidence: before 12:00 17 reels · median 255 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 922 · 21 flew.
+Trial Reels 13 Dec (shown to non-followers only; NOT in calibration.csv): 10 of 10 posted; 9 read at 24 h+ all passed 1,000 (1,357–2,332), the 10th (22:31) 1,625 at 23.8 h. vs 1 Dec source: send-to-friend hook 1,776 (3-s 68.7%) ≈ challenge «تحداك ٣ من ٣» 1,738; two-choice opener lowest 1,392. guess 29 Nov source: challenge «تحداك ٣ من ٣» 2,332 ≈ number-first «$310 ولا $1,450 ولا $754؟» 2,295; send hook 1,646 and countdown 1,625 lowest. Spread is small and slot hour differs per copy — not a rule.
+Meta ads: not reachable read-only — skipped.
