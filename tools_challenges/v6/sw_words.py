@@ -1,7 +1,7 @@
 # words.py mix.json out.json — final-timeline word list [{"w","s","e","p"}] from the stream ASR (fetch/sw/<name>.asr.json) + voice take words
 import sys, json, re
-VO = {'thufo': (0, 2.9, 'fo'), 'frifo': (3.0, 5.75, 'fo'), 'satfo': (5.9, 9.04, 'fo'), 'thu': (0, 4.85), 'frih': (5.0, 8.1), 'fric': (8.3, 13.1), 'sath': (13.3, 15.5), 'satc': (15.7, 21.35), 'end': (21.4, 25.15)}
-VW = {'vo': json.load(open('/home/claude/sw/vo/vo_words.json')), 'fo': json.load(open('/home/claude/sw/vo/fo_words.json'))}; sp = json.load(open(sys.argv[1])); out = []
+VO = {'fric2': (0, 6.1, 'f2'), 'thufo': (0, 2.9, 'fo'), 'frifo': (3.0, 5.75, 'fo'), 'satfo': (5.9, 9.04, 'fo'), 'thu': (0, 4.85), 'frih': (5.0, 8.1), 'fric': (8.3, 13.1), 'sath': (13.3, 15.5), 'satc': (15.7, 21.35), 'end': (21.4, 25.15)}
+VW = {'vo': json.load(open('/home/claude/sw/vo/vo_words.json')), 'fo': json.load(open('/home/claude/sw/vo/fo_words.json')), 'f2': json.load(open('/home/claude/sw/vo/fric2_words.json'))}; sp = json.load(open(sys.argv[1])); out = []
 for at, src, s0, s1, g, fd in sp['clips']:
     m = re.search(r'sw1719_(\w+)\.mp3', src)
     if m:

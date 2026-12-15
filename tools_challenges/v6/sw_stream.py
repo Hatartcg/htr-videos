@@ -131,7 +131,7 @@ elif TH == 'firstcard':
     CREAM = (248, 240, 228); PEACH = (246, 206, 186); INK = (52, 36, 40); ROSE = (214, 72, 96); PLUM = (96, 52, 120); WHITE = (255, 255, 255)
     ARCH = (110, 560, 970, 1640)         # 860x1080 arched window (hands)
     AW, AH = ARCH[2] - ARCH[0], ARCH[3] - ARCH[1]
-    HCROP = (720, int(720 * AH / AW), 0, 560)   # 720x904 → y 560..1464
+    HCROP = (int(720 * AW / AH) // 2 * 2, 720, (720 - int(720 * AW / AH) // 2 * 2) // 2, 560)   # 572x720 → y 560..1280 (never above 540: old ticker)
     FCIR = 230; FCROP = (455, 455, 132, 0)      # round face badge, square crop of the face cam
     BG = Image.new('RGBA', (W, H), CREAM + (255,)); d = ImageDraw.Draw(BG)
     for y in range(H):
@@ -266,7 +266,7 @@ for i in range(NF):
     elif TH == 'firstcard':
         if si != cur:
             cur = si
-            gh = reader(s['s0'], sd_, s['speed'], HCROP, (AW, AH))
+            gh = reader(s['s0'], sd_, s['speed'], (406, 720, 157, 560) if s.get('full') else HCROP, (W, H) if s.get('full') else (AW, AH))
             gf = reader(s.get('face_s0', s['s0']), sd_, s.get('face_speed', s['speed']), FCROP, (FCIR, FCIR))
         fh = push_img(next(gh).convert('RGBA'), s.get('push', .05), uu, .45); ff = next(gf).convert('RGBA')
         if s.get('blur'): fh = fh.filter(ImageFilter.GaussianBlur(s['blur']))
@@ -275,7 +275,11 @@ for i in range(NF):
         if g:
             gl = cl(g * (1 - abs(uu - .45) * 1.2)) if s.get('glow_peak') else g
             bl = fh.filter(ImageFilter.GaussianBlur(26)); fh = ImageChops.screen(fh, Image.blend(Image.new('RGBA', fh.size, (0, 0, 0, 255)), bl, .55 * gl))
-        fr = BG.copy(); fr.paste(fh, ARCH[:2], AM)
+        if s.get('full'):     # full-bleed memory shot (warm, soft cream edges) — the frame change reads as a real cut
+            fr = fh.copy(); ed = Image.new('L', (W, H), 0); ImageDraw.Draw(ed).rounded_rectangle((34, 34, W - 35, H - 35), 60, fill=255)
+            ed = ed.filter(ImageFilter.GaussianBlur(26)); cr = Image.new('RGBA', (W, H), CREAM + (255,)); cr.paste(fr, (0, 0), ed); fr = cr
+        else:
+            fr = BG.copy(); fr.paste(fh, ARCH[:2], AM)
         if not s.get('noface'):
             ring = Image.new('RGBA', (FCIR + 20, FCIR + 20), (0, 0, 0, 0)); ImageDraw.Draw(ring).ellipse((0, 0, FCIR + 19, FCIR + 19), fill=WHITE + (255,))
             ring.paste(ff, (10, 10), CM); paste(fr, ring, 870, 560 + bob, 1, 1)
@@ -289,8 +293,8 @@ for i in range(NF):
         ty = spec.get('type')     # typewriter sentence at the top
         if ty and ty[0] <= t < ty[1]:
             n = int(len(ty[2]) * cl((t - ty[0]) / ty[3])); txt = ty[2][:max(1, n)]
-            im = T(txt, ('ar', 84), INK); paste(fr, im, 540, 330 + bob * .4, fit(T(ty[2], ('ar', 84), INK), 940), 1)
-        caps_at(fr, t, 1760, 960, bob * .4, {'w': (('ar', 82), INK), 'r': (('ar', 82), ROSE), 'en': (('num', 84), PLUM)})
+            im = T(txt, ('ar', 84), INK, 7, WHITE); paste(fr, im, 540, 330 + bob * .4, fit(T(ty[2], ('ar', 84), INK, 7, WHITE), 940), 1)
+        caps_at(fr, t, 1760, 960, bob * .4, {'w': (('ar', 82), INK, 7, WHITE), 'r': (('ar', 82), ROSE, 7, WHITE), 'en': (('num', 84), PLUM, 7, WHITE)})
         if s.get('tag'):
             k = ebk(u / .4); paste(fr, box(T(s['tag'], ('num', 64), WHITE), ROSE, 20, 28, 4), 540, 1480 + bob, k, cl(u / .15))
         if s.get('end'):
