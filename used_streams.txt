@@ -37,3 +37,9 @@
 2026-03-18 00-44-49.mp4 | 62.0-96.9 (face cam in CRT monitor, muted) | reels/htr_sealed_timemachine_2026-12-20.mp4 | 2026-12-15
 2026-03-17 02-46-10.mp4 | 120.0-158.2 (face cam in gold oval, muted) | reels/htr_hilo_scale_2026-12-21.mp4 | 2026-12-15
 2026-03-17 03-10-36.mp4 | 150.0-187.5 (face cam in cream ticket, muted) | reels/htr_guess_jumps_2026-12-22.mp4 | 2026-12-15
+2026-03-16 00-18-37.mp4 (Drive 1SVB6tjTbXjOv6fUIRfIfe3BkGLtwXaCG) | 116.0-138.4 face+hands (Charizard ex pull, «جالك زارد… كله ex»; +audio 121.6-126.7, 129.0-131.4 laugh; viewer names at 134.3-139.0 and 150-157 muted/not used) | reels/htr_stream_reactsplit_2026-12-20.mp4 | 2026-12-15
+2026-03-16 23-39-59.mp4 (Drive 1RrKOZOW67sLqgU64Wa8n2_fjd80MIaWo) | 27.4-32.5, 40.0-41.8, 47.0-51.7, 82.5-91.9, 100.0-102.5, 104.2-107.6, 114.5-116.65 face+hands (Japanese MEGA box, «Pikachu متعبنا نفسيًا…», Mewtwo ex pull; +audio 104.25-107.1, 27.45-31.3, 85.45-86.6, 88.75-91.9, 115.7-116.65; viewer name at 53.6-59 not used) | reels/htr_stream_diary_2026-12-21.mp4 | 2026-12-15
+2026-03-17 01-32-07.mp4 (Drive 1YVg0PZCWs_rWAXTR_jLss5uG6S5L8cvk) | 60.9-97.8 face+hands (Journey pack → Lycanroc hit, «والله جالك Hit… لسه لسه ما خلصنا»; +audio 61.1-63.45, 69.85-71.45, 78.5-79.65, 81.75-85.8, 84.6-87.75; names at 58.8 and 71.8 excluded) | reels/htr_stream_rate10_2026-12-22.mp4 | 2026-12-15
+2026-03-17 00-16-22.mp4 (Drive 1clmFrScg2r0Z9qJtzBf8oYtnwprECONs) | downloaded but NOT used (name-heavy) | - | 2026-12-15
+2026-03-18 00-56-01.mp4 (Drive 1FKg7hsfl26W9RzVyc-eHM14RqGGVPvFe) | downloaded but NOT used (name-heavy) | - | 2026-12-15
+2026-03-25 20-16-35.mp4 (Drive 1AA4ilKr4KE6om0k4EW1LBAUyRPUupcVZ) | downloaded but NOT used (pack battle: viewer names spoken + a name on a sticky note) | - | 2026-12-15
