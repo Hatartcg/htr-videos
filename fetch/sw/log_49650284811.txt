@@ -1,0 +1,47 @@
+total 220964
+drwxr-xr-x  2 runner runner      4096 Dec 15 21:22 .
+drwxrwxrwt 12 root   root        4096 Dec 15 21:22 ..
+-rw-------  1 runner runner 226255480 Oct 22 09:59 sx1618.src
+293.376000
+total 238836
+drwxr-xr-x  2 runner runner      4096 Dec 15 21:23 .
+drwxrwxrwt 12 root   root        4096 Dec 15 21:22 ..
+-rw-------  1 runner runner 244557708 Oct 22 10:08 sx1639.src
+317.141000
+total 235704
+drwxr-xr-x  2 runner runner      4096 Dec 15 21:24 .
+drwxrwxrwt 12 root   root        4096 Dec 15 21:22 ..
+-rw-------  1 runner runner 241352330 Oct 22 10:12 sx1716.src
+313.033008
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-15 21:25:38.590933860 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+out/sx1618.mp3 39
+out/sx1639.mp3 51
+out/sx1716.mp3 40
+total 215412
+drwxr-xr-x 2 runner runner     4096 Dec 15 21:34 .
+drwxr-xr-x 5 runner runner     4096 Dec 15 21:21 ..
+-rw-r--r-- 1 runner runner     1139 Dec 15 21:34 log.txt
+-rw-r--r-- 1 runner runner    11441 Dec 15 21:27 sx1618.asr.json
+-rw-r--r-- 1 runner runner  1761201 Dec 15 21:23 sx1618.mp3
+-rw-r--r-- 1 runner runner 15544125 Dec 15 21:23 sx1618_00.mp4
+-rw-r--r-- 1 runner runner 13511627 Dec 15 21:23 sx1618_01.mp4
+-rw-r--r-- 1 runner runner 12662774 Dec 15 21:23 sx1618_02.mp4
+-rw-r--r-- 1 runner runner  8874766 Dec 15 21:23 sx1618_03.mp4
+-rw-r--r-- 1 runner runner  6260292 Dec 15 21:23 sx1618_04.mp4
+-rw-r--r-- 1 runner runner    13676 Dec 15 21:32 sx1639.asr.json
+-rw-r--r-- 1 runner runner  1903761 Dec 15 21:24 sx1639.mp3
+-rw-r--r-- 1 runner runner 17667790 Dec 15 21:24 sx1639_00.mp4
+-rw-r--r-- 1 runner runner 18044212 Dec 15 21:24 sx1639_01.mp4
+-rw-r--r-- 1 runner runner 17638524 Dec 15 21:24 sx1639_02.mp4
+-rw-r--r-- 1 runner runner 16035178 Dec 15 21:24 sx1639_03.mp4
+-rw-r--r-- 1 runner runner 16991075 Dec 15 21:24 sx1639_04.mp4
+-rw-r--r-- 1 runner runner  2605808 Dec 15 21:24 sx1639_05.mp4
+-rw-r--r-- 1 runner runner    11822 Dec 15 21:34 sx1716.asr.json
+-rw-r--r-- 1 runner runner  1879137 Dec 15 21:25 sx1716.mp3
+-rw-r--r-- 1 runner runner 12984375 Dec 15 21:25 sx1716_00.mp4
+-rw-r--r-- 1 runner runner 15103288 Dec 15 21:25 sx1716_01.mp4
+-rw-r--r-- 1 runner runner 15860199 Dec 15 21:25 sx1716_02.mp4
+-rw-r--r-- 1 runner runner 14464291 Dec 15 21:25 sx1716_03.mp4
+-rw-r--r-- 1 runner runner  8296355 Dec 15 21:25 sx1716_04.mp4
+-rw-r--r-- 1 runner runner  2396198 Dec 15 21:25 sx1716_05.mp4
