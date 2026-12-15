@@ -1,4 +1,3 @@
-ep45_nlt.html https://nltimes.nl/2026/11/04/17-million-counterfeit-pokemon-cards-found-rotterdam-shipping-container
-ep45_bt.html https://www.brusselstimes.com/2391340/dutch-customs-seize-1-7-million-counterfeit-pokemon-cards-at-the-port-of-rotterdam
-ep45_douane.html https://www.douane.nl/douane-onderschept-1-7-miljoen-nep-pokemonkaarten/
-ep45_nu.html https://www.nu.nl/binnenland/6415470/douane-onderschept-ruim-17-miljoen-neppe-pokemon-kaarten-in-rotterdam.html
+ep45_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/snBKW6QOxseIEt9OIwCQ/Zxw5pUVdK2qP3SPswrNG/content.mp3?Expires=1797318000&KeyName=assets-cdn-key-1&Signature=J4TZZ7quoLQp1nvML1S2isIsXQc=
+ep45_cmp.png https://www.douane.nl/wp-content/uploads/2026/11/Namaak-Pokemonkaarten-vergelijking-Vondst-Douane.png
+ep45_seized.png https://www.douane.nl/wp-content/uploads/2026/11/Namaak-Pokemonkaarten-Vondst-Douane-1.png
