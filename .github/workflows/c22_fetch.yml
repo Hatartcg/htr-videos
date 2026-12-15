@@ -1,0 +1,20 @@
+name: c22-fetch
+on:
+  push:
+    paths: ['fetch/c22_urls.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            fetch/c22_urls.txt
+          sparse-checkout-cone-mode: false
+      - run: |
+          while read -r name url; do [ -z "$name" ] && continue; curl -sSfL --max-time 60 -A "Mozilla/5.0" "$url" -o "fetch/$name" || echo FAIL $name; done < fetch/c22_urls.txt
+          ls -la fetch
+          git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
+          git add --sparse -f fetch/c22_*; git commit -m "c22 fetched"; for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 6; done
