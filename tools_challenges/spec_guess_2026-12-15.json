@@ -1,0 +1,60 @@
+{
+ "title1": "تحدّاك تجيب",
+ "title2": "٣ من ٣؟",
+ "subtitle": "كم سعر هالكروت؟",
+ "source": "سعر السوق في TCGplayer · 13 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يقول إنه خبير أسعار!",
+ "rounds": [
+  {
+   "img": "/home/claude/ep1215/mewtwo_up.jpg",
+   "name": "MEWTWO GOLD STAR",
+   "set": "POKÉMON · EX Holon Phantoms · 103/110",
+   "options": [
+    "$2,700",
+    "$9,200",
+    "$26,000"
+   ],
+   "answer": 1
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/ch1215_28432.jpg",
+   "name": "BLACK ROSE DRAGON",
+   "set": "YU-GI-OH! · CSOC-EN039 · Ghost Rare 1st Ed.",
+   "options": [
+    "$2,400",
+    "$310",
+    "$847"
+   ],
+   "answer": 2
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/ch1215_675515.jpg",
+   "name": "ELSA",
+   "set": "LORCANA · Ice Artisan · Enchanted 233/204",
+   "options": [
+    "$683",
+    "$1,900",
+    "$240"
+   ],
+   "answer": 0
+  }
+ ],
+ "timing": {
+  "intro": 3.433333333333333,
+  "think": [
+   6.5,
+   6.333333333333333,
+   4.866666666666666
+  ],
+  "rlen": [
+   10.4,
+   10.233333333333333,
+   8.766666666666667
+  ],
+  "outro": 6.7,
+  "end": 2.0
+ }
+}

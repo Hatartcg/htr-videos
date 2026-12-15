@@ -1,0 +1,358 @@
+{
+ "file": "vs_p.mp4",
+ "brand": "HTR",
+ "platform": "instagram",
+ "duration": 37.5,
+ "prediction": {
+  "fly_probability": 0.91,
+  "verdict": "بيفلير",
+  "format": "challenge",
+  "series": "vs",
+  "history_n": 84,
+  "why": [
+   "نوع الفكرة «تحدي/لعبة يشارك فيها المشاهد»: طار 20 من 27 (بدون الحلقات المكررة ورا بعض) في هالحساب",
+   "سلسلة «vs» نفسها: طارت 5 من 5 لما نزلت بعد راحة كافية"
+  ],
+  "to_make_it_fly": [
+   "تحدي: لا تعطي الجواب في الفيديو — يا تحطه في التعليقات (تعليق مثبّت/رد)، يا تنهي بدون جواب وتطلب «اكتب جوابك وأرسله لخويك»"
+  ],
+  "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"
+ },
+ "score_estimate": 64,
+ "breakdown": {
+  "hook/35": 21,
+  "pacing/25": 3,
+  "audio/15": 15,
+  "length/15": 15,
+  "ending/10": 10
+ },
+ "cuts": [
+  4.0,
+  4.5,
+  6.5,
+  8.4,
+  10.4,
+  12.4,
+  20.9,
+  23.2,
+  25.6,
+  27.9,
+  30.3,
+  32.7
+ ],
+ "cuts_per_sec": 0.32,
+ "first_word_at": 0.19,
+ "loudness_db": -12.6,
+ "timeline": [
+  {
+   "sec": 0,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 1,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 2,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 3,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 4,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 5,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 6,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 7,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 8,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 9,
+   "level": "red",
+   "issues": [
+    "حركة قليلة",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 10,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 11,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 12,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 13,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 14,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 15,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 16,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 17,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "حركة قليلة",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 18,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 19,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (8 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 20,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 21,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 22,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 23,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 24,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 25,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 26,
+   "level": "red",
+   "issues": [
+    "حركة قليلة",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 27,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 28,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 29,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 30,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 31,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 32,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 33,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 34,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 35,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 36,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (4 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 37,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)",
+    "صمت"
+   ],
+   "cut": false
+  }
+ ],
+ "fix_first": [
+  "ما فيه قطع في أول ٣ ثواني — أضف قطع/زووم/نص كبير يتحرك",
+  "ث 9: حركة قليلة، ما فيه كلام",
+  "ث 17: لقطة طويلة بدون قطع (6 ث)، حركة قليلة، ما فيه كلام",
+  "ث 18: لقطة طويلة بدون قطع (7 ث)، ما فيه كلام",
+  "ث 19: لقطة طويلة بدون قطع (8 ث)، ما فيه كلام",
+  "ث 26: حركة قليلة، ما فيه كلام"
+ ],
+ "hook_features": {
+  "mot_0_1": 0.593,
+  "mot_1_3": 0.593,
+  "mot_rest": 2.004,
+  "cuts_0_3": 0.0,
+  "first_cut": 4.0,
+  "cps": 0.32,
+  "audio_onset": 0.0,
+  "loud_0_1": 9.431,
+  "loud_rel": -12.602,
+  "bright0": 0.237,
+  "contrast0": 0.201,
+  "sat0": 0.541,
+  "edges0": 0.022,
+  "color0": 0.166,
+  "face0": 0.0,
+  "face_0_3": 0.0,
+  "dur": 37.482,
+  "text0": 0.004,
+  "change_0_1": 0.028
+ },
+ "note": "score_estimate = جودة المونتاج (للمقارنة بين النسخ). القرار من prediction.verdict. كله تقدير، مو ضمان."
+}

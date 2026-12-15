@@ -1,0 +1,80 @@
+{
+ "source": "سعر السوق في TCGplayer · 13 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يجمع كروت وتحدّاه: ٣ من ٣!",
+ "titles": {
+  "sub": "أغلب الناس يغلطون!"
+ },
+ "rounds": [
+  {
+   "game": "POKÉMON",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/v1213_246756.jpg",
+    "name": "GLACEON VMAX",
+    "set": "Evolving Skies · Alt Art",
+    "price": "$275",
+    "p": 275.36
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/v1213_246696.jpg",
+    "name": "LEAFEON VMAX",
+    "set": "Evolving Skies · Alt Art",
+    "price": "$340",
+    "p": 340.02
+   }
+  },
+  {
+   "game": "YU-GI-OH!",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/v1213_21954.jpg",
+    "name": "EXODIA",
+    "set": "The Forbidden One · LOB 1st",
+    "price": "$673",
+    "p": 673.33
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/v1213_22150.jpg",
+    "name": "LEFT LEG",
+    "set": "of the Forbidden One · LOB 1st",
+    "price": "$260",
+    "p": 260.0
+   }
+  },
+  {
+   "game": "LORCANA",
+   "mult": "",
+   "a": {
+    "img": "/home/claude/htr-videos/fetch/ch1215_647663.jpg",
+    "name": "MICKEY MOUSE",
+    "set": "Brave Little Prince · Iconic",
+    "price": "$4,000",
+    "p": 4000.0
+   },
+   "b": {
+    "img": "/home/claude/htr-videos/fetch/ch1215_651106.jpg",
+    "name": "MINNIE MOUSE",
+    "set": "Sweetheart Princess · Iconic",
+    "price": "$3,236",
+    "p": 3235.71
+   }
+  }
+ ],
+ "timing": {
+  "intro": 4.233333333333333,
+  "ask": [
+   4.9,
+   4.466666666666667,
+   4.066666666666666
+  ],
+  "rev": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "outro": 6.7
+ }
+}
