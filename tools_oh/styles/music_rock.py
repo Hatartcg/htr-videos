@@ -33,6 +33,8 @@ C = {
               lead=[76, 79, 83, 81, 79, 78, 76, 78], cnt=[(5.03, 51), (6.77, 10)]),
  'st33m1212': dict(DUR=15.0, T=(2.16, 2.8, 3.32, 4.34, 6.0, 8.79, 12.28), bpm=150, seed=1212, prog=[45, 41, 43, 40], pat='chug',
               lead=[76, 74, 72, 71, 72, 74, 76, 79], cnt=[(4.34, 51), (6.0, 10)]),
+ 'ib07m': dict(DUR=15.1, T=(2.66, 3.49, 4.53, 5.89, 8.05, 10.9, 12.12), bpm=152, seed=1221, prog=[41, 36, 38, 33], pat='chug',
+              lead=[77, 76, 74, 72, 74, 76, 77, 81], cnt=[]),
 }[KEY]
 SR = 48000; DUR = C['DUR']; N = int(SR * DUR); rng = np.random.default_rng(C['seed'])
 VO = 0.5; T_GAME, T_PROD, T_NAME, T_F1, T_F2, T_PRICE, T_CTA = C['T']
