@@ -1,0 +1,61 @@
+{
+ "file": "c22_s2e4_final.mp3",
+ "words": [
+  {
+   "w": "Winnie",
+   "s": 0.0,
+   "e": 0.22,
+   "p": 0.95
+  },
+  {
+   "w": "the",
+   "s": 0.22,
+   "e": 0.26,
+   "p": 0.73
+  },
+  {
+   "w": "Pooh",
+   "s": 0.26,
+   "e": 0.64,
+   "p": 1.0
+  },
+  {
+   "w": "Honey",
+   "s": 0.64,
+   "e": 0.96,
+   "p": 0.54
+  },
+  {
+   "w": "Wizard.",
+   "s": 0.96,
+   "e": 1.22,
+   "p": 0.95
+  }
+ ],
+ "heard": "Winnie the Pooh Honey Wizard.",
+ "unclear": [
+  {
+   "w": "the",
+   "s": 0.22,
+   "e": 0.26,
+   "p": 0.73
+  },
+  {
+   "w": "Honey",
+   "s": 0.64,
+   "e": 0.96,
+   "p": 0.54
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 20.5,
+ "match": 0.8,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "Hunny",
+   "heard": "Honey"
+  }
+ ],
+ "verdict": "FAIL"
+}

@@ -1,0 +1,37 @@
+{
+ "file": "c22_s2e3_final.mp3",
+ "words": [
+  {
+   "w": "Volcanic",
+   "s": 0.0,
+   "e": 0.4,
+   "p": 0.76
+  },
+  {
+   "w": "Island.",
+   "s": 0.4,
+   "e": 0.64,
+   "p": 0.77
+  }
+ ],
+ "heard": "Volcanic Island.",
+ "unclear": [
+  {
+   "w": "Volcanic",
+   "s": 0.0,
+   "e": 0.4,
+   "p": 0.76
+  },
+  {
+   "w": "Island.",
+   "s": 0.4,
+   "e": 0.64,
+   "p": 0.77
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 23.4,
+ "match": 1.0,
+ "diff": [],
+ "verdict": "FAIL"
+}

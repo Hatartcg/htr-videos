@@ -1,0 +1,37 @@
+{
+ "file": "c22_s2e5_final.mp3",
+ "words": [
+  {
+   "w": "Underground",
+   "s": 0.0,
+   "e": 0.38,
+   "p": 0.26
+  },
+  {
+   "w": "Sea.",
+   "s": 0.38,
+   "e": 0.66,
+   "p": 0.7
+  }
+ ],
+ "heard": "Underground Sea.",
+ "unclear": [
+  {
+   "w": "Underground",
+   "s": 0.0,
+   "e": 0.38,
+   "p": 0.26
+  },
+  {
+   "w": "Sea.",
+   "s": 0.38,
+   "e": 0.66,
+   "p": 0.7
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 22.7,
+ "match": 1.0,
+ "diff": [],
+ "verdict": "FAIL"
+}
