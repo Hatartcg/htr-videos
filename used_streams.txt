@@ -43,3 +43,6 @@
 2026-03-17 00-16-22.mp4 (Drive 1clmFrScg2r0Z9qJtzBf8oYtnwprECONs) | downloaded but NOT used (name-heavy) | - | 2026-12-15
 2026-03-18 00-56-01.mp4 (Drive 1FKg7hsfl26W9RzVyc-eHM14RqGGVPvFe) | downloaded but NOT used (name-heavy) | - | 2026-12-15
 2026-03-25 20-16-35.mp4 (Drive 1AA4ilKr4KE6om0k4EW1LBAUyRPUupcVZ) | downloaded but NOT used (pack battle: viewer names spoken + a name on a sticky note) | - | 2026-12-15
+2026-03-18 02-52-03.mp4 (Drive 1qoxWW4iua-fjc6l9esWmE_nMZjxes2N_) | 1.0-33.7 (face cam only, muted, crop top band) | reels/htr_news_ep49_2026-12-20.mp4 | 2026-12-15
+2026-03-17 00-55-51.mp4 (Drive 19ntahXLzMYqZKpkK8219mle7epEuFniE) | 0.5-33.5 (face cam, muted, bottom window) | reels/htr_news_ep50_2026-12-21.mp4 | 2026-12-15
+2026-03-26 00-41-35.mp4 (Drive 1lfOcDzKENA33PR6T_7my4ezmq_6MNfVL) | 45.0-80.0 (face cam, muted, side-faded) | reels/htr_news_ep51_2026-12-22.mp4 | 2026-12-15
