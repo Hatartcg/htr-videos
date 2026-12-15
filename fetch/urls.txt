@@ -1,2 +1,12 @@
-ib09_box.webp https://www.miniaturemarket.com/media/16/41/cf/1797338612/BAN2890898-a.webp?ts=1797338612
-ib10_box.webp https://www.miniaturemarket.com/media/5b/8b/30/1795451042/BAN2890899.webp?ts=1795451042
+ch1719_tc_3_1411_p.json https://tcgcsv.com/tcgplayer/3/1411/products
+ch1719_im_87419.jpg https://tcgplayer-cdn.tcgplayer.com/product/87419_in_1000x1000.jpg
+ch1719_im_85670.jpg https://tcgplayer-cdn.tcgplayer.com/product/85670_in_1000x1000.jpg
+ch1719_im_88075.jpg https://tcgplayer-cdn.tcgplayer.com/product/88075_in_1000x1000.jpg
+ch1719_im_84585.jpg https://tcgplayer-cdn.tcgplayer.com/product/84585_in_1000x1000.jpg
+ch1719_im_89324.jpg https://tcgplayer-cdn.tcgplayer.com/product/89324_in_1000x1000.jpg
+ch1719_im_84569.jpg https://tcgplayer-cdn.tcgplayer.com/product/84569_in_1000x1000.jpg
+ch1719_im_84196.jpg https://tcgplayer-cdn.tcgplayer.com/product/84196_in_1000x1000.jpg
+ch1719_im_87022.jpg https://tcgplayer-cdn.tcgplayer.com/product/87022_in_1000x1000.jpg
+ch1719_im_88434.jpg https://tcgplayer-cdn.tcgplayer.com/product/88434_in_1000x1000.jpg
+ch1719_im_85079.jpg https://tcgplayer-cdn.tcgplayer.com/product/85079_in_1000x1000.jpg
+ch1719_im_183899.jpg https://tcgplayer-cdn.tcgplayer.com/product/183899_in_1000x1000.jpg
