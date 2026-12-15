@@ -12,6 +12,7 @@ jobs:
         with:
           sparse-checkout: |
             fetch/c22_arch.txt
+            fetch/c22_arch_out.json
           sparse-checkout-cone-mode: false
       - run: |
           set +e
@@ -31,4 +32,4 @@ jobs:
           print({k: (len(v) if v else v) for k, v in out['groups'].items()})
           PY
           git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
-          git add -f fetch/c22_arch_out.json; git commit -m "c22 price archive groups"; for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          git add --sparse -f fetch/c22_arch_out.json; git commit -m "c22 price archive groups"; for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
