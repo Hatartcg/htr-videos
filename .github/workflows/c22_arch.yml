@@ -1,0 +1,34 @@
+name: c22-price-archive-groups
+on:
+  push:
+    paths: ['fetch/c22_arch.txt']
+permissions:
+  contents: write
+jobs:
+  arch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            fetch/c22_arch.txt
+          sparse-checkout-cone-mode: false
+      - run: |
+          set +e
+          mkdir -p /tmp/a; sudo apt-get install -y -qq p7zip-full > /dev/null 2>&1
+          read -r d rest < fetch/c22_arch.txt
+          curl -sSfL -A "HTR-TCG-content/1.0 (+https://hatartcg.com)" "https://tcgcsv.com/archive/tcgplayer/prices-$d.ppmd.7z" -o /tmp/a/x.7z; ls -la /tmp/a
+          (cd /tmp/a && 7z x -y x.7z > /dev/null 2>&1)
+          python3 - "$d" $rest <<'PY'
+          import sys, json, os, glob
+          d = sys.argv[1]; out = {'date': d, 'groups': {}}
+          for cg in sys.argv[2:]:
+              c, g = cg.split('/')
+              f = glob.glob(f'/tmp/a/*/{c}/{g}/prices')
+              if not f: out['groups'][cg] = None; continue
+              out['groups'][cg] = {f"{r['productId']}|{r['subTypeName']}": r.get('marketPrice') for r in json.load(open(f[0]))['results']}
+          json.dump(out, open('fetch/c22_arch_out.json', 'w'))
+          print({k: (len(v) if v else v) for k, v in out['groups'].items()})
+          PY
+          git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
+          git add -f fetch/c22_arch_out.json; git commit -m "c22 price archive groups"; for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
