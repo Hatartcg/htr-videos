@@ -1,7 +1,7 @@
 name: sw-stream-fetch
 # Stream week 17-19 Dec (builder sw): download Hadi's stream recordings from Drive, re-encode, transcribe with
-# faster-whisper (free), and push them to a throw-away branch sw-data-<run id> (never main -> no race with other agents,
-# no bloat on main; artifacts can't be downloaded from the build box).
+# faster-whisper (free), and push them to main under fetch/sw/ (one small commit per file, pull --rebase loop so other
+# agents' pushes don't break it; artifacts and new side branches can't be used from here).
 # fetch/sw_drive.txt lines: "name drive_id"
 on:
   push:
@@ -45,8 +45,8 @@ jobs:
           python3 /tmp/asr.py 2>&1 | tee -a out/log.txt
           ls -la out | tee -a out/log.txt
           git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
-          B=sw-data-${{ github.run_id }}
-          git checkout -q --orphan swdata && git rm -rq --cached .
-          pushit() { for k in 1 2 3 4 5; do git -c http.postBuffer=524288000 push -q -f origin HEAD:refs/heads/$B && return 0; sleep 10; done; return 1; }
-          git add --sparse -f out/log.txt out/*.asr.json out/*.mp3 && git commit -qm "sw stream data (asr)" && pushit
-          for f in out/*.mp4; do git add --sparse -f "$f" && git commit -qm "sw stream data $f" && pushit; done
+          # pushing a new side branch fails with HTTP 500 here, so the data goes to main under fetch/sw/ with a rebase loop
+          mkdir -p fetch/sw && mv out/* fetch/sw/
+          pushit() { for k in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep $((5 + k * 4)); done; return 1; }
+          git add --sparse -f fetch/sw/log.txt fetch/sw/*.asr.json fetch/sw/*.mp3 && git commit -qm "sw stream data (asr)" && pushit
+          for f in fetch/sw/*.mp4; do git add --sparse -f "$f" && git commit -qm "sw stream data $f" && pushit; done
