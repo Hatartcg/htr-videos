@@ -1,2 +1,7 @@
-ch1216_vs_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/BOSPYDk6MV1OoCXmGzxg/lm9hfKZEfWlmQ8bhWgsA/content.mp3?Expires=1797321600&KeyName=assets-cdn-key-1&Signature=tfqu8EySR1j2Z8EMsSEXPhbpwVA=
-ch1215_l1_retake.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/4kOyY2eb15wm5sjNS1sT/ifJBUa3MCGHmM4X1gB55/content.mp3?Expires=1797321600&KeyName=assets-cdn-key-1&Signature=OXTKP_BtDPOX6XjIYRNIqk9sVHQ=
+ch1719_tc_3_2377_p.json https://tcgcsv.com/tcgplayer/3/2377/products
+ch1719_tc_3_1374_p.json https://tcgcsv.com/tcgplayer/3/1374/products
+ch1719_tc_groups_89.json https://tcgcsv.com/tcgplayer/89/groups
+ch1719_tc_89_24528_p.json https://tcgcsv.com/tcgplayer/89/24528/products
+ch1719_tc_3_1842_p.json https://tcgcsv.com/tcgplayer/3/1842/products
+ch1719_tc_3_1368_p.json https://tcgcsv.com/tcgplayer/3/1368/products
+ch1719_tc_3_23237_p.json https://tcgcsv.com/tcgplayer/3/23237/products
