@@ -1,7 +1,2 @@
-ch1719_tc_3_2377_p.json https://tcgcsv.com/tcgplayer/3/2377/products
-ch1719_tc_3_1374_p.json https://tcgcsv.com/tcgplayer/3/1374/products
-ch1719_tc_groups_89.json https://tcgcsv.com/tcgplayer/89/groups
-ch1719_tc_89_24528_p.json https://tcgcsv.com/tcgplayer/89/24528/products
-ch1719_tc_3_1842_p.json https://tcgcsv.com/tcgplayer/3/1842/products
-ch1719_tc_3_1368_p.json https://tcgcsv.com/tcgplayer/3/1368/products
-ch1719_tc_3_23237_p.json https://tcgcsv.com/tcgplayer/3/23237/products
+ib09_box.webp https://www.miniaturemarket.com/media/16/41/cf/1797338612/BAN2890898-a.webp?ts=1797338612
+ib10_box.webp https://www.miniaturemarket.com/media/5b/8b/30/1795451042/BAN2890899.webp?ts=1795451042
