@@ -65,8 +65,8 @@ def lab_bg():
     im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
     for j in range(10):                                                     # perspective floor grid below the console line
         yv = 1190 + 14 * j + 4 * j * j; d.line((70, yv, W - 70, yv), fill=MINT + (22,), width=2)
-    for k in range(-6, 7):
-        d.line((W / 2 + k * 40, 1190, W / 2 + k * 150, 1900), fill=MINT + (16,), width=2)
+    for k in range(-3, 4):                                                  # kept inside the frame (QA: no line touching an edge)
+        d.line((W / 2 + k * 40, 1190, W / 2 + k * 140, 1900), fill=MINT + (16,), width=2)
     for x in range(60, W, 120): d.line((x, 470, x, 1180), fill=(255, 255, 255, 7), width=1)   # faint wall panels
     return im
 BG = lab_bg()
