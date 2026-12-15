@@ -1,6 +1,1 @@
-n49_ep50b.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/Rw7qY70aXQV23PCyjBiI/0r4P7BVOBm5AmsFIn6id/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=NX7wV_ORdNqzdn8m4HRb855Hk-E=
-n50_stonerain_lea.jpg https://api.scryfall.com/cards/named?exact=Stone+Rain&set=lea&format=image&version=large
-n50_stonerain_mir.jpg https://api.scryfall.com/cards/named?exact=Stone+Rain&set=mir&format=image&version=large
-n50_stonerain_7ed.jpg https://api.scryfall.com/cards/named?exact=Stone+Rain&set=7ed&format=image&version=large
-n50_stonerain_4ed.jpg https://api.scryfall.com/cards/named?exact=Stone+Rain&set=4ed&format=image&version=large
-n49_mewtwostar.png https://images.pokemontcg.io/ex13/103_hires.png
+n48_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/uPOONezBmMIwwVqNGxuK/mZsJFI1KTa2Ge3VKBUJi/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=ZP_8IoLDECraPNq222uYrMUwZls=
