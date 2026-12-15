@@ -1,3 +1,3 @@
-Tue Dec 15 04:25:24 UTC 2026
+Tue Dec 15 04:35:53 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1215_cta_rift.mp3 PASS match 1.0 cps 9.7 unclear [('واحد', np.float64(0.67))] banned [] diff []
+ep45_final.mp3 FAIL match 0.96 cps 8.8 unclear [('مية', np.float64(0.65)), ('ترصها', np.float64(0.71)), ('كل', np.float64(0.63))] banned [] diff [{'op': 'replace', 'expected': 'وثلاث ميه', 'heard': 'وثلاثميه'}, {'op': 'replace', 'expected': 'خمس ميه', 'heard': 'خمسميه'}]
