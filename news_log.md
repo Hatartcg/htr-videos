@@ -144,3 +144,5 @@ Format: date | game | item
 2026-12-14 | Prices | HOOK (ep43): 1998 Japanese CoroCoro Comics Prize Illustrator Pikachu TAG 8 — "nearly 4x in under 8 months": $488,000 at Goldin April 2026 (SI Apr 12 + Polkastarter) -> $1,830,012 incl. premium, 45 bids, Goldin Fall TCG Elite closed Nov 29/30, 2026 (Polkastarter Nov 30 + ICv2 Nov 30)
 2026-12-14 | Pokémon | Pikachu Illustrator was released only as a prize in a 1998 CoroCoro Comics illustration contest (Polkastarter citing Guinness + TAG label); this copy TAG 8 = not the top grade
 2026-12-14 | Tips | Before buying a rare card, check the last sale of the same card in the same grade
+2026-12-15 | News | HOOK (ep44): Singapore man (34) posed as SAFRA Yishun employee, told a card supplier he needed Pokémon cards as event prizes, paid ~S$6,280 deposit and took cards worth S$277,474 without paying the rest; earlier took advance payments on Carousell and never delivered; pleaded guilty Dec 3, 2026 to 8 cheating charges (28 charged in total) — sentencing Feb 2, 2027 (Mothership Dec 3 + Malay Mail Dec 4)
+2026-12-15 | Tips | Don't transfer the full amount to a seller you don't know, even if they look official
