@@ -1,0 +1,236 @@
+{
+ "total": 41.3,
+ "date_label": "16 ديسمبر 2026",
+ "imgdir": "img",
+ "cta_end": "اكتب نعم أو لا",
+ "hard_cuts": true,
+ "smooth_zoom": 0.05,
+ "segs": [
+  {
+   "s": 0,
+   "e": 2.45,
+   "hook": true,
+   "tsize": 120,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "1,719,000",
+   "sub": "كرت بوكيمون مزيف",
+   "img": "fake.png"
+  },
+  {
+   "s": 2.45,
+   "e": 5.0,
+   "hook": true,
+   "tsize": 120,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "1,719,000",
+   "sub": "في حاوية وحدة!",
+   "img": "box.png"
+  },
+  {
+   "s": 5.0,
+   "e": 8.3,
+   "accent": "#ef4444",
+   "title": "أخبار وأسعار",
+   "sub": "",
+   "img": "title"
+  },
+  {
+   "s": 8.3,
+   "e": 10.4,
+   "accent": "#ef4444",
+   "chip": "Douane",
+   "title": "الجمارك الهولندية",
+   "sub": "",
+   "img": "customs.png"
+  },
+  {
+   "s": 10.4,
+   "e": 11.95,
+   "accent": "#ef4444",
+   "chip": "Rotterdam",
+   "title": "ميناء روتردام",
+   "sub": "",
+   "img": "seized.png"
+  },
+  {
+   "s": 11.95,
+   "e": 14.0,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "نص الحاوية كروت",
+   "sub": "",
+   "img": "box.png"
+  },
+  {
+   "s": 14.0,
+   "e": 16.0,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "9,300 بوكس",
+   "sub": "",
+   "img": "count.png"
+  },
+  {
+   "s": 16.0,
+   "e": 17.5,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "142,800 باكت",
+   "sub": "",
+   "img": "pack.png"
+  },
+  {
+   "s": 17.5,
+   "e": 19.05,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "142,800 باكت",
+   "sub": "",
+   "img": "seized.png"
+  },
+  {
+   "s": 19.05,
+   "e": 20.4,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "لو ترصها فوق بعض",
+   "sub": "",
+   "img": "cards.png"
+  },
+  {
+   "s": 20.4,
+   "e": 21.8,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "أكثر من 515 متر",
+   "sub": "قرابة ٣ مرات برج يوروماست",
+   "img": "stack.png"
+  },
+  {
+   "s": 21.8,
+   "e": 23.2,
+   "accent": "#ef4444",
+   "chip": "Pokémon",
+   "title": "أكثر من 515 متر",
+   "sub": "",
+   "img": "box.png"
+  },
+  {
+   "s": 23.2,
+   "e": 25.1,
+   "accent": "#ef4444",
+   "chip": "مزيف",
+   "title": "الموظف شك فيها",
+   "sub": "",
+   "img": "fake.png"
+  },
+  {
+   "s": 25.1,
+   "e": 26.3,
+   "accent": "#ef4444",
+   "chip": "يسار مزيف · يمين أصلي",
+   "title": "قارنوها بكرت أصلي",
+   "sub": "",
+   "img": "cmp.png"
+  },
+  {
+   "s": 26.3,
+   "e": 27.8,
+   "accent": "#ef4444",
+   "chip": "مزيف ← → أصلي",
+   "title": "الألوان والورق والرسمة",
+   "sub": "",
+   "img": [
+    "fake.png",
+    "real.png"
+   ]
+  },
+  {
+   "s": 27.8,
+   "e": 29.4,
+   "accent": "#ef4444",
+   "chip": "مزيف",
+   "title": "كلها غلط",
+   "sub": "",
+   "img": "fake.png"
+  },
+  {
+   "s": 29.4,
+   "e": 30.8,
+   "accent": "#ef4444",
+   "chip": "Douane",
+   "title": "كلها انتلفت",
+   "sub": "",
+   "img": "destroyed.png"
+  },
+  {
+   "s": 30.8,
+   "e": 32.15,
+   "accent": "#ef4444",
+   "chip": "Douane",
+   "title": "كلها انتلفت",
+   "sub": "بعد ما تأكدوا إنها مزيفة",
+   "img": "seized.png"
+  },
+  {
+   "s": 32.15,
+   "e": 33.6,
+   "accent": "#14b8a6",
+   "chip": "نصيحة",
+   "title": "قارن بكرت أصلي",
+   "sub": "قبل ما تشتري",
+   "img": "tip.png"
+  },
+  {
+   "s": 33.6,
+   "e": 34.9,
+   "accent": "#14b8a6",
+   "chip": "نصيحة",
+   "title": "قارن بكرت أصلي",
+   "sub": "",
+   "img": "real.png"
+  },
+  {
+   "s": 34.9,
+   "e": 36.2,
+   "accent": "#14b8a6",
+   "chip": "نصيحة",
+   "title": "شوف الورق والألوان",
+   "sub": "",
+   "img": "cmp.png"
+  },
+  {
+   "s": 36.2,
+   "e": 37.55,
+   "accent": "#14b8a6",
+   "chip": "نصيحة",
+   "title": "شوف الورق والألوان",
+   "sub": "",
+   "img": [
+    "fake.png",
+    "real.png"
+   ]
+  },
+  {
+   "s": 37.55,
+   "e": 39.7,
+   "accent": "#ef4444",
+   "title": "اشتريت كرت مزيف؟",
+   "sub": "",
+   "img": "cta"
+  },
+  {
+   "s": 39.7,
+   "e": 41.3,
+   "accent": "#ef4444",
+   "chip": "سؤال",
+   "title": "اكتب نعم أو لا",
+   "sub": "مزيف ولا أصلي؟ في التعليقات",
+   "img": "cmp.png",
+   "hook": true,
+   "tsize": 96
+  }
+ ]
+}

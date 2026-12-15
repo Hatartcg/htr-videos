@@ -1,0 +1,356 @@
+{
+ "file": "tools_news/ep45/ep45_v3.mp4",
+ "brand": "HTR",
+ "platform": "instagram",
+ "duration": 41.3,
+ "prediction": {
+  "fly_probability": 0.2,
+  "verdict": "ما بيفلير",
+  "format": "news",
+  "series": "ep45",
+  "history_n": 84,
+  "why": [
+   "نوع الفكرة «أخبار/ملخص»: طار 0 من 2 (بدون الحلقات المكررة ورا بعض) في هالحساب"
+  ],
+  "to_make_it_fly": [
+   "على هالمنصة الأنواع اللي تطير أكثر: «تحدي/لعبة يشارك فيها المشاهد» ثم «فتح باكات/بوكس حقيقي وردة فعل»"
+  ],
+  "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"
+ },
+ "score_estimate": 80,
+ "breakdown": {
+  "hook/35": 30,
+  "pacing/25": 10.0,
+  "audio/15": 15,
+  "length/15": 15,
+  "ending/10": 10
+ },
+ "cuts": [
+  2.5,
+  5.0,
+  8.7,
+  12.0,
+  14.0,
+  14.6,
+  18.1,
+  19.1,
+  20.4,
+  21.2,
+  23.2,
+  25.1,
+  26.3,
+  27.2,
+  27.8,
+  29.4,
+  32.2,
+  33.7,
+  34.9,
+  36.2,
+  37.6,
+  39.7
+ ],
+ "cuts_per_sec": 0.53,
+ "first_word_at": 0.08,
+ "loudness_db": -19.5,
+ "timeline": [
+  {
+   "sec": 0,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 1,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 2,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 3,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 4,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 5,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 6,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 7,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 8,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 9,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 10,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 11,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 12,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 13,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 14,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 15,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 16,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 17,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 18,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 19,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 20,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 21,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 22,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 23,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 24,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 25,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 26,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 27,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 28,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 29,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 30,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 31,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 32,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 33,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 34,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 35,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 36,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 37,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 38,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 39,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 40,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 41,
+   "level": "yellow",
+   "issues": [
+    "صمت"
+   ],
+   "cut": false
+  }
+ ],
+ "fix_first": [],
+ "hook_features": {
+  "mot_0_1": 0.757,
+  "mot_1_3": 1.011,
+  "mot_rest": 1.799,
+  "cuts_0_3": 1.0,
+  "first_cut": 2.5,
+  "cps": 0.533,
+  "audio_onset": 0.0,
+  "loud_0_1": 6.726,
+  "loud_rel": -19.532,
+  "bright0": 0.22,
+  "contrast0": 0.217,
+  "sat0": 0.64,
+  "edges0": 0.034,
+  "color0": 0.188,
+  "face0": 0.0,
+  "face_0_3": 0.0,
+  "dur": 41.3,
+  "text0": 0.077,
+  "change_0_1": 0.057
+ },
+ "note": "score_estimate = جودة المونتاج (للمقارنة بين النسخ). القرار من prediction.verdict. كله تقدير، مو ضمان."
+}

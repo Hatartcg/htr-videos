@@ -170,7 +170,12 @@ def render(t):
     # cover old panel when fading: draw navy base always
     # progress bar
     f[0:12] = (40, 20, 30); f[0:12, :int(W * t / TOTAL)] = (252, 211, 125)
-    if EP.get('beats'):  # punch-in zoom cuts inside a segment (reset at each segment start) + slow push
+    if EP.get('smooth_zoom'):  # slow push-in per segment (smoothstep, sub-pixel), no jumpy punch zoom (lesson VID-20261211T1240-zoom)
+        u = min(1.0, max(0.0, lt / max(.1, b - a))); z = 1 + EP['smooth_zoom'] * u * u * (3 - 2 * u)
+        if z > 1.0005:
+            cx, cy = 540, EP.get('zoom_cy', 646); M = np.float32([[z, 0, cx * (1 - z)], [0, z, cy * (1 - z)]])
+            f2 = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_CUBIC); f2[0:12] = f[0:12]; f = f2
+    elif EP.get('beats'):  # punch-in zoom cuts inside a segment (reset at each segment start) + slow push
         nb = [x for x in EP['beats'] if a <= x <= t]; z0 = EP.get('zoom', 1.12) if len(nb) % 2 else 1.0
         since = t - (nb[-1] if nb else a); z = z0 + .012 * since
         if z > 1.001:
