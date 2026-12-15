@@ -1,0 +1,44 @@
+name: sw-stream-fetch
+# Stream week 17-19 Dec (builder sw): download Hadi's stream recordings from Drive, re-encode, transcribe with
+# faster-whisper (free), and hand them back as a run ARTIFACT (no push -> no race with other agents, no repo bloat).
+# fetch/sw_drive.txt lines: "name drive_id"
+on:
+  push:
+    paths: ['fetch/sw_drive.txt']
+permissions:
+  contents: read
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: fetch/sw_drive.txt }
+      - run: |
+          set +e
+          mkdir -p out /tmp/dl
+          (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) > /dev/null 2>&1
+          pip install -q gdown faster-whisper > /dev/null 2>&1
+          while read -r name id _x; do [ -z "$name" ] && continue; case "$name" in \#*) continue;; esac
+            gdown -q "$id" -O /tmp/dl/$name.src < /dev/null || echo FAIL_DL $name >> out/log.txt
+            ffmpeg -nostdin -v error -y -i /tmp/dl/$name.src -vf "scale=720:-2" -c:v libx264 -preset veryfast -crf 22 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart out/$name.mp4
+            ffmpeg -nostdin -v error -y -i /tmp/dl/$name.src -vn -ac 1 -ar 16000 -b:a 48k out/$name.mp3
+            ffprobe -v error -show_entries format=duration -of csv=p=0 out/$name.mp4 >> out/log.txt
+            rm -f /tmp/dl/$name.src
+          done < fetch/sw_drive.txt
+          cat > /tmp/asr.py <<'PY'
+          import json, glob
+          from faster_whisper import WhisperModel
+          m = WhisperModel("large-v3", device="cpu", compute_type="int8")
+          for f in sorted(glob.glob("out/*.mp3")):
+              segs, _ = m.transcribe(f, language="ar", word_timestamps=True, beam_size=5, vad_filter=True, condition_on_previous_text=False)
+              S = []
+              for s in segs:
+                  S.append({"s": round(s.start, 2), "e": round(s.end, 2), "t": s.text.strip(), "w": [[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for w in s.words]})
+              json.dump(S, open(f[:-4] + ".asr.json", "w"), ensure_ascii=False)
+              print(f, len(S))
+          PY
+          python3 /tmp/asr.py >> out/log.txt 2>&1
+          ls -la out >> out/log.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: sw-stream, path: out/, retention-days: 3 }
