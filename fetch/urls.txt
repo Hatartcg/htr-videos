@@ -1,1 +1,2 @@
-n48_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/uPOONezBmMIwwVqNGxuK/mZsJFI1KTa2Ge3VKBUJi/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=ZP_8IoLDECraPNq222uYrMUwZls=
+c22_v1_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/OvbTTD2c7tKLGTiULeza/KXULVYEw3m7hkVHJfSnn/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=jgMS5mqjkBbyh3UvBAKf84q7iME=
+c22_v3_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/4SYc1m8wcdoR3IUiniyJ/XLAtz9NH5nCgx2kzJqLV/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=o7a2qb0Pr1kKJlhe6lkoyaLC244=
