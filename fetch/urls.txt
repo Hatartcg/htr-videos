@@ -1,6 +1,5 @@
-ch1215_p_1379.json https://tcgcsv.com/tcgplayer/3/1379/products
-ch1215_y_158.json https://tcgcsv.com/tcgplayer/2/158/products
-ch1215_l_24500.json https://tcgcsv.com/tcgplayer/71/24500/products
-ch1215_l_24348.json https://tcgcsv.com/tcgplayer/71/24348/products
-ch1215_l_24414.json https://tcgcsv.com/tcgplayer/71/24414/products
-ch1215_lastupd.txt https://tcgcsv.com/last-updated.txt
+ch1215_87427.jpg https://tcgplayer-cdn.tcgplayer.com/product/87427_in_1000x1000.jpg
+ch1215_28432.jpg https://tcgplayer-cdn.tcgplayer.com/product/28432_in_1000x1000.jpg
+ch1215_675515.jpg https://tcgplayer-cdn.tcgplayer.com/product/675515_in_1000x1000.jpg
+ch1215_647663.jpg https://tcgplayer-cdn.tcgplayer.com/product/647663_in_1000x1000.jpg
+ch1215_651106.jpg https://tcgplayer-cdn.tcgplayer.com/product/651106_in_1000x1000.jpg
