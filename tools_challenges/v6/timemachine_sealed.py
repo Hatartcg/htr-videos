@@ -79,14 +79,22 @@ def ring_sprite(R, col, w=10, dash=None):
     return glow(s, col, 16, 170)
 RING1 = ring_sprite(330, ORANGE, 8, 14); RING2 = ring_sprite(285, MINT, 5, 24); RING3 = ring_sprite(250, ORANGE, 3)
 def boximg(path, h):
-    c = Image.open(path).convert('RGBA'); w = int(h * c.width / c.height)
+    c = Image.open(path).convert('RGBA'); a = np.array(c)                 # knock out the white product-photo backdrop
+    from scipy import ndimage
+    wh = (a[..., :3].min(axis=2) > 236); lab, _ = ndimage.label(wh)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    bgm = np.isin(lab, list(edge)); al = np.where(bgm, 0, 255).astype(np.uint8)
+    al = np.array(Image.fromarray(al).filter(ImageFilter.GaussianBlur(1.2))); a[..., 3] = al; c = Image.fromarray(a)
+    bb = c.getchannel('A').getbbox(); c = c.crop(bb) if bb else c; w = int(h * c.width / c.height)
     if w > 620: w = 620; h = int(w * c.height / c.width)
     return c.resize((w, h), Image.LANCZOS)
 BOX = spec['boxes']; BI = [boximg(b['img'], 520) for b in BOX]; BS = [boximg(b['img'], 200) for b in BOX]
 BG_ACT = [glow(b, ORANGE, 30, 150) for b in BI]
 SIL = []
 for b in BI:                                                                # the hidden box: dark silhouette with a mint rim
-    s = Image.new('RGBA', b.size, INK + (255,)); s.putalpha(b.getchannel('A')); SIL.append(glow(s, MINT, 18, 200))
+    s = Image.new('RGBA', b.size, INK + (255,)); s.putalpha(b.getchannel('A')); s = glow(s, MINT, 18, 200)
+    q = T('?', 'cnt', ORANGE); q.thumbnail((int(b.size[0] * .55), int(b.size[1] * .6))); paste(s, q, s.width / 2, s.height / 2)
+    SIL.append(s)
 LET = 'ABC'
 def console():
     c = Image.new('RGBA', (W - 80, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
@@ -125,7 +133,7 @@ if PREV is None:
                           '-c:a', 'aac', '-b:a', '192k', '-ac', '1', '-shortest', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
 gf = face_reader(spec['face']['src'], spec['face']['s0'], D)
 FOOT = box(T(spec['foot'], 'sub', WHITE), INK, 12, 16, 2, 225)
-PILL = Image.open('/home/claude/htr-videos/brand/brand_htr_logo_sig.png').convert('RGBA'); PILL.thumbnail((210, 110))
+PILL = Image.open('/home/claude/ch2022/repo/brand/brand_htr_logo_sig.png').convert('RGBA'); PILL.thumbnail((210, 110))
 PILLB = box(PILL, (255, 255, 255), 18, 12, 8, 245)
 RING_BG = Image.new('RGBA', (440, 440), (0, 0, 0, 0)); ImageDraw.Draw(RING_BG).ellipse((10, 10, 430, 430), fill=(6, 24, 30, 235))
 THEN = spec.get('then', 144)
@@ -172,14 +180,14 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
         if b.get('now') is None:
             pr = '$????' if u > .9 else money(THEN)
         else:
-            r = eo((u - .9) / 1.3); v = THEN + (b['now'] - THEN) * r; pr = money(v)
+            r = eo((u - s.get('roll', .9)) / 1.3); v = THEN + (b['now'] - THEN) * r; pr = money(v)
     elif kind in ('q', 'count', 'cta', 'end'):
         b = BOX[2]; yr = str(b['year']); pr = '$????'
     pc = ORANGE if pr == '$????' else CREAM
     paste(fr, T(yr, 'odo', CREAM), 40 + 200, CONY + 150)
     paste(fr, T(pr, 'odo', pc), 40 + (400 + W - 120) / 2, CONY + 150)
-    if kind == 'box' and BOX[s['box']].get('now') is not None and u > .9:
-        b = BOX[s['box']]; mult = b['now'] / THEN; kk = eo((u - 2.1) / .3)
+    if kind == 'box' and BOX[s['box']].get('now') is not None and u > s.get('roll', .9):
+        b = BOX[s['box']]; mult = b['now'] / THEN; kk = eo((u - s.get('roll', .9) - 1.2) / .3)
         if kk > 0: paste(fr, box(T(f'x{mult:.0f}', 'en', WHITE), (220, 50, 70), 16, 18, 0), 920, CONY - 40, 1, kk, -6)
     if kind == 'hook':
         paste(fr, box(T('$144 → ???', 'big', WHITE), INK, 22, 26, 2), 540, 1185 + bob * .4, .8, 1, -2)

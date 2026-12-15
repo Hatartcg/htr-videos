@@ -117,7 +117,7 @@ if PREV is None:
                           '-c:a', 'aac', '-b:a', '192k', '-ac', '1', '-shortest', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
 gf = face_reader(spec['face']['src'], spec['face']['s0'], D)
 FOOT = box(T(spec['foot'], 'sub', WHITE), INK, 12, 16, 2, 225)
-PILL = Image.open('/home/claude/htr-videos/brand/brand_htr_logo_sig.png').convert('RGBA'); PILL.thumbnail((210, 110))
+PILL = Image.open('/home/claude/ch2022/repo/brand/brand_htr_logo_sig.png').convert('RGBA'); PILL.thumbnail((210, 110))
 PILLB = box(PILL, (255, 255, 255), 18, 12, 8, 245)
 RING_BG = Image.new('RGBA', (440, 440), (0, 0, 0, 0)); ImageDraw.Draw(RING_BG).ellipse((10, 10, 430, 430), fill=(8, 30, 22, 235))
 OX = [200, 540, 880]; OY = 1365
