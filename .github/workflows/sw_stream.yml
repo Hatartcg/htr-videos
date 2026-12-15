@@ -46,7 +46,7 @@ jobs:
           ls -la out | tee -a out/log.txt
           git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
           # pushing a new side branch fails with HTTP 500 here, so the data goes to main under fetch/sw/ with a rebase loop
-          mkdir -p fetch/sw && mv out/* fetch/sw/
+          mkdir -p fetch/sw && mv out/log.txt out/log_${{ github.run_id }}.txt && mv out/* fetch/sw/
           pushit() { for k in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep $((5 + k * 4)); done; return 1; }
-          git add --sparse -f fetch/sw/log.txt fetch/sw/*.asr.json fetch/sw/*.mp3 && git commit -qm "sw stream data (asr)" && pushit
+          git add --sparse -f fetch/sw/log_${{ github.run_id }}.txt fetch/sw/*.asr.json fetch/sw/*.mp3 && git commit -qm "sw stream data (asr)" && pushit
           for f in fetch/sw/*.mp4; do git add --sparse -f "$f" && git commit -qm "sw stream data $f" && pushit; done
