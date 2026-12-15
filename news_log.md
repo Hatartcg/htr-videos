@@ -146,3 +146,6 @@ Format: date | game | item
 2026-12-14 | Tips | Before buying a rare card, check the last sale of the same card in the same grade
 2026-12-15 | News | HOOK (ep44): Singapore man (34) posed as SAFRA Yishun employee, told a card supplier he needed Pokémon cards as event prizes, paid ~S$6,280 deposit and took cards worth S$277,474 without paying the rest; earlier took advance payments on Carousell and never delivered; pleaded guilty Dec 3, 2026 to 8 cheating charges (28 charged in total) — sentencing Feb 2, 2027 (Mothership Dec 3 + Malay Mail Dec 4)
 2026-12-15 | Tips | Don't transfer the full amount to a seller you don't know, even if they look official
+2026-12-16 | News | HOOK (ep45): Dutch customs (Douane) seized 1,719,000 counterfeit Pokémon cards in a container at the Port of Rotterdam (Maasvlakte) — found May 2026, announced Nov 4, 2026; 9,300 boxes, 142,800 packs, half the container (Douane press release Nov 4 + NL Times Nov 4 + Brussels Times Nov 4)
+2026-12-16 | Pokémon | Stacked the fake cards would be 515+ m (~3x the Euromast); specialist compared with a real card: colours, paper, images different, no trademark-owner reference; all cards destroyed after the brand owner confirmed (Douane + NL Times)
+2026-12-16 | Tips | Before buying, compare a card with a real one — paper and colours
