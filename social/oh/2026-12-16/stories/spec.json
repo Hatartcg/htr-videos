@@ -1,0 +1,30 @@
+[
+{
+"name": "s1_teaser",
+"kind": "teaser",
+"img": "fetch/oh1203_st35_og.webp",
+"top": "الساعة ٦ ننزل شي يجنن",
+"big": "ليدر أحمر وأسود.. عرفته؟",
+"sub": "رد علينا بالرسائل باسمه"
+},
+{
+"name": "s2_versus",
+"kind": "versus",
+"imgA": "fetch/ohi_st33_00.webp",
+"nameA": "ST-33 KUZAN",
+"imgB": "fetch/oh1203_st36_og.webp",
+"nameB": "ST-36 KID",
+"top": "الاثنين عليهم خصم ١٥٪",
+"big": "كوزان ولا كيد؟",
+"sub": "رد علينا بالرسائل"
+},
+{
+"name": "s3_spotlight",
+"kind": "spotlight",
+"img": "social/oh/2026-12-16/stories/ib07_box.png",
+"game": "ONE PIECE CARD GAME",
+"title": "ILLUSTRATION BOX IB-07",
+"top": "متوفر الآن وعليه عرض",
+"sub": "otakkuhaveen.com"
+}
+]
