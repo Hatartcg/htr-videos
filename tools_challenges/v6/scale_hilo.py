@@ -128,7 +128,7 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
     si = max([k for k, s in enumerate(SEC) if t >= s['t0']] or [0]); s = SEC[si]; u = t - s['t0']; kind = s['kind']
     hook = t < spec.get('hook_cut', .95); alt = hook or any(a <= t < b for a, b in spec.get('alt', []))
     fr = (BG_HOOK if alt else BG).copy()
-    paste(fr, T('MAGIC', 'big', GOLD), 205, 232); paste(fr, T('vs', 'en2', WHITE), 345, 240); paste(fr, T('LORCANA', 'big', (150, 210, 255)), 520, 232)
+    paste(fr, T('MAGIC', 'big', INK if alt else GOLD), 205, 232); paste(fr, T('vs', 'en2', WHITE), 345, 240); paste(fr, T('LORCANA', 'big', (30, 70, 150) if alt else (150, 210, 255)), 520, 232)
     paste(fr, T('أغلى ولا أرخص؟', 'h3', WHITE), 330, 335)
     fc = ff.convert('RGBA'); fc.putalpha(FM); paste(fr, OVAL, 905, 250); paste(fr, fc, 905, 250)
     paste(fr, box(T('LIVE', 'lab', WHITE), (200, 30, 50), 10, 12, 1), 905, 420)
@@ -148,9 +148,9 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
     for ex, ey in ((lx, ly), (rx, ry)): paste(fr, PAN, ex, ey + CH + 18)
     if r is not None:
         paste(fr, TAGM[r], lx, ly + CH + 92); paste(fr, TAGL, rx, ry + CH + 92)
-        paste(fr, box(T(R[r]['m']['name'], 'en2', INK), GOLD, 12, 14, 2), 230, 1520)
-        paste(fr, box(T(R[r]['l']['name'], 'en2', WHITE), (60, 120, 200), 12, 14, 2), 850, 1520)
-        paste(fr, T(R[r]['m']['sub'], 'sub', CREAM), 230, 1578); paste(fr, T(R[r]['l']['sub'], 'sub', CREAM), 850, 1578)
+        paste(fr, box(T(R[r]['m']['name'], 'en2', INK), GOLD, 12, 14, 2), 230, 1548)
+        paste(fr, box(T(R[r]['l']['name'], 'en2', WHITE), (60, 120, 200), 12, 14, 2), 850, 1548)
+        paste(fr, T(R[r]['m']['sub'], 'sub', CREAM), 230, 1608); paste(fr, T(R[r]['l']['sub'], 'sub', CREAM), 850, 1608)
         for j in range(3):
             paste(fr, box(T(f'R{j + 1}', 'lab', INK if j == r else WHITE), GOLD if j == r else (90, 40, 55), 10, 12, 0), 70 + j * 74, 450)
     if kind in ('hook', 'round'):
@@ -160,7 +160,7 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
         n = max(1, 3 - int(u)); fu = u - int(u)
         ring = RING_BG.copy(); ImageDraw.Draw(ring).arc((10, 10, 430, 430), -90, -90 + 360 * (1 - cl(u / 3)), fill=GOLD + (255,), width=24)
         paste(fr, ring, 540, 1000); paste(fr, T(str(n), 'cnt', WHITE), 540, 980, 1 + .12 * (1 - eo(fu / .25)))
-        paste(fr, box(T('أغلى ولا أرخص؟ ×٣', 'h3', WHITE), DN, 18, 22, 4), 540, 1440)
+        paste(fr, box(T('جاوب الثلاث!', 'h3', WHITE), DN, 18, 22, 4), 540, 1440)
     if kind in ('cta', 'end'):
         veil = Image.new('RGBA', (W, H), (30, 6, 14, 150)); fr.alpha_composite(veil)
         lines = spec['cta_lines'] if kind == 'cta' else spec['end_lines']

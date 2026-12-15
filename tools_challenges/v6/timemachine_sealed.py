@@ -190,7 +190,7 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
         b = BOX[s['box']]; mult = b['now'] / THEN; kk = eo((u - s.get('roll', .9) - 1.2) / .3)
         if kk > 0: paste(fr, box(T(f'x{mult:.0f}', 'en', WHITE), (220, 50, 70), 16, 18, 0), 920, CONY - 40, 1, kk, -6)
     if kind == 'hook':
-        paste(fr, box(T('$144 → ???', 'big', WHITE), INK, 22, 26, 2), 540, 1185 + bob * .4, .8, 1, -2)
+        paste(fr, box(T(spec.get('hook_big', '$144 → ???'), 'big', WHITE), INK, 22, 26, 2), 540, 1185 + bob * .4, .8, 1, -2)
     if kind == 'q':
         paste(fr, box(T('كم صار سعره اليوم؟', 'h2', WHITE), INK, 20, 26, 6, 238), 540, 1205, 1, eo(u / .3))
     if kind == 'count':

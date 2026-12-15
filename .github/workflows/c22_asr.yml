@@ -1,0 +1,28 @@
+name: c22-asr
+on:
+  push:
+    paths: ['fetch/c22_asr.txt']
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/asr_check.py
+            fetch/c22_asr.txt
+            fetch/c22_*_final.mp3
+          sparse-checkout-cone-mode: false
+      - run: |
+          set +e
+          mkdir -p fetch/asr
+          (which ffmpeg || (pip install -q imageio-ffmpeg && sudo ln -sf $(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())') /usr/local/bin/ffmpeg) || (timeout 300 sudo apt-get install -y -qq ffmpeg))
+          pip install -q faster-whisper
+          sed 's#fetch/asr.txt#fetch/c22_asr.txt#' .github/asr_check.py > /tmp/c22_asr.py
+          python3 /tmp/c22_asr.py
+          ls fetch/asr
+          git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
+          git add --sparse -f fetch/asr/c22_*; git commit -m "c22 asr"; for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 6; done

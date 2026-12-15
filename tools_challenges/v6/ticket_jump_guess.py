@@ -85,6 +85,8 @@ CARDS = spec['cards']; CI = [glow(card(c['img']), MINT, 24, 140) for c in CARDS]
 def money(v): return f"${v:,.0f}"
 JAN = [stub('JAN 2026', money(c['jan']), CREAM, INK, CORAL) for c in CARDS]
 TODAY = stub('TODAY', '$???', CORAL, WHITE, WHITE)
+HK = spec.get('hook_card')                                                  # hook example (not one of the 3 quiz cards): shows a real jump
+if HK: HCI = glow(card(HK['img']), MINT, 24, 140); HJAN = stub('JAN 2026', money(HK['jan']), CREAM, INK, CORAL); HTOD = stub('TODAY', money(HK['now']), CORAL, WHITE, WHITE)
 LET = 'ABC'
 def opt_ticket(k, price):
     t = ticket(300, 150, CREAM); d = ImageDraw.Draw(t); d.ellipse((18, 41, 86, 109), fill=CORAL + (255,))
@@ -127,12 +129,17 @@ for i in (range(NF) if PREV is None else range(int(max(PREV) * FPS) + 1)):
     si = max([k for k, s in enumerate(SEC) if t >= s['t0']] or [0]); s = SEC[si]; u = t - s['t0']; kind = s['kind']
     hook = t < spec.get('hook_cut', .95); alt = hook or any(a <= t < b for a, b in spec.get('alt', []))
     fr = (BG_HOOK if alt else BG).copy(); bob = 6 * math.sin(t * 2.2)
-    paste(fr, T('2026 JUMPS', 'big', WHITE), 300, 236)
-    paste(fr, box(T('JAN → TODAY', 'lab', INK), MINT, 10, 14, 2), 300, 330)
-    paste(fr, T('خمّن كم صار سعره', 'h3', WHITE), 300, 400)
+    paste(fr, T('2026 JUMPS', 'big', WHITE), 335, 236)
+    paste(fr, box(T('JAN → TODAY', 'lab', INK), MINT, 10, 14, 2), 335, 330)
+    paste(fr, T('خمّن كم صار سعره', 'h3', WHITE), 335, 400)
     fc = ff.convert('RGBA'); fc.putalpha(FM)
     paste(fr, FT, 860, 300, 1, 1, 3); paste(fr, fc, 858, 280, 1, 1, 3)
-    if kind in ('hook', 'card'):
+    if kind == 'hook' and HK:
+        paste(fr, HCI, 540, 870 + bob, 1, 1, -2)
+        paste(fr, HJAN, 205, 660 + bob * .5, 1, 1, 7); paste(fr, ARC, 540, 500, 1, .9); paste(fr, HTOD, 875, 660 + bob * .5, 1, 1, -7)
+        paste(fr, box(T(HK['name'], 'en2', WHITE), INK, 12, 18, 2, 235), 540, 1190)
+        paste(fr, box(T(HK['line'], 'h2', WHITE), INK, 20, 26, 6, 238), 540, 1370)
+    elif kind in ('hook', 'card'):
         k = 0 if kind == 'hook' else s['card']; e = 1 if kind == 'hook' else ebk(u / .4)
         paste(fr, CI[k], 540, 870 + bob + 40 * (1 - e), .92 + .08 * e, eo(u / .25) if kind == 'card' else 1, -2)
         ja = 1 if kind == 'hook' else eo((u - .3) / .3)
