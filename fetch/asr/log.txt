@@ -1,8 +1,5 @@
-Tue Dec 15 20:15:16 UTC 2026
+Tue Dec 15 20:42:14 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-sw1719_thu.mp3 PASS match 1.0 cps 10.0 unclear [('وانت', np.float64(0.78))] banned [] diff []
-sw1719_frih.mp3 PASS match 1.0 cps 10.1 unclear [('ما', np.float64(0.78))] banned [] diff []
-sw1719_fric.mp3 FAIL match 1.0 cps 12.7 unclear [('منشن', np.float64(0.66)), ('عليه', np.float64(0.79))] banned [] diff []
-sw1719_sath.mp3 PASS match 1.0 cps 11.2 unclear [] banned [] diff []
-sw1719_satc.mp3 PASS match 0.87 cps 10.2 unclear [('ولايك', np.float64(0.7))] banned [] diff [{'op': 'replace', 'expected': 'كمل', 'heard': 'كم من'}]
-sw1719_end.mp3 FAIL match 0.84 cps 12.3 unclear [] banned [] diff [{'op': 'replace', 'expected': 'Al Ulayya', 'heard': 'العليه'}]
+sw1719_thufo.mp3 PASS match 1.0 cps 11.8 unclear [('له', np.float64(0.59))] banned [] diff []
+sw1719_frifo.mp3 FAIL match 0.83 cps 13.2 unclear [] banned [] diff [{'op': 'replace', 'expected': 'الستريم', 'heard': 'الاستريم'}]
+sw1719_satfo.mp3 FAIL match 0.83 cps 11.9 unclear [('فيه', np.float64(0.79))] banned [] diff [{'op': 'replace', 'expected': 'بالستريم', 'heard': 'بالاستريم'}]
