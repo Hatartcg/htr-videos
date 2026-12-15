@@ -472,3 +472,23 @@ Live (saved % before posting, last 30 days): 24 checked · 83.3% (20/24) · 14/1
 Slot evidence: before 12:00 17 reels · median 255 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 922 · 21 flew.
 Trial Reels 13 Dec (shown to non-followers only; NOT in calibration.csv): 10 of 10 posted; 9 read at 24 h+ all passed 1,000 (1,357–2,332), the 10th (22:31) 1,625 at 23.8 h. vs 1 Dec source: send-to-friend hook 1,776 (3-s 68.7%) ≈ challenge «تحداك ٣ من ٣» 1,738; two-choice opener lowest 1,392. guess 29 Nov source: challenge «تحداك ٣ من ٣» 2,332 ≈ number-first «$310 ولا $1,450 ولا $754؟» 2,295; send hook 1,646 and countdown 1,625 lowest. Spread is small and slot hour differs per copy — not a rule.
 Meta ads: not reachable read-only — skipped.
+
+## 2026-12-15 — reel-coach (v21 kept; no new rule; label fix + 28 HTR / 1 OH updates + 3 OH rows)
+Metricool pull 15 Dec 19:20 UTC (IGRE02 is UTC, +3 h). No normal HTR reel posted on 14 Dec (news ep43 never reached IG; 18:30 top5 not built at 59%; no 20:30). Today's 10:00 news (S$277,000 deposit scam) is < 24 h. The 15 Dec 18:30 guess (reel-check 84%) is neither published nor scheduled. So no new HTR row this run.
+Updates: stream call 13 Dec 565 -> 1,306 FLEW on day 2 (reel-check 71% -> RIGHT). higher-lower 13 Dec 2,422. Pikachu fan-art news 13 Dec 237 (final, wrong). 28 rows refreshed.
+OH: 3 new rows (SD-01 dare 13 Dec 18:07 98 views 3-s 20.0% · IB-07 guess 14 Dec 12:08 26 views · Magnificent Monsters offer 14 Dec 18:07 15 views). OH n=57, 0 flyers: its 100% means nothing.
+LABEL FIX (shipped): stream last-pack hit/no-hit 28 Nov was series "guess" -> "stream-lastpack" (it is a non-price stream game, not the 3-card price guess). Walk-forward unchanged (96.4%, 26/26, FA 3) — fixes the series/fatigue input for the next guess and for any non-price test.
+
+Walk-forward HTR IG, n=84 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 (after label fix) | 96.4% | 26/26 | 3 | FA market 4 Nov, HTR LAB 11 Dec, news 13 Dec ($4M fan art 10:04) |
+| A non-price play-along (challenge, no $ on screen, series not a price game) x0.5 | 96.4% | 24/26 | 1 | REJECTED — loses stream call 13 Dec (1,306) and stream last-pack 28 Nov (1,533) |
+| A2 same x0.6 | 97.6% | 26/26 | 2 | NOT SHIPPED — evidence is split 2 flops (market 4 Nov, HTR LAB 11 Dec) vs 2 flyers (stream call, last-pack); the gain is the threshold, not a pattern |
+| A3 same x0.8 | 96.4% | 26/26 | 3 | no change |
+| B extreme $3M+ floor capped at 25% before 12:00 | 97.6% | 26/26 | 2 | NOT SHIPPED — still moves ONE reel (13 Dec fan-art news); no other $3M+ number was ever posted before 12:00 |
+Observation (now 3 of the last 7 evening reels): top10 chart 12 Dec, sealed rocket 12 Dec and stream call 13 Dec crossed 1,000 only on day 2. A 24-h «wrong» is not a verdict; read at 48 h before telling a maker a format failed.
+Live (saved % before posting, last 30 days): 24 checked · 87.5% (21/24) · 15/16 flyers · FA 2 · 13 posted without a check. Gate 70%: 17 scored 70%+, 2 did not fly (race top5 87% -> 349; HTR LAB 71% -> 819).
+Slot evidence: before 12:00 17 reels · median 261 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 1,056 · 22 flew.
+Trial Reels (shown to non-followers only; NOT in calibration.csv): 14 Dec 10 of 10 posted (15:45–23:15, built from the main chat). 8 read at 24 h+: hilo source — number-first «$879… والثاني أعلى ولا أقل؟» 1,375 and warning «لا تبيع كرتك قبل تعرف سعره!» 1,240 passed 1,000; dare 664, send 671. top10 26 Nov source — question 966 ≈ dare 960, warning 274, send 295 (none passed 1,000). 13 Dec copies at 48 h: countdown «٣ ثواني وتجاوب» 3,461 (best), dare 2,493, number-first 2,482. Observation (2 sources, 2 days, same week): number-first and warning openers placed top-2 on the hilo/guess sources both days; send-to-friend openers placed last 3 of 4 times. Not a rule yet (one week). 15 Dec: 0 trial reels posted.
+Meta ads: not reachable read-only — skipped. vidIQ: not used this run (no new refs).
