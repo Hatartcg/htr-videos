@@ -1,0 +1,41 @@
+Downloading...
+From (original): https://drive.google.com/uc?id=1qoxWW4iua-fjc6l9esWmE_nMZjxes2N_
+From (redirected): https://drive.google.com/uc?id=1qoxWW4iua-fjc6l9esWmE_nMZjxes2N_&confirm=t&uuid=baf1d802-3447-4a28-878d-eb0ba346760f
+To: /tmp/dl/n49a.src
+  0%|          | 0.00/151M [00:00<?, ?B/s]  3%|▎         | 4.72M/151M [00:00<00:03, 39.6MB/s] 15%|█▍        | 22.5M/151M [00:00<00:01, 115MB/s]  26%|██▌       | 39.3M/151M [00:00<00:00, 138MB/s] 36%|███▌      | 54.0M/151M [00:00<00:00, 140MB/s] 47%|████▋     | 71.8M/151M [00:00<00:00, 153MB/s] 58%|█████▊    | 87.6M/151M [00:00<00:00, 134MB/s] 68%|██████▊   | 103M/151M [00:00<00:00, 135MB/s]  85%|████████▍ | 128M/151M [00:00<00:00, 168MB/s] 96%|█████████▌| 146M/151M [00:00<00:00, 164MB/s]100%|██████████| 151M/151M [00:01<00:00, 147MB/s]
+stream|codec_name=h264|width=720|height=1280
+stream|codec_name=aac
+format|duration=196.501000
+Using cookies from /home/runner/.cache/gdown/cookies.txt
+Downloading...
+From (original): https://drive.google.com/uc?id=1lfOcDzKENA33PR6T_7my4ezmq_6MNfVL
+From (redirected): https://drive.google.com/uc?id=1lfOcDzKENA33PR6T_7my4ezmq_6MNfVL&confirm=t&uuid=5b6f664b-5b04-4cfa-ba81-cc92bd2bd76c
+To: /tmp/dl/n49c.src
+  0%|          | 0.00/107M [00:00<?, ?B/s]  2%|▏         | 2.62M/107M [00:00<00:04, 25.8MB/s] 24%|██▎       | 25.2M/107M [00:00<00:00, 141MB/s]  42%|████▏     | 44.6M/107M [00:00<00:00, 164MB/s] 59%|█████▉    | 62.9M/107M [00:00<00:00, 170MB/s] 79%|███████▉  | 84.4M/107M [00:00<00:00, 185MB/s] 98%|█████████▊| 105M/107M [00:00<00:00, 192MB/s] 100%|██████████| 107M/107M [00:00<00:00, 174MB/s]
+stream|codec_name=h264|width=720|height=1280
+stream|codec_name=aac
+format|duration=138.773000
+Using cookies from /home/runner/.cache/gdown/cookies.txt
+Downloading...
+From (original): https://drive.google.com/uc?id=19ntahXLzMYqZKpkK8219mle7epEuFniE
+From (redirected): https://drive.google.com/uc?id=19ntahXLzMYqZKpkK8219mle7epEuFniE&confirm=t&uuid=acd05124-f1eb-457e-a33c-81bae2f82d95
+To: /tmp/dl/n49d.src
+  0%|          | 0.00/155M [00:00<?, ?B/s]  3%|▎         | 4.72M/155M [00:00<00:05, 28.0MB/s]  8%|▊         | 12.6M/155M [00:00<00:02, 50.4MB/s] 12%|█▏        | 18.4M/155M [00:00<00:03, 36.0MB/s] 15%|█▍        | 23.1M/155M [00:00<00:03, 37.8MB/s] 22%|██▏       | 34.1M/155M [00:00<00:02, 51.1MB/s] 26%|██▌       | 39.8M/155M [00:00<00:02, 50.7MB/s] 30%|███       | 46.7M/155M [00:00<00:01, 55.2MB/s] 36%|███▌      | 55.6M/155M [00:01<00:01, 64.2MB/s] 40%|████      | 62.4M/155M [00:01<00:01, 46.9MB/s] 47%|████▋     | 72.9M/155M [00:01<00:01, 59.0MB/s] 52%|█████▏    | 80.2M/155M [00:01<00:01, 55.8MB/s] 56%|█████▋    | 87.6M/155M [00:01<00:01, 59.1MB/s] 61%|██████    | 94.4M/155M [00:01<00:01, 57.2MB/s] 67%|██████▋   | 103M/155M [00:01<00:00, 59.2MB/s]  73%|███████▎  | 113M/155M [00:02<00:00, 66.7MB/s] 77%|███████▋  | 120M/155M [00:02<00:00, 55.8MB/s] 85%|████████▌ | 133M/155M [00:02<00:00, 59.5MB/s] 90%|████████▉ | 139M/155M [00:02<00:00, 59.5MB/s] 95%|█████████▍| 147M/155M [00:02<00:00, 63.4MB/s] 99%|█████████▉| 154M/155M [00:02<00:00, 50.1MB/s]100%|██████████| 155M/155M [00:02<00:00, 54.2MB/s]
+stream|codec_name=h264|width=720|height=1280
+stream|codec_name=aac
+format|duration=201.333333
+total 266992
+drwxr-xr-x 2 runner runner     4096 Dec 15 21:43 .
+drwxr-xr-x 5 runner runner     4096 Dec 15 21:38 ..
+-rw-r--r-- 1 runner runner     3676 Dec 15 21:41 log.txt
+-rw-r--r-- 1 runner runner 36500665 Dec 15 21:40 n49a_00.mp4
+-rw-r--r-- 1 runner runner 36578486 Dec 15 21:40 n49a_01.mp4
+-rw-r--r-- 1 runner runner 28313440 Dec 15 21:40 n49a_02.mp4
+-rw-r--r-- 1 runner runner  5419691 Dec 15 21:40 n49a_03.mp4
+-rw-r--r-- 1 runner runner 31383165 Dec 15 21:41 n49c_00.mp4
+-rw-r--r-- 1 runner runner 26948936 Dec 15 21:41 n49c_01.mp4
+-rw-r--r-- 1 runner runner  5474677 Dec 15 21:41 n49c_02.mp4
+-rw-r--r-- 1 runner runner 34045385 Dec 15 21:43 n49d_00.mp4
+-rw-r--r-- 1 runner runner 29815650 Dec 15 21:43 n49d_01.mp4
+-rw-r--r-- 1 runner runner 29673283 Dec 15 21:43 n49d_02.mp4
+-rw-r--r-- 1 runner runner  9208341 Dec 15 21:43 n49d_03.mp4
