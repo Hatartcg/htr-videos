@@ -45,4 +45,8 @@ jobs:
           python3 /tmp/asr.py 2>&1 | tee -a out/log.txt
           ls -la out | tee -a out/log.txt
           git config user.name "Hatartcg"; git config user.email "hseyam.m@gmail.com"
-          git checkout -q --orphan swdata && git rm -rq --cached . ; git add --sparse -f out && git commit -qm "sw stream data ${{ github.run_id }}" && git push -q -f origin HEAD:refs/heads/sw-data-${{ github.run_id }}
+          B=sw-data-${{ github.run_id }}
+          git checkout -q --orphan swdata && git rm -rq --cached .
+          pushit() { for k in 1 2 3 4 5; do git -c http.postBuffer=524288000 push -q -f origin HEAD:refs/heads/$B && return 0; sleep 10; done; return 1; }
+          git add --sparse -f out/log.txt out/*.asr.json out/*.mp3 && git commit -qm "sw stream data (asr)" && pushit
+          for f in out/*.mp4; do git add --sparse -f "$f" && git commit -qm "sw stream data $f" && pushit; done
