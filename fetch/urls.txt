@@ -1,5 +1,2 @@
-ch1215_87427.jpg https://tcgplayer-cdn.tcgplayer.com/product/87427_in_1000x1000.jpg
-ch1215_28432.jpg https://tcgplayer-cdn.tcgplayer.com/product/28432_in_1000x1000.jpg
-ch1215_675515.jpg https://tcgplayer-cdn.tcgplayer.com/product/675515_in_1000x1000.jpg
-ch1215_647663.jpg https://tcgplayer-cdn.tcgplayer.com/product/647663_in_1000x1000.jpg
-ch1215_651106.jpg https://tcgplayer-cdn.tcgplayer.com/product/651106_in_1000x1000.jpg
+ch1215_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/3uGBuw3vwHSZ75TFMxMb/NVnY8fO369KfVGwNdgTJ/content.mp3?Expires=1797318000&KeyName=assets-cdn-key-1&Signature=nWxdqyRguIu83xKtK8EXcfmMVNs=
+ch1216_line3.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/OGFWBvkAku8LweO8ukbm/kZtIHBvR1GR0wmpjyNSe/content.mp3?Expires=1797318000&KeyName=assets-cdn-key-1&Signature=Amft6M2Ti1Rr8Ahg5x1HBR-smjA=
