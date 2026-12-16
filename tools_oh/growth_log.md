@@ -48,3 +48,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - No run on 14 Dec → 15 and 16 Dec were empty. 15 Dec run filled: stories 11/15/21 both days (Naruto teaser, Naruto vs YGO MM, ST-36 -15% spotlight; ST-35 teaser, ST-33 vs ST-36, IB-07 spotlight); 12:00 blur reveals ST-30 (-36%) and ST-33 (-15%); 18:00 Naruto Mythos 2nd holo (-5%) and ST-35 Sabo manga (-15%) — all reused unpublished 8–10 Dec reels, offers + stock re-verified on 15 Dec pages, viral re-check no red seconds.
 - Stock 15 Dec: all 9 checked TCG pages InStock, offers unchanged; sitemap-2 unchanged (736 urls). Stories analytics: Metricool returns no rows.
 - Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 115–125, not 1,000.
+
+2026-12-16 | 110 (Metricool 14 Dec; 15 Dec not synced) | 7 days: 108 (9 Dec) → 110 = +2 net (+2 on 13 Dec, -1 on 10 Dec) | ~56/day (890 to go in 16 days) | best 9–15 Dec: ST-27 Teach blur reveal 12 Dec 12:00 — 124 views, reach 99, 1 save; 15 Dec: Naruto Mythos 2nd 75 views, ST-30 blur 29 views
+- 16 Dec run (Wed → fills Thu 17 Dec; 16 Dec slots already scheduled): 10:00 carousel «عروض TCG هالأسبوع» (unpublished 10 Dec slides, offers re-verified); stories 11/15/21 (ST-34 teaser, ST-24 vs ST-27 -5%, ST-30 -36% spotlight); 12:00 ST-36 Kid blur reveal (-15%); 18:00 ST-34 Katakuri cinematic (-15%). No ElevenLabs credits spent.
+- Stock/offers 16 Dec: 11 TCG pages InStock, all offers unchanged; no new products in sitemap-2.
+- Pace honesty: +2 net in 7 days; at this trend 31 Dec ≈ 115–120, not 1,000. Reel reach still ~30–125 per reel.
