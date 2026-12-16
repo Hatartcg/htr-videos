@@ -322,6 +322,13 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if fp > p and not _template_repeat(fmt, "face", post_date, past, rules):
             p = fp
             why.append(f"وجه هادي/ردة فعل حقيقية بأول ٣ ثواني: انستقرام يقدّم المحتوى الأصلي، والريلز بوجه في هالحساب طار منها {sum(h['fly'] for h in fr)} من {len(fr)} — حدها الأدنى {fp:.0%}")
+            if post_hour is not None and post_hour < 12:
+                # v22 (16 Dec 2026): evidence line only (no number changes). The face floor lifts a 10:00 news reel to
+                # the face-reel rate, but every face reel on record was posted at 13:00 or later, and no reel posted
+                # before 12:00 has ever flown. The maker and the owner must see that this % rests on other hours.
+                fm_ = [h for h in fr if h.get("hour") is not None and h["hour"] < 12]
+                am = [h for h in past if h.get("hour") is not None and h["hour"] < 12]
+                why.append(f"تنبيه: نسبة الوجه هذي جاية من ريلز نزلت الظهر والمساء — ريلز الوجه قبل ١٢ الظهر: {len(fm_)} (طار {sum(h['fly'] for h in fm_)})، وكل ريلز قبل ١٢ الظهر: طار {sum(h['fly'] for h in am)} من {len(am)}. الرقم هنا تقدير بدون دليل لهالوقت")
     sf = rules.get("sealed_news_floor")
     if sf and fmt == "news" and sealed:
         # v19 (7 Dec 2026): news about a SEALED box (booster box / ETB / UPC). HTR IG: 30th UPC 180->300 (17 Nov

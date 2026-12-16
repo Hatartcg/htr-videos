@@ -492,3 +492,22 @@ Live (saved % before posting, last 30 days): 24 checked · 87.5% (21/24) · 15/1
 Slot evidence: before 12:00 17 reels · median 261 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 1,056 · 22 flew.
 Trial Reels (shown to non-followers only; NOT in calibration.csv): 14 Dec 10 of 10 posted (15:45–23:15, built from the main chat). 8 read at 24 h+: hilo source — number-first «$879… والثاني أعلى ولا أقل؟» 1,375 and warning «لا تبيع كرتك قبل تعرف سعره!» 1,240 passed 1,000; dare 664, send 671. top10 26 Nov source — question 966 ≈ dare 960, warning 274, send 295 (none passed 1,000). 13 Dec copies at 48 h: countdown «٣ ثواني وتجاوب» 3,461 (best), dare 2,493, number-first 2,482. Observation (2 sources, 2 days, same week): number-first and warning openers placed top-2 on the hilo/guess sources both days; send-to-friend openers placed last 3 of 4 times. Not a rule yet (one week). 15 Dec: 0 trial reels posted.
 Meta ads: not reachable read-only — skipped. vidIQ: not used this run (no new refs).
+
+## 2026-12-16 — reel-coach (v22: evidence line only, no number changes; no new rule; 1 HTR + 2 OH rows, 13 updates)
+Metricool pull 16 Dec 19:21 UTC (IGRE02 is UTC, +3 h). New HTR row: news 15 Dec 10:04 «عربون ٦ آلاف بس… وطلع بكروت بوكيمون بـ S$277,000» -> 210 views, 3-s 25.4%, reach 168, 0 sends, 0 saves; NO reel-checks doc (بدون فحص قبل النشر). The 15 Dec 18:30 guess never posted (no 20:30 either). 16 Dec 10:00 counterfeit news, 18:30 vs (check 91%) and 20:30 stream reel are all PUBLISHED but < 24 h — next run.
+Updates (9 HTR rows from 8 Dec on; final-ish): higher-lower 13 Dec 2,432, sealed rocket 12 Dec 1,593 (11 sends), stream call 13 Dec 1,312, HTR LAB 11 Dec 830 (did not fly).
+OH: 2 new rows (pixel deck guess 15 Dec 12:07 29 views; Naruto Mythos box offer 15 Dec 18:12 75 views) + 4 updates. OH n=59, 0 flyers, best ever 422: its 100% means nothing.
+
+Walk-forward HTR IG, n=85 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v21 | 96.5% | 26/26 | 3 | FA market 4 Nov, HTR LAB 11 Dec, news 13 Dec ($4M fan art 10:04) |
+| A face floor only from 12:00 | 96.5% | 26/26 | 3 | NOT SHIPPED — no change: no face reel was ever posted before 12:00 (0 reels on its side) |
+| B hour_learn (learned hour factor) | 96.5% | 26/26 | 3 | no change |
+| C extreme $ floor only at 12:00+ | 97.6% | 26/26 | 2 | NOT SHIPPED — 3rd run in a row it moves ONE reel (13 Dec fan-art news). 15 Dec S$277K is under the floor, so no 2nd reel yet |
+| D bare price never extreme (mega off) | 96.5% | 25/26 | 2 | REJECTED — loses Pikachu $5M (8 Nov) |
+SHIPPED (v22, not a rule): the face-floor reason now says where its evidence comes from when the reel is posted before 12:00. Why: the three 10:00 news reels scheduled 17–19 Dec carry 75% only through the face floor (without the face: 2%); face reels on record = 10 (8 flew), all at 13:00+; reels before 12:00 = 18, 0 flew. The number is unchanged (no reel to test it on); the maker and owner now see it is unproven for mornings. First real test: 16 Dec 10:00 counterfeit news and 17 Dec 10:00 Espeon (face).
+Live (saved % before posting, last 30 days): 24 checked · 87.5% (21/24) · 15/16 flyers · FA 2 · 12 posted without a check. Gate 70%: 17 scored 70%+, 2 did not fly.
+Slot evidence: before 12:00 18 reels · median 254 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 1,056 · 22 flew.
+Trial Reels 14 Dec at ~48 h (NOT in calibration.csv): 7 of 10 passed 1,000 (24-h read had 2). hilo source: all 5 passed — number-first «$879… والثاني» 1,386, warning 1,260, send 1,207, question 1,189, dare 1,157. top10 26 Nov source: dare «تحداك تعرف رقم ١» 1,221 ≈ hidden-#1 question 1,204; «وش أغلى كرت» 807, warning «شيّك كروتك» 773, send 741. Observation (3 sources, 2 days, one week): send-to-friend openers were last or 2nd-last on 3 of 4 sources; number-first led on the 2 price-game sources at 48 h. Late copies (21:00+) started lowest at 24 h but caught up by 48 h — compare Trial hooks at 48 h, not 24 h. 15–16 Dec: 0 trial reels posted.
+Meta ads: not reachable read-only — skipped (the ad-video section the main chat asked for on 16 Dec cannot be filled: calibration_meta_ads.csv has 5 rows from 15 Nov only, no rows for salltak_noface_B5 or HTR_training_days_ad).
