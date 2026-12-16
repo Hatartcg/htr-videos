@@ -1,0 +1,393 @@
+{
+ "title": "Pokémon TCG Mega Evolution—Flowing Fists release date: 6 Feb 2027",
+ "words": "tools_news/ep48/words_el.json",
+ "mix": "tools_news/ep48/mix.wav",
+ "pal": {
+  "bg": "#062a26",
+  "acc": "#3dffb5",
+  "acc2": "#ff5533"
+ },
+ "brand": "HTR  NEWS",
+ "cap_y": 1600,
+ "cap_size": 96,
+ "cap_font": "lalezar",
+ "cap_box": false,
+ "merge": [
+  [
+   "Mega Lucario Z ex",
+   "Mega Lucario Z ex"
+  ],
+  [
+   "Mega Absol Z ex",
+   "Mega Absol Z ex"
+  ],
+  [
+   "Mega Garchomp Z ex",
+   "Mega Garchomp Z ex"
+  ],
+  [
+   "Mega Glimmora ex",
+   "Mega Glimmora ex"
+  ],
+  [
+   "Super Illustration Rare",
+   "Super Illustration Rare"
+  ],
+  [
+   "Ultra Rare",
+   "Ultra Rare"
+  ],
+  [
+   "Flowing Fists",
+   "Flowing Fists"
+  ],
+  [
+   "Mega Evolution",
+   "Mega Evolution"
+  ]
+ ],
+ "breaks": [
+  "وعشرين",
+  "جاي",
+  "اسمها",
+  "Flowing Fists",
+  "كروت",
+  "فيه",
+  "Mega Absol Z ex",
+  "Mega Garchomp Z ex",
+  "Mega Glimmora ex",
+  "Super Illustration Rare",
+  "Ultra Rare",
+  "يناير",
+  "بأسبوعين",
+  "Pokémon",
+  "Lucario",
+  "كومنت",
+  "عليه",
+  "الجنوبية"
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 12.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 0.95,
+   "kind": "img",
+   "src": "fetch/n48_gen_lucario_card.png",
+   "box": [
+    800,
+    1080
+   ],
+   "cy": 750,
+   "zoom": 0.05
+  },
+  {
+   "t0": 3.4,
+   "kind": "cover",
+   "src": "fetch/n48_hero.jpg",
+   "crop": [
+    700,
+    0,
+    1300,
+    1080
+   ],
+   "zoom": 0.06
+  },
+  {
+   "t0": 5.4,
+   "kind": "img",
+   "src": "fetch/n48_hero.jpg",
+   "box": [
+    1000,
+    600
+   ],
+   "cy": 760,
+   "zoom": 0.06
+  },
+  {
+   "t0": 7.8,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 20.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 10.2,
+   "kind": "img",
+   "src": "fetch/n48_gen_absol_card.png",
+   "box": [
+    800,
+    1080
+   ],
+   "cy": 750,
+   "zoom": 0.05
+  },
+  {
+   "t0": 12.6,
+   "kind": "img",
+   "src": "fetch/n48_gen_garchomp_card.png",
+   "box": [
+    800,
+    1080
+   ],
+   "cy": 750,
+   "zoom": 0.05
+  },
+  {
+   "t0": 14.8,
+   "kind": "img",
+   "src": "fetch/n48_gen_glimmora_card.png",
+   "box": [
+    800,
+    1080
+   ],
+   "cy": 750,
+   "zoom": 0.05
+  },
+  {
+   "t0": 16.52,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 32.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 19.58,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 6.0,
+   "x": 150,
+   "zoom": 0.05
+  },
+  {
+   "t0": 22.12,
+   "kind": "cover",
+   "src": "fetch/n48_gg.jpg",
+   "crop": [
+    500,
+    0,
+    1100,
+    900
+   ],
+   "zoom": 0.06
+  },
+  {
+   "t0": 24.22,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 3.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 26.12,
+   "kind": "cover",
+   "src": "fetch/n48_hero.jpg",
+   "crop": [
+    500,
+    0,
+    1100,
+    1080
+   ],
+   "zoom": 0.05,
+   "tint": 0.25
+  },
+  {
+   "t0": 28.42,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 9.5,
+   "x": 130,
+   "zoom": 0.04
+  },
+  {
+   "t0": 30.12,
+   "kind": "img",
+   "src": "fetch/n48_gen_lucario_card.png",
+   "box": [
+    700,
+    980
+   ],
+   "cy": 760,
+   "zoom": 0.06
+  },
+  {
+   "t0": 32.52,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 27.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 33.9,
+   "kind": "cover",
+   "src": "fetch/n48_gg.jpg",
+   "crop": [
+    500,
+    0,
+    1100,
+    900
+   ],
+   "zoom": 0.06
+  },
+  {
+   "t0": 35.25,
+   "kind": "img",
+   "src": "fetch/n48_hero.jpg",
+   "box": [
+    1000,
+    600
+   ],
+   "cy": 640,
+   "zoom": 0.05
+  },
+  {
+   "t0": 36.38,
+   "kind": "face",
+   "src": "fetch/drive/s2254_05.mp4",
+   "ss": 30.0,
+   "zoom": 0.03
+  }
+ ],
+ "tags": [
+  {
+   "t0": 0.0,
+   "t1": 0.95,
+   "text": "FEB 6, 2027",
+   "size": 150,
+   "y": 1050
+  },
+  {
+   "t0": 0.95,
+   "t1": 3.4,
+   "text": "FEB 6, 2027",
+   "size": 130,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 3.4,
+   "t1": 5.4,
+   "text": "MEGA LUCARIO Z ex",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 5.4,
+   "t1": 7.8,
+   "text": "Mega Evolution—Flowing Fists",
+   "font": "readexb",
+   "size": 66,
+   "y": 1150,
+   "box": "bg"
+  },
+  {
+   "t0": 7.8,
+   "t1": 10.2,
+   "text": "110+ CARDS",
+   "size": 150,
+   "y": 1050
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.6,
+   "text": "MEGA ABSOL Z ex",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.8,
+   "text": "MEGA GARCHOMP Z ex",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 14.8,
+   "t1": 16.52,
+   "text": "MEGA GLIMMORA ex",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 16.52,
+   "t1": 19.58,
+   "text": "6 SUPER ILLUSTRATION RARES",
+   "size": 80,
+   "y": 1050
+  },
+  {
+   "t0": 19.58,
+   "t1": 22.12,
+   "text": "17 ULTRA RARES",
+   "size": 120,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 22.12,
+   "t1": 24.22,
+   "text": "PRERELEASE: JAN 23",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 24.22,
+   "t1": 26.12,
+   "text": "RELEASE: FEB 6",
+   "size": 120,
+   "y": 1050
+  },
+  {
+   "t0": 26.12,
+   "t1": 28.42,
+   "text": "FOLLOW @hatar_tcg",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 28.42,
+   "t1": 30.12,
+   "text": "LIKE IF YOU'RE WAITING",
+   "size": 92,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 30.12,
+   "t1": 32.52,
+   "text": "WHICH CARD FIRST?",
+   "size": 110,
+   "y": 1340,
+   "color": "acc2",
+   "box": "bg"
+  },
+  {
+   "t0": 32.52,
+   "t1": 40.0,
+   "text": "HTR SHOWROOM",
+   "size": 120,
+   "y": 1090,
+   "box": "bg"
+  },
+  {
+   "t0": 32.52,
+   "t1": 40.0,
+   "text": "Al-Ulayya Square • Obhur",
+   "font": "readexb",
+   "size": 70,
+   "y": 1260,
+   "color": "acc",
+   "box": "bg"
+  }
+ ]
+}

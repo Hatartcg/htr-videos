@@ -1,0 +1,340 @@
+{
+ "title": "Gold Star Espeon PSA 10 — $1,952,000 (Goldin 100, 6 Dec 2026)",
+ "words": "tools_news/ep46/words_el.json",
+ "mix": "tools_news/ep46/mix.wav",
+ "pal": {
+  "bg": "#1c0b33",
+  "acc": "#ff4fd8",
+  "acc2": "#7b3cff"
+ },
+ "brand": "HTR  NEWS",
+ "cap_y": 1580,
+ "cap_size": 90,
+ "merge": [
+  [
+   "Gold Star",
+   "Gold Star"
+  ],
+  [
+   "PSA عشرة",
+   "PSA 10"
+  ]
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "kind": "face",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 13.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 0.95,
+   "kind": "img",
+   "src": "fetch/n46_espeon_main.jpg",
+   "box": [
+    780,
+    1060
+   ],
+   "cy": 800,
+   "zoom": 0.05
+  },
+  {
+   "t0": 3.4,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 4.5,
+   "x": 120,
+   "zoom": 0.04
+  },
+  {
+   "t0": 5.9,
+   "kind": "cover",
+   "src": "fetch/n46_espeon_main.jpg",
+   "crop": [
+    300,
+    480,
+    700,
+    900
+   ],
+   "zoom": 0.06
+  },
+  {
+   "t0": 8.3,
+   "kind": "face",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 26.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 10.0,
+   "kind": "img",
+   "src": "fetch/n46_espeon_main.jpg",
+   "box": [
+    900,
+    1500
+   ],
+   "cy": 860,
+   "zoom": 0.07,
+   "focus": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "t0": 12.4,
+   "kind": "cover",
+   "src": "fetch/n46_espeon_main.jpg",
+   "crop": [
+    380,
+    600,
+    660,
+    820
+   ],
+   "zoom": 0.05,
+   "tint": 0.15
+  },
+  {
+   "t0": 14.9,
+   "kind": "img",
+   "src": "fetch/n46_espeon_main.jpg",
+   "box": [
+    780,
+    1060
+   ],
+   "cy": 800,
+   "zoom": 0.06
+  },
+  {
+   "t0": 17.4,
+   "kind": "cover",
+   "src": "fetch/n46_espeon_main.jpg",
+   "crop": [
+    330,
+    560,
+    690,
+    860
+   ],
+   "zoom": 0.05
+  },
+  {
+   "t0": 19.8,
+   "kind": "face",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 31.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 22.2,
+   "kind": "cover",
+   "src": "fetch/n46_espeon_main.jpg",
+   "crop": [
+    200,
+    420,
+    820,
+    1000
+   ],
+   "zoom": 0.05,
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 24.0,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 9.0,
+   "x": 120,
+   "zoom": 0.03
+  },
+  {
+   "t0": 26.3,
+   "kind": "img",
+   "src": "fetch/n46_espeon_main.jpg",
+   "box": [
+    1000,
+    1500
+   ],
+   "cy": 900,
+   "zoom": 0.05,
+   "focus": [
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "t0": 28.6,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 35.0,
+   "x": 150,
+   "zoom": 0.04
+  },
+  {
+   "t0": 30.6,
+   "kind": "face",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 2.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 32.9,
+   "kind": "cover",
+   "src": "fetch/n46_espeon_main.jpg",
+   "crop": [
+    300,
+    480,
+    700,
+    900
+   ],
+   "zoom": 0.06,
+   "tint": 0.35
+  },
+  {
+   "t0": 35.0,
+   "kind": "face",
+   "src": "fetch/drive/s2254_02.mp4",
+   "ss": 17.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 35.9,
+   "kind": "img",
+   "src": "fetch/n46_espeon_main.jpg",
+   "box": [
+    780,
+    1060
+   ],
+   "cy": 800,
+   "zoom": 0.04
+  }
+ ],
+ "tags": [
+  {
+   "t0": 0.0,
+   "t1": 0.95,
+   "text": "$1,952,000",
+   "size": 150,
+   "y": 1060
+  },
+  {
+   "t0": 0.95,
+   "t1": 5.9,
+   "text": "$1,952,000",
+   "size": 140,
+   "y": 1330
+  },
+  {
+   "t0": 5.9,
+   "t1": 8.3,
+   "text": "NOT IN STORES • NOT IN PACKS",
+   "size": 80,
+   "y": 1330,
+   "color": "acc",
+   "box": "bg"
+  },
+  {
+   "t0": 8.3,
+   "t1": 10.0,
+   "text": "JAPAN • 2005",
+   "size": 110,
+   "y": 1060
+  },
+  {
+   "t0": 10.0,
+   "t1": 12.4,
+   "text": "PLAYER'S CLUB PRIZE",
+   "size": 96,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 12.4,
+   "t1": 14.9,
+   "text": "40,000 POINTS",
+   "size": 130,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 14.9,
+   "t1": 17.4,
+   "text": "GOLD STAR • PSA 10",
+   "size": 110,
+   "y": 1330
+  },
+  {
+   "t0": 17.4,
+   "t1": 19.8,
+   "text": "GOLDIN • 35 BIDS",
+   "size": 120,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 19.8,
+   "t1": 24.0,
+   "text": "PLAY PRIZE → $1.95M",
+   "size": 100,
+   "y": 1060
+  },
+  {
+   "t0": 24.0,
+   "t1": 26.3,
+   "text": "FOLLOW @hatar_tcg",
+   "size": 96,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 26.3,
+   "t1": 28.6,
+   "text": "SAVE + SEND",
+   "size": 120,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 30.6,
+   "t1": 32.9,
+   "text": "PRIZES or FUN?",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 32.9,
+   "t1": 37.0,
+   "text": "HTR SHOWROOM",
+   "size": 120,
+   "y": 1090,
+   "box": "bg"
+  },
+  {
+   "t0": 32.9,
+   "t1": 37.0,
+   "text": "Al-Ulayya Square • Obhur",
+   "font": "readexb",
+   "size": 70,
+   "y": 1260,
+   "color": "acc",
+   "box": "bg"
+  }
+ ],
+ "breaks": [
+  "واحد",
+  "الباكات",
+  "اليابان",
+  "وخمسة",
+  "البطولات",
+  "مزايدة",
+  "اللعب",
+  "بالملايين!",
+  "هذا",
+  "بطولات",
+  "التعليقات",
+  "الجوايز",
+  "المتعة؟",
+  "الجنوبية"
+ ]
+}

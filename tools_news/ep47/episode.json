@@ -1,0 +1,452 @@
+{
+ "title": "One Piece ST-37 + ST-38 English starter decks (18 Dec 2026) + Bandai release event",
+ "words": "tools_news/ep47/words_el.json",
+ "mix": "tools_news/ep47/mix.wav",
+ "pal": {
+  "bg": "#2a0b0b",
+  "acc": "#ff6a3d",
+  "acc2": "#1f6fff"
+ },
+ "brand": "HTR  DECK GUIDE",
+ "cap_y": 1580,
+ "cap_size": 80,
+ "cap_font": "readexb",
+ "merge": [
+  [
+   "ST thirty-seven",
+   "ST-37"
+  ],
+  [
+   "ST thirty-eight",
+   "ST-38"
+  ],
+  [
+   "Mr. Zero Crocodile",
+   "Mr.0 Crocodile"
+  ],
+  [
+   "One Piece",
+   "One Piece"
+  ],
+  [
+   "The Desert Princess and the Pirates",
+   "The Desert Princess and the Pirates"
+  ],
+  [
+   "Baroque Works",
+   "Baroque Works"
+  ],
+  [
+   "Ms. Wednesday",
+   "Ms. Wednesday"
+  ]
+ ],
+ "breaks": [
+  "بالإنجليزي!",
+  "فيه؟",
+  "Pirates",
+  "Luffy",
+  "وأزرق",
+  "Works",
+  "Crocodile",
+  "وأسود",
+  "كرت",
+  "كروت",
+  "رسمية",
+  "يناير",
+  "Nami",
+  "Piece",
+  "تختار",
+  "لنا",
+  "Crocodile؟",
+  "الجنوبية",
+  "الأول",
+  "الثاني",
+  "ST-37",
+  "ST-38",
+  "The Desert Princess and the Pirates",
+  "Baroque Works"
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 2.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 0.95,
+   "kind": "img",
+   "src": "fetch/n47_gen_boxes.png",
+   "box": [
+    980,
+    1000
+   ],
+   "cy": 760,
+   "zoom": 0.05,
+   "fill": "flat"
+  },
+  {
+   "t0": 3.4,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 6.0,
+   "zoom": 0.05,
+   "y": 330
+  },
+  {
+   "t0": 5.0,
+   "kind": "img",
+   "src": "fetch/n47_st37_box.webp",
+   "box": [
+    900,
+    1000
+   ],
+   "cy": 780,
+   "zoom": 0.06
+  },
+  {
+   "t0": 7.0,
+   "kind": "cover",
+   "src": "fetch/n47_st37_mv.webp",
+   "crop": [
+    380,
+    0,
+    1020,
+    1200
+   ],
+   "zoom": 0.05
+  },
+  {
+   "t0": 9.0,
+   "kind": "img",
+   "src": "fetch/n47_st37_001.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.06
+  },
+  {
+   "t0": 11.3,
+   "kind": "img",
+   "src": "fetch/n47_st38_box.webp",
+   "box": [
+    900,
+    1000
+   ],
+   "cy": 780,
+   "zoom": 0.06
+  },
+  {
+   "t0": 13.4,
+   "kind": "cover",
+   "src": "fetch/n47_st38_mv.webp",
+   "crop": [
+    150,
+    0,
+    790,
+    1200
+   ],
+   "zoom": 0.05
+  },
+  {
+   "t0": 15.0,
+   "kind": "img",
+   "src": "fetch/n47_st38_001.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.06
+  },
+  {
+   "t0": 17.6,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 14.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 19.6,
+   "kind": "img",
+   "src": "fetch/n47_st38_003.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.05
+  },
+  {
+   "t0": 21.5,
+   "kind": "img",
+   "src": "fetch/n47_ev_banner.webp",
+   "box": [
+    980,
+    700
+   ],
+   "cy": 760,
+   "zoom": 0.06
+  },
+  {
+   "t0": 23.4,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 20.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 25.9,
+   "kind": "img",
+   "src": "fetch/n47_ev_wed.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.06
+  },
+  {
+   "t0": 27.9,
+   "kind": "img",
+   "src": "fetch/n47_ev_nami.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.05
+  },
+  {
+   "t0": 29.0,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 25.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 30.8,
+   "kind": "img",
+   "src": "fetch/n47_st37_013.webp",
+   "box": [
+    800,
+    1120
+   ],
+   "cy": 780,
+   "zoom": 0.05
+  },
+  {
+   "t0": 32.5,
+   "kind": "img",
+   "src": "fetch/n47_gen_leaders.png",
+   "box": [
+    980,
+    1200
+   ],
+   "cy": 760,
+   "zoom": 0.05,
+   "fill": "flat"
+  },
+  {
+   "t0": 35.0,
+   "kind": "face",
+   "src": "fetch/drive/s0036_03.mp4",
+   "ss": 33.0,
+   "zoom": 0.04
+  },
+  {
+   "t0": 37.0,
+   "kind": "img",
+   "src": "fetch/n47_gen_boxes.png",
+   "box": [
+    980,
+    1000
+   ],
+   "cy": 600,
+   "zoom": 0.05,
+   "fill": "flat"
+  }
+ ],
+ "tags": [
+  {
+   "t0": 0.0,
+   "t1": 0.95,
+   "text": "DEC 18",
+   "size": 170,
+   "y": 1040
+  },
+  {
+   "t0": 0.95,
+   "t1": 3.4,
+   "text": "2 NEW ONE PIECE DECKS",
+   "size": 96,
+   "y": 1250,
+   "box": "bg"
+  },
+  {
+   "t0": 3.4,
+   "t1": 5.0,
+   "text": "WHICH ONE FIRST?",
+   "size": 110,
+   "y": 1060
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.0,
+   "text": "ST-37",
+   "size": 170,
+   "y": 1290,
+   "color": "acc"
+  },
+  {
+   "t0": 7.0,
+   "t1": 9.0,
+   "text": "The Desert Princess and the Pirates",
+   "font": "readexb",
+   "size": 64,
+   "y": 1300,
+   "box": "bg"
+  },
+  {
+   "t0": 9.0,
+   "t1": 10.1,
+   "text": "LEADER: Monkey.D.Luffy",
+   "size": 84,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 10.1,
+   "t1": 11.3,
+   "text": "RED  /  BLUE",
+   "size": 110,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 11.3,
+   "t1": 13.4,
+   "text": "ST-38",
+   "size": 170,
+   "y": 1290,
+   "color": "acc2"
+  },
+  {
+   "t0": 13.4,
+   "t1": 15.0,
+   "text": "Baroque Works",
+   "font": "readexb",
+   "size": 90,
+   "y": 1300,
+   "box": "bg"
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.6,
+   "text": "LEADER: Mr.0 (Crocodile)",
+   "size": 84,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 16.6,
+   "t1": 17.6,
+   "text": "BLUE  /  BLACK",
+   "size": 110,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 17.6,
+   "t1": 19.6,
+   "text": "51-CARD DECK",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 19.6,
+   "t1": 21.5,
+   "text": "+ BONUS PACK (3 CARDS)",
+   "size": 84,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 21.5,
+   "t1": 23.4,
+   "text": "OFFICIAL RELEASE EVENT",
+   "size": 92,
+   "y": 1180,
+   "box": "bg"
+  },
+  {
+   "t0": 23.4,
+   "t1": 25.9,
+   "text": "DEC 18 → JAN 10",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 25.9,
+   "t1": 27.9,
+   "text": "PARTICIPATION PACK",
+   "size": 96,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 27.9,
+   "t1": 29.0,
+   "text": "Ms. Wednesday + Nami",
+   "size": 92,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 29.0,
+   "t1": 30.8,
+   "text": "FOLLOW @hatar_tcg",
+   "size": 100,
+   "y": 1060
+  },
+  {
+   "t0": 30.8,
+   "t1": 32.5,
+   "text": "SAVE BEFORE YOU PICK",
+   "size": 92,
+   "y": 1360,
+   "box": "bg"
+  },
+  {
+   "t0": 32.5,
+   "t1": 35.0,
+   "text": "LUFFY or CROCODILE?",
+   "size": 104,
+   "y": 1330,
+   "color": "acc",
+   "box": "bg"
+  },
+  {
+   "t0": 35.0,
+   "t1": 40.0,
+   "text": "HTR SHOWROOM",
+   "size": 120,
+   "y": 1090,
+   "box": "bg"
+  },
+  {
+   "t0": 35.0,
+   "t1": 40.0,
+   "text": "Al-Ulayya Square • Obhur",
+   "font": "readexb",
+   "size": 70,
+   "y": 1260,
+   "color": "acc",
+   "box": "bg"
+  }
+ ]
+}
