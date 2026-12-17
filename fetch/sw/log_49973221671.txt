@@ -1,0 +1,39 @@
+total 137172
+drwxr-xr-x  2 runner runner      4096 Dec 17 04:08 .
+drwxrwxrwt 12 root   root        4096 Dec 17 04:08 ..
+-rw-------  1 runner runner 140453104 Oct 22 10:37 cm0317a.src
+182.101000
+total 123432
+drwxr-xr-x  2 runner runner      4096 Dec 17 04:09 .
+drwxrwxrwt 12 root   root        4096 Dec 17 04:09 ..
+-rw-------  1 runner runner 126383767 Oct 22 10:33 cm0317b.src
+163.989000
+total 102176
+drwxr-xr-x  2 runner runner      4096 Dec 17 04:10 .
+drwxrwxrwt 12 root   root        4096 Dec 17 04:09 ..
+-rw-------  1 runner runner 104619606 Oct 22 11:00 cm0319a.src
+135.766667
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-17 04:11:01.909683186 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+out/cm0317a.mp3 8
+out/cm0317b.mp3 15
+out/cm0319a.mp3 25
+total 103004
+drwxr-xr-x 2 runner runner     4096 Dec 17 04:14 .
+drwxr-xr-x 5 runner runner     4096 Dec 17 04:08 ..
+-rw-r--r-- 1 runner runner     2647 Dec 17 04:11 cm0317a.asr.json
+-rw-r--r-- 1 runner runner  1093545 Dec 17 04:09 cm0317a.mp3
+-rw-r--r-- 1 runner runner 12080721 Dec 17 04:09 cm0317a_00.mp4
+-rw-r--r-- 1 runner runner  5693087 Dec 17 04:09 cm0317a_01.mp4
+-rw-r--r-- 1 runner runner  7252340 Dec 17 04:09 cm0317a_02.mp4
+-rw-r--r-- 1 runner runner     5331 Dec 17 04:12 cm0317b.asr.json
+-rw-r--r-- 1 runner runner   984897 Dec 17 04:10 cm0317b.mp3
+-rw-r--r-- 1 runner runner 19929031 Dec 17 04:10 cm0317b_00.mp4
+-rw-r--r-- 1 runner runner 16969720 Dec 17 04:10 cm0317b_01.mp4
+-rw-r--r-- 1 runner runner 12564010 Dec 17 04:10 cm0317b_02.mp4
+-rw-r--r-- 1 runner runner     6406 Dec 17 04:14 cm0319a.asr.json
+-rw-r--r-- 1 runner runner   815553 Dec 17 04:10 cm0319a.mp3
+-rw-r--r-- 1 runner runner 14527349 Dec 17 04:10 cm0319a_00.mp4
+-rw-r--r-- 1 runner runner 11305588 Dec 17 04:10 cm0319a_01.mp4
+-rw-r--r-- 1 runner runner  2206176 Dec 17 04:10 cm0319a_02.mp4
+-rw-r--r-- 1 runner runner     1144 Dec 17 04:14 log.txt
