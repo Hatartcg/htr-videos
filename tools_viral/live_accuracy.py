@@ -55,6 +55,8 @@ def slots(profile_path):
 if __name__ == "__main__":
     import datetime as _dt
     # 12 Dec 2026: the owner's report counts the LAST 30 DAYS by default (pass a date to change it, "all" for everything)
+    if len(sys.argv) < 2:  # 17 Dec 2026: print usage instead of an IndexError
+        sys.exit("usage: python3 tools_viral/live_accuracy.py tools_viral/profiles/instagram.json [since YYYY-MM-DD | all]")
     since = sys.argv[2] if len(sys.argv) > 2 else (_dt.date.today() - _dt.timedelta(days=30)).isoformat()
     R = live(sys.argv[1], None if since == "all" else since)
     print(f"window: {'all rows' if since == 'all' else 'posted since ' + since}")

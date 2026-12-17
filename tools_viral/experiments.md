@@ -511,3 +511,28 @@ Live (saved % before posting, last 30 days): 24 checked · 87.5% (21/24) · 15/1
 Slot evidence: before 12:00 18 reels · median 254 · 0 flew · best 856 (news 21 Oct). 12–18 h 25 · median 336 · 4 flew. 18 h+ 42 · median 1,056 · 22 flew.
 Trial Reels 14 Dec at ~48 h (NOT in calibration.csv): 7 of 10 passed 1,000 (24-h read had 2). hilo source: all 5 passed — number-first «$879… والثاني» 1,386, warning 1,260, send 1,207, question 1,189, dare 1,157. top10 26 Nov source: dare «تحداك تعرف رقم ١» 1,221 ≈ hidden-#1 question 1,204; «وش أغلى كرت» 807, warning «شيّك كروتك» 773, send 741. Observation (3 sources, 2 days, one week): send-to-friend openers were last or 2nd-last on 3 of 4 sources; number-first led on the 2 price-game sources at 48 h. Late copies (21:00+) started lowest at 24 h but caught up by 48 h — compare Trial hooks at 48 h, not 24 h. 15–16 Dec: 0 trial reels posted.
 Meta ads: not reachable read-only — skipped (the ad-video section the main chat asked for on 16 Dec cannot be filled: calibration_meta_ads.csv has 5 rows from 15 Nov only, no rows for salltak_noface_B5 or HTR_training_days_ad).
+
+## 2026-12-17 — reel-coach (v22 kept; no new rule; 3 HTR + 2 OH rows, 12 updates, live_accuracy usage fix)
+Metricool pull 17 Dec 19:25 UTC (IGRE02 is UTC, +3 h). 17 Dec 10:00 Espeon, 18:30 top10 binder, 20:30 stream hot-take all PUBLISHED (< 24 h, next run). Espeon's YouTube copy failed (YouTube daily upload quota).
+New HTR IG rows (prelim 24h):
+- news 16 Dec 10:06 «1,719,000 كرت بوكيمون مزيف انمسك في حاوية وحدة بميناء روتردام» -> 973 at ~36 h, 3-s 69.9% (best morning hold ever), reach 840, 1 send, 2 saves; NO reel-checks doc (بدون فحص قبل النشر). Best reel before 12:00 on record (old best 856), still under 1,000 — 48 h/7 d decides.
+- vs 16 Dec 18:31 (Glaceon/Leafeon · Exodia/Left Leg · Mickey/Minnie) -> 1,375, 3-s 57.0%, reach 1,064, 1 send; reel-check 91% -> RIGHT.
+- stream pit-wall 16 Dec 20:32 «الهِت طلع بأي باك؟» -> 353 at ~26 h, 3-s 62.7%, reach 280, 0 sends; reel-check 70% -> WRONG so far (re-read at 48 h; 3 of the last 7 evening reels flew on day 2).
+OH: 2 new rows (Kuzan pixel guess 16 Dec 12:05 127 views 3-s 48.1%; ST-35 Sabo offer 18:08 29 views) + 3 updates. OH n=61, 0 flyers: its 100% means nothing.
+
+Walk-forward HTR IG, n=88 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v22 | 95.5% | 27/27 | 4 | FA market 4 Nov, HTR LAB 11 Dec, news 13 Dec ($4M fan art 10:04), stream pit-wall 16 Dec (prelim) |
+| A label: all stream-* series as one series «stream» | 94.3% | 26/27 | 4 | REJECTED — loses stream call 13 Dec (fatigue/series rate drags it to 21%) |
+| B non-price stream reel x0.6 (after the face floor) | 95.5% | 27/27 | 4 | no change (HTR LAB 0.43, pit-wall 0.44 stay over 0.4) |
+| B2 same x0.5 | 95.5% | 25/27 | 2 | REJECTED — loses stream last-pack 28 Nov (1,533) and stream call 13 Dec (1,319). Evidence still split 2 flyers / 2 flops (pit-wall prelim) |
+| C platform (sends per reach): caption has no explicit share line («أرسله لخويك»/منشن) x0.7 | 87.5% | 19/27 | 3 | REJECTED — the notes only describe captions from mid-Nov on, so older flyers look «without a share line»; the column would need a real caption backfill first |
+| C2 same x0.5 | 83.0% | 15/27 | 3 | rejected |
+Observation (not a rule): non-price stream reels at 20:30 — flew: last-pack 28 Nov, call 13 Dec (day 2); flopped: HTR LAB 11 Dec, pit-wall 16 Dec (26 h). Re-test when pit-wall is final and the 17–19 Dec stream reels (hot-take, bloopers, first-card) have 48 h reads.
+Observation (1 reel): a no-face morning news with a huge COUNT (1.7M fakes) and a bust story held 69.9% at 3 s and reached 840 — the morning slot is not dead for the right hook. Wait for its 7-day read before touching the hour cap.
+SHIPPED (not a rule): 3 new + 9 updated HTR rows; 2 new + 3 updated OH rows; live_accuracy.py prints usage instead of crashing without arguments.
+Live (saved % before posting, last 30 days): 26 checked · 84.6% (22/26) · 16/17 flyers · FA 3 · 13 posted without a check. Gate 70%: 19 scored 70%+, 3 did not fly (race top5 87%, HTR LAB 71%, pit-wall 70% prelim).
+Slot evidence: before 12:00 19 reels · median 261 · 0 flew · best 973 (news 16 Dec, still growing). 12–18 h 25 · median 336 · 4 flew. 18 h+ 44 · median 1,056 · 23 flew.
+Trial Reels: 0 posted 15–17 Dec (last batch 14 Dec). 14 Dec late copies at ~3 d: 741–817, none new over 1,000. 7-day refresh due 20–21 Dec.
+Meta ads: not reachable read-only — skipped. vidIQ: not used this run (no new refs).
