@@ -1,5 +1,3 @@
-Wed Dec 16 00:04:02 UTC 2026
+Thu Dec 17 04:01:49 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-n48_retake_show2.mp3 FAIL match 0.84 cps 10.0 unclear [('الأولية', np.float64(0.76))] banned [] diff [{'op': 'replace', 'expected': 'Al Ulayya', 'heard': 'الاوليه'}]
-n48_show2_tail.mp3 FAIL match 0.57 cps 12.7 unclear [('الأولية', np.float64(0.67))] banned [] diff [{'op': 'replace', 'expected': 'Al Ulayya', 'heard': 'الاوليه'}]
-n48_show1_tail.mp3 FAIL match 0.57 cps 12.5 unclear [('في', np.float64(0.49)), ('الأولية', np.float64(0.74))] banned [] diff [{'op': 'replace', 'expected': 'Al Ulayya', 'heard': 'الاوليه'}]
+n48_voice_v3.mp3 FAIL match 0.46 cps 10.4 unclear [('ستة', np.float64(0.66)), ('الفين', np.float64(0.72)), ('ميغا', np.float64(0.74)), ('زد', np.float64(0.72)), ('فيستس', np.float64(0.78)), ('مية', np.float64(0.74)), ('وعشر', np.float64(0.78)), ('غارتشومب', np.float64(0.77)), ('أول', np.float64(0.79))] banned [] diff [{'op': 'insert', 'expected': '', 'heard': 'سته فبراير الفين وسبعه وعشرين ميغه لوكاريو زد اكس جاي المجموعه الجديده اسمهه ميغه ايفولوشن فلوينغ فيستس وفيهه اكثر من ميه وعشر كروت ومع لوكاريو فيه ميغه ابسل زد اكس وميغه غارتشومب زد اكس وميغه غليموره اكس وفيهه سته كروت سوبر الوستراسيون غير وسبعه عشر التره غير والبري ريليس يبده ثلاثه وعشرين يناير قبل النزول باسبوعين'}, {'op': 'replace', 'expected': 'Pokémon', 'heard': 'بوكيمون'}, {'op': 'replace', 'expected': 'Lucario', 'heard': 'لوكاريو'}]
