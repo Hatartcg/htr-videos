@@ -53,3 +53,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 16 Dec run (Wed → fills Thu 17 Dec; 16 Dec slots already scheduled): 10:00 carousel «عروض TCG هالأسبوع» (unpublished 10 Dec slides, offers re-verified); stories 11/15/21 (ST-34 teaser, ST-24 vs ST-27 -5%, ST-30 -36% spotlight); 12:00 ST-36 Kid blur reveal (-15%); 18:00 ST-34 Katakuri cinematic (-15%). No ElevenLabs credits spent.
 - Stock/offers 16 Dec: 11 TCG pages InStock, all offers unchanged; no new products in sitemap-2.
 - Pace honesty: +2 net in 7 days; at this trend 31 Dec ≈ 115–120, not 1,000. Reel reach still ~30–125 per reel.
+
+2026-12-17 | 110 (Metricool 15 Dec; 16 Dec not synced) | 7 days: 108 (9 Dec) → 110 = +2 net (+1 on 15 Dec, +2 on 13 Dec, -1 on 10 Dec) | ~60/day (890 to go in 15 days) | best 10–16 Dec: ST-27 Teach blur reveal 12 Dec 12:00 — ~124 views, reach ~99, 1 save (no newer per-post data)
+- 17 Dec run (Thu → fills Fri 18, Sat 19, Sun 20; 17 Dec already covered): stories 11/15/21 ×3 days; 12:00 ST-28 blur / Saturday boxes pick3 / ST-24 blur (pre-built, re-checked); 18:00 ST-27 holo (new voice) / ST-36 sys (unpublished 6 Dec) / ST-25 holo (new voice). ElevenLabs ~372 credits used (282k left).
+- Stock/offers 17 Dec: all 10 TCG pages InStock, offers unchanged; no new products (sitemap same) → One Piece-heavy again; YGO MM / Naruto 2nd product reels blocked by the 14-day rule until 28/29 Dec.
+- Pace honesty: +2 net in 7 days; at this trend 31 Dec ≈ 115–120, not 1,000.
