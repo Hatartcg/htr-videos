@@ -63,7 +63,7 @@ for c, H in hist.items():
     movers[CATS[c]] = res
 json.dump(dict(dates=dates, last=last, d7=d7, movers=movers), open(os.path.join(out, 'movers.json'), 'w'), ensure_ascii=False, indent=1)
 # sealed watch: specific productIds
-watch = {'242436': 'Evolving Skies Booster Box'}
+watch = {'242436': 'Evolving Skies Booster Box', '181698': 'Team Up Booster Box', '450086': 'Romance Dawn Booster Box (Wave 1)', '498734': 'Awakening of the New Era Booster Box', '194729': 'Hidden Fates Elite Trainer Box', '236258': 'Chilling Reign Booster Box', '610317': 'Prismatic Evolutions Booster Bundle Display', '513405': '151 Booster Bundle Display', '503313': '151 Elite Trainer Box'}
 sealed = {}
 for c, H in hist.items():
     for k, e in H.items():
