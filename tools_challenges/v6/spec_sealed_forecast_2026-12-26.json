@@ -1,0 +1,157 @@
+{
+ "audio": "/home/claude/w/mix.wav",
+ "dur": 33.0,
+ "lang": "ar",
+ "boxes": [
+  {
+   "img": "/home/claude/htr-videos/fetch/cm1217_img181698.jpg",
+   "name": "TEAM UP BOOSTER BOX",
+   "then": 10198.77,
+   "now": 11937.5
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/cm1217_img194729.jpg",
+   "name": "HIDDEN FATES ELITE TRAINER BOX",
+   "then": 377.16,
+   "now": 636.1
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/cm1217_img242436.jpg",
+   "name": "EVOLVING SKIES BOOSTER BOX",
+   "then": 2250.67,
+   "now": 2241.96
+  }
+ ],
+ "sections": [
+  {
+   "t0": 0,
+   "kind": "hook",
+   "box": 0
+  },
+  {
+   "t0": 3.18,
+   "kind": "intro"
+  },
+  {
+   "t0": 7.1,
+   "kind": "box",
+   "box": 0,
+   "cut": 9.1
+  },
+  {
+   "t0": 11.62,
+   "kind": "box",
+   "box": 1,
+   "cut": 13.85
+  },
+  {
+   "t0": 15.5,
+   "kind": "box",
+   "box": 2,
+   "cut": 17.6
+  },
+  {
+   "t0": 19.3,
+   "kind": "vote",
+   "cut": 22.6
+  },
+  {
+   "t0": 24.25,
+   "kind": "cta",
+   "cut": 27.25
+  },
+  {
+   "t0": 28.85,
+   "kind": "show",
+   "cut": 32.05
+  }
+ ],
+ "caps": [
+  [
+   0,
+   3.1,
+   "بوكس بوكيمون واحد… صار بسعر سيارة!",
+   "One Pokémon box… now costs as much as a car!"
+  ],
+  [
+   3.18,
+   7.0,
+   "نشرة البوكسات المسكّرة: قبل سنة… واليوم",
+   "Sealed box forecast: one year ago… vs today"
+  ],
+  [
+   7.1,
+   11.5,
+   "خليته مسكّر سنة… وزاد فوق $1,700",
+   "Kept sealed for a year… up more than $1,700"
+  ],
+  [
+   11.62,
+   15.4,
+   "الجو مشمس! زاد قريب ٧٠٪",
+   "Sunny! Up almost 70%"
+  ],
+  [
+   15.55,
+   19.2,
+   "غيم… ثابت مكانه سنة كاملة",
+   "Cloudy… flat for a whole year"
+  ],
+  [
+   19.3,
+   24.15,
+   "تفتحه ولا تخليه مسكّر؟ اكتب 1 أو 2",
+   "Open it or keep it sealed? Comment 1 or 2"
+  ],
+  [
+   24.25,
+   28.85,
+   "احفظ الفيديو وأرسله لخويك اللي يجمع بوكسات",
+   "Save it & send it to a friend who collects boxes"
+  ],
+  [
+   28.9,
+   33.0,
+   "معرض HTR — أبحر الجنوبية، العليا سكوير",
+   "HTR showroom — Abhur Al-Janubiyah, Al-Ulayya Square"
+  ]
+ ],
+ "hook_ar": "بوكس… بسعر سيارة؟!",
+ "hook_en": "A BOX = A CAR?!",
+ "intro_ar": "نشرة البوكسات المسكّرة",
+ "intro_en": "SEALED BOX FORECAST",
+ "date_then": "DEC 2025",
+ "date_now": "DEC 2026",
+ "vote_q_ar": "لو عندك واحد منها…",
+ "vote_q_en": "If you owned one…",
+ "opt1": "١  أفتحه",
+ "opt2": "٢  أخليه مسكّر",
+ "opt1_en": "1  OPEN IT",
+ "opt2_en": "2  KEEP IT SEALED",
+ "cta_ar": [
+  "تابعنا عشان النشرة الجاية",
+  "احفظ الفيديو",
+  "أرسله لخويك اللي يجمع بوكسات"
+ ],
+ "cta_en": [
+  "FOLLOW FOR NEXT WEEK'S FORECAST",
+  "SAVE THIS VIDEO",
+  "SEND IT TO A BOX COLLECTOR"
+ ],
+ "ticker": "HTR SEALED FORECAST  •  TCGPLAYER MARKET PRICE 16 DEC 2025 vs 16 DEC 2026  •  ",
+ "face": {
+  "src": "/home/claude/w/src_b.mp4",
+  "s0": 40.0,
+  "crop": "720:450:0:0"
+ },
+ "show_ar": [
+  "معرض HTR",
+  "أبحر الجنوبية — العليا سكوير"
+ ],
+ "show_en": [
+  "HTR SHOWROOM",
+  "ABHUR AL-JANUBIYAH — AL-ULAYYA SQUARE"
+ ],
+ "follow_ar": "تابعنا للنشرة الجاية",
+ "follow_en": "FOLLOW FOR NEXT WEEK"
+}
