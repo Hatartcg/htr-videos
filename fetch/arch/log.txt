@@ -1,34 +1,32 @@
-Sun Nov 29 03:49:16 UTC 2026
--rw-r--r-- 1 runner runner 4245651 Nov 29 03:49 /tmp/a/2026-11-21.7z
--rw-r--r-- 1 runner runner 4213621 Nov 29 03:49 /tmp/a/2026-11-23.7z
--rw-r--r-- 1 runner runner 4219073 Nov 29 03:49 /tmp/a/2026-11-25.7z
--rw-r--r-- 1 runner runner 4229852 Nov 29 03:49 /tmp/a/2026-11-27.7z
--rw-r--r-- 1 runner runner 4248572 Nov 29 03:49 /tmp/a/2026-11-28.7z
+Thu Dec 17 04:04:36 UTC 2026
+-rw-r--r-- 1 runner runner 3645784 Dec 17 04:04 /tmp/a/2025-12-16.7z
+-rw-r--r-- 1 runner runner 4234904 Dec 17 04:04 /tmp/a/2026-12-09.7z
+-rw-r--r-- 1 runner runner 4258835 Dec 17 04:04 /tmp/a/2026-12-16.7z
 /tmp/a
-/tmp/a/2026-11-25
-/tmp/a/2026-11-25/36
-/tmp/a/2026-11-25/36/2015
-/tmp/a/2026-11-25/36/2001
-/tmp/a/2026-11-25/91
-/tmp/a/2026-11-25/91/24853
-/tmp/a/2026-11-25/91/24852
-/tmp/a/2026-11-25/91/24851
-/tmp/a/2026-11-25/91/24843
-/tmp/a/2026-11-25/91/24876
-/tmp/a/2026-11-25/91/24842
-/tmp/a/2026-11-25/91/24850
-/tmp/a/2026-11-25/91/24908
-/tmp/a/2026-11-25/91/24912
-/tmp/a/2026-11-25/91/24844
-/tmp/a/2026-11-25/76
-/tmp/a/2026-11-25/76/23264
-/tmp/a/2026-11-25/76/23267
-/tmp/a/2026-11-25/76/23282
-dates ['2026-11-21', '2026-11-23', '2026-11-25', '2026-11-27', '2026-11-28']
-done {'Pokemon': 15, 'One Piece': 15, 'Yu-Gi-Oh!': 15, 'Riftbound': 6, 'Lorcana': 1}
-total 116
-drwxr-xr-x 2 runner runner  4096 Nov 29 03:48 .
-drwxr-xr-x 9 runner runner 73728 Nov 29 03:48 ..
--rw-r--r-- 1 runner runner  1027 Nov 29 03:49 log.txt
--rw-r--r-- 1 runner runner 24766 Nov 29 03:49 movers.json
--rw-r--r-- 1 runner runner   179 Nov 29 03:49 sealed.json
+/tmp/a/2026-12-16
+/tmp/a/2026-12-16/36
+/tmp/a/2026-12-16/36/2015
+/tmp/a/2026-12-16/36/2001
+/tmp/a/2026-12-16/91
+/tmp/a/2026-12-16/91/24853
+/tmp/a/2026-12-16/91/24852
+/tmp/a/2026-12-16/91/24851
+/tmp/a/2026-12-16/91/24843
+/tmp/a/2026-12-16/91/24876
+/tmp/a/2026-12-16/91/24842
+/tmp/a/2026-12-16/91/24850
+/tmp/a/2026-12-16/91/24908
+/tmp/a/2026-12-16/91/24912
+/tmp/a/2026-12-16/91/24844
+/tmp/a/2026-12-16/76
+/tmp/a/2026-12-16/76/23264
+/tmp/a/2026-12-16/76/23267
+/tmp/a/2026-12-16/76/23282
+dates ['2025-12-16', '2026-12-09', '2026-12-16']
+done {'Pokemon': 15, 'One Piece': 15, 'Yu-Gi-Oh!': 15, 'Riftbound': 15, 'Lorcana': 5}
+total 164
+drwxr-xr-x  2 runner runner   4096 Dec 17 04:03 .
+drwxr-xr-x 12 runner runner 122880 Dec 17 04:03 ..
+-rw-r--r--  1 runner runner    862 Dec 17 04:04 log.txt
+-rw-r--r--  1 runner runner  27634 Dec 17 04:04 movers.json
+-rw-r--r--  1 runner runner   1160 Dec 17 04:04 sealed.json
