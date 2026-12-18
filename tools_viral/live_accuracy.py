@@ -10,12 +10,26 @@ import csv, json, os, re, sys
 PAT = re.compile(r"(?:reel[- ]check|tool)(?: v\d+)?(?: at check)?(?: \([^)]*\))? (\d{1,3})%")
 
 
-def live(profile_path, since=None):
+PENDING_H = 48  # 18 Dec 2026: 3 of the last 8 evening reels crossed 1,000 only on day 2 — a flop under 48 h is not final
+
+
+def _age_h(r, now):
+    import datetime as _dt
+    try:
+        t = _dt.datetime.fromisoformat(r["date"]) + _dt.timedelta(hours=int(r.get("hour") or 12))
+    except ValueError:
+        return None
+    return (now - t).total_seconds() / 3600
+
+
+def live(profile_path, since=None, now=None):
+    import datetime as _dt
+    now = now or (_dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None) + _dt.timedelta(hours=3))  # Riyadh, like the "hour" column
     P = json.load(open(profile_path, encoding="utf-8"))
     hp = P["history"] if os.path.isabs(P["history"]) else os.path.join(os.path.dirname(os.path.abspath(profile_path)), P["history"])
     fv, fp = P.get("fly_views", 1000), P.get("rules", {}).get("fly_p", 0.4) * 100
     ok = c = f = fa = n = unchecked = g70 = g70_flop = 0
-    wrong = []
+    wrong, pending = [], []
     for r in csv.DictReader(open(hp, encoding="utf-8")):
         if since and r["date"] < since:
             continue
@@ -25,12 +39,16 @@ def live(profile_path, since=None):
             unchecked += 1
             continue
         p = int(m.group(1)); fly = int(float(r["views"] or 0)) >= fv; pf = p >= fp
+        age = _age_h(r, now)
+        if not fly and age is not None and age < PENDING_H:  # not flown YET: wait for the 48-h read
+            pending.append(f"{r['date']} {r['series']} {p}% -> {r['views']} at ~{age:.0f} h")
+            continue
         g70 += p >= 70; g70_flop += p >= 70 and not fly  # the makers' 70% gate
         n += 1; ok += pf == fly; f += fly; c += pf and fly; fa += pf and not fly
         if pf != fly:
             wrong.append(f"{r['date']} {r['series']} {p}% -> {r['views']}")
     return {"n": n, "accuracy": ok / max(1, n), "caught": c, "flyers": f, "false_alarms": fa,
-            "unchecked": unchecked, "wrong": wrong, "gate70": g70, "gate70_flop": g70_flop}
+            "unchecked": unchecked, "wrong": wrong, "pending": pending, "gate70": g70, "gate70_flop": g70_flop}
 
 
 def slots(profile_path):
@@ -65,5 +83,7 @@ if __name__ == "__main__":
     print(f"gate 70%: {R['gate70']} checked reels scored 70%+ · {R['gate70_flop']} of them did not fly")
     for w in R["wrong"]:
         print("  wrong:", w)
+    for w in R["pending"]:
+        print(f"  pending (< {PENDING_H} h, not counted yet):", w)
     for line in slots(sys.argv[1]):
         print("slot", line)

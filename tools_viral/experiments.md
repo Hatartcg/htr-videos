@@ -536,3 +536,31 @@ Live (saved % before posting, last 30 days): 26 checked · 84.6% (22/26) · 16/1
 Slot evidence: before 12:00 19 reels · median 261 · 0 flew · best 973 (news 16 Dec, still growing). 12–18 h 25 · median 336 · 4 flew. 18 h+ 44 · median 1,056 · 23 flew.
 Trial Reels: 0 posted 15–17 Dec (last batch 14 Dec). 14 Dec late copies at ~3 d: 741–817, none new over 1,000. 7-day refresh due 20–21 Dec.
 Meta ads: not reachable read-only — skipped. vidIQ: not used this run (no new refs).
+
+## 2026-12-18 — reel-coach (v22 kept; no new rule; live_accuracy waits 48 h before calling a flop; 3 HTR + 2 OH rows, 11 HTR + 11 OH updates)
+Metricool pull 18 Dec 19:20 UTC (IGRE02 is UTC, +3 h). 18 Dec 10:00 / 18:30 / 20:30 not in the reels list yet (< 24 h) — next run.
+New HTR IG rows (prelim):
+- news Espeon 17 Dec 10:03 (face + «$1,952,000 على كرت Espeon واحد») -> 1,373 at ~39 h, 3-s 65.7%, reach 1,175, 5 sends, 5 saves; reel-check 75% -> RIGHT. First CHECKED reel before 12:00 to fly.
+- top10 binder 17 Dec 18:33 («كرت Slowpoke عادي… بألف دولار؟!», 52.3 s) -> 852 at ~29 h, 3-s 58.8%, reach 668, 0 sends; reel-check 90% -> pending (48 h).
+- stream hot-take 17 Dec 20:31 («البرامو مو زي الراير!») -> 692 at ~27 h, 3-s 62.1%, reach 552, 0 sends; reel-check 75% -> pending (48 h).
+Updates: news Rotterdam 16 Dec 973 -> 1,120 at ~60 h = FLEW (no reel-check doc), first reel before 12:00 ever to pass 1,000; stream pit-wall 16 Dec 48-h read 547 -> did NOT fly, reel-check 70% WRONG (false alarm); vs 16 Dec 1,531.
+OH: 2 new rows (yellow-leader pixel guess 17 Dec 12:10 120; ST-34 Katakuri offer 18:11 108) + 11 updates (Sabo 16 Dec 29 -> 104). OH n=63, 0 flyers, best ever 422: its 100% means nothing. Metricool returns OH again (brand 7513169).
+
+Walk-forward HTR IG, n=91 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v22 | 92.3% | 28/29 | 6 | misses: Rotterdam news 16 Dec (2%, flew); FA market 4 Nov, HTR LAB 11 Dec, fan-art news 13 Dec, pit-wall 16 Dec, top10 binder 17 Dec (prelim), hot-take 17 Dec (prelim) |
+| A hour_learn (learned hour factor) | 92.3% | 28/29 | 6 | no change |
+| B hour_x 0.35 -> 0.5 | 91.2% | 28/29 | 7 | REJECTED (adds FA guess 15 Nov 16:00; Rotterdam still 3%) |
+| B2 hour_x 0.6 | 91.2% | 28/29 | 7 | rejected |
+| C new_series_prior 0.40 | 92.3% | 28/29 | 6 | no change |
+| C2 new_series_prior 0.35 | 91.2% | 27/29 | 6 | REJECTED (loses vs 23 Oct) |
+| D non-price stream reel x0.55 | 92.3% | 26/29 | 4 | REJECTED — loses stream last-pack 28 Nov and stream call 13 Dec |
+| D2 same x0.5 | 93.4% | 26/29 | 3 | REJECTED — accuracy up but 2 flyers lost |
+Observation (not a rule, 2 reels in one week): the morning slot has now produced 2 flyers — Rotterdam 16 Dec (count + bust story, no face, 1,120) and Espeon 17 Dec (face + $1.95M, 1,373). Both held 65%+ at 3 s. The hour cap still gives a no-face morning news ~2%; it caught Espeon only through the face floor. Re-test when a 3rd morning reel from another week flies.
+Observation (non-price stream reels at 20:30): flew 2 (28 Nov, 13 Dec), flopped 2 final (11 Dec, 16 Dec) + 1 pending (17 Dec). Still split; re-test when hot-take, bloopers 18 Dec and first-card 19 Dec have 48-h reads.
+SHIPPED (not a rule): live_accuracy.py now puts a checked reel that has not flown and is < 48 h old under «pending» instead of «wrong» (3 of the last 8 evening reels flew on day 2). Rows + updates above.
+Live (saved % before posting, last 30 days): 27 checked · 85.2% (23/27) · 17/18 flyers · FA 3 · 2 pending (top10 binder 90%, hot-take 75%) · 12 posted without a check. Gate 70%: 20 scored 70%+, 3 did not fly (race top5 87%, HTR LAB 71%, pit-wall 70%).
+Slot evidence: before 12:00 20 reels · median 266 · 2 flew · best 1,373 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 46 · median 952 · 23 flew.
+Trial Reels: 0 posted 15–18 Dec (last batch 14 Dec, 10/10; lab blocked by 403 per its state doc). No new copy crossed 1,000 (14 Dec: 7 of 10 winners already noted). 7-day refresh due 20–21 Dec.
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs 5 credits and needs a yes per call — skipped in an unattended run.
