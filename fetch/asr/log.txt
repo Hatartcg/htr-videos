@@ -1,6 +1,3 @@
-Fri Dec 18 18:20:05 UTC 2026
+Fri Dec 18 18:31:57 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-tk1218_L1.mp3 PASS match 1.0 cps 8.2 unclear [] banned [] diff []
-tk1218_L2.mp3 FAIL match 0.5 cps 8.7 unclear [] banned [] diff [{'op': 'replace', 'expected': 'بلسترات وتنات', 'heard': 'بلاسترات وتلنات'}]
-tk1218_L3.mp3 FAIL match 0.5 cps 7.5 unclear [('وين', np.float64(0.6)), ('ناروتو', np.float64(0.66))] banned [] diff [{'op': 'replace', 'expected': 'ون', 'heard': 'وين'}, {'op': 'replace', 'expected': 'وديجيمون', 'heard': 'ديجيمون'}]
-tk1218_L4.mp3 FAIL match 0.7 cps 12.0 unclear [('أوه', np.float64(0.37)), ('الأولية', np.float64(0.72))] banned [] diff [{'op': 'replace', 'expected': 'او', 'heard': 'اوه'}, {'op': 'replace', 'expected': 'ابحر', 'heard': 'افحر'}, {'op': 'replace', 'expected': 'العليه', 'heard': 'الاوليه'}]
+tk1218_L4b.mp3 PASS match 1.0 cps 11.3 unclear [] banned [] diff []
