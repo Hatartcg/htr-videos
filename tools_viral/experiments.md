@@ -564,3 +564,29 @@ Live (saved % before posting, last 30 days): 27 checked · 85.2% (23/27) · 17/1
 Slot evidence: before 12:00 20 reels · median 266 · 2 flew · best 1,373 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 46 · median 952 · 23 flew.
 Trial Reels: 0 posted 15–18 Dec (last batch 14 Dec, 10/10; lab blocked by 403 per its state doc). No new copy crossed 1,000 (14 Dec: 7 of 10 winners already noted). 7-day refresh due 20–21 Dec.
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs 5 credits and needs a yes per call — skipped in an unattended run.
+
+## 2026-12-19 — reel-coach (v22 kept; no new rule; 3 HTR + 2 OH rows, 27 HTR + 3 OH updates)
+Metricool pull 19 Dec 19:21 UTC (IGRE02 is UTC, +3 h). No 19 Dec reel in the list yet (< 24 h).
+New HTR IG rows (prelim):
+- deck guide 18 Dec 10:02 «ثمانية عشر ديسمبر… ديكين One Piece جديدة بالإنجليزي!» (face, no price) -> 960 at ~39 h, 3-s 58.8%, reach 813, 3 sends; reel-check 75% -> pending (48 h).
+- envelope guess 18 Dec 18:34 «هذا الكرت انباع بمزاد في نوفمبر… وظرف واحد بس فيه سعره الصح!» -> 1,257, 3-s 58.1%, reach 1,068, 4 sends; reel-check 84% -> RIGHT.
+- stream bloopers 18 Dec 20:31 «حاول ما تضحك… ثلاث لحظات من الستريم!» -> 1,218, 3-s 65.9%, reach 934, 0 sends; reel-check 75% -> RIGHT.
+Updates: top10 binder 17 Dec 852 -> 1,155 and stream hot-take 17 Dec 692 -> 1,161 = both FLEW on day 2 (reel-checks 90% and 75% -> RIGHT). Espeon 1,396; Rotterdam 1,124; vs 16 Dec 1,547; pit-wall 554 final (wrong).
+OH: 2 new rows (Yamato pixel guess 18 Dec 12:09 183; ST-27 Teach offer 18:09 27) + 3 updates. OH n=65, 0 flyers, best 423 — its 100% means nothing.
+
+Walk-forward HTR IG, n=94 (FLY_P 0.4):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v22 | 93.6% | 32/33 | 5 | miss: Rotterdam news 16 Dec (2%); FA market 4 Nov, HTR LAB 11 Dec, fan-art news 13 Dec, pit-wall 16 Dec, deck guide 18 Dec (pending, 960) |
+| A hour_x 0.35 -> 0.5 | 92.6% | 32/33 | 6 | REJECTED (also: the 3 morning reels at ~1,000 are all from one week, 16–18 Dec — fails the two-week test) |
+| A2 hour_x 0.6 | 92.6% | 32/33 | 6 | rejected |
+| B face_floor 0.40 / 0.50 | 93.6% | 32/33 | 5 | no change |
+| C momentum off | 92.6% | 32/33 | 6 | REJECTED |
+| D fatigue_days 3 | 90.4% | 30/33 | 6 | REJECTED |
+| E extreme_usd 400000 | 93.6% | 32/33 | 5 | no change |
+Observation (non-price stream reels at 20:30, now 4 flyers / 2 flops over 3 weeks): flew last-pack 28 Nov, call 13 Dec, hot-take 17 Dec, bloopers 18 Dec; flopped HTR LAB myth 11 Dec and pit-wall 16 Dec — both flops were guess games (true/false, which pack), the flyers were reactions/emotion except last-pack (a guess that flew). 2 reels on the flop side: not a rule yet.
+Observation (mornings): 16, 17, 18 Dec at 10:00 = 1,124 · 1,396 · 960 (pending), all 3-s 58–70%; 13 and 15 Dec = 261 · 232 (3-s 59% / 26%). Waits for a second week before the hour cap is touched.
+Live (saved % before posting, since 19 Nov): 31 checked · 87.1% (27/31) · 21/22 flyers · FA 3 · 1 pending (deck guide 75%) · 12 posted without a check. Gate 70%: 24 scored 70%+, 3 did not fly (race top5 87%, HTR LAB 71%, pit-wall 70%).
+Slot evidence: before 12:00 21 reels · median 271 · 2 flew · best 1,396 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 48 · median 1,158 · 27 flew.
+Trial Reels: 0 posted 15–19 Dec (last batch 14 Dec). Batches for 20 and 21 Dec (10 + 10) built and waiting for the owner's «نفّذ». 7-day refresh of 13/14 Dec copies due 20–21 Dec.
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs credits and needs a yes per call — skipped in an unattended run.
