@@ -1,0 +1,9 @@
+[
+{"name": "c1", "kind": "cover", "kicker": "One Piece TCG", "title": ["أي ستارتر ديك", "يناسبك؟"], "imgs": ["fetch/oh1203_st30_og.webp", "fetch/oh1203_st34_og.webp"], "sub": "اختار حسب لونك.. اسحب"},
+{"name": "c2", "kind": "info", "num": 1, "head": "اللون يبدأ من الليدر", "en": "LEADER COLOR", "lines": ["كل ديك له كرت ليدر واحد", "وكروت ديكك لازم تكون", "بنفس لون الليدر", "عشان كذا.. اختار لونك أول"], "foot": "من دليل اللعب الرسمي"},
+{"name": "c3", "kind": "info", "num": 2, "head": "وش داخل العلبة؟", "en": "STARTER DECK", "img": "fetch/oh1203_st35_og.webp", "lines": ["٥١ كرت مع الليدر", "١٠ كروت DON", "بلاي شيت", "وباك إضافي"], "foot": "جاهز تلعب من أول يوم"},
+{"name": "c4", "kind": "info", "num": 3, "head": "تحب الأحمر؟", "en": "RED LEADERS", "img": "fetch/oh1203_st30_og.webp", "lines": ["ST-30 LUFFY & ACE", "أحمر وأخضر", "ST-35 SABO", "أحمر وأسود"], "foot": "ثنينهم عليهم خصم الحين"},
+{"name": "c5", "kind": "info", "num": 4, "head": "تحب الأزرق أو البنفسجي؟", "en": "BLUE / PURPLE", "img": "fetch/ohi_st33_00.webp", "lines": ["ST-33 KUZAN", "أزرق", "ST-34 KATAKURI", "بنفسجي"], "foot": "ثنينهم عليهم خصم الحين"},
+{"name": "c6", "kind": "info", "num": 5, "head": "تحب الأخضر أو الأصفر؟", "en": "GREEN / YELLOW", "img": "fetch/oh1203_st28_og.webp", "lines": ["ST-24 BONNEY  أخضر", "ST-28 YAMATO", "أخضر وأصفر", "ST-36 KID  أصفر"], "foot": "كلهم متوفرين"},
+{"name": "c7", "kind": "cta", "title": "وش لونك؟", "lines": ["علّق باللون اللي تبيه", "احفظ البوست وأرسله لخويك", "الطلب من otakkuhaveen.com"], "imgs": ["fetch/ohi_st33_00.webp", "fetch/oh1203_st36_og.webp", "fetch/oh1203_st24_og.webp"]}
+]
