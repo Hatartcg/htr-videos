@@ -1,4 +1,10 @@
-ch1220_g3.json https://tcgcsv.com/tcgplayer/3/groups
-ch1220_g2.json https://tcgcsv.com/tcgplayer/2/groups
-ch1220_g89.json https://tcgcsv.com/tcgplayer/89/groups
-ch1220_lu.txt https://tcgcsv.com/last-updated.txt
+ch1220_p3_2848.json https://tcgcsv.com/tcgplayer/3/2848/products
+ch1220_r3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
+ch1220_p3_3118.json https://tcgcsv.com/tcgplayer/3/3118/products
+ch1220_r3_3118.json https://tcgcsv.com/tcgplayer/3/3118/prices
+ch1220_p2_330.json https://tcgcsv.com/tcgplayer/2/330/products
+ch1220_r2_330.json https://tcgcsv.com/tcgplayer/2/330/prices
+ch1220_p3_1663.json https://tcgcsv.com/tcgplayer/3/1663/products
+ch1220_r3_1663.json https://tcgcsv.com/tcgplayer/3/1663/prices
+ch1220_p89_24344.json https://tcgcsv.com/tcgplayer/89/24344/products
+ch1220_r89_24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
