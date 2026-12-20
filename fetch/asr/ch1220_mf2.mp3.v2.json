@@ -1,0 +1,67 @@
+{
+ "file": "ch1220_mf2.mp3",
+ "words": [
+  {
+   "w": "Nisfortune's",
+   "s": 0.0,
+   "e": 0.62,
+   "p": 0.6
+  },
+  {
+   "w": "signature",
+   "s": 0.62,
+   "e": 0.92,
+   "p": 0.88
+  },
+  {
+   "w": "or",
+   "s": 0.92,
+   "e": 1.56,
+   "p": 0.34
+  },
+  {
+   "w": "Layasuo's",
+   "s": 1.56,
+   "e": 2.26,
+   "p": 0.65
+  },
+  {
+   "w": "signature?",
+   "s": 2.26,
+   "e": 2.48,
+   "p": 0.98
+  }
+ ],
+ "heard": "Nisfortune's signature or Layasuo's signature?",
+ "unclear": [
+  {
+   "w": "Nisfortune's",
+   "s": 0.0,
+   "e": 0.62,
+   "p": 0.6
+  },
+  {
+   "w": "or",
+   "s": 0.92,
+   "e": 1.56,
+   "p": 0.34
+  },
+  {
+   "w": "Layasuo's",
+   "s": 1.56,
+   "e": 2.26,
+   "p": 0.65
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 16.9,
+ "match": 0.0,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "Miss Fortune Signature Yasuo Signature",
+   "heard": "Nisfortune s signature or Layasuo s signature"
+  }
+ ],
+ "verdict": "FAIL"
+}
