@@ -590,3 +590,30 @@ Live (saved % before posting, since 19 Nov): 31 checked · 87.1% (27/31) · 21/2
 Slot evidence: before 12:00 21 reels · median 271 · 2 flew · best 1,396 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 48 · median 1,158 · 27 flew.
 Trial Reels: 0 posted 15–19 Dec (last batch 14 Dec). Batches for 20 and 21 Dec (10 + 10) built and waiting for the owner's «نفّذ». 7-day refresh of 13/14 Dec copies due 20–21 Dec.
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs credits and needs a yes per call — skipped in an unattended run.
+
+## 2026-12-20 — reel-coach (v22 kept; no new rule; 3 HTR + 2 OH rows, 18 HTR + 2 OH updates; live_accuracy.py reads "since <date>")
+Metricool pull 20 Dec 19:25 UTC (IGRE02 is UTC, +3 h). 20 Dec 10:00 / 18:30 / 20:30 are PUBLISHED but not in the reels list yet (< 24 h) — next run.
+New HTR IG rows (prelim, all under 1,000):
+- news Mega Lucario 19 Dec 10:04 «ستة فبراير ألفين وسبعة وعشرين… Mega Lucario Z ex جاي!» (face, date, no money) -> 621 at ~36 h, 3-s 58.1%, reach 529, 0 sends, 2 saves; reel-check 75% -> pending. Its own doc said week-adjusted 3-4% (4th news+face in 4 days) and it went out anyway.
+- sort vs 19 Dec 18:33 «ثلاث كروت… كلها فوق الألفين دولار!» -> 609 at ~29 h, 3-s 56.2%, reach 442, 0 sends, 4 saves; reel-check 91% -> pending. 3 days after vs 16 Dec; mid prices ($2–4K).
+- stream first card 19 Dec 20:31 «تذكر أول كرت فتحته بحياتك؟» (Hitmontop) -> 256 at ~26 h, 3-s 51.8%, reach 210, 0 likes; reel-check 75% -> pending.
+Updates: deck guide 18 Dec 960 -> 1,238 = FLEW at ~60 h (reel-check 75% -> RIGHT; 8 sends). Envelope guess 1,307, bloopers 1,320, Espeon 1,410, binder 1,159, hot-take 1,185.
+OH: 2 new rows (Saturday pick-3 19 Dec 12:08 = 15 views; ST-36 Kid offer 18:07 = 36) + 2 updates (ST-27 Teach 18 Dec 27 -> 125). OH n=67, 0 flyers, best 423 — its 100% means nothing.
+
+Walk-forward HTR IG, n=97 (FLY_P 0.4). The two 19 Dec evening reels (< 48 h) count as non-flyers here for now.
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v22 | 92.8% | 33/34 | 6 | miss Rotterdam 16 Dec (2%); FA market 4 Nov, stream-myth 11 Dec, fan-art news 13 Dec, pit-wall 16 Dec, sort vs 19 Dec (pending), first-card 19 Dec (pending) |
+| A soft fatigue 3 d x0.5/0.6/0.7 (v12 knob, removed in v13 on 29 Nov) | 92.8% | 33/34 | 6 | no change (sort vs 0.94 -> 0.56, still over 0.4) — rejected |
+| B stream quiz x0.5 (myth / pit-wall / last-pack / first-card = a game, not a reaction) | 94.8% | 32/34 | 3 | REJECTED — loses stream last-pack 28 Nov (flew). Accuracy up only by dropping a flyer |
+| C hour_x 0.35 -> 0.5 | 91.8% | 33/34 | 7 | REJECTED (adds FA guess 15 Nov 16:00); the 3 morning flyers are still all from 16–18 Dec |
+| D modest_usd 1500 | 90.7% | 31/34 | 6 | REJECTED |
+| E momentum_x 0.5 | 91.8% | 32/34 | 6 | REJECTED |
+| F template_repeat_days 2 / 4, new_series_prior 0.40, face_floor 0.40, edu_real_prior 0.40, momentum_days 3 | 92.8% | 33/34 | 6 | no change |
+Observation (stream quiz vs reaction, 3 reels on the flop side from 2 weeks once first-card is final): flopped myth 11 Dec (843), pit-wall 16 Dec (554), first-card 19 Dec (256 at 26 h); flew last-pack 28 Nov (a guess), call 13 Dec, hot-take 17 Dec, bloopers 18 Dec (reactions). B fails only on last-pack. Re-test when first-card is final and one more stream quiz posts.
+Observation (morning, now 3 flyers from one week): Rotterdam 1,124 · Espeon 1,410 · deck guide 1,238 (16–18 Dec), then Mega Lucario 621 (19 Dec, 4th face-news in 4 days). Waits for a second week before the hour cap is touched.
+SHIPPED (not a rule): 3 + 2 new rows, 20 updates; live_accuracy.py accepts "since 2026-11-20" (it read the word "since" as the date and silently counted 0 rows).
+Live (saved % before posting, last 30 days): 32 checked · 87.5% (28/32) · 22/23 flyers · FA 3 · 3 pending (news 75%, sort vs 91%, first-card 75%) · 10 posted without a check. Gate 70%: 25 scored 70%+, 3 did not fly (race top5 87%, HTR LAB 71%, pit-wall 70%).
+Slot evidence: before 12:00 22 reels · median 273 · 3 flew · best 1,410 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 50 · median 1,110 · 27 flew.
+Trial Reels: 0 of 10 posted 20 Dec (batches 20 + 21 Dec built, never scheduled — no «نفّذ»). 7-day read of 13/14 Dec copies: no change of order; 17 of 20 over 1,000 (best 3,588 «٣ ثواني وتجاوب: A ولا B ولا C؟»).
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs credits and needs a yes per call — skipped in an unattended run.
