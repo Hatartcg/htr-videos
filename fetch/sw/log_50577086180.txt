@@ -1,0 +1,50 @@
+total 339656
+drwxr-xr-x  2 runner runner      4096 Dec 20 03:44 .
+drwxrwxrwt 12 root   root        4096 Dec 20 03:44 ..
+-rw-------  1 runner runner 347798806 Oct 22 15:08 cm0414a.src
+451.033333
+total 258200
+drwxr-xr-x  2 runner runner      4096 Dec 20 03:46 .
+drwxrwxrwt 12 root   root        4096 Dec 20 03:44 ..
+-rw-------  1 runner runner 264385859 Oct 22 22:15 cm0519a.src
+342.833008
+total 251704
+drwxr-xr-x  2 runner runner      4096 Dec 20 03:47 .
+drwxrwxrwt 12 root   root        4096 Dec 20 03:44 ..
+-rw-------  1 runner runner 257734822 Oct 22 09:21 cm0702a.src
+334.208000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-20 03:49:02.213455289 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+out/cm0414a.mp3 50
+out/cm0519a.mp3 43
+out/cm0702a.mp3 24
+total 231208
+drwxr-xr-x 2 runner runner     4096 Dec 20 04:09 .
+drwxr-xr-x 5 runner runner     4096 Dec 20 03:44 ..
+-rw-r--r-- 1 runner runner    19196 Dec 20 03:53 cm0414a.asr.json
+-rw-r--r-- 1 runner runner  2707065 Dec 20 03:46 cm0414a.mp3
+-rw-r--r-- 1 runner runner 13086329 Dec 20 03:46 cm0414a_00.mp4
+-rw-r--r-- 1 runner runner 14608366 Dec 20 03:46 cm0414a_01.mp4
+-rw-r--r-- 1 runner runner 13473542 Dec 20 03:46 cm0414a_02.mp4
+-rw-r--r-- 1 runner runner 17899680 Dec 20 03:46 cm0414a_03.mp4
+-rw-r--r-- 1 runner runner 14470272 Dec 20 03:46 cm0414a_04.mp4
+-rw-r--r-- 1 runner runner 13448824 Dec 20 03:46 cm0414a_05.mp4
+-rw-r--r-- 1 runner runner 11465174 Dec 20 03:46 cm0414a_06.mp4
+-rw-r--r-- 1 runner runner  4749426 Dec 20 03:46 cm0414a_07.mp4
+-rw-r--r-- 1 runner runner    11636 Dec 20 03:59 cm0519a.asr.json
+-rw-r--r-- 1 runner runner  2057769 Dec 20 03:47 cm0519a.mp3
+-rw-r--r-- 1 runner runner 10029639 Dec 20 03:47 cm0519a_00.mp4
+-rw-r--r-- 1 runner runner 13098992 Dec 20 03:47 cm0519a_01.mp4
+-rw-r--r-- 1 runner runner 13880144 Dec 20 03:47 cm0519a_02.mp4
+-rw-r--r-- 1 runner runner 11675876 Dec 20 03:47 cm0519a_03.mp4
+-rw-r--r-- 1 runner runner 15729555 Dec 20 03:47 cm0519a_04.mp4
+-rw-r--r-- 1 runner runner  7268584 Dec 20 03:47 cm0519a_05.mp4
+-rw-r--r-- 1 runner runner     8372 Dec 20 04:09 cm0702a.asr.json
+-rw-r--r-- 1 runner runner  2006145 Dec 20 03:48 cm0702a.mp3
+-rw-r--r-- 1 runner runner 11621251 Dec 20 03:48 cm0702a_00.mp4
+-rw-r--r-- 1 runner runner  9243244 Dec 20 03:48 cm0702a_01.mp4
+-rw-r--r-- 1 runner runner 10011717 Dec 20 03:48 cm0702a_02.mp4
+-rw-r--r-- 1 runner runner  8261206 Dec 20 03:48 cm0702a_03.mp4
+-rw-r--r-- 1 runner runner 10532122 Dec 20 03:48 cm0702a_04.mp4
+-rw-r--r-- 1 runner runner  5332164 Dec 20 03:48 cm0702a_05.mp4
+-rw-r--r-- 1 runner runner     1145 Dec 20 04:09 log.txt
