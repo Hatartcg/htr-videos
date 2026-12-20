@@ -1,10 +1,6 @@
-ch1220_p3_2848.json https://tcgcsv.com/tcgplayer/3/2848/products
-ch1220_r3_2848.json https://tcgcsv.com/tcgplayer/3/2848/prices
-ch1220_p3_3118.json https://tcgcsv.com/tcgplayer/3/3118/products
-ch1220_r3_3118.json https://tcgcsv.com/tcgplayer/3/3118/prices
-ch1220_p2_330.json https://tcgcsv.com/tcgplayer/2/330/products
-ch1220_r2_330.json https://tcgcsv.com/tcgplayer/2/330/prices
-ch1220_p3_1663.json https://tcgcsv.com/tcgplayer/3/1663/products
-ch1220_r3_1663.json https://tcgcsv.com/tcgplayer/3/1663/prices
-ch1220_p89_24344.json https://tcgcsv.com/tcgplayer/89/24344/products
-ch1220_r89_24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
+ch1220_246733.jpg https://tcgplayer-cdn.tcgplayer.com/product/246733_in_1000x1000.jpg
+ch1220_284137.jpg https://tcgplayer-cdn.tcgplayer.com/product/284137_in_1000x1000.jpg
+ch1220_22341.jpg https://tcgplayer-cdn.tcgplayer.com/product/22341_in_1000x1000.jpg
+ch1220_22003.jpg https://tcgplayer-cdn.tcgplayer.com/product/22003_in_1000x1000.jpg
+ch1220_653094.jpg https://tcgplayer-cdn.tcgplayer.com/product/653094_in_1000x1000.jpg
+ch1220_653098.jpg https://tcgplayer-cdn.tcgplayer.com/product/653098_in_1000x1000.jpg
