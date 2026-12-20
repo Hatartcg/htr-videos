@@ -1,0 +1,392 @@
+{
+ "file": "out.mp4",
+ "brand": "HTR",
+ "platform": "instagram",
+ "duration": 41.5,
+ "prediction": {
+  "fly_probability": 0.94,
+  "verdict": "بيفلير",
+  "format": "challenge",
+  "series": "vs",
+  "history_n": 94,
+  "why": [
+   "نوع الفكرة «تحدي/لعبة يشارك فيها المشاهد»: طار 26 من 33 (بدون الحلقات المكررة ورا بعض) في هالحساب",
+   "سلسلة «vs» نفسها: طارت 6 من 6 لما نزلت بعد راحة كافية"
+  ],
+  "to_make_it_fly": [
+   "تحدي: لا تعطي الجواب في الفيديو — يا تحطه في التعليقات (تعليق مثبّت/رد)، يا تنهي بدون جواب وتطلب «اكتب جوابك وأرسله لخويك»"
+  ],
+  "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"
+ },
+ "score_estimate": 64,
+ "breakdown": {
+  "hook/35": 21,
+  "pacing/25": 3,
+  "audio/15": 15,
+  "length/15": 15,
+  "ending/10": 10
+ },
+ "cuts": [
+  4.3,
+  6.6,
+  8.8,
+  10.8,
+  11.7,
+  12.6,
+  13.7,
+  15.8,
+  17.7,
+  19.2,
+  20.1,
+  21.0,
+  24.3,
+  26.0,
+  27.3,
+  28.2,
+  29.0
+ ],
+ "cuts_per_sec": 0.41,
+ "first_word_at": 0.26,
+ "loudness_db": -14.0,
+ "timeline": [
+  {
+   "sec": 0,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 1,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 2,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 3,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 4,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 5,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 6,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 7,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 8,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 9,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 10,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 11,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 12,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 13,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 14,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 15,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 16,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 17,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 18,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 19,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 20,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 21,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 22,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 23,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 24,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 25,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 26,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 27,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 28,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 29,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": true
+  },
+  {
+   "sec": 30,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 31,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 32,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 33,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 34,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 35,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 36,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (8 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 37,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (9 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 38,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (10 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 39,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (11 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 40,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (12 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 41,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (13 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  }
+ ],
+ "fix_first": [
+  "ما فيه قطع في أول ٣ ثواني — أضف قطع/زووم/نص كبير يتحرك",
+  "ث 33: لقطة طويلة بدون قطع (5 ث)، حركة قليلة",
+  "ث 34: لقطة طويلة بدون قطع (6 ث)، حركة قليلة",
+  "ث 35: لقطة طويلة بدون قطع (7 ث)، حركة قليلة",
+  "ث 36: لقطة طويلة بدون قطع (8 ث)، حركة قليلة",
+  "ث 37: لقطة طويلة بدون قطع (9 ث)، حركة قليلة"
+ ],
+ "hook_features": {
+  "mot_0_1": 0.636,
+  "mot_1_3": 0.632,
+  "mot_rest": 4.095,
+  "cuts_0_3": 0.0,
+  "first_cut": 4.3,
+  "cps": 0.409,
+  "audio_onset": 0.0,
+  "loud_0_1": 6.662,
+  "loud_rel": -13.988,
+  "bright0": 0.235,
+  "contrast0": 0.203,
+  "sat0": 0.72,
+  "edges0": 0.028,
+  "color0": 0.201,
+  "face0": 0.0,
+  "face_0_3": 0.0,
+  "dur": 41.533,
+  "text0": 0.08,
+  "change_0_1": 0.027
+ },
+ "note": "score_estimate = جودة المونتاج (للمقارنة بين النسخ). القرار من prediction.verdict. كله تقدير، مو ضمان."
+}

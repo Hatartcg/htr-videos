@@ -2,12 +2,17 @@
 import sys, json, math, numpy as np, cv2
 from PIL import Image
 from common import *
-SPEC = json.load(open(sys.argv[1])); TM = SPEC['timing']; R = SPEC['rounds']; N = len(R)
+SPEC = json.load(open(sys.argv[1])); TM = SPEC['timing']
+R = SPEC['rounds']; N = len(R)
+_TH = SPEC.get('theme')  # optional palette (20 Dec 2026): each vs episode can get its own look
+if _TH:
+    PURPLE = tuple(_TH['accent']); LILAC = tuple(_TH['light']); DEEP = tuple(_TH['base']); TEAL = tuple(_TH.get('game', TEAL)); DIM = tuple(_TH.get('dim', DIM))
 T_INTRO = TM['intro']; ASK = TM['ask']; REV = TM['rev']; THINK = 2.6; T_OUT = TM['outro']; T_END = TM.get('end', 2.6)
 NR = bool(SPEC.get('no_reveal'))  # owner 16 Nov 2026: never show the winner; answers go in the first comment
 RLEN = [ASK[i] + THINK + REV[i] for i in range(N)]
 RST = [T_INTRO + sum(RLEN[:i]) for i in range(N)]; T_OUTRO = T_INTRO + sum(RLEN); TOTAL = T_OUTRO + T_OUT + T_END
-bg = make_bg(cy=780)
+PILLBG = tuple(_TH['pill']) if _TH else (24, 18, 50)
+bg = make_bg(cy=780, base=DEEP, glowc=PURPLE)
 CW = 430
 def fitimg(path, w, h):
     from PIL import Image as _I
@@ -25,22 +30,22 @@ def mk(path):
 C = [[mk(r['a']['img']), mk(r['b']['img'])] for r in R]
 S = end_assets(SPEC.get('tease', 'كل أسبوع تحدي جديد'))
 TT = SPEC.get('titles', {})
-S.update(t1=fit_txt(TT.get('t1', 'أيهم'), FL, 130, 980, fill=WHITE), t2=fit_txt(TT.get('t2', 'أغلى؟'), FL, 190, 1000, fill=PURPLE, glow=PURPLE), sub=pill(TT.get('sub', 'أغلب الناس يغلطون!'), FL(52), (24, 18, 50), border=RED),
+S.update(t1=fit_txt(TT.get('t1', 'أيهم'), FL, 130, 980, fill=WHITE), t2=fit_txt(TT.get('t2', 'أغلى؟'), FL, 190, 1000, fill=PURPLE, glow=PURPLE), sub=pill(TT.get('sub', 'أغلب الناس يغلطون!'), FL(52), PILLBG, border=RED),
          vs=txt('VS', FB(92), WHITE, stroke=6, glow=PURPLE), q=txt('؟', FL(130), WHITE, glow=PURPLE), think=txt('فكّر بسرعة…', FL(58), WHITE, glow=RED),
-         unk=txt('$???', FB(64), (200, 190, 255)), more=txt('أغلى', FL(46), WHITE), src=txt(SPEC['source'], FL(34), DIM),
+         unk=txt('$???', FB(64), LILAC), more=txt('أغلى', FL(46), WHITE), src=txt(SPEC['source'], FL(34), DIM),
          how=fit_txt(TT.get('how', 'كم جولة جبتها صح؟'), FL, 110, 1000, fill=WHITE, glow=PURPLE), cmt=pill('اكتبها بالتعليقات', FL(60), PURPLE, padx=56),
          ans=txt('الجواب بأول تعليق', FL(120), WHITE, glow=GREEN, gr=26), lockp=pill('ثبّت جوابك!', FL(56), RED, padx=48),
-         ctab=rrect(900, 110, 55, (20, 12, 40, 235), PURPLE + (255,), 4), ctat=txt('تابعنا • لايك • احفظ • علّق ولو بنقطة', FL(58), WHITE),
+         ctab=rrect(900, 110, 55, PILLBG + (235,), PURPLE + (255,), 4), ctat=txt('تابعنا • لايك • احفظ • علّق ولو بنقطة', FL(58), WHITE),
          shr=txt(SPEC.get('share', 'أرسله لخويك وشوف مين يجيبها كلها!'), FL(60), LILAC), vss=txt('VS', FB(54), WHITE, stroke=4, glow=PURPLE))
 from PIL import ImageDraw
 BK = Image.new('RGBA', (300, 418), (0, 0, 0, 0)); bd = ImageDraw.Draw(BK)
-bd.rounded_rectangle((0, 0, 299, 417), 22, fill=(40, 30, 80, 255), outline=PURPLE + (255,), width=6)
-for q in range(0, 600, 34): bd.line((q - 300, 0, q, 417), fill=(60, 48, 110, 255), width=10)
+bd.rounded_rectangle((0, 0, 299, 417), 22, fill=PILLBG + (255,), outline=PURPLE + (255,), width=6)
+for q in range(0, 600, 34): bd.line((q - 300, 0, q, 417), fill=tuple(min(255, c + 30) for c in PILLBG) + (255,), width=10)
 _f = FL(240); _bb = bd.textbbox((0, 0), '؟', font=_f); bd.text((150 - (_bb[2] - _bb[0]) / 2 - _bb[0], 209 - (_bb[3] - _bb[1]) / 2 - _bb[1]), '؟', font=_f, fill=WHITE, stroke_width=8, stroke_fill=PURPLE)
 BACK = card_spr(BK, PURPLE)
 RH = [txt(f'الجولة {i + 1} من {N}', FL(54), LILAC) for i in range(N)]
-TAG = [[pill(r[k]['tag'], FL(40), (24, 18, 50), fg=LILAC, border=PURPLE, padx=26, pady=8) if r[k].get('tag') else None for k in 'ab'] for r in R]
-GAME = [pill(r['game'], FB(36), (24, 18, 50), fg=(160, 240, 230), border=TEAL) for r in R]
+TAG = [[pill(r[k]['tag'], FL(40), PILLBG, fg=LILAC, border=PURPLE, padx=26, pady=8) if r[k].get('tag') else None for k in 'ab'] for r in R]
+GAME = [pill(r['game'], FB(36), PILLBG, fg=LILAC, border=TEAL) for r in R]
 NAMES = [[fit_txt(r[k]['name'], FB, 40, 460, fill=WHITE) for k in 'ab'] for r in R]
 SETS = [[fit_txt(r[k]['set'], FL, 34, 460, fill=LILAC) for k in 'ab'] for r in R]
 PR = [[(txt(r[k]['price'], FB(66), WHITE, glow=GREEN), txt(r[k]['price'], FB(56), (150, 140, 180))) for k in 'ab'] for r in R]
@@ -74,7 +79,7 @@ def render(t):
         out = eo((lt - L + .3) / .3); inn = eo(lt / .35)
         blit(f, RH[i], W / 2, 120, 1, inn * (1 - out)); blit(f, GAME[i], W / 2, 200, 1, inn * (1 - out))
         for j in range(N):
-            col = GREEN if j < i else (PURPLE if j == i else (60, 52, 100)); cv2.circle(f, (int(W / 2 + (j - (N - 1) / 2) * 40), 262), 11 if j == i else 8, col[::-1], -1, cv2.LINE_AA)
+            col = GREEN if j < i else (PURPLE if j == i else DIM); cv2.circle(f, (int(W / 2 + (j - (N - 1) / 2) * 40), 262), 11 if j == i else 8, col[::-1], -1, cv2.LINE_AA)
         for j in range(2):
             x = XS[j] + (1 if j == 0 else -1) * 900 * (1 - eo((lt - j * .12) / .4)) + (1 if j == 0 else -1) * 900 * out
             if lt < rv or NR: spr = C[i][j]['n']; sc = 1 + .02 * math.sin(t * 3 + j)

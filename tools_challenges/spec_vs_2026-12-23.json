@@ -1,0 +1,132 @@
+{
+ "source": "سعر السوق في TCGplayer · 19 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يقول إنه يعرف كل الأسعار!",
+ "titles": {
+  "t1": "واحد منهم فوق",
+  "t2": "$1,000!",
+  "sub": "مين الأغلى؟ اكتب جوابك!"
+ },
+ "theme": {
+  "accent": [
+   40,
+   200,
+   255
+  ],
+  "light": [
+   195,
+   235,
+   255
+  ],
+  "base": [
+   5,
+   16,
+   30
+  ],
+  "pill": [
+   10,
+   34,
+   58
+  ],
+  "game": [
+   255,
+   110,
+   90
+  ],
+  "dim": [
+   70,
+   110,
+   140
+  ]
+ },
+ "rounds": [
+  {
+   "game": "POKÉMON",
+   "mult": "",
+   "a": {
+    "img": "fetch/ch1220_246733.jpg",
+    "name": "RAYQUAZA VMAX",
+    "set": "Evolving Skies · Alt Art",
+    "price": "$1,069",
+    "p": 1069.14
+   },
+   "b": {
+    "img": "fetch/ch1220_284137.jpg",
+    "name": "GIRATINA V",
+    "set": "Lost Origin · Alt Art",
+    "price": "$760",
+    "p": 760.03
+   }
+  },
+  {
+   "game": "YU-GI-OH!",
+   "mult": "",
+   "a": {
+    "img": "fetch/ch1220_22002.jpg",
+    "name": "GAIA THE DRAGON CHAMPION",
+    "set": "LOB-125 · 1st Edition",
+    "price": "$411",
+    "p": 410.68
+   },
+   "b": {
+    "img": "fetch/ch1220_22003.jpg",
+    "name": "GAIA THE FIERCE KNIGHT",
+    "set": "LOB-006 · 1st Edition",
+    "price": "$281",
+    "p": 280.66
+   }
+  },
+  {
+   "game": "RIFTBOUND",
+   "mult": "",
+   "a": {
+    "img": "fetch/ch1220_653114.jpg",
+    "name": "MISS FORTUNE",
+    "set": "Bounty Hunter · Signature",
+    "price": "$1,569",
+    "p": 1568.51
+   },
+   "b": {
+    "img": "fetch/ch1220_653106.jpg",
+    "name": "YASUO",
+    "set": "Unforgiven · Signature",
+    "price": "$914",
+    "p": 914.07
+   }
+  }
+ ],
+ "timing": {
+  "intro": 4.566666666666666,
+  "ask": [
+   6.266666666666667,
+   5.3,
+   4.933333333333334
+  ],
+  "rev": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "outro": 9.166666666666666,
+  "end": 2.0
+ },
+ "hits": [
+  6.63,
+  8.83,
+  10.83,
+  11.7,
+  12.57,
+  15.79,
+  17.71,
+  19.23,
+  20.1,
+  20.97,
+  24.25,
+  25.97,
+  27.27,
+  28.14,
+  29.01
+ ]
+}
