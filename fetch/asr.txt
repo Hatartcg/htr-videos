@@ -1,2 +1,3 @@
-cm1221_vo2_gps.mp3
-cm1221_final2_gps.mp3 
+cm1221_vo3_gps.mp3
+cm1221_last_player.mp3
+cm1221_last_surf.mp3
