@@ -617,3 +617,42 @@ Live (saved % before posting, last 30 days): 32 checked · 87.5% (28/32) · 22/2
 Slot evidence: before 12:00 22 reels · median 273 · 3 flew · best 1,410 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 50 · median 1,110 · 27 flew.
 Trial Reels: 0 of 10 posted 20 Dec (batches 20 + 21 Dec built, never scheduled — no «نفّذ»). 7-day read of 13/14 Dec copies: no change of order; 17 of 20 over 1,000 (best 3,588 «٣ ثواني وتجاوب: A ولا B ولا C؟»).
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search costs credits and needs a yes per call — skipped in an unattended run.
+
+
+## 2026-12-21 — reel-coach (v23: pending reels are not flops + --planned week; no new rule; 3 HTR + 2 OH rows, 18 HTR + 4 OH updates)
+Metricool pull 21 Dec 19:21 UTC (IGRE02 is UTC, +3 h). The 21 Dec reels are PUBLISHED but not in the reels list yet (< 24 h) — next run.
+New HTR IG rows (prelim):
+- news ep49 20 Dec 10:02 «كرت بوكيمون العادي زاد 52% هالسنة… وRiftbound نزل 61%!» (face, percentages only) -> 395 at ~36 h, 3-s 48.7%, reach 341, 0 sends, 0 saves; reel-check 75% -> pending.
+- sealed time machine 20 Dec 18:31 «لو اشتريت بوكس بوكيمون بميّة وأربعة وأربعين دولار… كم يسوى اليوم؟» -> 1,406 at ~28 h, 3-s 53.3%, reach 1,164, 2 sends, 2 saves; reel-check 87% -> RIGHT.
+- stream react split 20 Dec 20:34 «جالك زارد… كله ex» (real reaction) -> 839 at ~26 h, 3-s 66.8%, reach 702, 0 sends; reel-check 75% -> pending.
+Final 48-h reads: sort vs 19 Dec 609 -> 1,328 = FLEW (91% RIGHT); first card 19 Dec 256 -> 570 = did NOT fly (75% WRONG); news Lucario 19 Dec 621 -> 782 at ~60 h = did NOT fly (75% WRONG).
+OH: 2 new rows (green-leader guess 20 Dec 12:04 = 116; ST-25 Buggy offer 18:03 = 24) + 4 updates. 69 rows, 0 flyers, best 423 — its 100% means nothing.
+
+SHIPPED (data handling, not a rule; no weight changed):
+1. predict.py: a row under 1,000 whose last "Metricool pull" is < 48 h after posting is «pending». It still counts for spacing (fatigue, template repeat) but not for fly-rates, momentum or the walk-forward score. Found by the challenge agent: vs 23 Dec scored 54% on 21 Dec morning because sort vs sat at its 29-h read (609); with settled data it is 94%.
+2. reel_score.py --planned YYYY-MM-DD:format:series[:face][:sealed] (repeatable): reels already scheduled before the one being checked. Replayed on the history that existed on 16 Dec: news 19 Dec 75% -> 3% (real 782), news 20 Dec 75% -> 3% (real 395 at 36 h). The template-repeat and fatigue rules were right; the checks made days ahead never saw the week. This does not change past live accuracy.
+
+Walk-forward HTR IG (FLY_P 0.4):
+| variant | n | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|---|
+| v22 on 20 Dec data | 97 | 92.8% | 33/34 | 6 | before |
+| v22, new rows, pending counted as flops | 100 | 93.0% | 35/36 | 6 | same rules, new data |
+| v23, 2 pending rows not scored | 98 | 93.9% | 35/36 | 5 | SHIPPED — the +0.9 is only the unscored react split, NOT a better prediction |
+Candidates (each alone, n=100):
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| A stream quiz x0.5 (myth / pit-wall / last-pack / first-card) | 95.0% | 34/36 | 3 | REJECTED — loses stream last-pack 28 Nov |
+| A2 stream quiz x0.6 | 93.0% | 35/36 | 6 | no change |
+| B learned stream-family rate (>= 3 rows) | 93.0% | 35/36 | 6 | no change |
+| C face news with no $ number x0.5 | 93.0% | 35/36 | 6 | no change (template repeat already holds them) |
+| D hour_x 0.5 / 0.6 | 92.0% | 35/36 | 7 | REJECTED |
+| E hour_learn, momentum_days 3, momentum_rate 0.34, template_repeat_days 4 / 5, face_floor 0.40 | 93.0% | 35/36 | 6 | no change |
+| F momentum off | 92.0% | 35/36 | 7 | REJECTED |
+| G modest_usd 1500 | 91.0% | 33/36 | 6 | REJECTED |
+| H new_series_prior 0.35 | 92.0% | 34/36 | 6 | REJECTED |
+Observation (stream quiz, now 3 final flops from 2 weeks vs 1 flyer): myth 843, pit-wall 556, first card 570; last-pack flew 1,538. The evidence count passes the three-reel test, but the penalty that works also loses the flyer. Next quiz-type stream reels: GPS 29 Dec.
+Observation (morning news back to back): 10:00 reels 16–20 Dec = 1,130 · 1,413 · 1,248 · 782 · 395 (pending). Views fell as the slot ran daily, but the last two also had no $ number and no story — the two causes cannot be separated yet.
+Live (saved % before posting, last 30 days): 36 checked · 83.3% (30/36) · 24/25 flyers · FA 5 · 2 pending · 10 posted without a check. Gate 70%: 29 scored 70%+, 5 did not fly (race top5, HTR LAB, pit-wall, Lucario news, first card).
+Slot evidence: before 12:00 23 reels · median 275 · 3 flew · best 1,413 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 52 · median 1,178 · 29 flew.
+Trial Reels: 20 Dec 0 of 10 (never scheduled). 21 Dec batch is out today, first reads 22 Dec. No new copy crossed 1,000.
+Meta ads: not reachable read-only — skipped. vidIQ: balance is fine but the outlier search asks for a yes per call — skipped in an unattended run.

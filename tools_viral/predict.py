@@ -125,6 +125,39 @@ def _dur_from_notes(notes):
     return float(m.group(1)) if m else None
 
 
+SETTLE_H = 48  # a reel under 1,000 is not a flop until it has been READ at 48 h or later
+
+
+def _unsettled(r):
+    """21 Dec 2026: True when the row's last read (last "Metricool pull D Mon YYYY HH:MM UTC" in notes) was taken < 48 h
+    after posting. Evening reels often cross 1,000 on day 2 (sort vs 19 Dec: 609 at 29 h -> 1,328 at 52 h); while it sat
+    in the CSV as a «flop» the momentum rule cut the vs planned for 23 Dec from 94% to 54%."""
+    import re
+    m = re.findall(r"Metricool pull (\d{1,2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}) UTC", r.get("notes") or "")
+    if not m or not (r.get("hour") or "").strip():
+        return False
+    read = dt.datetime.strptime(m[-1], "%d %b %Y %H:%M") + dt.timedelta(hours=3)  # UTC -> Riyadh, like "hour"
+    posted = dt.datetime.fromisoformat(r["date"][:10]) + dt.timedelta(hours=int(r["hour"]))
+    return (read - posted).total_seconds() / 3600 < SETTLE_H
+
+
+def planned_rows(specs, before=None):
+    """21 Dec 2026: reels already SCHEDULED/planned before the one being checked, as "YYYY-MM-DD:format:series[:face][:sealed]".
+    They have no result yet, so they only feed the spacing rules (fatigue, template repeat), never a fly-rate.
+    Why: news 19 Dec was scored 75% on 16 Dec, with the week's other face-news missing from the history, and got 782;
+    with the plan it scores 3% before posting."""
+    out = []
+    for sp in specs or []:
+        d, fmt, ser, *fl = [x.strip().lower() for x in sp.split(":")]
+        bad = set(fl) - {"face", "sealed", ""}
+        if fmt not in FORMATS or bad:
+            raise ValueError(f"--planned {sp!r}: use YYYY-MM-DD:format:series[:face][:sealed], format one of {FORMATS}")
+        out.append({"date": dt.date.fromisoformat(d), "format": fmt, "series": ser, "fly": False, "pending": True,
+                    "dur": None, "placement": "", "hour": None, "motion": False, "topics": set(), "story": False,
+                    "sealed": "sealed" in fl, "face": "face" in fl, "hook_usd": None})
+    return out
+
+
 def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement=None):
     """fly = 3-second hold ≥ fly_hold when the platform gives it (Instagram), else views ≥ fly_views.
     fly_by="views": the owner's rule (16 Nov 2026) — a reel under fly_views (1,000) views is rejected,
@@ -148,6 +181,7 @@ def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement
         rows.append({"date": dt.date.fromisoformat(r["date"][:10]),
                      "format": (r.get("format") or guess_format(r["file"])).strip(),
                      "series": (r.get("series") or guess_series(r["file"])).strip(), "fly": fly,
+                     "pending": not fly and _unsettled(r),
                      "dur": float(r.get("duration") or 0) or _dur_from_notes(r.get("notes")), "placement": pl,
                      "hour": int(r["hour"]) if (r.get("hour") or "").strip() else None,
                      "motion": is_motion(r),
@@ -171,7 +205,8 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
             motion=None, hook_usd=None, topics=None, story=None, face=None, sealed=None):
     rules = rules or {"fatigue": True, "calm": True}
     past = [h for h in history if h["date"] < post_date]
-    same = [h for h in past if h["format"] == fmt]
+    done = [h for h in past if not h.get("pending")]  # results known; `past` also holds pending/planned reels (spacing only)
+    same = [h for h in done if h["format"] == fmt]
     # v4 (17 Nov 2026): learn the format and SERIES rates only from "fresh" posts (not fatigued). Fatigued
     # repeats (same series ≤ FATIGUE_DAYS after the last one) flopped for a known reason and were dragging the
     # format rate down, so a fresh, proven series (guess: 3/3 fresh posts flew) could never reach 70%.
@@ -201,7 +236,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         why.append(f"سلسلة تحدي جديدة بتصوير أصلي: الحساب ما عنده تاريخ لها، فنستخدم مرجع المنصة (ريلز TCG طايرة بحسابات ثانية) كحد أدنى {nsp:.0%}")
     if rules.get("motion_learn") and motion:
         # v6: blend with the account's own fly-rate of motion/ad-style reels (learned from past rows only).
-        mo = [h for h in past if h.get("motion")]
+        mo = [h for h in done if h.get("motion")]
         km, nm = sum(h["fly"] for h in mo), len(mo)
         p = (km + MOTION_M * p) / (nm + MOTION_M)
         why.append(f"فيديو موشن/إعلاني مو تصوير أصلي: في هالحساب طار {km} من {nm} — انستقرام يقدّم المحتوى الأصلي")
@@ -262,8 +297,8 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
     if late and post_hour is not None and post_hour < late:
         # v21 (10 Dec 2026): the reason line now counts the evidence from past rows (it was a fixed "1 of 25 / 7 of 17"
         # written on 15 Nov), so the owner sees how many reels the hour cap rests on.
-        ear = [h for h in past if h.get("hour") is not None and h["hour"] < late]
-        eve = [h for h in past if h.get("hour") is not None and h["hour"] >= late]
+        ear = [h for h in done if h.get("hour") is not None and h["hour"] < late]
+        eve = [h for h in done if h.get("hour") is not None and h["hour"] >= late]
         ke, ne = sum(h["fly"] for h in ear), len(ear)
         hx = rules.get("hour_x", 0.35)
         if rules.get("hour_learn") and ne and eve:
@@ -303,7 +338,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # mostly flopped, the followers in the first test pool have just skipped it, so the next one starts cold.
         # HTR IG: elevator 31 Oct (after fight 30 Oct + 2 guess flops) 614 views. Walk-forward n=73:
         # 95.9% 19/20 FA2 -> 97.3% 19/20 FA1; same result for days 3-4, rate < 0.4-0.6, x 0.6-0.7 (min 2 posts).
-        rec = [h for h in past if h["format"] == fmt and 0 < (post_date - h["date"]).days <= md]
+        rec = [h for h in done if h["format"] == fmt and 0 < (post_date - h["date"]).days <= md]
         if len(rec) >= 2 and sum(h["fly"] for h in rec) / len(rec) < rules.get("momentum_rate", 0.5):
             p *= rules.get("momentum_x", 0.65)
             why.append(f"آخر {len(rec)} {LABELS.get(fmt, fmt)} بآخر {md} أيام طار منها {sum(h['fly'] for h in rec)} بس: المتابعين تجاهلوا الحساب مؤخراً فالريل يبدأ بارد — انشر أقوى حلقة مجرّبة أو استنى")
@@ -317,7 +352,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # account-history rule missed. Learned walk-forward: past face rows' rate once there are >= 3, else the
         # platform prior. Applied after the hour penalty (UPC flew at 13:00). Walk-forward n=73:
         # 97.3% 19/20 FA1 -> 97.3% 20/20 FA2 (new FA: OP-18 news 19 Nov, same template, 285).
-        fr = [h for h in past if h.get("face")]
+        fr = [h for h in done if h.get("face")]
         fp = (sum(h["fly"] for h in fr) + 1) / (len(fr) + 2) if len(fr) >= 3 else ff
         if fp > p and not _template_repeat(fmt, "face", post_date, past, rules):
             p = fp
@@ -327,7 +362,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
                 # the face-reel rate, but every face reel on record was posted at 13:00 or later, and no reel posted
                 # before 12:00 has ever flown. The maker and the owner must see that this % rests on other hours.
                 fm_ = [h for h in fr if h.get("hour") is not None and h["hour"] < 12]
-                am = [h for h in past if h.get("hour") is not None and h["hour"] < 12]
+                am = [h for h in done if h.get("hour") is not None and h["hour"] < 12]
                 why.append(f"تنبيه: نسبة الوجه هذي جاية من ريلز نزلت الظهر والمساء — ريلز الوجه قبل ١٢ الظهر: {len(fm_)} (طار {sum(h['fly'] for h in fm_)})، وكل ريلز قبل ١٢ الظهر: طار {sum(h['fly'] for h in am)} من {len(am)}. الرقم هنا تقدير بدون دليل لهالوقت")
     sf = rules.get("sealed_news_floor")
     if sf and fmt == "news" and sealed:
@@ -338,7 +373,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # instagram-ranking-explained; creators.instagram.com/grow/reels-tips): a box price is something a
         # follower owns or is about to buy, so it gets kept and forwarded. Learned walk-forward: past sealed-news
         # rate once >= 3 rows, else the floor. n=74: 95.9% 20/21 FA2 -> 97.3% 21/21 FA2 (any floor 0.40-0.50).
-        sr = [h for h in past if h["format"] == "news" and h.get("sealed")]
+        sr = [h for h in done if h["format"] == "news" and h.get("sealed")]
         sp = (sum(h["fly"] for h in sr) + 1) / (len(sr) + 2) if len(sr) >= 3 else sf
         if sp > p and not _template_repeat(fmt, "sealed", post_date, past, rules):
             p = sp
@@ -347,7 +382,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"
     tips = []
-    top = [f for f in best_formats(past) if f != fmt][:2]
+    top = [f for f in best_formats(done) if f != fmt][:2]
     if verdict == "ما بيفلير" and top:
         tips.append("على هالمنصة الأنواع اللي تطير أكثر: " + " ثم ".join(f"«{LABELS.get(f, f)}»" for f in top))
     if recent:
@@ -363,7 +398,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # comments (pinned comment / reply), or the video ends WITHOUT the answer and asks to share and comment.
         tips.append("تحدي: لا تعطي الجواب في الفيديو — يا تحطه في التعليقات (تعليق مثبّت/رد)، يا تنهي بدون جواب وتطلب «اكتب جوابك وأرسله لخويك»")
     return {"fly_probability": round(p, 2), "verdict": verdict, "format": fmt, "series": series,
-            "history_n": len(past), "why": why, "to_make_it_fly": tips,
+            "history_n": len(done), "why": why, "to_make_it_fly": tips,
             "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"}
 
 
@@ -372,6 +407,8 @@ def walk_forward(history, rules=None):
     ok = caught = fa = 0
     hs = sorted(history, key=lambda h: h["date"])
     for i, h in enumerate(hs):
+        if h.get("pending"):  # 21 Dec 2026: read < 48 h after posting and under 1,000 — not a result yet, so not scored
+            continue
         # v5 (18 Nov 2026): the posting hour (Riyadh, column "hour") is now part of the honest test, so the
         # evening rule is checked on history like the other rules (HTR IG: 87.8% → 89.8%, no flyer lost).
         r = predict(h["format"], h["series"], h["date"], None, hs[:i], rules=rules, dur=h.get("dur"), post_hour=h.get("hour"),
@@ -379,7 +416,8 @@ def walk_forward(history, rules=None):
                     face=h.get("face"), sealed=h.get("sealed"))
         pf = r["verdict"] == "بيفلير"
         ok += pf == h["fly"]; caught += pf and h["fly"]; fa += pf and not h["fly"]
-    return ok / max(1, len(hs)), caught, sum(h["fly"] for h in hs), fa, len(hs)
+    n = sum(not h.get("pending") for h in hs)
+    return ok / max(1, n), caught, sum(h["fly"] for h in hs), fa, n
 
 
 if __name__ == "__main__":
@@ -396,4 +434,6 @@ if __name__ == "__main__":
         if bad:
             print(f"WARNING: {len(bad)} Otaku Haven rows inside {os.path.basename(hp)} — move them to calibration_otaku.csv (they inflate HTR accuracy)")
     acc, c, f, fa, n = walk_forward(H, P.get("rules"))
-    print(f"{P['platform']}: {n} posts · accuracy {acc:.0%} · flyers caught {c}/{f} · false alarms {fa} · best formats {best_formats(H)[:3]}")
+    print(f"{P['platform']}: {n} posts · accuracy {acc:.0%} · flyers caught {c}/{f} · false alarms {fa} · best formats {best_formats([h for h in H if not h['pending']])[:3]}")
+    if any(h["pending"] for h in H):
+        print("pending (read before 48 h, not scored): " + " · ".join(f"{h['date']} {h['series']}" for h in H if h["pending"]))

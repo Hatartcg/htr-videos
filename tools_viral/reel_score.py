@@ -69,6 +69,8 @@ def main():
     ap.add_argument("--hook-usd", type=float, help="biggest dollar number shown on frame 1 (e.g. 5000000)")
     ap.add_argument("--face", action="store_true", help="v18: Hadi's real face/character or a genuine reaction is on screen in the first 3 s")
     ap.add_argument("--hook-text", help="v10: the hook / title line; a story word (fake, scam, مزيف, نصب...) lets a $500K-$2M number count as extreme")
+    ap.add_argument("--planned", action="append", default=[], metavar="YYYY-MM-DD:format:series[:face][:sealed]",
+                    help="a reel already scheduled/planned BEFORE this one (repeat the flag); without it a reel checked days ahead ignores its own week")
     A = ap.parse_args()
     import os, datetime as dt
     here = os.path.dirname(os.path.abspath(__file__))
@@ -144,13 +146,13 @@ def main():
     if dur > hi_len * 1.7: fixes.append("الفيديو %.0f ث — جرّب نسخة أقصر (%d–%d ث)" % (dur, lo_len, hi_len))
 
     sys.path.insert(0, here)
-    from predict import predict, load_history, guess_format, guess_series, topics_of
+    from predict import predict, load_history, guess_format, guess_series, topics_of, planned_rows
     from hook_features import extract
     feats = extract(A.video, cuts=cuts)
     pdate = dt.date.fromisoformat(A.date) if A.date else dt.date.today()
     fmt_, ser_ = A.format or guess_format(A.video), (A.series or guess_series(A.video)).lower()
     hist = lambda pl=None: load_history(prof["history"], prof.get("fly_hold_pct", 45), prof.get("fly_views"),
-                                        prof.get("fly_by"), pl)
+                                        prof.get("fly_by"), pl) + planned_rows(A.planned)
     ph = int(A.time.split(":")[0]) if A.time else None
     from predict import is_motion
     mo = is_motion({"footage": A.footage or "", "file": os.path.relpath(os.path.abspath(A.video), os.path.dirname(here))})
