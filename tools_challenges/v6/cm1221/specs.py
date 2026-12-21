@@ -18,7 +18,7 @@ S['player']=dict(src=a,audio=C+'player.wav',dur=28.95,flash=[7.9,10.5,14.6],hook
   [18.5,21.5,'منشن خويك اللي يسوي نفس الحركة','Tag a friend who does the same move'],[21.55,24.3,'احفظه عشان تضحك عليه مرة ثانية','Save it to laugh again later'],[24.5,25.25,'وتابعنا','And follow us']])
 b=ST+'s0317y.mp4'
 S['gps']=dict(src=b,audio=C+'gps.wav',dur=28.5,arr=11.6,end=24.9,flash=[11.6],
- clips=[[0.02,R+'stream_lastpack_vo.mp3',1.33,4.1,1.1,.02],[3.0,ST+'s0316b.mp4',0,.46,1,.03],[12.0,b,30.32,34.7,1,.06],[16.55,b,36.3,38.3,1,.04],[18.6,R+'vo_sat28_op18.mp3',7.58,10.62,1.1,.02],[21.7,R+'stream_lastpack_vo.mp3',7.0,9.3,1.1,.02],[24.05,R+'stream_lastpack_vo.mp3',11.0,11.66,1.1,.02],[24.9,SHOW,10.45,13.99,1.1,.02]],
+ clips=[[0.02,R+'stream_lastpack_vo.mp3',1.33,4.1,1.1,.02],[3.0,ST+'s0316b.mp4',0,.46,1,.03],[12.0,b,30.32,34.7,1,.06],[16.55,b,36.3,38.3,1,.04],[18.6,R+'vo_sat28_op18.mp3',7.58,10.62,1.1,.02],[21.88,R+'stream_lastpack_vo.mp3',7.381,9.3,1.1,.01],[24.05,R+'stream_lastpack_vo.mp3',11.0,11.66,1.1,.02],[24.9,SHOW,10.45,13.99,1.1,.02]],
  segs=[dict(t0=0,t1=2.8,v='hand',blur=34,s0=34.2,sp=.8,f0=23.4),
   dict(t0=2.8,t1=6.2,v='hand',s0=16.4,sp=1.45),
   dict(t0=6.2,t1=9.2,v='hand',s0=23.4,sp=1.0),
