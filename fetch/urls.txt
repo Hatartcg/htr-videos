@@ -1,3 +1,12 @@
-ep51_groups.json https://tcgcsv.com/tcgplayer/80/groups
-ep51_beerus_en.webp https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-123.webp
-ep51_beerus_en_p1.webp https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-123_p1.webp
+oh1221_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
+oh1221_ib07.html https://otakkuhaveen.com/ar/one-piece-card-game-illustration-box-07/p1037678566
+oh1221_st28.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-28/p1170638738
+oh1221_st24.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-24/p1880793433
+oh1221_st34.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-34/p1533537222
+oh1221_st33.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-33/p444269311
+oh1221_st35.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-35/p301076936
+oh1221_st36.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-36/p1923102929
+oh1221_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
+oh1221_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
+oh1221_st30.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-30/p1884409316
+oh1221_op14en.html https://otakkuhaveen.com/ar/one-piece-tcg-op14-english-edition/p1074354574
