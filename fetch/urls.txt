@@ -1,2 +1,2 @@
-oh1222_ib07_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/Mg8gVars28bWgJW0jSAp/uijKkLzMVjsDFDtUevxi/content.mp3?Expires=1798002000&KeyName=assets-cdn-key-1&Signature=jpV3uqUd4yDkOH-IIxZu8yXOSxA=
-oh1222_ib07_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/3GD6UVKXEY9DZhc7Oe44/7N4LdrqqbqtXqvRp4HRs/content.mp3?Expires=1798002000&KeyName=assets-cdn-key-1&Signature=24_uA-TIH2cBSN3sGw7-sDWwoS4=
+ep51_beerus_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/735155_in_1000x1000.jpg
+ep51_beerus_tcg_alt.jpg https://tcgplayer-cdn.tcgplayer.com/product/736109_in_1000x1000.jpg
