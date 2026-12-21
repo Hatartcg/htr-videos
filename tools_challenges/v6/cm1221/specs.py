@@ -1,0 +1,52 @@
+ST='/home/claude/st/'; R='/home/claude/w/htr-videos/fetch/'; C='/home/claude/cm/'
+SHOW=R+'sx2022_mon.mp3'   # «زورونا في معرضنا في أبحر الجنوبية في العليا سكوير» 10.45–13.97 (whole approved line)
+S={}
+a=ST+'s0317x.mp4'
+S['player']=dict(src=a,audio=C+'player.wav',dur=28.95,flash=[7.9,10.5,14.6],hook=2.75,like=22.2,end=25.3,trk_t=[2.75,7.9,10.5,14.6],
+ clips=[[0,a,80.32,83.0,1,.03],[2.95,a,0.0,.62,1,.03],[6.65,a,43.8,45.15,1,.04],[12.06,a,89.1,90.2,1,.04],[13.35,a,100.66,102.0,1,.04],[17.0,a,132.35,133.6,.8,.05],[18.5,R+'sw1719_fric2.mp3',0,5.95,1.1,.02],[24.5,R+'sw1719_thufo.mp3',0,.64,1.1,.03],[25.3,SHOW,10.45,13.99,1.1,.02]],
+ segs=[dict(t0=0,t1=2.75,v='face',s0=134.0,trk=0,bg=0),
+  dict(t0=2.75,t1=6.6,v='hand',s0=23.6,trk=1,bg=1,title='VIKAVOLT',sub='TRACK 01 · HTR LIVE'),
+  dict(t0=6.6,t1=7.9,v='face',s0=43.75,trk=1,bg=1,title='VIKAVOLT',sub='TRACK 01 · HTR LIVE'),
+  dict(t0=7.9,t1=10.5,v='hand',s0=70.9,trk=2,bg=2,title="IONO'S KILOWATTREL",sub='TRACK 02 · HTR LIVE'),
+  dict(t0=10.5,t1=13.3,v='hand',s0=87.55,trk=3,bg=0,title="IONO'S BELLIBOLT ex",sub='TRACK 03 · HTR LIVE'),
+  dict(t0=13.3,t1=14.6,v='face',s0=100.6,trk=3,bg=3,title='لحظة إحباط..',sub='SAD INTERLUDE'),
+  dict(t0=14.6,t1=18.4,v='hand',s0=129.95,trk=4,bg=1,title='SPRIGATITO ex',sub='TRACK 04 · HTR LIVE'),
+  dict(t0=18.4,t1=21.5,v='face',s0=60.6,trk=4,bg=2,title='نفس الحركة؟ منشنه',sub='SHARE THIS TRACK'),
+  dict(t0=21.5,t1=24.4,v='hand',s0=25.6,sp=.55,f0=50,trk=4,bg=0,title='أقوى تراك؟ ١ - ٢ - ٣ - ٤',sub='VOTE IN THE COMMENTS'),
+  dict(t0=24.4,t1=26.9,v='face',s0=0.3,trk=4,bg=3,title='تابعنا · حط لايك',sub='HTR TCG · JEDDAH'),dict(t0=26.9,t1=28.95,v='hand',s0=131.6,sp=.8,trk=4,bg=1,title='تابعنا · حط لايك',sub='HTR TCG · JEDDAH')],
+ caps=[[2.95,4.6,'يلا.. بسم الله','Let\'s go.. bismillah'],[6.65,7.9,'أوه ماي قاش!','Oh my gosh!'],[12.0,13.3,'أوكي.. إي إكس!','Okay.. an ex!'],[13.35,14.6,'والله جاء إحباط','Honestly.. disappointment'],
+  [18.5,21.5,'منشن خويك اللي يسوي نفس الحركة','Tag a friend who does the same move'],[21.55,24.3,'احفظه عشان تضحك عليه مرة ثانية','Save it to laugh again later'],[24.5,25.25,'وتابعنا','And follow us']])
+b=ST+'s0317y.mp4'
+S['gps']=dict(src=b,audio=C+'gps.wav',dur=28.5,arr=11.6,end=24.9,flash=[11.6],
+ clips=[[0.02,R+'stream_lastpack_vo.mp3',1.33,4.1,1.1,.02],[3.0,ST+'s0316b.mp4',0,.46,1,.03],[12.0,b,30.32,34.7,1,.06],[16.55,b,36.3,38.3,1,.04],[18.6,R+'vo_sat28_op18.mp3',7.58,10.62,1.1,.02],[21.7,R+'stream_lastpack_vo.mp3',7.0,9.3,1.1,.02],[24.05,R+'stream_lastpack_vo.mp3',11.0,11.66,1.1,.02],[24.9,SHOW,10.45,13.99,1.1,.02]],
+ segs=[dict(t0=0,t1=2.8,v='hand',blur=34,s0=34.2,sp=.8,f0=23.4),
+  dict(t0=2.8,t1=6.2,v='hand',s0=16.4,sp=1.45),
+  dict(t0=6.2,t1=9.2,v='hand',s0=23.4,sp=1.0),
+  dict(t0=9.2,t1=10.4,v='face',s0=26.4),dict(t0=10.4,t1=11.6,v='hand',s0=27.6,sp=1.05),
+  dict(t0=11.6,t1=14.3,v='hand',s0=29.92,sp=1.0),
+  dict(t0=14.3,t1=16.5,v='face',s0=32.62),
+  dict(t0=16.5,t1=18.8,v='hand',s0=36.25),
+  dict(t0=18.8,t1=21.6,v='face',s0=90.4),
+  dict(t0=21.6,t1=24.8,v='hand',s0=91.0,sp=.8),
+  dict(t0=24.8,t1=26.7,v='face',s0=0.9),dict(t0=26.7,t1=28.5,v='hand',s0=36.4)],
+ nav=[[0,2.8,'pin','خمّن الكرت الجاي!','معك ١٢ ثانية قبل نوصل'],[2.8,6.2,'up','انطلق.. افتح الباك','خلك مستقيم'],[6.2,8.1,'right','بعد ٨ كروت.. يمين','لا تستعجل'],[8.1,10.4,'left','بعد ٥ كروت.. يسار','قربت'],[10.4,11.6,'up','كرتين.. وتوصل','ركز!'],[11.6,18.8,'pin','وصلت وجهتك!','Mega Heracross ex'],[18.8,24.8,'right','وأنت وين وصلت؟','اكتب آخر كرت طلع لك'],[24.8,99,'pin','الوجهة: معرض HTR','أبحر الجنوبية · العليا سكوير']],
+ caps=[[0.05,1.8,'فيه هِت ولا لا؟','A hit or not?'],[1.8,2.75,'وش طلع؟','What did he pull?'],[3.0,4.2,'بسم الله','Bismillah'],[12.05,14.3,'ميجا هيراكروس!','MEGA HERACROSS!'],[14.35,16.5,'والله حلو!','That\'s so nice!'],[16.6,18.6,'ميجا هيراكروس.. مبروك','Mega Heracross.. congrats'],
+  [18.65,20.15,'اكتب بالتعليقات وش طلع لك','Comment what you pulled'],[20.2,21.6,'سو لايك وتابعنا','Like and follow'],[21.7,23.95,'وأرسله لخويك اللي يفتح باكات','Send it to your pack-opening friend'],[24.05,24.8,'واحفظه','And save it']])
+c=ST+'s0316b.mp4'
+S['surf']=dict(src=c,audio=C+'surf.wav',dur=29.98,hook=2.85,end=26.35,
+ level=[(0,38),(2.8,46),(8.4,64),(12.6,82),(13.3,100),(30.4,100)],
+ clips=[[0,c,18.7,21.62,1,.03],[2.95,c,23.72,29.36,1,.04],[13.0,c,37.0,42.0,1,.06],[18.15,c,43.2,45.05,1,.04],[20.4,R+'cm1209_st_cta.mp3',0.03,5.78,1.1,.02],[26.35,SHOW,10.45,13.99,1.1,.02]],
+ segs=[dict(t0=0,t1=2.85,v='face',s0=18.7,lab='هدوء ما قبل الموجة'),
+  dict(t0=2.85,t1=5.35,v='split',s0=23.62,lab='البحر بدأ يعلى..',cy=1420),
+  dict(t0=5.35,t1=8.6,v='face',s0=26.12,lab='موجة جاية بالطريق'),
+  dict(t0=8.6,t1=11.0,v='hand',s0=30.7,sp=1.38,lab='كرت ورا كرت..'),
+  dict(t0=11.0,t1=12.75,v='split',s0=34.0,sp=1.38,lab='قربت الموجة..',cy=1420),
+  dict(t0=12.75,t1=15.3,v='hand',s0=36.75,lab='موجة كاملة! SURFER'),
+  dict(t0=15.3,t1=18.1,v='split',s0=39.3,lab='Surfer · أحلى موجة بالبث',cy=1420),
+  dict(t0=18.1,t1=20.3,v='face',s0=43.15,lab='والحين البحر طافح'),
+  dict(t0=20.3,t1=23.0,v='split',s0=45.0,sp=.9,lab='كم تعطي ردة الفعل من ١٠؟',cy=1420),
+  dict(t0=23.0,t1=26.3,v='hand',s0=61.8,f0=46.5,fsp=.8,lab='الموجة الجاية علينا'),
+  dict(t0=26.3,t1=28.2,v='face',s0=38.6,sp=.8,lab='تعال جرّب موجتك'),
+  dict(t0=28.2,t1=29.98,v='split',s0=40.2,sp=.8,lab='تعال جرّب موجتك')],
+ caps=[[3.0,4.35,'على إيش؟!','For what?!'],[4.4,6.7,'والله مرة مو طبيعي الوضع معاك','Your luck is really not normal'],[6.75,8.5,'أبداً أبداً مو طبيعي','Not normal at all'],[14.6,15.3,'Surfer!','Surfer!'],[16.5,18.0,'نايس!','Nice!'],[18.2,20.25,'لسه كنا نقول ناشفة!','We just said it was dry!'],
+  [20.45,22.95,'قيّم ردة فعلي من ١ إلى ١٠','Rate my reaction 1 to 10'],[23.05,26.25,'تابع واحفظه عشان الهِت الجاي','Follow & save for the next hit']])
