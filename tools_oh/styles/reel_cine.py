@@ -64,6 +64,10 @@ CFG = {
                 game=['ONE PIECE'], hook=['بوني بتاكل', 'الطاولة كلها!'], name=['JEWELRY BONNEY', 'STARTER DECK ST-24'], caps=['', '٥١ كرت جاهزة', 'عشرة دون + لوحة لعب'], prodw=(640, 620, 260), cap2='الديك الأخضر',
                 price='-5%', sar='عليه خصم الحين', order='تعالوا اطلبوه!', seed=1218, hook_fs=104, accent=(255, 61, 154), game_sm='ONE PIECE CARD GAME', h0=True, cut=True,
                 punch=[(0, .14, .6), (0.5, .08, .35), (1.3, .08, .3), (2.59, .12, .35), (3.2, .06, .3), (3.94, .1, .35), (4.6, .05, .3), (5.3, .1, .35), (6.2, .1, .35), (6.9, .05, .3), (7.98, .1, .35), (8.5, .05, .3), (9.13, .08, .3), (10.07, .14, .35), (10.7, .07, .3), (11.49, .1, .35), (12.1, .06, .3), (12.7, .07, .3), (13.6, .14, .35), (13.85, .1, .3), (14.1, .1, .25)], impact=[0.5, 2.59, 3.94, 5.3, 6.2, 7.98, 9.13, 10.07, 11.49, 13.6]),
+    'ib07c': dict(TOTAL=15.1, T_END2=13.95, T_GAME=1.97, T_PROD=4.02, T_NAME=4.4, T_F2=5.68, T_C1=7.8, T_F1=7.8, T_F1b=8.6, T_PRICE=9.68, T_STOCK=11.0, T_CTA=12.44,
+                game=['ONE PIECE'], hook=['رايلي طلع من تقاعده!', 'وجاب معه شاكي'], name=['ILLUSTRATION BOX', 'IB-07 RAYLEIGH / SHAKUYAKU'], caps=['', 'ومعها باكات بوستر', 'تفتحها بنفسك'], prodw=(900, 880, 400), cap2='برومو برسومات خاصة',
+                price='-5%', sar='عليه خصم الحين', stock='وش مخبي لك رايلي جوا؟', order='تعالوا اطلبوه!', seed=1222, lift=1.7, hook_fs=82, accent=(255, 61, 154), game_sm='ONE PIECE CARD GAME', h0=True, cut=True,
+                punch=[(0, .1, .6), (1.97, .09, .45), (3.0, .06, .4), (4.02, .09, .45), (4.4, .05, .4), (5.68, .08, .45), (6.5, .06, .4), (7.8, .08, .45), (8.6, .06, .4), (9.68, .12, .45), (11.0, .08, .4), (12.44, .09, .45), (13.95, .12, .4)], impact=[0.56, 1.97, 4.02, 5.68, 7.8, 9.68, 11.0, 12.44, 13.95]),
 }[KEY]
 RED = CFG.get('accent', RED)
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
@@ -115,10 +119,10 @@ S = dict(
     size=T('المقاسات', FC(92)), sizes=T('S · M · L · XL · XXL · XXXL', FA(62), fill=WHITE, glow=VIOLET, gr=16),
     ya=np.zeros((4, 4, 4), np.uint8),
     game=[T(g, FC(CFG.get('hook_fs', 160), b'Black')) for g in CFG['hook']],
-    name0=(lambda sp: cv2.resize(sp, (960, int(sp.shape[0] * 960 / sp.shape[1])), interpolation=cv2.INTER_AREA) if sp.shape[1] > 960 else sp)(T(CFG['name'][0], FA(130), track=6)), name1=T(CFG['name'][1], FA(70), fill=(240, 220, 230), glow=VIOLET, track=26),
+    name0=(lambda sp: cv2.resize(sp, (960, int(sp.shape[0] * 960 / sp.shape[1])), interpolation=cv2.INTER_AREA) if sp.shape[1] > 960 else sp)(T(CFG['name'][0], FA(130), track=6)), name1=(lambda sp: cv2.resize(sp, (960, int(sp.shape[0] * 960 / sp.shape[1])), interpolation=cv2.INTER_AREA) if sp.shape[1] > 1060 else sp)(T(CFG['name'][1], FA(70), fill=(240, 220, 230), glow=VIOLET, track=26)),
     caps=[T(c or ' ', FC(92)) for c in CFG['caps']], cap2=T(CFG['cap2'], FC(96)),
     price=T(CFG['price'], FA(380), track=10), sar=T(CFG.get('sar', 'ريال'), FC(110 if 'sar' not in CFG else 76), glow=VIOLET),
-    stock=T('متوفر الآن', FC(60, b'SemiBold'), fill=(220, 210, 230), glow=VIOLET, gr=12),
+    stock=T(CFG.get('stock', 'متوفر الآن'), FC(60 if 'stock' not in CFG else 84, b'SemiBold'), fill=(220, 210, 230), glow=VIOLET, gr=12),
     order=T(CFG.get('order', 'اطلبه الحين'), FC(130 if 'order' not in CFG else 108, b'Black')), url=T('otakkuhaveen.com', FA(66), fill=WHITE, glow=VIOLET, track=4),
     game_sm=T(CFG.get('game_sm', ' '.join(CFG['game'])), FA(64), fill=(230, 220, 235), glow=RED, gr=12, track=8),
 )
@@ -144,7 +148,7 @@ def background(t, hit=0):
     f += NEON_R * (.35 + .1 * math.sin(t * 1.7) + .4 * hit) * (.4 + s1[..., None])
     f += NEON_V * (.30 + .08 * math.sin(t * 1.1 + 1)) * (.4 + s2[..., None])
     f += (s1 * .5 + s2 * .5)[..., None] * 26
-    return f
+    return f * CFG.get('lift', 1)
 
 def grain_vig_bars(f, t, ca=0):
     if ca > .5:
@@ -222,7 +226,8 @@ def render(t):
         blit(f, PROD_SM, W / 2, H * .26, 1, eo(lt / .3))
         blit(f, S['price'], W / 2, H * .50, 1.25 - .25 * eo(lt / .3), min(1, lt / .08))
         if lt > .45: blit(f, S['sar'], W / 2, H * .64, 1, eo((lt - .45) / .3))
-        if lt > 1.0: blit(f, S['stock'], W / 2, H * .72, 1, eo((lt - 1.0) / .3))
+        ts = CFG.get('T_STOCK', T_PRICE + 1.0)
+        if t > ts: blit(f, S['stock'], W / 2, H * .72, 1, eo((t - ts) / .3))
         line(f, W / 2 - 300 * eo(lt / .4), W / 2 + 300 * eo(lt / .4), H * .585, 1)
     if t >= T_CTA:
         lt = t - T_CTA

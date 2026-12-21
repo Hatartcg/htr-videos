@@ -79,6 +79,7 @@ CFG = {
     'pick1220': dict(mode='pick3', TOTAL=13.0, B=60 / 134, seed=1220, imgs=['/home/claude/work/assets/naruto2_box.png', 'fetch/oh1201_ygomm_box_crop.png', '/home/claude/work/assets/sd01_box.png'], labels=['NARUTO MYTHOS', 'YU-GI-OH! MM', 'SET SAIL SD-01'], game='SATURDAY NIGHT BOX', hook=['سهرة السبت..', 'أي بوكس تفتح؟'], punch=[0.25, 0.47, 0.7, 0.92, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقم البوكس: ١ ولا ٢ ولا ٣', send='أرسله لخويك اللي يسهر معك', follow='تابعنا.. وبكرة ليدرز جدد'),
     'pick1222': dict(mode='pick3', TOTAL=13.0, B=60 / 140, seed=1222, imgs=['fetch/oh1203_st34_og.webp', 'fetch/oh1203_st36_og.webp', 'fetch/oh1203_st30_og.webp'], labels=['ST-34 KATAKURI', 'ST-36 KID', 'ST-30 LUFFY & ACE'], game='ONE PIECE CARD GAME', hook=['ديك واحد بس..', 'أي واحد تشيله؟'], punch=[0.25, 0.46, 0.68, 0.89, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='اكتب رقمه وليش اخترته', send='أرسله لخويك وشوف وش يشيل', follow='تابعنا.. بكرة آخر سؤال'),
     'pick1223': dict(mode='pick3', TOTAL=13.0, B=60 / 128, seed=1223, imgs=['fetch/oh1130_st27_og.webp', 'fetch/ohi_st33_00.webp', 'fetch/oh1203_st35_og.webp'], labels=['ST-27 TEACH', 'ST-33 KUZAN', 'ST-35 SABO'], game='ONE PIECE CARD GAME', hook=['ثلاث ليدرز أقوياء..', 'مين الأقوى عندك؟'], punch=[0.25, 0.48, 0.72, 0.95, 4.3, 4.75, 6.0, 6.45, 7.0, 7.45, 9.0, 9.45, 9.9, 11.2, 11.65, 12.1, 12.55], ask='علّق برقم الأقوى: ١ ولا ٢ ولا ٣', send='أرسله لخويك وخلوها نقاش', follow='تابعنا.. والأسبوع الجاي أقوى'),
+    'blur1222k': dict(mode='blur', TOTAL=13.0, B=60 / 138, seed=1218, ends=.74, revs=1.2, pw=410, imgs=['/home/claude/work/assets/st34_crop.png'], game='ONE PIECE CARD GAME', title='ST-34 KATAKURI', sub='STARTER DECK  OFFER -15%', hook=['يخبي وجهه..', 'تقدر تكشفه؟'], punch=[0.25, 0.87, 1.3, 2.2, 3.6, 5.0, 6.4, 7.8, 8.5, 9.5, 11.1, 12.1], hint='تلميح: ليدر بنفسجي', ask='كم ثانية أخذت؟ علّق', send='أرسله لخويك اللي يحب الدونات', follow='تابعنا.. وكل يوم لغز'),
 }[KEY]
 C = CFG; TOTAL = C['TOTAL']; B = C['B']; rng = np.random.default_rng(C['seed'])
 FD = '/home/claude/fonts/'
@@ -219,7 +220,7 @@ def render_blur(t):
             blit(f, ASK2 if (t - t1) < 3.0 else HINT, W / 2, H * .935, 1 + .03 * bp, 1)
     elif t < t5:
         lt = t - tr
-        blit(f, PIX[1], W / 2, H * .425, 1.0 - .2 * eo(lt / .4) + .02 * bp, 1)
+        blit(f, PIX[1], W / 2, H * .425, C.get('revs', 1.0) - .2 * eo(lt / .4) + .02 * bp, 1)
         blit(f, S['game'], W / 2, H * .72, ebk((lt - .1) / .3), 1)
         blit(f, TTL, W / 2, H * .78, ebk((lt - .2) / .3), 1)
         blit(f, SUB, W / 2, H * .835, ebk((lt - .3) / .3), 1)
@@ -229,7 +230,7 @@ def render_blur(t):
         lt = t - t5
         blit(f, LOGO_BIG, W / 2, H * .2, ebk(lt / .35) * (1 + .03 * bp), 1)
         blit(f, S['follow'], W / 2, H * .36, ebk((lt - .1) / .3), 1)
-        for i in range(3): blit(f, SM1, (W * .55 * i + lt * 600) % (W * 1.65) - W * .3, H * .58 + 30 * math.sin(t * 7 + i), .75 * ebk((lt - .2 - .1 * i) / .35), 1, 8 * math.sin(t * 5 + i))
+        for i in range(3): blit(f, SM1, (W * .55 * i + lt * 600) % (W * 1.65) - W * .3, H * .58 + 30 * math.sin(t * 7 + i), .75 * C.get('ends', 1) * ebk((lt - .2 - .1 * i) / .35), 1, 8 * math.sin(t * 5 + i))
         blit(f, S['order'], W / 2, H * .78, ebk((lt - .35) / .3), 1)
         blit(f, S['url'], W / 2, H * .86, ebk((lt - .5) / .3), 1)
     if t >= t5: f = f + (255 - f) * .22 * bp

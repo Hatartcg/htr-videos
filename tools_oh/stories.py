@@ -91,7 +91,7 @@ def story(spec):
         glow_text(im, (W / 2, 1490), spec.get('big', 'هذا ولا هذا؟'), fit_font(spec.get('big', 'هذا ولا هذا؟'), FL, 980, 130), glow=VIOLET)
         if spec.get('sub'): pill(im, W / 2, 1700, spec['sub'], FL(58), bgc=PINK)
     elif k == 'spotlight':
-        paste_c(im, card(spec['img'], 700, border=CYAN), W / 2, 1000)
+        paste_c(im, card(spec['img'], spec.get('w', 700), border=CYAN), W / 2, 1000)
         glow_text(im, (W / 2, 1440), spec['game'], fit_font(spec['game'], FA, 960, 70), glow=VIOLET, r=10)
         glow_text(im, (W / 2, 1535), spec['title'], fit_font(spec['title'], FA, 960, 96), glow=PINK, r=12)
         pill(im, W / 2, 1700, spec.get('sub', 'otakkuhaveen.com'), FA(62) if spec.get('sub', 'otakkuhaveen.com').isascii() else FL(60), bgc=PINK)
