@@ -1,5 +1,3 @@
-Mon Dec 21 04:55:21 UTC 2026
+Mon Dec 21 05:07:04 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1221_vo3_gps.mp3 FAIL match None cps 10.7 unclear [('وش', np.float64(0.73)), ('وسو', np.float64(0.31)), ('كو', np.float64(0.61))] banned [] diff None
-cm1221_last_player.mp3 FAIL match None cps 10.4 unclear [('والله', np.float64(0.61)), ('ما', np.float64(0.66)), ('فور', np.float64(0.67)), ('هيدز', np.float64(0.6)), ('اوه', np.float64(0.65)), ('جد', np.float64(0.38)), ('اكس', np.float64(0.67))] banned [] diff None
-cm1221_last_surf.mp3 FAIL match None cps 10.0 unclear [('وش', np.float64(0.46)), ('والله', np.float64(0.64)), ('هلا', np.float64(0.5)), ('إيش', np.float64(0.53)), ('والله', np.float64(0.74)), ('قيم', np.float64(0.59)), ('ل', np.float64(0.54))] banned [] diff None
+cm1221_vo4_gps.mp3 FAIL match None cps 10.6 unclear [('وش', np.float64(0.75)), ('وسو', np.float64(0.41))] banned [] diff None
