@@ -1,2 +1,2 @@
-ep51_beerus_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/735155_in_1000x1000.jpg
-ep51_beerus_tcg_alt.jpg https://tcgplayer-cdn.tcgplayer.com/product/736109_in_1000x1000.jpg
+ep51_pack_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/707523_in_1000x1000.jpg
+ep51_box_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/707521_in_1000x1000.jpg
