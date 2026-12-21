@@ -1,8 +1,3 @@
-Mon Dec 21 04:10:07 UTC 2026
+Mon Dec 21 04:20:34 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1221_final_player.mp3 FAIL match None cps 10.4 unclear [('والله', np.float64(0.62)), ('ما', np.float64(0.7)), ('فور', np.float64(0.67)), ('هيدز', np.float64(0.61)), ('اوه', np.float64(0.67)), ('جد', np.float64(0.32)), ('ايكس', np.float64(0.72))] banned [] diff None
-cm1221_vo_player.mp3 FAIL match None cps 10.4 unclear [('والله', np.float64(0.56)), ('ما', np.float64(0.67)), ('فور', np.float64(0.61)), ('هيتس', np.float64(0.71)), ('اوه', np.float64(0.67)), ('مي', np.float64(0.75)), ('كارد', np.float64(0.52)), ('اكس', np.float64(0.77))] banned [] diff None
-cm1221_final_gps.mp3 FAIL match None cps 9.5 unclear [('هت', np.float64(0.7)), ('ولا', np.float64(0.73)), ('لا؟', np.float64(0.7)), ('ميجا', np.float64(0.68)), ('كراس', np.float64(0.72)), ('والله', np.float64(0.73)), ('حط', np.float64(0.75)), ('الأولية', np.float64(0.79))] banned [] diff None
-cm1221_vo_gps.mp3 FAIL match None cps 24.7 unclear [('والله', np.float64(0.55)), ('ميغا', np.float64(0.61)), ('كروس', np.float64(0.76))] banned [] diff None
-cm1221_final_surf.mp3 FAIL match None cps 9.8 unclear [('مش', np.float64(0.28)), ('مو', np.float64(0.59)), ('على', np.float64(0.13)), ('إيش؟', np.float64(0.45)), ('قيم', np.float64(0.61)), ('ردة', np.float64(0.79)), ('1', np.float64(0.76)), ('ل', np.float64(0.54))] banned [] diff None
-cm1221_vo_surf.mp3 FAIL match None cps 9.7 unclear [('وش', np.float64(0.45)), ('والله', np.float64(0.67)), ('على', np.float64(0.29)), ('إيش', np.float64(0.58)), ('والله', np.float64(0.76)), ('قيم', np.float64(0.68)), ('ردة', np.float64(0.79)), ('1', np.float64(0.72)), ('ل', np.float64(0.56))] banned [] diff None
+n49_ep51_v2.mp3 FAIL match None cps 10.2 unclear [('كرت', np.float64(0.73)), ('60', np.float64(0.49)), ('ألف', np.float64(0.73)), ('ست', np.float64(0.61)), ('دا', np.float64(0.62)), ('غود', np.float64(0.78)), ('فيوجن', np.float64(0.65)), ('وورلد', np.float64(0.72)), ('ب30', np.float64(0.77)), ('من', np.float64(0.38))] banned [] diff None
