@@ -1,2 +1,2 @@
-ep51_pack_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/707523_in_1000x1000.jpg
-ep51_box_tcg.jpg https://tcgplayer-cdn.tcgplayer.com/product/707521_in_1000x1000.jpg
+ep52_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/14Vnx6HbFvsuEzmrDNpF/awusoBgZ4leVpUYkqMgk/content.mp3?Expires=1798088400&KeyName=assets-cdn-key-1&Signature=oNjGIHqbSvfsL7RUFXWjLoVaWtw=
+ep52_wargamer_box.jpg https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-tcg-base-set-booster-box.jpg
