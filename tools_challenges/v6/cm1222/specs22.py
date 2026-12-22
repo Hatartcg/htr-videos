@@ -39,7 +39,7 @@ S['race']=dict(src=a,audio=C+'race.wav',dur=30.3,end=26.7,go=3.0,fin=18.0,
          dict(id='B',img=I+'610317.jpg',ar='بريزماتك إيفولوشنز',en='Prismatic Evolutions · Booster Bundle Display',then=1385.91,now=1791.15),
          dict(id='C',img=I+'513405.jpg',ar='بوكيمون 151',en='Pokémon 151 · Booster Bundle Display',then=1367.06,now=1651.39),
          dict(id='D',img=I+'450086.jpg',ar='ون بيس OP-01',en='Romance Dawn · Booster Box (Wave 1)',then=3998.49,now=4051.30)],
- clips=[[0.25,R+'cm1226_vo_raw.mp3',3.85,6.62,1.1,.015],[22.4,R+'sw1719_fric2.mp3',0,1.5,1.1,.02],[24.6,R+'stream_lastpack_vo.mp3',9.04,11.42,1.1,.02],[26.75,SHOW,0,3.58,1.1,.01]],
+ clips=[[0.4,R+'cm1226_vo_raw.mp3',5.15,6.62,1.1,.015],[22.4,R+'sw1719_fric2.mp3',0,1.5,1.1,.02],[24.6,R+'stream_lastpack_vo.mp3',9.04,11.42,1.1,.02],[26.75,SHOW,0,3.58,1.1,.01]],
  cuts=[3.2,6.5,10.0,13.5,15.8,18.9,22.2,24.5,26.7],
  segs=[dict(t0=0,t1=3.0,v='hand',s0=140.0),dict(t0=3.0,t1=15,v='face',s0=99.0),dict(t0=15,t1=30.3,v='face',s0=124.0)],
- caps=[[0.15,3.0,'البوكسات المسكّرة.. قبل سنة.. واليوم؟','Sealed boxes.. a year ago.. and today?'],[3.1,5.4,'توقّع الفائز قبل خط النهاية!','Guess the winner before the finish line!'],[22.4,23.95,'منشن خويك بالتعليقات','Tag a friend in the comments'],[24.6,26.65,'تابعنا · حط لايك · واحفظه','Follow · like · save it']])
+ caps=[[0.4,3.0,'البوكسات المسكّرة.. قبل سنة.. واليوم؟','Sealed boxes.. a year ago.. and today?'],[3.1,5.4,'توقّع الفائز قبل خط النهاية!','Guess the winner before the finish line!'],[22.4,23.95,'منشن خويك بالتعليقات','Tag a friend in the comments'],[24.6,26.65,'تابعنا · حط لايك · واحفظه','Follow · like · save it']])
