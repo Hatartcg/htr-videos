@@ -1,0 +1,281 @@
+{
+ "total": 43.83,
+ "date_label": "23 ديسمبر 2026",
+ "imgdir": "img",
+ "cta_end": "اكتب جوابك في التعليقات",
+ "hard_cuts": true,
+ "smooth_zoom": 0.05,
+ "segs": [
+  {
+   "s": 0,
+   "e": 0.95,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Base Set 1st Edition",
+   "title": "$1,375,000",
+   "sub": "بوكس بوكيمون مقفول",
+   "img": "box_side.jpg",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 0.95,
+   "e": 1.75,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Base Set 1st Edition",
+   "title": "$1,375,000",
+   "sub": "بوكس بوكيمون مقفول",
+   "img": "venusaur.jpg",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 1.75,
+   "e": 2.6,
+   "accent": "#ef4444",
+   "chip": "Pokémon · 1999",
+   "title": "$1,375,000",
+   "sub": "لبوكس واحد ما انفتح!",
+   "img": "gotta.jpg",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 2.6,
+   "e": 3.4,
+   "accent": "#ef4444",
+   "chip": "Pokémon · 1999",
+   "title": "$1,375,000",
+   "sub": "لبوكس واحد ما انفتح!",
+   "img": "box_side.jpg",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 3.4,
+   "e": 5.0,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "$1,375,000",
+   "sub": "مقفول من 1999",
+   "img": "venusaur.jpg",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 5.0,
+   "e": 6.96,
+   "accent": "#ef4444",
+   "chip": "رقم قياسي",
+   "title": "رقم قياسي!",
+   "sub": "أغلى بوكس بوكيمون مقفول",
+   "img": "record.png",
+   "hook": true,
+   "tsize": 110
+  },
+  {
+   "s": 6.96,
+   "e": 10.1,
+   "accent": "#ef4444",
+   "title": "أخبار وأسعار",
+   "sub": "",
+   "img": "title"
+  },
+  {
+   "s": 10.1,
+   "e": 11.45,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Base Set",
+   "title": "البيس سِت",
+   "sub": "الإصدار الأول · 1999",
+   "img": "box.jpg"
+  },
+  {
+   "s": 11.45,
+   "e": 12.8,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Base Set",
+   "title": "البيس سِت",
+   "sub": "الإصدار الأول · 1999",
+   "img": "gotta.jpg"
+  },
+  {
+   "s": 12.8,
+   "e": 14.18,
+   "accent": "#ef4444",
+   "chip": "Heritage Auctions",
+   "title": "$1,375,000",
+   "sub": "مزاد Heritage · 11 ديسمبر",
+   "img": "box_side.jpg"
+  },
+  {
+   "s": 14.18,
+   "e": 15.48,
+   "accent": "#ef4444",
+   "chip": "Heritage Auctions",
+   "title": "$1,375,000",
+   "sub": "مزاد Heritage · 11 ديسمبر",
+   "img": "venusaur.jpg"
+  },
+  {
+   "s": 15.48,
+   "e": 17.33,
+   "accent": "#ef4444",
+   "chip": "Pokémon · 1st Edition",
+   "title": "1999",
+   "sub": "بالتغليف الأصلي",
+   "img": "gotta.jpg"
+  },
+  {
+   "s": 17.33,
+   "e": 18.6,
+   "accent": "#ef4444",
+   "chip": "Goldin · 29 نوفمبر",
+   "title": "والغريب؟",
+   "sub": "قبله بأقل من أسبوعين...",
+   "img": "box_back.jpg"
+  },
+  {
+   "s": 18.6,
+   "e": 19.88,
+   "accent": "#ef4444",
+   "chip": "Goldin · 29 نوفمبر",
+   "title": "والغريب؟",
+   "sub": "قبله بأقل من أسبوعين...",
+   "img": "box.jpg"
+  },
+  {
+   "s": 19.88,
+   "e": 21.76,
+   "accent": "#ef4444",
+   "chip": "Goldin · 29 نوفمبر",
+   "title": "$1,171,200",
+   "sub": "كان هو الرقم القياسي",
+   "img": "record.png"
+  },
+  {
+   "s": 21.76,
+   "e": 23.63,
+   "accent": "#ef4444",
+   "chip": "Goldin · 29 نوفمبر",
+   "title": "$1,171,200",
+   "sub": "كان هو الرقم القياسي",
+   "img": "box.jpg"
+  },
+  {
+   "s": 23.63,
+   "e": 25.53,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "$1,375,000",
+   "sub": "أعلى بـ $203,800",
+   "img": "box_side.jpg"
+  },
+  {
+   "s": 25.53,
+   "e": 27.0,
+   "accent": "#ef4444",
+   "chip": "الرقم القياسي",
+   "title": "ما عاش أسبوعين!",
+   "sub": "29 نوفمبر ← 11 ديسمبر",
+   "img": "record.png"
+  },
+  {
+   "s": 27.0,
+   "e": 28.48,
+   "accent": "#ef4444",
+   "chip": "الرقم القياسي",
+   "title": "ما عاش أسبوعين!",
+   "sub": "29 نوفمبر ← 11 ديسمبر",
+   "img": "box_side.jpg"
+  },
+  {
+   "s": 28.48,
+   "e": 29.58,
+   "accent": "#ef4444",
+   "chip": "Base Set 1st Edition",
+   "title": "36 باكت",
+   "sub": "في البوكس الواحد",
+   "img": "packs.png"
+  },
+  {
+   "s": 29.58,
+   "e": 30.68,
+   "accent": "#ef4444",
+   "chip": "Base Set 1st Edition",
+   "title": "36 باكت",
+   "sub": "في البوكس الواحد",
+   "img": "venusaur.jpg"
+  },
+  {
+   "s": 30.68,
+   "e": 32.68,
+   "accent": "#ef4444",
+   "chip": "سعر الباكت",
+   "title": "≈ $38,194",
+   "sub": "للباكت الواحد!",
+   "img": "box_side.jpg"
+  },
+  {
+   "s": 32.68,
+   "e": 34.74,
+   "accent": "#ef4444",
+   "chip": "سعر الباكت",
+   "title": "≈ $38,194",
+   "sub": "للباكت الواحد!",
+   "img": "packs.png"
+  },
+  {
+   "s": 34.74,
+   "e": 36.74,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "لو معك $1,300,000",
+   "sub": "تشتري هالبوكس؟",
+   "img": "venusaur.jpg"
+  },
+  {
+   "s": 36.74,
+   "e": 38.49,
+   "accent": "#ef4444",
+   "title": "تشتري هالبوكس؟",
+   "sub": "اكتب: أشتري أو لا",
+   "img": "cta"
+  },
+  {
+   "s": 38.49,
+   "e": 40.24,
+   "accent": "#ef4444",
+   "title": "أشتري أو لا",
+   "sub": "اكتبها في التعليقات",
+   "img": "venusaur.jpg",
+   "chip": "سؤال اليوم"
+  },
+  {
+   "s": 40.24,
+   "e": 42.03,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show.jpg"
+  },
+  {
+   "s": 42.03,
+   "e": 42.9,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  },
+  {
+   "s": 42.9,
+   "e": 43.83,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "box_side.jpg"
+  }
+ ]
+}
