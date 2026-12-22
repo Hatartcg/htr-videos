@@ -1,3 +1,5 @@
-Tue Dec 22 04:31:40 UTC 2026
+Tue Dec 22 05:01:07 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-ep52_final.mp3 FAIL match 0.91 cps 9.4 unclear [('البايس', np.float64(0.67)), ('أو', np.float64(0.54))] banned [] diff [{'op': 'replace', 'expected': 'وثلاث ميه', 'heard': 'وثلاثميه'}, {'op': 'replace', 'expected': 'البيس', 'heard': 'البايس'}, {'op': 'replace', 'expected': 'احدعش', 'heard': '11'}, {'op': 'replace', 'expected': 'سته وثلاثين', 'heard': '36'}, {'op': 'replace', 'expected': 'بثمانيه وثلاثين', 'heard': 'ب 38'}, {'op': 'replace', 'expected': 'وثلاث ميه', 'heard': 'وثلاثميه'}]
+cm1222_final_complaint.mp3 FAIL match None cps 10.5 unclear [('انا', np.float64(0.62)), ('من', np.float64(0.64)), ('اللي', np.float64(0.79)), ('ما', np.float64(0.59)), ('في', np.float64(0.4)), ('لي', np.float64(0.62)), ('تشارزارد', np.float64(0.63)), ('منشن', np.float64(0.62)), ('له', np.float64(0.28)), ('هنا', np.float64(0.15)), ('وزوروا', np.float64(0.72))] banned [] diff None
+cm1222_final_lesson.mp3 FAIL match None cps 26.6 unclear [('المغربي', np.float64(0.74)), ('يا', np.float64(0.23)), ('خوي', np.float64(0.67)), ('منشن', np.float64(0.66)), ('اشتركوا', np.float64(0.6))] banned [] diff None
+cm1222_final_race.mp3 FAIL match None cps 9.6 unclear [('بسرة', np.float64(0.24)), ('منشن', np.float64(0.71)), ('حط', np.float64(0.71)), ('وحفظنا', np.float64(0.7)), ('في', np.float64(0.56)), ('وزوروا', np.float64(0.76))] banned [] diff None
