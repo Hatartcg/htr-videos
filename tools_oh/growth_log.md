@@ -69,3 +69,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - FIRST carousel data: 14 Dec 8 views / reach 5; 17 Dec 15 views / reach 5, 0 saves, 0 shares → carousels are by far the weakest format. Decide on Sunday whether Mon/Thu carousels are worth keeping (owner's standing slot, so ask him).
 - 21 Dec run (Mon → fills Tue 22; 21 Dec already covered): stories 11/15/21 (IB-07 teaser, starter deck vs illustration box, YGO MM -11% spotlight); 12:00 ST-34 Katakuri blur v2; 18:00 IB-07 cinematic -5% (new voice, 213 credits; ~280.8k left).
 - Pace honesty: +2 net in 7 days; at this trend 31 Dec ≈ 110–115, not 1,000.
+
+2026-12-22 | 111 (Metricool 20 Dec; 21 Dec not synced) | 7 days: 110 (14 Dec) → 111 (20 Dec) = +1 net (+1 on 15 Dec, +1 on 20 Dec, -1 on 19 Dec) | ~89/day (889 to go in 10 days) | best 15–21 Dec: Naruto Mythos 2nd blur reveal 21 Dec 12:00 — 191 views, reach 170, skip 51.8% (tied with ST-28 blur 18 Dec 191 views); ST-25 Buggy 20 Dec now 136 views + 3 shares
+- 21 Dec: ST-30 manga product 69 views / reach 38 (first hours), 1 save. Stories reach: Metricool still returns no rows.
+- 22 Dec run (Tue → fills Wed 23; 22 Dec already covered): stories 11/15/21 (ST-28 teaser, Sabo vs Yamato, ST-28 -5% spotlight); 12:00 ST-35 Sabo blur v2 (-15%); 18:00 ST-28 Yamato system-HUD (-5%, new voice ~198 credits; ~280.5k left).
+- Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 110–115, not 1,000.
