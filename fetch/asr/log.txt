@@ -1,3 +1,3 @@
-Mon Dec 21 05:07:04 UTC 2026
+Tue Dec 22 04:23:40 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1221_vo4_gps.mp3 FAIL match None cps 10.6 unclear [('وش', np.float64(0.75)), ('وسو', np.float64(0.41))] banned [] diff None
+ep52_final.mp3 FAIL match 0.88 cps 9.3 unclear [('البايس', np.float64(0.71)), ('ست', np.float64(0.78)), ('قبله', np.float64(0.76)), ('بـ', np.float64(0.69)), ('أو', np.float64(0.53))] banned [] diff [{'op': 'replace', 'expected': 'وثلاث ميه', 'heard': 'وثلاثميه'}, {'op': 'replace', 'expected': 'البيس', 'heard': 'البايس'}, {'op': 'replace', 'expected': 'احدعش', 'heard': '11'}, {'op': 'replace', 'expected': 'والغريب', 'heard': 'غريب'}, {'op': 'replace', 'expected': 'سته وثلاثين', 'heard': '36'}, {'op': 'replace', 'expected': 'بثمانيه وثلاثين', 'heard': 'ب 38'}, {'op': 'replace', 'expected': 'لو معك', 'heard': 'ومعك'}, {'op': 'replace', 'expected': 'وثلاث ميه', 'heard': 'وثلاثميه'}]
