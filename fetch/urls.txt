@@ -1,2 +1,3 @@
-ep52_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/14Vnx6HbFvsuEzmrDNpF/awusoBgZ4leVpUYkqMgk/content.mp3?Expires=1798088400&KeyName=assets-cdn-key-1&Signature=oNjGIHqbSvfsL7RUFXWjLoVaWtw=
-ep52_wargamer_box.jpg https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-tcg-base-set-booster-box.jpg
+oh1222_st28.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-28-بطاقات-one-piece-tcg/p1170638738
+oh1222_st35.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-35-بطاقات-one-piece-tcg/p301076936
+oh1222_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
