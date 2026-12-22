@@ -1,0 +1,42 @@
+total 128700
+drwxr-xr-x  2 runner runner      4096 Dec 22 03:47 .
+drwxrwxrwt 12 root   root        4096 Dec 22 03:47 ..
+-rw-------  1 runner runner 131777140 Oct 22 10:44 cm1222a.src
+170.816000
+total 154448
+drwxr-xr-x  2 runner runner      4096 Dec 22 03:48 .
+drwxrwxrwt 12 root   root        4096 Dec 22 03:47 ..
+-rw-------  1 runner runner 158145761 Oct 22 10:16 cm1222b.src
+205.133333
+total 215192
+drwxr-xr-x  2 runner runner      4096 Dec 22 03:48 .
+drwxrwxrwt 12 root   root        4096 Dec 22 03:47 ..
+-rw-------  1 runner runner 220345708 Oct 22 10:07 cm1222c.src
+285.845000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-22 03:50:16.638486850 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+out/cm1222a.mp3 43
+out/cm1222b.mp3 38
+out/cm1222c.mp3 52
+total 160400
+drwxr-xr-x 2 runner runner     4096 Dec 22 03:58 .
+drwxr-xr-x 5 runner runner     4096 Dec 22 03:47 ..
+-rw-r--r-- 1 runner runner     8205 Dec 22 03:51 cm1222a.asr.json
+-rw-r--r-- 1 runner runner  1025721 Dec 22 03:48 cm1222a.mp3
+-rw-r--r-- 1 runner runner 15125886 Dec 22 03:47 cm1222a_00.mp4
+-rw-r--r-- 1 runner runner  5715200 Dec 22 03:47 cm1222a_01.mp4
+-rw-r--r-- 1 runner runner  5846729 Dec 22 03:47 cm1222a_02.mp4
+-rw-r--r-- 1 runner runner    10863 Dec 22 03:55 cm1222b.asr.json
+-rw-r--r-- 1 runner runner  1231569 Dec 22 03:48 cm1222b.mp3
+-rw-r--r-- 1 runner runner 17395043 Dec 22 03:48 cm1222b_00.mp4
+-rw-r--r-- 1 runner runner 14254929 Dec 22 03:48 cm1222b_01.mp4
+-rw-r--r-- 1 runner runner 14844963 Dec 22 03:48 cm1222b_02.mp4
+-rw-r--r-- 1 runner runner  4735364 Dec 22 03:48 cm1222b_03.mp4
+-rw-r--r-- 1 runner runner    12311 Dec 22 03:58 cm1222c.asr.json
+-rw-r--r-- 1 runner runner  1716057 Dec 22 03:49 cm1222c.mp3
+-rw-r--r-- 1 runner runner 17853370 Dec 22 03:49 cm1222c_00.mp4
+-rw-r--r-- 1 runner runner 16649365 Dec 22 03:49 cm1222c_01.mp4
+-rw-r--r-- 1 runner runner 17534282 Dec 22 03:49 cm1222c_02.mp4
+-rw-r--r-- 1 runner runner 17701088 Dec 22 03:49 cm1222c_03.mp4
+-rw-r--r-- 1 runner runner 12540732 Dec 22 03:49 cm1222c_04.mp4
+-rw-r--r-- 1 runner runner     1145 Dec 22 03:58 log.txt
