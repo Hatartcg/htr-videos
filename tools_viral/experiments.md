@@ -656,3 +656,31 @@ Live (saved % before posting, last 30 days): 36 checked · 83.3% (30/36) · 24/2
 Slot evidence: before 12:00 23 reels · median 275 · 3 flew · best 1,413 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 52 · median 1,178 · 29 flew.
 Trial Reels: 20 Dec 0 of 10 (never scheduled). 21 Dec batch is out today, first reads 22 Dec. No new copy crossed 1,000.
 Meta ads: not reachable read-only — skipped. vidIQ: balance is fine but the outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-22 — reel-coach (v23 kept; no new rule; 3 HTR + 2 OH rows, 33 HTR + 2 OH updates)
+Metricool pull 22 Dec 19:32 UTC (IGRE02 is UTC, +3 h). The 22 Dec reels are PUBLISHED but not in the reels list yet (< 24 h) — next run.
+New HTR IG rows (prelim):
+- news ep50 21 Dec 10:05 «159,156 نسخة… من كرت واحد بس!» (face, a count, not $) -> 1,185 at ~36 h, 3-s 60.6%, reach 1,041, 0 sends, 0 saves; reel-check 75% -> RIGHT. Walk-forward MISSES it (p=0.02: hour cap x fatigue, face floor blocked by template repeat).
+- higher-lower 21 Dec 18:31 «Magic ضد Lorcana… كرت Lorcana أغلى ولا أرخص؟» -> 943 at ~25 h, 3-s 62.7%, reach 767, 0 sends; reel-check 82% -> pending.
+- stream diary 21 Dec 20:31 «Pikachu متعبنا نفسيًا يا جماعة الخير!» -> 303 at ~26 h, 3-s 52.8%, reach 241; reel-check 75% -> pending.
+Final 48-h reads: news ep49 20 Dec 437 = did NOT fly (75% WRONG); stream reactsplit 20 Dec 839 -> 1,314 = FLEW on day 2 (75% RIGHT).
+OH: 2 new rows (naruto pixel guess 21 Dec 12:05 = 191; ST-30 offer 18:13 = 69). 70 rows, 0 flyers, best 423 — its 100% means nothing.
+
+Walk-forward HTR IG, n=101 (FLY_P 0.4): v23 = 93.1% · 36/38 · FA 5 (misses: Rotterdam news 16 Dec 2%, ep50 news 21 Dec 2%; FA market 4 Nov, stream-myth 11 Dec, fan-art news 13 Dec, pit-wall 16 Dec, first card 19 Dec).
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v23 | 93.1% | 36/38 | 5 | — |
+| A no fatigue for series "news" (fatigued news flew 5 of 24, unfatigued 2 of 8 — fatigue says nothing for daily news) | 93.1% | 36/38 | 5 | no change (both misses only move 2% -> 5%: the hour cap and template repeat still hold them) — not shipped |
+| B template_repeat off | 91.1% | 37/38 | 8 | REJECTED (+3 FA: OP-18 19 Nov, Lucario 19 Dec, ep49 20 Dec) — and it would reverse v20 |
+| C hour_x 0.5 | 92.1% | 36/38 | 6 | REJECTED |
+| D hour_learn | 93.1% | 36/38 | 5 | no change |
+| E fatigue_days 1 | 91.1% | 35/38 | 6 | REJECTED |
+| F A + B | 91.1% | 37/38 | 8 | REJECTED |
+| G momentum off | 92.1% | 36/38 | 6 | REJECTED |
+Observation (big COUNT hook, no $, at 10:00): Rotterdam «1,719,000 كرت مزيف» 16 Dec 1,132 and ep50 «159,156 نسخة» 21 Dec 1,185 both flew, both scored 2% walk-forward, from two different weeks. Only 2 reels — one short of the three-reel test. Big-$ mornings without a count did not fly (fan-art $4,026,000 13 Dec 271; S$277,000 15 Dec 238). Next count-led news decides it.
+Observation (morning news run, now 6 days): 16–21 Dec = 1,132 · 1,421 · 1,250 · 797 · 437 · 1,185 → 4 of 6 flew. The two that did not were the only ones with no shock number at all (release date; percentages). The hour cap (24 reels before 12:00, 4 flew, all 16–21 Dec) still rests on a cluster from one run of days.
+Live (saved % before posting, since 22 Nov): 39 checked · 82.1% (32/39) · 26/27 flyers · FA 6 · 2 pending (higher-lower 82%, stream diary 75%) · 10 posted without a check. Gate 70%: 32 scored 70%+, 6 did not fly.
+Slot evidence: before 12:00 24 reels · median 296 · 4 flew · best 1,421 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 54 · median 1,180 · 30 flew.
+Trial Reels 21 Dec (10 of 10 posted, Metricool has a permalink for each): only 3 return numbers — 12:00 «Gengar VMAX ولا Rayquaza VMAX؟ صوّت» 1,353 (3-s 54.6%), 19:30 «Jinx ولا Zed؟ عندك ثواني» 490, 21:30 «$576 و Dumbo؟ آخر جولة» 1,359 (3-s 67.0%). The other 7 show 0 views and no 3-s rate in Metricool (not estimated). Winners: hilo1213 -> cold open on the last round; vs1124 -> two-option vote. No 22 Dec batch (lab push 403).
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
