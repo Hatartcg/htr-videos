@@ -74,3 +74,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 21 Dec: ST-30 manga product 69 views / reach 38 (first hours), 1 save. Stories reach: Metricool still returns no rows.
 - 22 Dec run (Tue → fills Wed 23; 22 Dec already covered): stories 11/15/21 (ST-28 teaser, Sabo vs Yamato, ST-28 -5% spotlight); 12:00 ST-35 Sabo blur v2 (-15%); 18:00 ST-28 Yamato system-HUD (-5%, new voice ~198 credits; ~280.5k left).
 - Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 110–115, not 1,000.
+
+2026-12-23 | 111 (Metricool 21 Dec; 22 Dec not synced) | 7 days: 110 (15 Dec) → 111 (21 Dec) = +1 net (+1 gained 20 Dec, +1 21 Dec, -1 19 Dec) | ~111/day (889 to go in 8 days) | best 16–22 Dec: Naruto Mythos 2nd blur reveal 21 Dec 12:00 — 221 views, reach 195, skip 50%; ST-34 Katakuri blur 22 Dec 181 views with the lowest skip so far (44%)
+- 22 Dec: IB-07 cine product 39 views (first hours). Product reels this week 39–167 views; blur reveals 116–221 → blur stays the strongest format. Shares only on ST-25 (3); saves ~0.
+- 23 Dec run (Wed → fills Thu 24; 23 Dec already covered): 10:00 carousel «ون بيس ولا يوغي أوو ولا ناروتو؟»; stories 11/15/21 (ST-24 teaser, YGO MM vs Naruto, ST-30 -36% spotlight); 12:00 YGO MM blur (first non-One-Piece reel since 21 Dec); 18:00 ST-24 Bonney manga (-5%, new voice ~200 credits; ~280k left).
+- Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 111–115, not 1,000.
