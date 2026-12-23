@@ -1,3 +1,4 @@
-Wed Dec 23 05:01:20 UTC 2026
+Wed Dec 23 05:12:56 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1223_final_plea2_tail.mp3 FAIL match None cps 10.8 unclear [('سو', np.float64(0.48)), ('بطلنا', np.float64(0.51))] banned [] diff None
+cm1223_final_plea3.mp3 FAIL match None cps 8.1 unclear [('أرجوك', np.float64(0.73)), ('لا', np.float64(0.67)), ('تخافي', np.float64(0.37)), ('عني', np.float64(0.7)), ('يلا', np.float64(0.78)), ('لله', np.float64(0.78)), ('اشتركوا', np.float64(0.74)), ('واكتبوا', np.float64(0.76)), ('في', np.float64(0.26))] banned [] diff None
+cm1223_final_plea3_tail.mp3 FAIL match None cps 10.6 unclear [('سو', np.float64(0.45)), ('في', np.float64(0.4))] banned [] diff None
