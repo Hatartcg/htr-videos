@@ -1,7 +1,7 @@
-# Song 16 — "It Was a Gift" (the birthday present she opened herself) — PREP ONLY, awaiting Hadi's OK
+# Song 17 — "It Was a Gift" (the birthday present she opened herself) — PREP ONLY, awaiting Hadi's OK
 Prepared by scheduled task 23 Dec 2026. Nothing generated, 0 credits spent.
 
-Topic check: 1 craving packs / crying wallet (posted). 2 grading wait (posted). 3 trading regret. 4 pre-order wait. 5 tournament loss. 6 friend with pizza fingers. 7 completing a set (duplicates). 8 market-price app. 9 sealed box. 10 opening rituals. 11 "just looking" at the shop. 12 fake card online. 13 collection takes the bedroom. 14 big pull not filmed. 15 dad got hooked. Song 16 = she buys a pack as a birthday present for her best friend, wraps it, the gift "whispers", she peeks "to check it's not bent", pulls a gold card, buys a replacement and opens that too, and shows up at the party with only a singing paper birthday card (pun: "I got a card for you"). New situation (gift-giving) and new joke (the card pun). No other person drawn at all (songs 6 and 15 used the hand trick). No refresh (4, 8), no duplicates (7), no willpower-at-the-shop (11).
+Topic check: 1 craving packs / crying wallet (posted). 2 grading wait (posted). 3 trading regret. 4 pre-order wait. 5 tournament loss. 6 friend with pizza fingers. 7 completing a set (duplicates). 8 market-price app. 9 sealed box. 10 opening rituals. 11 "just looking" at the shop. 12 fake card online. 13 collection takes the bedroom. 14 big pull not filmed. 15 dad got hooked. 16 «How Do You Play?» (21 Dec, file not in repo) = 9,000 cards but doesn't know the rules. Song 17 = she buys a pack as a birthday present for her best friend, wraps it, the gift "whispers", she peeks "to check it's not bent", pulls a gold card, buys a replacement and opens that too, and shows up at the party with only a singing paper birthday card (pun: "I got a card for you"). New situation (gift-giving) and new joke (the card pun). No other person drawn at all (songs 6 and 15 used the hand trick). No refresh (4, 8), no duplicates (7), no willpower-at-the-shop (11).
 
 ## Lyrics (~40 s, 14 lines)
 1. My best friend's birthday's coming, so I bought her something nice
@@ -109,4 +109,4 @@ Prompt: "catchy, funny bubblegum pop-punk song, upbeat 120 BPM, bright palm-mute
 - Owner rules (7–8 Dec): every scene is a real Gemini motion clip, no repeated poses inside a song, HTR logo correct and readable in every clip, she holds cards/packs, real product photos as props in the edit, vary the presentation each song.
 - Images only through Hadi's Gemini app (never the ElevenLabs image tools).
 - Lyrics are all English, no product or character names; still run the lexicon check before generating.
-- Backlog: songs 3–15 are also prepared and still waiting for his OK.
+- Backlog: songs 3–16 are also prepared and still waiting for his OK.
