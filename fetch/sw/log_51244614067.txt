@@ -1,0 +1,27 @@
+total 131488
+drwxr-xr-x  2 runner runner      4096 Dec 23 04:17 .
+drwxrwxrwt 12 root   root        4096 Dec 23 04:17 ..
+-rw-------  1 runner runner 134633250 Oct 22 22:04 cm1223d.src
+174.592000
+total 89500
+drwxr-xr-x  2 runner runner     4096 Dec 23 04:18 .
+drwxrwxrwt 12 root   root       4096 Dec 23 04:17 ..
+-rw-------  1 runner runner 91638774 Oct 22 10:58 cm1223e.src
+118.784000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-23 04:19:24.085829657 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+out/cm1223d.mp3 20
+out/cm1223e.mp3 14
+total 64988
+drwxr-xr-x 2 runner runner     4096 Dec 23 04:22 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 04:12 ..
+-rw-r--r-- 1 runner runner     4699 Dec 23 04:20 cm1223d.asr.json
+-rw-r--r-- 1 runner runner  1048401 Dec 23 04:18 cm1223d.mp3
+-rw-r--r-- 1 runner runner 12843049 Dec 23 04:18 cm1223d_00.mp4
+-rw-r--r-- 1 runner runner 11188651 Dec 23 04:18 cm1223d_01.mp4
+-rw-r--r-- 1 runner runner 10680958 Dec 23 04:18 cm1223d_02.mp4
+-rw-r--r-- 1 runner runner     5818 Dec 23 04:22 cm1223e.asr.json
+-rw-r--r-- 1 runner runner   713601 Dec 23 04:19 cm1223e.mp3
+-rw-r--r-- 1 runner runner 18828379 Dec 23 04:19 cm1223e_00.mp4
+-rw-r--r-- 1 runner runner 11202641 Dec 23 04:19 cm1223e_01.mp4
+-rw-r--r-- 1 runner runner      928 Dec 23 04:22 log.txt
