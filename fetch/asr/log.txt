@@ -1,3 +1,3 @@
-Tue Dec 22 05:28:48 UTC 2026
+Wed Dec 23 04:01:59 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1222_final_race3.mp3 FAIL match None cps 8.8 unclear [('منشن', np.float64(0.74)), ('وحفظنا', np.float64(0.75)), ('في', np.float64(0.43)), ('وزوروا', np.float64(0.74))] banned [] diff None
+cm1223_final_whyrift.mp3 FAIL match None cps 8.4 unclear [('يا', np.float64(0.58)), ('بقول', np.float64(0.74)), ('لكم', np.float64(0.68)), ('لا', np.float64(0.58)), ('من', np.float64(0.72)), ('ما', np.float64(0.64)), ('ما', np.float64(0.62)), ('أخي', np.float64(0.56)), ('أسلوب', np.float64(0.59)), ('اكتب', np.float64(0.77)), ('معرضنا', np.float64(0.74))] banned [] diff None
