@@ -1,0 +1,5 @@
+[
+{"name": "s1_teaser", "kind": "teaser", "img": "fetch/oh1203_st24_og.webp", "top": "الساعة ٦ ننزل شي يجنن", "big": "ديك أخضر.. لمين؟", "sub": "خمّن ورد علينا بالرسائل"},
+{"name": "s2_versus", "kind": "versus", "imgA": "fetch/oh1201_ygomm_box_crop.png", "nameA": "YU-GI-OH! MM", "imgB": "/home/claude/work/assets/naruto2_box.png", "nameB": "NARUTO MYTHOS", "top": "بوكس واحد بس تفتحه الليلة", "big": "يوغي أوو ولا ناروتو؟", "sub": "رد علينا بالرسائل"},
+{"name": "s3_spotlight", "kind": "spotlight", "img": "fetch/oh1203_st30_og.webp", "game": "ONE PIECE CARD GAME", "title": "ST-30 LUFFY & ACE  -36%", "top": "أكبر خصم عندنا الحين", "sub": "otakkuhaveen.com"}
+]

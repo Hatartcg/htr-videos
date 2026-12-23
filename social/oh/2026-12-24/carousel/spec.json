@@ -1,0 +1,9 @@
+[
+{"name": "c1", "kind": "cover", "kicker": "TCG متوفرة الحين", "title": ["ون بيس ولا يوغي أوو", "ولا ناروتو؟"], "imgs": ["fetch/oh1201_ygomm_box_crop.png", "/home/claude/work/assets/naruto2_box.png"], "sub": "وش داخل كل بوكس؟ اسحب"},
+{"name": "c2", "kind": "info", "num": 1, "head": "ستارتر ديك ون بيس", "en": "ONE PIECE STARTER DECK", "img": "fetch/oh1203_st24_og.webp", "lines": ["51 كرت مع الليدر", "10 كروت DON", "بلاي شيت", "وباك بوستر واحد"], "foot": "جاهز تلعب من أول يوم"},
+{"name": "c3", "kind": "info", "num": 2, "head": "تبي تلعب مع خويك؟", "en": "SET SAIL DECK SET SD-01", "img": "/home/claude/work/assets/sd01_box.png", "imgw": 380, "lines": ["ديكين جاهزين", "كل ديك 51 كرت", "بلاي شيت لشخصين", "وباك OP-17"], "foot": "لوفي ضد إيس"},
+{"name": "c4", "kind": "info", "num": 3, "head": "يوغي أوو للجامعين", "en": "MAGNIFICENT MONSTERS", "img": "fetch/oh1201_ygomm_box_crop.png", "lines": ["3 باكات بالبوكس", "15 ألترا رير", "و3 سيكرت رير", "وفرصة ستارلايت رير"], "foot": "عليه خصم الحين"},
+{"name": "c5", "kind": "info", "num": 4, "head": "بوكس ناروتو الكبير", "en": "NARUTO MYTHOS 2ND EDITION", "img": "/home/claude/work/assets/naruto2_box.png", "lines": ["24 باك", "درجات ندرة متعددة", "فرص سيكرت رير", "وبارالل"], "foot": "الكمية محدودة جدا"},
+{"name": "c6", "kind": "info", "num": 5, "head": "عروض شغالة الحين", "en": "OFFERS", "lines": ["ST-30 LUFFY & ACE  -36%", "ST-33 KUZAN  -15%", "YU-GI-OH! MM  -11%", "NARUTO / SD-01 / ST-24  -5%"], "foot": "العروض من صفحات المتجر"},
+{"name": "c7", "kind": "cta", "title": "أي لعبة لعبتك؟", "lines": ["علّق: ون بيس ولا يوغي ولا ناروتو", "احفظ البوست وأرسله لخويك اللي يجمع", "الطلب من otakkuhaveen.com"], "imgs": ["fetch/oh1203_st24_og.webp", "fetch/oh1201_ygomm_box_crop.png", "/home/claude/work/assets/naruto2_box.png"]}
+]
