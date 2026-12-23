@@ -1,0 +1,14 @@
+# ep53 — 3 Pikachu Illustrator copies over $1M each in under two weeks (Thu 24 Dec 2026, 10:00)
+Built Wed 23 Dec 2026 by the news-script run (PENDING owner approval; news-guard schedules it if no reply by 16:00).
+- Story: 1998 Japanese CoroCoro Pikachu Illustrator — TAG 8 $1,830,012 (Goldin Fall TCG Elite, closed Nov 29/30) · PSA 6 $1,159,000 (Goldin, Dec 6) · PSA 8 (MBA Bronze Diamond) $1,687,500 (Heritage TCG Signature Auction, Dec 11) → ≈ $4.7M on the same card in 12 days.
+  Sources: SI / Card Ladder Dec 15 https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales (all three + "nearly $4.7 million"); PreGradeCards Dec 18 https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026 (all three, "third Pikachu Illustrator over $1M in December"); Boing Boing Dec 15 https://boingboing.net/2026/12/15/pikachu-illustrator-heritage.html (Heritage $1,687,500). TAG 8 sale already in news_log 2026-12-14 (ep43): used only as context here.
+  Not said: premium splits, bids, buyers (no source).
+- Hook (type: عدد + صدمة، different from ep52's dollar-number opener): «ثلاث نسخ من كرت بيكاتشو إلستريتر… كل وحدة انباعت بأكثر من مليون دولار، في أقل من أسبوعين!»
+  Others written: رقم «أربعة ملايين وسبع مية ألف دولار… على نفس الكرت!» / تحدي «كرت بيكاتشو تقييمه ستة بس… تحداك تعرف بكم انباع!»
+- Voice: Hadi HTR fUlcn0iRlB3xyoBnhkUW, eleven_v4, 1 take, 318 cr (flow RCxRIlz1pDEBbw5Ksro9, gen fzVc2gz3tyU7HkYt3J1i), fetch/ep53_voice.mp3 (46.5 s). No retakes.
+- Audio (audio.py): atempo 1.08; hook + 0.15 + ep10_htr 0–3.0 + 0.3 + lines 2–5 + question (line «والغريب؟…» dropped for length) + «زورونا» + audio/ref_htr_word.mp3 0.185–3.03 (approved showroom line, gain 0.73) → 45.18 s = fetch/ep53_final.mp3.
+- Images: card/art/slab_apr from ep43 (card-only crop of an Illustrator, TAG 8 slab of the April copy used only on the TAG 8 beat); trio/t1–t3/board/six from mkimg.py; show/show2 showroom.
+- Look: build.py plate, hard cuts, smooth_zoom 0.05, ≤2.4 s shots, three-copies trio graphic from frame 0. Music: music.py "auction pluck" A minor 108 bpm + kick + hats (new).
+- Viral: v1 edit 91 (0 red) → v2 (voice re-cut at RMS minima: v1 cut the onset of «لو» and kept the «و» of the dropped line; ASR heard «وإذا») 88 → v5 = extra motivated cuts in low-motion seconds: edit 96/100 (hook 35, pacing 20.5, audio 15, length 15, ending 10), 0 red seconds. v6 without the 1.75 s hook cut: edit 90 (< first render) though p 3% → not used.
+- Final: videos/news_ep53_ig.mp4 = _tt (out_v5). Prediction IG Thu 24 Dec 10:00 news, with 21–23 Dec news as --planned: 2%.
+- ASR final (fetch/asr/ep53_final_v2.mp3.v2.json): every word heard (match 0.78; diffs = digits, TCG letters, «مباعت» = natural n→m before ب, قولدن/جولدن, «هاتر» in the approved intro clip). «العليا سكوير» heard right.

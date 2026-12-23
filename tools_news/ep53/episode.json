@@ -1,0 +1,389 @@
+{
+ "total": 45.33,
+ "date_label": "24 ديسمبر 2026",
+ "imgdir": "img",
+ "cta_end": "اكتب جوابك في التعليقات",
+ "hard_cuts": true,
+ "smooth_zoom": 0.05,
+ "segs": [
+  {
+   "s": 0,
+   "e": 1.0,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Pikachu Illustrator",
+   "title": "+$1,000,000",
+   "sub": "3 نسخ من نفس الكرت",
+   "img": "trio.png",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 1.0,
+   "e": 1.75,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Pikachu Illustrator",
+   "title": "+$1,000,000",
+   "sub": "بيكاتشو إلستريتر",
+   "img": "card.png",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 1.75,
+   "e": 2.45,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Pikachu Illustrator",
+   "title": "+$1,000,000",
+   "sub": "بيكاتشو إلستريتر",
+   "img": "art.png",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 2.45,
+   "e": 4.0,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Pikachu Illustrator",
+   "title": "+$1,000,000",
+   "sub": "لكل نسخة!",
+   "img": "trio_p.png",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 4.0,
+   "e": 5.5,
+   "accent": "#ef4444",
+   "chip": "Goldin · Heritage",
+   "title": "3 × $1M+",
+   "sub": "3 مزادات",
+   "img": "board.png",
+   "hook": true,
+   "tsize": 120
+  },
+  {
+   "s": 5.5,
+   "e": 6.56,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Pikachu Illustrator",
+   "title": "أقل من أسبوعين!",
+   "sub": "30 نوفمبر ← 11 ديسمبر",
+   "img": "art.png",
+   "hook": true,
+   "tsize": 100
+  },
+  {
+   "s": 6.56,
+   "e": 9.91,
+   "accent": "#ef4444",
+   "title": "أخبار وأسعار",
+   "sub": "",
+   "img": "title"
+  },
+  {
+   "s": 9.91,
+   "e": 10.9,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "النسخة الأولى",
+   "sub": "تقييم TAG 8",
+   "img": "t1.png"
+  },
+  {
+   "s": 10.9,
+   "e": 11.95,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "النسخة الأولى",
+   "sub": "تقييم TAG 8",
+   "img": "card.png"
+  },
+  {
+   "s": 11.95,
+   "e": 13.2,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "TAG 8",
+   "sub": "مزاد Goldin · آخر نوفمبر",
+   "img": "slab_apr.png"
+  },
+  {
+   "s": 13.2,
+   "e": 14.35,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "TAG 8",
+   "sub": "مزاد Goldin · آخر نوفمبر",
+   "img": "art.png"
+  },
+  {
+   "s": 14.35,
+   "e": 15.4,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "$1,830,012",
+   "sub": "النسخة الأولى",
+   "img": "t1.png"
+  },
+  {
+   "s": 15.4,
+   "e": 15.95,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "$1,830,012",
+   "sub": "النسخة الأولى",
+   "img": "trio_p.png"
+  },
+  {
+   "s": 15.95,
+   "e": 17.45,
+   "accent": "#ef4444",
+   "chip": "Goldin · 30 نوفمبر",
+   "title": "$1,830,012",
+   "sub": "TAG 8",
+   "img": "card.png"
+  },
+  {
+   "s": 17.45,
+   "e": 18.55,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "النسخة الثانية",
+   "sub": "PSA 6 بس!",
+   "img": "t2.png"
+  },
+  {
+   "s": 18.55,
+   "e": 19.3,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "PSA 6 بس",
+   "sub": "تقييم متوسط",
+   "img": "six.png"
+  },
+  {
+   "s": 19.3,
+   "e": 20.05,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "PSA 6 بس",
+   "sub": "تقييم متوسط",
+   "img": "card.png"
+  },
+  {
+   "s": 20.05,
+   "e": 21.5,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "Goldin",
+   "sub": "يوم 6 ديسمبر",
+   "img": "t2.png"
+  },
+  {
+   "s": 21.5,
+   "e": 22.95,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "$1,159,000",
+   "sub": "PSA 6",
+   "img": "six.png"
+  },
+  {
+   "s": 22.95,
+   "e": 24.05,
+   "accent": "#ef4444",
+   "chip": "Goldin · 6 ديسمبر",
+   "title": "$1,159,000",
+   "sub": "فوق المليون!",
+   "img": "art.png"
+  },
+  {
+   "s": 24.05,
+   "e": 25.05,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "النسخة الثالثة",
+   "sub": "PSA 8",
+   "img": "t3.png"
+  },
+  {
+   "s": 25.05,
+   "e": 26.4,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "PSA 8",
+   "sub": "مزاد Heritage",
+   "img": "card.png"
+  },
+  {
+   "s": 26.4,
+   "e": 26.95,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "PSA 8",
+   "sub": "مزاد Heritage",
+   "img": "art.png"
+  },
+  {
+   "s": 26.95,
+   "e": 28.4,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "Heritage",
+   "sub": "يوم 11 ديسمبر",
+   "img": "t3.png"
+  },
+  {
+   "s": 28.4,
+   "e": 28.95,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "Heritage",
+   "sub": "يوم 11 ديسمبر",
+   "img": "card.png"
+  },
+  {
+   "s": 28.95,
+   "e": 30.45,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "$1,687,500",
+   "sub": "PSA 8",
+   "img": "trio_p.png"
+  },
+  {
+   "s": 30.45,
+   "e": 31.81,
+   "accent": "#ef4444",
+   "chip": "Heritage · 11 ديسمبر",
+   "title": "$1,687,500",
+   "sub": "النسخة الثالثة",
+   "img": "card.png"
+  },
+  {
+   "s": 31.81,
+   "e": 32.6,
+   "accent": "#ef4444",
+   "chip": "3 مزادات",
+   "title": "≈ $4,700,000",
+   "sub": "المجموع",
+   "img": "board.png"
+  },
+  {
+   "s": 32.6,
+   "e": 33.56,
+   "accent": "#ef4444",
+   "chip": "3 مزادات",
+   "title": "≈ $4,700,000",
+   "sub": "المجموع",
+   "img": "trio_p.png"
+  },
+  {
+   "s": 33.56,
+   "e": 34.3,
+   "accent": "#ef4444",
+   "chip": "3 مزادات",
+   "title": "≈ $4,700,000",
+   "sub": "على نفس الكرت!",
+   "img": "trio.png"
+  },
+  {
+   "s": 34.3,
+   "e": 35.06,
+   "accent": "#ef4444",
+   "chip": "3 مزادات",
+   "title": "≈ $4,700,000",
+   "sub": "على نفس الكرت!",
+   "img": "trio_p.png"
+  },
+  {
+   "s": 35.06,
+   "e": 36.43,
+   "accent": "#ef4444",
+   "chip": "3 مزادات",
+   "title": "نفس الكرت!",
+   "sub": "3 نسخ · 3 مزادات",
+   "img": "board.png"
+  },
+  {
+   "s": 36.43,
+   "e": 37.4,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "لو عندك وحدة منها…",
+   "sub": "تبيعها ولا تخليها؟",
+   "img": "card.png"
+  },
+  {
+   "s": 37.4,
+   "e": 38.43,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "لو عندك وحدة منها…",
+   "sub": "تبيعها ولا تخليها؟",
+   "img": "trio.png"
+  },
+  {
+   "s": 38.43,
+   "e": 40.03,
+   "accent": "#ef4444",
+   "title": "تبيعها ولا تخليها؟",
+   "sub": "اكتب: أبيع أو أخلي",
+   "img": "cta"
+  },
+  {
+   "s": 40.03,
+   "e": 40.6,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "أبيع ولا أخلي؟",
+   "sub": "اكتبها في التعليقات",
+   "img": "art.png"
+  },
+  {
+   "s": 40.6,
+   "e": 41.65,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "أبيع ولا أخلي؟",
+   "sub": "اكتبها في التعليقات",
+   "img": "card.png"
+  },
+  {
+   "s": 41.65,
+   "e": 42.5,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show.jpg"
+  },
+  {
+   "s": 42.5,
+   "e": 43.45,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  },
+  {
+   "s": 43.45,
+   "e": 44.4,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  },
+  {
+   "s": 44.4,
+   "e": 45.33,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show.jpg"
+  }
+ ]
+}
