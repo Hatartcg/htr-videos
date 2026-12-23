@@ -1,10 +1,2 @@
-oh1223_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
-oh1223_st24.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-24/p1880793433
-oh1223_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
-oh1223_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
-oh1223_st27.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-27/p297530509
-oh1223_st25.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-25/p1387755952
-oh1223_sd01.html https://otakkuhaveen.com/ar/one-piece-card-game-set-sail-deck-set-sd-01/p2055881822
-oh1223_st33.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-33/p444269311
-oh1223_st30.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-30/p1884409316
-oh1223_ib07.html https://otakkuhaveen.com/ar/one-piece-card-game-illustration-box-07/p1037678566
+oh1224_st24_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/KSfL0wTvRyU6EpO5fRV2/p1OJNjoRmMar6QjeINlo/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20%20_2026-12-23T04%3A34%3A07.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25AF%25D9%258A%25D9%2583%2520%25D8%25A3_2026-12-23T04%253A34%253A07.mp3&Expires=1798174800&KeyName=assets-cdn-key-1&Signature=QgktBBc8-UxHSt9HfuiHhIsUOHk=
+oh1224_st24_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/b17sjJmRi1OrUSM8C2OM/2JS6eIGeA82TYGG7Y0Vc/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20%20_2026-12-23T04%3A34%3A06.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25AF%25D9%258A%25D9%2583%2520%25D8%25A3_2026-12-23T04%253A34%253A06.mp3&Expires=1798174800&KeyName=assets-cdn-key-1&Signature=hw3c0U81dVmPZW-W8tkzwu00CIk=
