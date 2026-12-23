@@ -684,3 +684,27 @@ Live (saved % before posting, since 22 Nov): 39 checked · 82.1% (32/39) · 26/2
 Slot evidence: before 12:00 24 reels · median 296 · 4 flew · best 1,421 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 54 · median 1,180 · 30 flew.
 Trial Reels 21 Dec (10 of 10 posted, Metricool has a permalink for each): only 3 return numbers — 12:00 «Gengar VMAX ولا Rayquaza VMAX؟ صوّت» 1,353 (3-s 54.6%), 19:30 «Jinx ولا Zed؟ عندك ثواني» 490, 21:30 «$576 و Dumbo؟ آخر جولة» 1,359 (3-s 67.0%). The other 7 show 0 views and no 3-s rate in Metricool (not estimated). Winners: hilo1213 -> cold open on the last round; vs1124 -> two-option vote. No 22 Dec batch (lab push 403).
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-23 — reel-coach (v23 kept; no new rule; 3 HTR + 2 OH rows, 24 HTR + 3 OH updates)
+Metricool pull 23 Dec 19:25 UTC (IGRE02 is UTC, +3 h). 23 Dec reels are < 24 h — next run.
+New HTR IG rows (prelim):
+- news ep51 22 Dec 10:02 «كرت Beerus بقوة 60,000 🔥» (face; a game stat, not $ and not a count of copies) -> 428 at ~36 h, 3-s 56.4%, reach 377, 0 sends, 1 save; reel-check 75% -> pending (will be WRONG unless it triples by 48 h).
+- guess jumps 22 Dec 18:33 «كروت نطّت بسعرها في 2026… تقدر تخمّن كم صارت اليوم؟» + JAN $2,669 -> TODAY $4,141 -> 1,267 at ~28 h, 3-s 55.3%, reach 1,065; reel-check 83% -> RIGHT.
+- stream rate10 22 Dec 20:32 «والله جالك Hit!» + Lycanroc + «كم تعطي هالسحبة من ١٠؟» -> 300 at ~26 h, 3-s 48.5% (lowest of the week), reach 252; reel-check 75% -> pending.
+Final 48-h reads: higher-lower 21 Dec 943 -> 1,238 FLEW on day 2 (82% RIGHT); stream diary 21 Dec 303 -> 594 did NOT fly (75% WRONG).
+OH: 2 new rows (donut pixel guess 22 Dec 12:03 = 181, 3-s 55.6%; IB-07 Rayleigh offer 18:05 = 39). 72 rows, 0 flyers, best 423 — its 100% means nothing.
+
+Walk-forward HTR IG, n=104 (FLY_P 0.4): v23 = 92.3% · 38/40 · FA 6 (misses: Rotterdam news 16 Dec 2%, ep50 news 21 Dec 2%; FA market 4 Nov, stream-myth 11 Dec, fan-art news 13 Dec, pit-wall 16 Dec, first card 19 Dec, stream diary 21 Dec). The drop from 93.1% is one more stream false alarm (diary), not a rule change.
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v23 | 92.3% | 38/40 | 6 | — |
+| A stream reel that opens on a question/game x0.5 (last-pack, myth, pit-wall, first card, rate10) | 94.2% | 37/40 | 3 | REJECTED — loses last-pack 28 Nov (same result as 20 Dec; rule needs flyers caught to stay) |
+| C learned stream-family rate as a cap (>= 3 past stream rows, Laplace) | 92.3% | 38/40 | 6 | no change (family rate ~0.6 stays above 0.4) |
+| D stream-family momentum: last 2 stream reels both flopped -> x0.65 | 92.3% | 38/40 | 6 | no change |
+Observation (stream opener): question/game openers 1 flew of 5 (last-pack 1,538; myth 846, pit-wall 558, first card 581, rate10 300 pending); reaction/statement openers 4 of 5 (call 1,338, hot take 1,195, bloopers 1,360, react split 1,351; diary 594). Three weeks, enough reels — but the only penalty that removes the false alarms also loses the one question flyer. Kept as a note to the content maker, not a rule.
+Observation (big number at 10:00): Beerus «60,000» (a power stat) did not fly (428). The two count-led mornings that flew were copies/fakes counts (Rotterdam 1,719,000; ep50 159,156). Still 2 reels for the count rule. ep53 24 Dec 10:00 «ثلاث نسخ… كل وحدة بأكثر من مليون دولار» scores 2% (hour cap) — it is the third test.
+Live (saved % before posting, last 30 days): 38 checked · 78.9% (30/38) · 28/29 flyers · FA 7 · 2 pending (news ep51 75%, stream rate10 75%) · 10 posted without a check. Gate 70%: 35 scored 70%+, 7 did not fly.
+Slot evidence: before 12:00 25 reels · median 317 · 4 flew · best 1,424 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,216 · 32 flew.
+Trial Reels 21 Dec at 48 h: 12:00 «Gengar VMAX ولا Rayquaza VMAX؟ صوّت» 1,360 · 19:30 «Jinx ولا Zed؟ عندك ثواني» 490 -> 1,319 (new winner on day 2) · 21:30 «$576 و Dumbo؟ آخر جولة» 1,413. The other 7 still show 0 views in Metricool (not estimated). 22 Dec: no batch. 23 Dec: the 20 Dec batch went out today, first reads next run.
+Meta ads: not reachable read-only — skipped. vidIQ: balance 1,939 but the outlier search asks for a yes per call — skipped in an unattended run.
