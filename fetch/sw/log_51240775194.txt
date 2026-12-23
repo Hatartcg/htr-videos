@@ -1,0 +1,39 @@
+total 178776
+drwxr-xr-x  2 runner runner      4096 Dec 23 03:48 .
+drwxrwxrwt 13 root   root        4096 Dec 23 03:47 ..
+-rw-------  1 runner runner 183056585 Oct 22 21:22 cm1223a.src
+237.466667
+total 132748
+drwxr-xr-x  2 runner runner      4096 Dec 23 03:48 .
+drwxrwxrwt 13 root   root        4096 Dec 23 03:47 ..
+-rw-------  1 runner runner 135922686 Oct 22 09:46 cm1223b.src
+176.300000
+total 110632
+drwxr-xr-x  2 runner runner      4096 Dec 23 03:49 .
+drwxrwxrwt 13 root   root        4096 Dec 23 03:47 ..
+-rw-------  1 runner runner 113275811 Oct 22 09:41 cm1223c.src
+147.033008
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+out/cm1223a.mp3 53
+out/cm1223b.mp3 23
+out/cm1223c.mp3 52
+total 110232
+drwxr-xr-x 2 runner runner     4096 Dec 23 03:57 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 03:47 ..
+-rw-r--r-- 1 runner runner     8425 Dec 23 03:51 cm1223a.asr.json
+-rw-r--r-- 1 runner runner  1425753 Dec 23 03:48 cm1223a.mp3
+-rw-r--r-- 1 runner runner 11376037 Dec 23 03:48 cm1223a_00.mp4
+-rw-r--r-- 1 runner runner  8963335 Dec 23 03:48 cm1223a_01.mp4
+-rw-r--r-- 1 runner runner  6148192 Dec 23 03:48 cm1223a_02.mp4
+-rw-r--r-- 1 runner runner  8417531 Dec 23 03:48 cm1223a_03.mp4
+-rw-r--r-- 1 runner runner     6686 Dec 23 03:52 cm1223b.asr.json
+-rw-r--r-- 1 runner runner  1058769 Dec 23 03:49 cm1223b.mp3
+-rw-r--r-- 1 runner runner 21073509 Dec 23 03:49 cm1223b_00.mp4
+-rw-r--r-- 1 runner runner 14477969 Dec 23 03:49 cm1223b_01.mp4
+-rw-r--r-- 1 runner runner  7791647 Dec 23 03:49 cm1223b_02.mp4
+-rw-r--r-- 1 runner runner     7981 Dec 23 03:57 cm1223c.asr.json
+-rw-r--r-- 1 runner runner   883161 Dec 23 03:49 cm1223c.mp3
+-rw-r--r-- 1 runner runner 11899162 Dec 23 03:49 cm1223c_00.mp4
+-rw-r--r-- 1 runner runner 14135427 Dec 23 03:49 cm1223c_01.mp4
+-rw-r--r-- 1 runner runner  5148872 Dec 23 03:49 cm1223c_02.mp4
+-rw-r--r-- 1 runner runner      777 Dec 23 03:57 log.txt
