@@ -1,0 +1,5 @@
+[
+{"name": "s1_teaser", "kind": "teaser", "img": "fetch/ohi_st33_00.webp", "top": "الساعة ٦ ننزل شي يجنن", "big": "ليدر أزرق بارد.. مين؟", "sub": "خمّن ورد علينا بالرسائل"},
+{"name": "s2_versus", "kind": "versus", "imgA": "fetch/oh1130_st27_og.webp", "nameA": "ST-27 TEACH", "imgB": "fetch/oh1203_st35_og.webp", "nameB": "ST-35 SABO", "top": "سهرة السبت.. مين يفوز؟", "big": "تيتش ولا سابو؟", "sub": "رد علينا بالرسائل"},
+{"name": "s3_spotlight", "kind": "spotlight", "img": "/home/claude/work/assets/sd01_box.png", "game": "ONE PIECE CARD GAME", "title": "SET SAIL SD-01  -5%", "top": "ديكين جاهزين لك ولخويك", "sub": "otakkuhaveen.com"}
+]

@@ -1,0 +1,5 @@
+[
+{"name": "s1_teaser", "kind": "teaser", "img": "/home/claude/work/assets/sd01_box.png", "top": "الساعة ٦ ننزل شي يجنن", "big": "بوكس لشخصين.. وش هو؟", "sub": "خمّن ورد علينا بالرسائل"},
+{"name": "s2_versus", "kind": "versus", "imgA": "/home/claude/work/assets/naruto2_box.png", "nameA": "NARUTO MYTHOS", "imgB": "fetch/oh1203_st30_og.webp", "nameB": "ST-30 LUFFY & ACE", "top": "بداية الأسبوع.. وش تفتح؟", "big": "ناروتو ولا ون بيس؟", "sub": "رد علينا بالرسائل"},
+{"name": "s3_spotlight", "kind": "spotlight", "img": "fetch/oh1203_st34_og.webp", "game": "ONE PIECE CARD GAME", "title": "ST-34 KATAKURI  -15%", "top": "متوفر الآن وعليه خصم", "sub": "otakkuhaveen.com"}
+]
