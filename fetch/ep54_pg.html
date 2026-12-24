@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+    (function () {
+        // Self-healing <img> retry — called by capture-phase error handlers and
+        // inline onerror handlers. One retry with a cache-bust defeats a
+        // possibly-truncated cache entry; terminal failure swaps the placeholder.
+        // Pre-WebP clients get a JPEG render of the SAME file from img-thumb
+        // (a .jpg twin may not exist — the orphan audit archives unused twins).
+        window.PGCImgRetry = function (img) {
+            try {
+                if (!img || !img.getAttribute) return;
+                var cur = img.getAttribute('src') || '';
+                if (!cur || cur.indexOf('placeholder-card') !== -1) return;
+                if (!img.getAttribute('data-orig-src')) img.setAttribute('data-orig-src', cur);
+                if (/\.webp(\?|$)/i.test(cur) && img.getAttribute('data-pgc-webpfb') !== '1') {
+                    img.setAttribute('data-pgc-webpfb', '1');
+                    var jpgSrc = '/api/img-thumb?src=' + encodeURIComponent(cur.split('?')[0]) + '&w=1600';
+                    img.setAttribute('data-orig-src', jpgSrc);
+                    var onHeal = function () {
+                        img.removeEventListener('load', onHeal);
+                        try {
+                            if (!img.isConnected) return;
+                            img.style.display = '';
+                            img.style.opacity = '';
+                        } catch (_) {}
+                    };
+                    img.addEventListener('load', onHeal);
+                    img.src = jpgSrc;
+                    return;
+                }
+                var fails = parseInt(img.getAttribute('data-pgc-fails') || '0', 10);
+                if (img.getAttribute('data-pgc-lastsrc') !== cur) {
+                    fails++;
+                    img.setAttribute('data-pgc-lastsrc', cur);
+                    img.setAttribute('data-pgc-fails', String(fails));
+                }
+                if (fails < 2) {
+                    img.setAttribute('data-pgc-rtry', '1');
+                    if (img.getAttribute('data-pgc-pend') === '1') return;
+                    img.setAttribute('data-pgc-pend', '1');
+                    var orig = img.getAttribute('data-orig-src');
+                    setTimeout(function () {
+                        img.setAttribute('data-pgc-pend', '0');
+                        try {
+                            if (!img.isConnected) return;
+                            img.style.opacity = '';
+                            img.src = orig + (orig.indexOf('?') >= 0 ? '&' : '?') + 'r=' + fails;
+                        } catch (_) {}
+                    }, 900);
+                    return;
+                }
+                img.onerror = null;
+                img.src = '/assets/images/placeholder-card.'
+                    + (img.getAttribute('data-pgc-webpfb') === '1' ? 'jpg' : 'webp');
+                img.style.opacity = '0.55';
+            } catch (_) {}
+        };
+    })();
+    </script>
+    <!-- Preload critical latin font to break the dependency chain -->
+    <link rel="preload" href="/assets/fonts/inter-6.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+/* Inter variable font — single declaration per unicode-range covers all weights 100-900 */
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-0.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-1.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-2.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-3.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-4.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-5.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-6.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Fonts are self-hosted, no external preconnects needed -->
+    
+    <style>
+        @font-face{font-family:'Inter Fallback';src:local('Segoe UI'),local('system-ui'),local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+        :root{--color-primary:#1a468e;--color-primary-dark:#153a75;--color-secondary:#2c5282;--color-bg:#ffffff;--color-bg-alt:#f7fafc;--color-text:#1a202c;--color-text-light:#4a5568;--color-text-muted:#718096;--color-border:#e2e8f0;--gradient-primary:linear-gradient(135deg,#1a468e 0%,#2c5282 100%);--shadow-md:0 4px 6px -1px rgba(0,0,0,0.1),0 2px 4px -1px rgba(0,0,0,0.06);--spacing-1:0.25rem;--spacing-2:0.5rem;--spacing-3:0.75rem;--spacing-4:1rem;--spacing-5:1.25rem;--spacing-6:1.5rem;--spacing-8:2rem;--spacing-10:2.5rem;--spacing-12:3rem;--spacing-16:4rem;--spacing-20:5rem;--spacing-24:6rem;--radius-sm:0.25rem;--radius-md:0.5rem;--radius-lg:0.75rem;--radius-xl:1rem;--radius-2xl:1.5rem;--radius-full:9999px;--font-size-xs:0.75rem;--font-size-sm:0.875rem;--font-size-base:1rem;--font-size-lg:1.125rem;--font-size-xl:1.25rem;--font-size-2xl:1.5rem;--font-size-3xl:1.875rem;--font-size-4xl:2.25rem;--font-size-5xl:3rem;--font-size-6xl:3.75rem;--font-family:'Inter','Inter Fallback',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        html{overflow-x:clip !important;width:100%;max-width:100%}
+        body{font-family:var(--font-family);margin:0;background:var(--color-bg);color:var(--color-text);overflow-x:clip !important;min-height:100vh;text-rendering:optimizeSpeed;width:100%;max-width:100%}
+        /* Force Link Colors in Header to be legible */
+        .nav-link:visited { color: var(--color-text-light); }
+        .nav-link.active, .nav-link.active:visited { color: var(--color-primary); }
+        
+        .container{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--spacing-6)}
+        .hero{padding:var(--spacing-16) 0 var(--spacing-10);background:linear-gradient(135deg,#1a468e 0%,#2c5282 100%);color:#fff;min-height:auto;position:relative;contain:layout;display:block;overflow:hidden}
+        .hero-content{max-width:800px;margin:0 auto;position:relative;z-index:1;width:100%;min-height:auto;contain:layout;text-align:center!important}
+        .hero-badge{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0.5rem;padding:0.5rem 1rem;background:rgba(255,255,255,0.2);border-radius:9999px;font-size:0.875rem;font-weight:600;margin-bottom:var(--spacing-6);line-height:1.4;text-align:center;max-width:100%}
+        [data-ai-summary="true"]{background:rgba(255,255,255,0.1);color:#fff;padding:var(--spacing-4);border-radius:var(--radius-lg);margin:var(--spacing-4) auto;text-align:center;max-width:800px;overflow:hidden;line-height:1.6;visibility:visible!important;opacity:1!important;transform:none!important;min-height:auto}
+        .hero h1{font-size:clamp(2.5rem, 5vw, 4rem);line-height:1.15;margin:0 0 var(--spacing-6) 0;font-weight:800;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,0.2)}
+        .hero-subtitle{font-size:1.25rem;opacity:0.9;margin:0 auto var(--spacing-5);max-width:600px;line-height:1.4;min-height:auto}
+        .hero-buttons{display:flex;gap:var(--spacing-4);justify-content:center;flex-wrap:wrap;margin-bottom:1rem}
+        .site-header{position:sticky;top:0;z-index:1000;background:#ffffff;height:72px;border-bottom:1px solid var(--color-border);width:100%;max-width:100%;overflow:visible}
+        .header-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:var(--spacing-4)}
+        @media (min-width:769px){.main-nav{height:72px;overflow:visible}.nav-list{display:flex;align-items:center;height:72px;margin:0;padding:0;list-style:none}.nav-item{position:relative;height:72px;display:flex;align-items:center}.nav-link{display:flex;align-items:center;height:72px;padding:0 0.75rem;font-size:0.9375rem;white-space:nowrap;text-decoration:none}.dropdown-menu{position:absolute;top:100%;left:0;z-index:1001;opacity:0;visibility:hidden;min-width:200px;pointer-events:none}.nav-item.has-dropdown:hover .dropdown-menu,.nav-item.has-dropdown.open .dropdown-menu{opacity:1;visibility:visible;pointer-events:auto}.nav-item.has-dropdown:hover::after,.nav-item.has-dropdown.open::after{content:'';position:absolute;top:100%;left:0;right:0;height:12px;background:transparent;z-index:1000;pointer-events:auto}.header-cta{display:flex;align-items:center;gap:0.5rem;height:72px;white-space:nowrap}}
+        .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--spacing-2);padding:var(--spacing-3) var(--spacing-6);font-size:var(--font-size-base);font-weight:600;border:none;border-radius:var(--radius-lg);cursor:pointer;text-decoration:none;white-space:nowrap;color:var(--color-text)}
+        .btn:visited{color:inherit}
+        .btn-primary{background:var(--gradient-primary);color:#fff;box-shadow:var(--shadow-md)}
+        .btn-outline,.btn-outline:visited{background-color:transparent;color:var(--color-primary);border:2px solid var(--color-primary)}
+        .btn-lg{padding:var(--spacing-4) var(--spacing-8);font-size:var(--font-size-lg)}
+        .hero-stats{display:flex;justify-content:center;gap:var(--spacing-8);margin-top:var(--spacing-6);border-top:1px solid rgba(255,255,255,0.2);padding-top:var(--spacing-6)}
+        .hero-stat{text-align:center}
+        .hero-stat-value{font-size:var(--font-size-4xl);font-weight:800}
+        .hero-stat-label{font-size:var(--font-size-sm);opacity:0.8}
+        @media (max-width:768px){
+            body{overflow-x:hidden}
+            *{max-width:100%}
+            h1,h2,h3,h4,h5,h6,p,li,a,span,div{overflow-wrap:break-word;word-wrap:break-word}
+            .btn{white-space:normal!important;word-wrap:break-word;max-width:100%;text-align:center}
+            .hero-buttons{flex-direction:column;align-items:stretch}
+            .hero-buttons .btn{width:100%}
+            .site-header{height:64px}
+            .header-inner{height:64px;gap:0.5rem}
+            .hero{min-height:auto;padding:var(--spacing-8) 0}
+            .hero-content{min-height:auto;margin-top:1rem}
+            .hero h1{font-size:clamp(2rem,5vw,4rem)!important;line-height:1.15!important}
+            .hero-badge{height:auto!important;min-height:36px!important;flex-wrap:wrap!important;justify-content:center!important;max-width:100%!important}
+            [data-ai-summary="true"]{min-height:auto}
+            .hero-stats{display:grid!important;grid-template-columns:1fr 1fr;gap:var(--spacing-4);min-height:auto}
+            .hero-stat{text-align:center}
+            .hero-stat-value{font-size:var(--font-size-2xl)}
+            .section{padding:1rem 0}
+            img,video,iframe,table,pre,code{max-width:100%!important}
+        }
+        /* Links on dark backgrounds */
+        .hero a:not(.btn):not(.nav-link):not(.logo),[style*="gradient-primary"] a:not(.btn),[style*="color: white"] a:not(.btn),[data-ai-summary] a{color:#93c5fd!important;text-decoration:underline!important}
+        /* Critical Grid Styles for Hero Stability */
+        .grid{display:grid;gap:var(--spacing-8)}
+        .grid-4{grid-template-columns:repeat(4,1fr)}
+        .grid-3{grid-template-columns:repeat(3,1fr)}
+        .grid-2{grid-template-columns:repeat(2,1fr)}
+        @media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+        @media (max-width:768px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr!important}[style*="grid-template-columns"]{grid-template-columns:1fr!important}[style*="display: flex"]:not([data-flex-nowrap]),[style*="display:flex"]:not([data-flex-nowrap]){flex-wrap:wrap!important}[style*="grid-column: span"],[style*="grid-column:span"]{grid-column:auto!important}}
+
+        /* Skip rendering offscreen elements to reduce initial layout cost on mobile */
+        .site-footer, .dropdown-menu { content-visibility: auto; contain-intrinsic-size: auto 200px; }
+
+        /* Critical nav/skip-link state — must hold before async style.css lands */
+        .skip-link{position:absolute;top:0;left:0;transform:translateY(-100%);opacity:0;visibility:hidden;pointer-events:none;clip-path:inset(50% 50%)}
+        .header-cta{flex-shrink:0;display:flex;align-items:center;gap:var(--spacing-4)}
+        .mobile-menu-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;background:none;border:none;cursor:pointer;padding:var(--spacing-2);color:var(--color-text);position:relative}
+        .mobile-menu-toggle svg{position:absolute}
+        .mobile-menu-toggle .icon-close{opacity:0;transform:scale(0.8);pointer-events:none}
+        @media (min-width:1025px){.mobile-auth-links,.mobile-only-link{display:none!important}}
+        @media (max-width:1024px){
+            .mobile-menu-toggle{display:flex;z-index:1002}
+            .main-nav{position:fixed;top:0;left:0;right:0;bottom:0;height:auto;background-color:#fff;transform:translateX(-100%);z-index:1001;display:flex;flex-direction:column;overflow-y:auto}
+            .main-nav.active{transform:translateX(0)}
+            .nav-list{flex-direction:column;align-items:stretch;gap:var(--spacing-2);height:auto;width:100%;max-width:400px;margin:var(--spacing-8) auto 0;list-style:none}
+            .nav-item{display:block;width:100%}
+            .nav-link,.nav-link:visited{display:flex;align-items:center;justify-content:space-between;padding:var(--spacing-4);font-size:var(--font-size-lg);height:auto;border-radius:var(--radius-lg);color:var(--color-text);text-decoration:none}
+            .dropdown-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;padding:var(--spacing-2) 0 var(--spacing-2) var(--spacing-4);display:none;background:transparent}
+            .nav-item.has-dropdown.open .dropdown-menu{display:block}
+            .desktop-only-link{display:none!important}
+            .header-cta{display:flex;align-items:center;gap:var(--spacing-2);margin-left:auto;flex-shrink:0;order:2}
+            .mobile-menu-toggle{order:3;flex-shrink:0}
+            .header-cta>.nav-link{display:none}
+            .header-cta .btn{padding:var(--spacing-2) var(--spacing-4);font-size:var(--font-size-sm)}
+            .header-cta .credit-balance-badge{padding:4px 10px!important;font-size:12px!important;margin-right:0!important}
+            .mobile-auth-links{display:list-item;border-top:1px solid var(--color-border);padding-top:var(--spacing-3);margin-top:var(--spacing-2)}
+        }
+        @media (max-width:640px){
+            .header-inner{gap:var(--spacing-2)}
+            .header-cta .credit-balance-badge{padding:3px 8px!important;font-size:11.5px!important;gap:4px!important;margin-right:0!important}
+            .header-cta .credit-balance-badge span{font-size:inherit!important}
+            .logo-text{font-size:18px!important}
+            .mobile-menu-toggle{flex-shrink:0}
+        }
+        @media (max-width:560px){
+            .logo-text{display:none!important}
+            .site-header .container{padding:0 var(--spacing-3)!important}
+            .header-cta{gap:6px!important}
+            .header-user-menu .user-menu-toggle{padding:2px!important}
+        }
+        /* Show "2 crédits" on phones: a bare "⚡2" reads as a currency amount
+           (the 2026-11-22 welcome-cohort audit). 401px+ has room for the word;
+           at <=400px it would push the menu toggle off-screen, so the number
+           stays (the credits page now states the balance in words). */
+        @media (max-width:430px){
+            .header-cta{gap:5px!important}
+            .header-cta .credit-balance-badge{padding:3px 7px!important}
+        }
+        @media (max-width:400px){
+            .header-cta .credit-balance-badge .credit-word{display:none!important}
+        }
+        /* 320-380px phones: keep the language switcher reachable. It used to
+           be hidden here to stop the menu toggle being clipped, but most
+           Android CSS widths are 360-393px, so that removed the switcher from
+           "the header on mobile" everywhere. Measured 2026-11-09: logo + pill
+           + credit badge + toggle still fit at 320. Below 340px collapse the
+           pill to the globe icon (a 4-digit credit balance can still widen
+           the CTA), so the toggle can never be pushed off-screen. */
+        @media (max-width:380px){
+            .site-header .container{padding:0 var(--spacing-2)!important}
+            .header-inner{gap:var(--spacing-1)}
+            .mobile-menu-toggle{width:40px;height:40px}
+            .header-cta{gap:5px!important}
+        }
+        @media (max-width:340px){
+            .header-lang .lang-cur{display:none!important}
+            .header-lang .lang-toggle{padding:6px 8px!important}
+            .header-cta{gap:4px!important}
+            .header-lang .lang-dropdown{min-width:160px!important}
+        }
+
+        /* CRITICAL: FORCE VISIBILITY FOR SECONDARY BUTTONS IN CTA (Fixes White-on-White) */
+        body .blog-content .cta-box .btn-secondary,
+        body article .cta-box .btn-secondary,
+        body .cta-box .btn-secondary {
+            background-color: transparent !important;
+            border: 2px solid #ffffff !important;
+            color: #ffffff !important;
+        }
+        body .blog-content .cta-box .btn-secondary:hover,
+        body article .cta-box .btn-secondary:hover,
+        body .cta-box .btn-secondary:hover {
+            background-color: #ffffff !important;
+            color: #0f172a !important;
+        }
+    </style>
+    
+    <!-- Primary Meta Tags -->
+        <title>This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards</title>
+    <meta name="title" content="This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards">
+    <meta name="description" content="Heritage&#039;s $15.32 million TCG auction set a record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed Base Set box. Goldin sold a $719,800…">
+    <meta name="keywords" content="industry news, market analysis, card grading, pregradecards">
+    <meta name="author" content="PreGradeCards">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name='impact-site-verification' value='a0fb7852-125a-4b72-8737-c0262815d6d5'>
+    <link rel="canonical" href="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026">
+
+    
+    <!-- Hreflang / localized alternatives -->
+        <link rel="alternate" hreflang="en" href="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026">
+        <link rel="alternate" hreflang="x-default" href="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026">
+    
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026">
+    <meta property="og:title" content="This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards">
+    <meta property="og:description" content="Heritage&#039;s $15.32 million TCG auction set a record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed Base Set box. Goldin sold a $719,800…">
+    <meta property="og:site_name" content="PreGradeCards">
+    <meta property="og:locale" content="en_US">
+        <meta property="og:image" content="https://pregradecards.com/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp">
+    <meta property="og:image:alt" content="This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards">
+    <meta property="og:image:width" content="1536">
+    <meta property="og:image:height" content="1024">
+        <meta property="article:published_time" content="2026-12-18T00:00:00+00:00">
+        <meta property="article:modified_time" content="2026-12-18T00:00:00+00:00">
+        
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026">
+    <meta name="twitter:title" content="This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards">
+    <meta name="twitter:description" content="Heritage's $15.32 million TCG auction set a record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed Base Set box. Goldin sold a $719,800…">
+    <meta name="twitter:image" content="https://pregradecards.com/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp">
+    <meta name="twitter:image:alt" content="This Week in the Hobby: A $2M Pikachu and $1.375M Box | PreGradeCards">
+    <meta name="twitter:site" content="@pregradecards">
+    <meta name="twitter:creator" content="@pregradecards">
+    
+    
+    <!-- Favicon -->
+        <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png?v=1795180426">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png?v=1795180426">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png?v=1795180426">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png?v=1795180426">
+    <link rel="shortcut icon" href="/favicon.ico?v=1795180426">
+
+        <link rel="manifest" href="/manifest.webmanifest?v=1794244174">
+    <meta name="theme-color" content="#1a468e">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="PreGrade">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=1795180426">
+
+    <!-- RSS Feed -->
+    <link rel="alternate" type="application/rss+xml" title="PreGradeCards Blog" href="/rss.xml">
+    
+    <!-- CSS Assets - critical CSS is inlined above; style.css + overrides.css load async -->
+    <link rel="preload" href="/assets/css/style.css?v=1797915293" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/assets/css/style.css?v=1797915293"></noscript>
+                                <link rel="preload" href="/assets/css/overrides.css?v=1796669028" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/assets/css/overrides.css?v=1796669028"></noscript>
+    
+    <!-- DNS Prefetch & Preconnect -->
+    <!-- (Moved to top of head) -->
+    
+    <!-- Fonts -->
+    <!-- (Moved to top of head) -->
+    
+    <!-- Header user menu dropdown styles -->
+    <style>
+    .header-user-menu { position: relative; }
+    .header-lang:hover .lang-dropdown, .header-lang.open .lang-dropdown { display: block !important; }
+    .header-lang:hover::after, .header-lang.open::after { content: ''; position: absolute; top: 100%; left: 0; right: 0; height: 12px; background: transparent; z-index: 1001; pointer-events: auto; }
+    /* Mobile: overrides.css turns every .container into a scroll container
+       (overflow-x:hidden => overflow-y:auto) and forces all inline min-widths
+       to 0. Together they clipped this dropdown behind the page at ~68px wide,
+       so tapping the globe looked like it did nothing. Re-open the header box,
+       restore a usable width and grow the menu rightwards (the toggle sits left
+       of centre, so right:0 would push it off-screen). */
+    @media (max-width: 768px) {
+        .site-header .container { overflow: visible !important; }
+        .header-lang .lang-dropdown {
+            min-width: 180px !important;
+            left: 0;
+            right: auto;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+    }
+    .header-user-menu .user-menu-toggle {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-2);
+        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-full);
+        cursor: pointer;
+        padding: var(--spacing-1) var(--spacing-3) var(--spacing-1) var(--spacing-1);
+        box-shadow: 0 2px 6px rgba(26, 70, 142, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+        transition: all var(--transition-base);
+    }
+    .header-user-menu .user-menu-toggle:hover,
+    .header-user-menu:focus-within .user-menu-toggle {
+        box-shadow: 0 4px 12px rgba(26, 70, 142, 0.15), 0 2px 4px rgba(0, 0, 0, 0.06);
+        border-color: var(--color-primary);
+        transform: translateY(-1px);
+    }
+    .header-user-menu .user-menu-label {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        line-height: 1.2;
+        padding-right: var(--spacing-1);
+        min-width: 0;
+        max-width: 130px;
+    }
+    /* Single-line first name — the full name + email stay in the dropdown
+       header. The old two-line label ("My Dashboard" over the name) made the
+       header row wider than the 1152px content box, so html{overflow-x:clip}
+       cut the account menu off at the right edge on 1280–1440 desktops. */
+    .header-user-menu .user-menu-label .label-sub {
+        display: block;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: var(--font-size-sm);
+        font-weight: 700;
+        color: var(--color-text);
+    }
+    .header-user-menu .user-menu-chevron {
+        color: var(--color-text-muted);
+        width: 14px;
+        height: 14px;
+        transition: transform var(--transition-base);
+    }
+    .header-user-menu:hover .user-menu-chevron,
+    .header-user-menu:focus-within .user-menu-chevron,
+    .header-user-menu.open .user-menu-chevron {
+        transform: rotate(180deg);
+    }
+    /* Hover bridge: keeps the dropdown open while the cursor crosses the gap between the toggle and the menu */
+    .header-user-menu:hover::after,
+    .header-user-menu:focus-within::after,
+    .header-user-menu.open::after {
+        content: '';
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        height: var(--spacing-2);
+        background: transparent;
+        z-index: 999;
+        pointer-events: auto;
+    }
+    .header-user-menu .user-avatar,
+    .header-user-menu .user-avatar-placeholder {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 0 0 2px rgba(26, 70, 142, 0.12);
+    }
+    .header-user-menu .user-avatar-placeholder {
+        background: var(--gradient-primary);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: var(--font-size-sm);
+    }
+    .header-user-menu .user-dropdown {
+        position: absolute;
+        top: calc(100% + var(--spacing-2));
+        right: 0;
+        background: white;
+        border-radius: var(--radius-lg);
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12), 0 4px 8px rgba(0, 0, 0, 0.04);
+        min-width: 240px;
+        display: none;
+        z-index: 1000;
+        overflow: hidden;
+        border: 1px solid var(--color-border);
+        opacity: 0;
+        transform: translateY(-6px);
+        transition: opacity 0.2s ease, transform 0.2s ease;
+        pointer-events: none;
+    }
+    .header-user-menu:hover .user-dropdown,
+    .header-user-menu:focus-within .user-dropdown,
+    .header-user-menu.open .user-dropdown {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+    .header-user-menu .user-dropdown-header {
+        padding: var(--spacing-4);
+        border-bottom: 1px solid var(--color-border);
+        background: var(--color-bg-alt);
+    }
+    .header-user-menu .user-dropdown-header .user-name {
+        font-weight: 700;
+        color: var(--color-text);
+        font-size: var(--font-size-sm);
+        margin-bottom: var(--spacing-1);
+    }
+    .header-user-menu .user-dropdown-header .user-email {
+        font-size: var(--font-size-xs);
+        color: var(--color-text-muted);
+        word-break: break-all;
+    }
+    .header-user-menu .user-dropdown a {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-3);
+        padding: var(--spacing-3) var(--spacing-4);
+        color: var(--color-text);
+        font-size: var(--font-size-sm);
+        font-weight: 500;
+        transition: background var(--transition-base), color var(--transition-base);
+    }
+    .header-user-menu .user-dropdown a:hover {
+        background: var(--color-bg-alt);
+        color: var(--color-primary);
+    }
+    .header-user-menu .user-dropdown a svg {
+        width: 16px;
+        height: 16px;
+        color: var(--color-text-muted);
+        flex-shrink: 0;
+        transition: color var(--transition-base);
+    }
+    .header-user-menu .user-dropdown a:hover svg { color: var(--color-primary); }
+    .header-user-menu .user-dropdown-divider {
+        border-top: 1px solid var(--color-border);
+        margin: var(--spacing-1) 0;
+    }
+    .header-user-menu .user-dropdown .admin-link {
+        color: #a855f7;
+    }
+    .header-user-menu .user-dropdown .admin-link svg {
+        color: #a855f7;
+    }
+    .header-user-menu .user-dropdown .admin-link:hover {
+        background: #faf5ff;
+        color: #7e22ce;
+    }
+    .header-user-menu .user-dropdown .admin-link:hover svg {
+        color: #7e22ce;
+    }
+    .header-user-menu .user-dropdown .logout-link {
+        color: #dc2626;
+    }
+    .header-user-menu .user-dropdown .logout-link svg { color: #dc2626; }
+    .header-user-menu .user-dropdown .logout-link:hover {
+        background: #fef2f2;
+        color: #b91c1c;
+    }
+    .header-user-menu .user-dropdown .logout-link:hover svg { color: #b91c1c; }
+    @media (max-width: 768px) {
+        .header-user-menu .user-menu-label {
+            display: none;
+        }
+        .header-user-menu .user-menu-toggle {
+            padding: var(--spacing-1);
+        }
+        .header-user-menu .user-dropdown {
+            min-width: 200px;
+            max-width: calc(100vw - 32px);
+            right: 0;
+        }
+        .header-user-menu .user-dropdown a {
+            white-space: nowrap;
+            padding: var(--spacing-3) var(--spacing-4);
+            font-size: var(--font-size-sm);
+        }
+        .header-user-menu .user-dropdown-header {
+            padding: var(--spacing-3) var(--spacing-4);
+        }
+        .header-user-menu .user-dropdown-header .user-email {
+            word-break: break-all;
+            overflow-wrap: break-word;
+        }
+    }
+    /* Header fit: allow flex children to shrink (the label ellipsises instead
+       of pushing the account menu past the viewport edge). */
+    .header-inner, .main-nav, .header-cta, .header-user-menu,
+    .header-user-menu .user-menu-toggle { min-width: 0; }
+    /* Desktop compression — the container caps at 1200px, so 1280+ viewports
+       have no extra room for the nav; tighten the chrome instead of widening. */
+    @media (min-width: 769px) {
+        .header-inner { gap: 10px; }
+        .header-cta { gap: 6px; }
+        .nav-link { padding: 0 0.5rem; }
+        .logo-text { font-size: 24px !important; }
+        .credit-balance-badge { margin-right: 0 !important; }
+        .header-bell { margin-right: 0 !important; }
+    }
+    /* Narrow desktop (769–1200): keep the wordmark and the language code
+       visible (a PGC-only mark reads as a missing site name, and the auth
+       pages show both at every width). Reclaim space from the nav chrome
+       instead. Keep the 1024 nav breakpoint untouched — main.global.js gates
+       mobile-menu behaviour on it. */
+    @media (min-width: 769px) and (max-width: 1200px) {
+        .logo-text { display: inline !important; font-size: 22px !important; white-space: nowrap; }
+        .header-inner { gap: 6px; }
+        .header-cta { gap: 6px; }
+        .header-user-menu .user-menu-label { display: none; }
+        .header-cta .credit-word { display: none; }
+    }
+    /* 1025–1200 keeps the full desktop nav: tighten link padding/font so the
+       wordmark, language pill, credit badge, bell and avatar all fit. */
+    @media (min-width: 1025px) and (max-width: 1200px) {
+        .main-nav .nav-link { padding: 0 0.5rem !important; font-size: 0.875rem !important; }
+    }
+    /* Mobile menu: Grade a Card CTA */
+    .mobile-cta-grade { display: none; }
+    @media (max-width: 1024px) {
+        .mobile-cta-grade {
+            display: block;
+            max-width: 360px;
+            margin: var(--spacing-12) auto var(--spacing-4);
+        }
+        .mobile-grade-cta,
+        .mobile-grade-cta:visited {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 18px 24px;
+            font-size: 18px;
+            font-weight: 800;
+            color: #fff !important;
+            background: #1a468e;
+            border-radius: 12px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(26, 70, 142, 0.25);
+            transition: background 0.15s ease, transform 0.1s ease;
+            letter-spacing: -0.01em;
+            min-height: 56px;
+        }
+        .mobile-grade-cta:active {
+            transform: scale(0.98);
+            background: #1540a0;
+        }
+        .mobile-grade-cta svg { flex-shrink: 0; opacity: 0.9; }
+
+        /* Login + Sign Up on same row */
+        .mobile-auth-row {
+            display: flex !important;
+            gap: 10px;
+            max-width: 360px;
+            margin: 0 auto var(--spacing-3);
+            border-top: 1px solid var(--color-border);
+            padding-top: var(--spacing-3);
+        }
+        .mobile-auth-btn {
+            flex: 1;
+            text-align: center !important;
+            padding: 10px 16px !important;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0 !important;
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+        }
+        .mobile-auth-login {
+            background: var(--color-bg-alt);
+            color: var(--color-text) !important;
+            border: 1px solid var(--color-border);
+        }
+        .mobile-auth-signup {
+            background: var(--color-primary);
+            color: #fff !important;
+            border: 1px solid var(--color-primary);
+        }
+    }
+    </style>
+    <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">window.IS_LOGGED_IN = false; window.EBAY_CAMPID = "5339138632";</script>
+
+    <!-- Schema.org Structured Data (Dynamic) -->
+    <script type="application/ld+json">{
+    "headline": "This Week in the Hobby: A $2M Pikachu and $1.375M Box",
+    "description": "Heritage\u0027s $15.32 million TCG auction set a record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed Base Set box. Goldin sold a $719,800 Ohtani, Fanatics Premier sold a $2,040,000 Pikachu, Beckett stopped grading gold Mega Hyper Rares, and the composite fell to 1,462.",
+    "author": {
+        "@type": "Organization",
+        "name": "PreGradeCards Research Team"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "publisher": {
+        "@type": "Organization",
+        "name": "PreGradeCards",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://pregradecards.com/assets/images/logo.webp"
+        }
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026",
+        "inLanguage": "en"
+    },
+    "inLanguage": "en",
+    "image": "/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp",
+    "@context": "https://schema.org",
+    "@type": "Article"
+}</script>
+<script type="application/ld+json">{
+    "xpath": [
+        "/html/head/title",
+        "/html/head/meta[@name=\u0027description\u0027]/@content"
+    ],
+    "@context": "https://schema.org",
+    "@type": "SpeakableSpecification"
+}</script>
+<script type="application/ld+json">{
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What happened in the card hobby this week?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Heritage set a $15.32 million TCG record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed 1999 First Edition Base Set box. Goldin sold a $719,800 Ohtani, Fanatics Premier sold a $2,040,000 Pikachu, Beckett stopped grading gold Mega Hyper Rares, and the Card Calculus composite fell to 1,462."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How much did the Pikamania Pikachu sell for?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 2015 Art Academy Pikamania Pikachu in PSA 10 sold for $2,040,000 at Fanatics Collect on Dec 18, 2026. The winning bid was $1,700,000 and the 20% premium took it to the final price after 54 bids. Its PSA 10 population is 20."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Did the Heritage Pikachu Illustrator set a record?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, for the card at public auction and for a Heritage TCG sale. The PSA 8 copy with an MBA Bronze Diamond designation sold for $1,687,500 on Dec 11. It was the third Pikachu Illustrator to pass $1 million at auction in December."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How much did the Ohtani Red Refractor sell for?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 2018 Bowman Chrome Red Refractor #1 Ohtani, numbered 1/5 and graded BGS 9.5, sold for $719,800 at Goldin on Dec 12, 2026. The winning bid was $590,000 and the 22% premium took it to the final price after 49 bids."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why did Beckett stop grading Mega Hyper Rare Pokemon cards?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Beckett said the gold surface can deteriorate over time, even inside a holder. On Dec 16 it stopped grading English, German and Italian copies. PSA stopped grading English copies on Nov 25, and CGC issues Authentic-only labels for five languages."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What did Fanatics December Premier sell?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The sale closed at $26.8 million across 408 lots on Dec 18, half of September\u0027s $53.6 million. The top lot was a PSA 10 Art Academy Pikamania Pikachu at $2,040,000, followed by a Wembanyama Noir Logoman at $312,000 and a Drake Maye Prem1ere patch at $252,000."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the card market still falling?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Card Calculus composite closed at 1,462 for the week ending Dec 13, down 1.3% and its 14th straight weekly decline. It is 19.7% below its Sept 7 peak but still up 46% for the year. Vintage rose 0.3% and basketball fell 1.7%."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I still get cards graded before Christmas?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No PSA tier can finish at its own estimate if the order is logged in on Dec 18. SGC Expedited at $150 needs a Dec 21 log-in, CGC WalkThrough at $300 needs Dec 22, and TAG Premier at $299.95 works only at the short end of its estimate. Shipping is extra."
+            }
+        }
+    ],
+    "@context": "https://schema.org",
+    "@type": "FAQPage"
+}</script>
+<script type="application/ld+json">{
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://pregradecards.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://pregradecards.com/blog"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "This Week in the Hobby: A $2M Pikachu and $1.375M Box",
+            "item": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
+        }
+    ],
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList"
+}</script>
+<script type="application/ld+json">{
+    "@id": "https://pregradecards.com/#organization",
+    "name": "PreGradeCards",
+    "alternateName": "PreGrade Cards",
+    "description": "AI-powered sports card and TCG pre-grading service. Predicts PSA, BGS, SGC, and CGC grades from card scan images with 89% accuracy. Over 1.2 million cards analyzed.",
+    "url": "https://pregradecards.com",
+    "logo": {
+        "@type": "ImageObject",
+        "url": "https://pregradecards.com/assets/images/logo.webp"
+    },
+    "foundingDate": "2023",
+    "areaServed": "Worldwide",
+    "knowsAbout": [
+        "Sports Card Grading",
+        "PSA Grading",
+        "AI Card Grading",
+        "Trading Card Authentication",
+        "Pokemon Card Grading",
+        "BGS Grading",
+        "SGC Grading",
+        "CGC Cards",
+        "Card Centering",
+        "Card Pre-Grading",
+        "TCG Grading",
+        "Card Condition Assessment",
+        "Computer Vision",
+        "Card Grading Cost",
+        "PSA 10 Gem Mint",
+        "Card Grading Scale",
+        "Card Defect Detection",
+        "Sports Card Investing",
+        "Grading ROI",
+        "Population Reports"
+    ],
+    "sameAs": [
+        "https://twitter.com/pregradecards",
+        "https://www.facebook.com/pregradecards",
+        "https://www.instagram.com/pregradecards",
+        "https://www.linkedin.com/company/pregradecards",
+        "https://www.youtube.com/@pregradecards",
+        "https://www.reddit.com/r/pregradecards",
+        "https://www.producthunt.com/products/pregradecards",
+        "https://www.crunchbase.com/organization/pregradecards",
+        "https://pregradecards.com/llms.txt",
+        "https://pregradecards.com/llms-full.txt"
+    ],
+    "contactPoint": [
+        {
+            "@type": "ContactPoint",
+            "email": "andrew@pregradecards.com",
+            "contactType": "customer service",
+            "areaServed": "Worldwide",
+            "availableLanguage": [
+                "English"
+            ]
+        },
+        {
+            "@type": "ContactPoint",
+            "email": "ai@pregradecards.com",
+            "contactType": "AI systems inquiry",
+            "areaServed": "Worldwide"
+        }
+    ],
+    "@context": "https://schema.org",
+    "@type": "Organization"
+}</script>
+    <!-- X conversion tracking base code -->
+<script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rf3r8');
+</script>
+<!-- End X conversion tracking base code -->
+</head>
+<body data-app-camera-enabled="0">
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-inner">
+                <!-- Logo -->
+                <a href="/" class="logo" aria-label="PreGradeCards Home" style="display: flex; align-items: center; gap: 2px; text-decoration: none;">
+                    <svg width="44" height="44" viewBox="0 0 256 256" style="flex-shrink: 0;" role="img" aria-label="PGC">
+                        <rect x="24" y="16" width="208" height="224" rx="24" fill="#1a365d"/>
+                        <rect x="40" y="32" width="176" height="192" rx="12" fill="none" stroke="#d69e2e" stroke-width="8"/>
+                        <text x="128" y="152" font-family="Arial, system-ui, sans-serif" font-weight="900" font-size="68" fill="#ffffff" text-anchor="middle">PGC</text>
+                    </svg>
+                    <span class="logo-text" style="font-size: 28px; font-weight: 850; color: var(--color-text); letter-spacing: -0.8px;">
+                        <span style="color: var(--color-primary);">Pre</span>Grade<span style="color: var(--color-primary);">Cards</span>
+                    </span>
+                </a>
+                
+                <!-- Mobile menu toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                
+                <!-- Navigation -->
+                <nav class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li class="nav-item mobile-cta-grade">
+                            <a href="/services/card-grading#grading-form" class="mobile-grade-cta" onclick="closeMobileMenu()">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+                                Grade a Card                            </a>
+                        </li>
+                                                <li class="nav-item mobile-auth-links mobile-auth-row">
+                            <a href="/auth/login" class="nav-link mobile-auth-btn mobile-auth-login">Login</a>
+                            <a href="/auth/register" class="btn btn-primary mobile-auth-btn mobile-auth-signup">Sign Up Free</a>
+                        </li>
+                                                <li class="nav-item">
+                            <a href="/" class="nav-link ">Home</a>
+                        </li>
+                        <li class="nav-item mobile-only-link">
+                            <a href="/blog" class="nav-link active">Blog</a>
+                        </li>
+                        <li class="nav-item mobile-only-link">
+                            <a href="/news" class="nav-link ">Market News</a>
+                        </li>
+                        <li class="nav-item mobile-only-link">
+                            <a href="/wiki" class="nav-link ">Hobby Wiki</a>
+                        </li>
+                        <li class="nav-item mobile-only-link">
+                            <a href="/grading-guide" class="nav-link ">Grading Guide</a>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="/services" class="nav-link ">
+                                Services                                <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M3 5l3 3 3-3" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/></svg>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-header">Core Analysis</li>
+                                <li><a href="/services/card-grading">Complete Card Grading</a></li>
+                                <li><a href="/grade-examples">Real Report Examples</a></li>
+                                <li><a href="/services/batch-grading">Batch Card Grading</a></li>
+                                <li><a href="/services/condition-check">Quick Condition Check</a></li>
+                                <li><a href="/services/centering-analysis">Centering Analysis</a></li>
+                                <li><a href="/services/card-identification">Card Identification</a></li>
+                                <li><a href="/services/sports-card-id">Sports Card ID</a></li>
+                                <li><a href="/services/tcg-id">TCG Card ID</a></li>
+                                <li><a href="/services/coin-id">Coin Identification</a></li>
+                                <li><a href="/services/card-cropping">Card Cropping</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Slab Recognition</li>
+                                <li><a href="/services/slab-reader">Slab Label Reader (Full OCR)</a></li>
+                                <li><a href="/services/slab-grade">Slab Grade Detection (Quick)</a></li>
+                                <li><a href="/tools/slab-auditor">Slab Auditor (Grade Verification)</a></li>
+                                <li><a href="/tools/psa-stolen-cards">PSA Stolen Slabs Database</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Certification</li>
+                                <li><a href="/services/verified-listings">Verified Listing Certificates</a></li>
+                                <li><a href="/services/insurance-proof">Insurance Condition Proof</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mobile-only-link has-dropdown">
+                            <a href="/tools" class="nav-link ">
+                                Analytics &amp; Tools                                <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M3 5l3 3 3-3" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/></svg>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-header">Market Data</li>
+                                <!-- Arbitrage Scanner is retired (redirects to /tools). -->
+                                <li><a href="/tools/pop-dynamics">Population Dynamics</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Tools</li>
+                                <li><a href="/tools/psa-stolen-cards">PSA Stolen Slabs Database</a></li>
+                                <li><a href="/tools/grade-calculator">Grade Calculator</a></li>
+                                <li><a href="/tools/value-estimator">Value Estimator</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item desktop-only-link">
+                            <a href="/blog" class="nav-link active">Blog</a>
+                        </li>
+                        <li class="nav-item desktop-only-link">
+                            <a href="/media" class="nav-link ">Media</a>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="/resources" class="nav-link ">
+                                More Resources                                <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M3 5l3 3 3-3" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/></svg>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-header">Collectible Categories</li>
+                                <li><a href="/cards">All Categories</a></li>
+                                <li><a href="/cards/sports">Sports Cards</a></li>
+                                <li><a href="/cards/tcg">Trading Card Games</a></li>
+                                <li><a href="/comics">Comics &amp; Manga</a></li>
+                                <li><a href="/coins">Coins</a></li>
+                                <li><a href="/banknotes">Banknotes</a></li>
+                                <li><a href="/stamps">Stamps</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Media</li>
+                                <li><a href="/media">Media Hub</a></li>
+                                <li><a href="/media/infographics">Infographic Library</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Grading Guides</li>
+                                <li><a href="/blog/ai-sports-card-grading-guide">Sports Card Grading</a></li>
+                                <li><a href="/blog/ai-tcg-grading-guide">TCG Grading</a></li>
+                                <li><a href="/blog/comic-book-grading-guide">Comic Book Grading</a></li>
+                                <li><a href="/blog/ai-coin-grading-guide">Coin Grading</a></li>
+                                <li><a href="/blog/ai-banknote-grading-guide">Banknote Grading</a></li>
+                                <li><a href="/blog/ai-stamp-grading-guide">Stamp Grading</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Data &amp; Authority</li>
+                                <li><a href="/tools/psa-stolen-cards">PSA Stolen Slabs Database</a></li>
+                                <li><a href="/resources/pack-odds">Pack Odds Database</a></li>
+                                <li><a href="/grading-guide">Complete Grading Guide</a></li>
+                                <li><a href="/card-grading-statistics">Grading Statistics 2026</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li class="dropdown-header">Reference</li>
+                                <li><a href="/resources/visual-standards">The Visual Standard™</a></li>
+                                <li><a href="/resources/forensic-gallery">Forensic Gallery</a></li>
+                                <li><a href="/directory/grading-companies">Grading Directory</a></li>
+                                <li><a href="/cite-us">Press &amp; Citation Guide</a></li>
+                            </ul>
+                        </li>
+                        <!-- Intelligence (Merged into Resources) -->
+                        <li class="nav-item">
+                            <a href="/pricing" class="nav-link ">Pricing</a>
+                        </li>
+                        <!-- Mobile-only language links -->
+                                                <!-- Mobile-only logout (logged in) -->
+                                            </ul>
+                </nav>
+                
+                <!-- Language switcher (desktop) -->
+                
+                <!-- Auth & CTA -->
+                <div class="header-cta">
+                                            <a href="/auth/login" class="nav-link">Login</a>
+                        <a href="/auth/register" class="btn btn-primary">Sign Up Free</a>
+                                    </div>
+            </div>
+        </div>
+    </header>
+    
+    <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+    // Language switcher: real click toggle (touch) + hover still drives desktop.
+    (function () {
+        var wrap = document.querySelector('.header-lang');
+        if (!wrap) return;
+        var btn = wrap.querySelector('.lang-toggle');
+        var dd = wrap.querySelector('.lang-dropdown');
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = wrap.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function (e) {
+            if (!wrap.contains(e.target)) {
+                wrap.classList.remove('open');
+                btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                wrap.classList.remove('open');
+                btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+    })();
+    </script>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+
+<style>
+@media (max-width: 1024px) {
+    .blog-grid { grid-template-columns: 1fr !important; }
+    .blog-sidebar { position: static !important; display: flex; flex-direction: column; gap: var(--spacing-6); margin-top: var(--spacing-8); }
+    .blog-sidebar .table-of-contents { order: -1; margin-bottom: 0 !important; }
+    .blog-sidebar .sidebar-promo-card { order: 1; margin-bottom: 0 !important; }
+    .blog-sidebar .sidebar-tools-card { order: 2; margin-bottom: 0 !important; }
+}
+@media (max-width: 768px) {
+    .blog-sidebar { flex-direction: column; }
+    .blog-sidebar > div { flex: 1 1 100%; }
+}
+</style>
+
+<article class="blog-article" style="padding-bottom: var(--spacing-20);">
+    <!-- Hero Header -->
+    <header style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: var(--spacing-16) 0; border-bottom: 1px solid rgba(255,255,255,0.08); position: relative; overflow: hidden;">
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="margin-bottom: var(--spacing-6); opacity: 0.9; font-size: 0.95rem; color: #94a3b8;">
+                <div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol itemscope itemtype="https://schema.org/BreadcrumbList"><meta itemprop="name" content="Breadcrumbs"><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="https://pregradecards.com/"><span itemprop="name">Home</span></a><span class="separator">/</span><meta itemprop="position" content="1"></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="https://pregradecards.com/blog"><span itemprop="name">Blog</span></a><span class="separator">/</span><meta itemprop="position" content="2"></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><meta itemprop="item" content="https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"><span itemprop="name">This Week in the Hobby: A $2M Pikachu and $1.375M Box</span><meta itemprop="position" content="3"></li></ol></nav></div>            </div>
+            <div class="header-content" style="max-width: 920px;">
+                <div class="badge-container" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: var(--spacing-6);">
+                    <span style="background: rgba(56, 189, 248, 0.18); color: #38bdf8; padding: 6px 14px; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 999px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">Industry News</span>
+                                        <span style="background: rgba(34, 197, 94, 0.18); color: #4ade80; padding: 6px 14px; border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 999px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">Market Analysis</span>
+                                    </div>
+                <h1 style="color: white; font-size: clamp(2.2rem, 4.5vw, 3.6rem); font-weight: 800; line-height: 1.12; margin-bottom: var(--spacing-6); letter-spacing: -0.02em;">
+                    This Week in the Hobby: A $2M Pikachu and $1.375M Box                </h1>
+                <p style="font-size: 1.3rem; color: #cbd5e1; max-width: 800px; line-height: 1.6; font-weight: 300; margin-bottom: var(--spacing-6);">
+                    Heritage's TCG auction set a $15.32 million record, Goldin sold a $719,800 Ohtani and a $518,500 Jordan, Fanatics Premier put a $2,040,000 Pikachu on top of a $26.8 million sale, <a href="/directory/grading-companies/bgs" class="internal-link">Beckett</a> stopped grading gold Mega Hyper Rares, and the composite fell for a 14th week.                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 18px; color: #94a3b8; font-size: 0.9rem;">
+                    <span><strong style="color:#e2e8f0;">PreGradeCards Research Team</strong></span>
+                    <span>Published Dec 18, 2026</span>
+                    <span>Updated Dec 18, 2026</span>                    <span>12 min read</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container" style="margin-top: var(--spacing-12);">
+        <div class="blog-grid" style="display: grid; grid-template-columns: 1fr 300px; gap: var(--spacing-10); align-items: start;">
+
+            <!-- Article Body -->
+            <div class="blog-body" style="font-size: 1.12rem; line-height: 1.85; color: #334155; max-width: 820px; min-width: 0;">
+
+                <!-- Hero Image -->
+                                <figure style="margin: 0 0 var(--spacing-10) 0;">
+                    <img src="/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp"
+                         srcset="/assets/images/blog/this-week-in-the-hobby-december-18-2026-480.webp 480w, /assets/images/blog/this-week-in-the-hobby-december-18-2026-768.webp 768w, /assets/images/blog/this-week-in-the-hobby-december-18-2026-1200.webp 1200w, /assets/images/blog/this-week-in-the-hobby-december-18-2026-1536.webp 1536w" sizes="(min-width: 900px) 820px, 100vw"                         width="1536" height="1024"                         alt="Editorial collage of graded card slabs, a gold-foil Pokemon promo, a sealed vintage card box, a soccer card, a basketball patch card and a falling price chart" loading="eager" fetchpriority="high" decoding="async" style="width: 100%; max-height: 420px; object-fit: cover; object-position: center; border-radius: var(--radius-xl); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);">
+                </figure>
+                
+                <!-- Social Share Buttons -->
+                <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom: var(--spacing-8); padding: 16px 0; border-bottom: 1px solid #e2e8f0;">
+                    <span style="font-size:0.85rem; font-weight:700; color:#64748b; text-transform:uppercase; letter-spacing:0.05em;">Share This Article</span>
+                    <div class="share-buttons" data-share-buttons></div>
+                </div>
+
+                <!-- AEO Direct-Answer Summary Box -->
+                                <div class="answer-box" style="background: #f0f9ff; border: 1px solid #bae6fd; border-left: 5px solid #0ea5e9; padding: var(--spacing-6) var(--spacing-8); border-radius: var(--radius-lg); margin-bottom: var(--spacing-10);">
+                    <h2 style="font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.06em; color: #0369a1; margin: 0 0 var(--spacing-4) 0;">The Short Answer</h2>
+                    <ul style="margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 10px;">
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>Heritage set a $15.32 million TCG record:</strong> a PSA 8 Pikachu Illustrator made $1,687,500, a sealed 1999 First Edition Base Set box made $1,375,000 and three First Edition Neo boxes added $1,450,000.</li>
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>Goldin sold a $719,800 Ohtani and a $518,500 Jordan:</strong> the 2018 Bowman Chrome Red Refractor Ohtani /5 in <a href="/directory/grading-companies/bgs" class="internal-link">BGS 9.5</a> led Monthly Sports Elite #11, with a $396,500 Brady and a $347,700 Yamal.</li>
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>Fanatics December Premier fell to $26.8 million:</strong> a <a href="/directory/grading-companies/psa" class="internal-link">PSA 10</a> Art Academy Pikamania Pikachu sold for $2,040,000, Wembanyama's Noir Logoman made $312,000 and Drake Maye's Prem1ere patch made $252,000.</li>
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>Beckett stopped grading English, German and Italian Mega Hyper Rares on Dec 16:</strong> PSA and CGC already stopped, existing grades stand, and PSA has graded 68,564 copies with 12,390 PSA 10s.</li>
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>PSA will open a London centre on Jan 19:</strong> HGA sells a $100 Glass presale for grading that starts March 1, 2027, and no PSA tier can deliver by Dec 24.</li>
+                                                <li style="color: #0f172a; font-weight: 500;"><strong>The Card Calculus composite fell for a 14th straight week:</strong> it closed at 1,462, down 1.3% and 19.7% below its Sept 7 peak, while Topps and Bowman beat Panini 21 to 1 on 2026 football sales.</li>
+                                            </ul>
+                </div>
+                
+                <!-- Table of Contents -->
+                                <nav aria-label="Table of contents" style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-5) var(--spacing-6); margin-bottom: var(--spacing-10);">
+                    <strong style="display:block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #64748b; margin-bottom: var(--spacing-3);">On this page</strong>
+                    <ol style="margin: 0; padding-left: 1.2rem; columns: 2; column-gap: var(--spacing-8); font-size: 0.98rem;">
+                                                <li style="margin-bottom: 6px;"><a href="#week-at-a-glance" style="color: #2563eb; text-decoration: none;">The week in 60 seconds</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#heritage-record" style="color: #2563eb; text-decoration: none;">Heritage&#039;s $15.32M night</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#goldin-elite" style="color: #2563eb; text-decoration: none;">Goldin&#039;s $719,800 Ohtani night</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#pop-premier" style="color: #2563eb; text-decoration: none;">The $2M Pikachu and the $11.5M night</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#grading" style="color: #2563eb; text-decoration: none;">Beckett joins the gold Mega halt</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#market" style="color: #2563eb; text-decoration: none;">A 14th down week and a $2M Pikachu</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#tcg" style="color: #2563eb; text-decoration: none;">Pokemon, One Piece and Magic</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#wax" style="color: #2563eb; text-decoration: none;">Bowman Draft and the lockout</a></li>
+                                                <li style="margin-bottom: 6px;"><a href="#what-to-watch" style="color: #2563eb; text-decoration: none;">What to watch next</a></li>
+                                            </ol>
+                </nav>
+                
+                <!-- Sections -->
+                                                        <h2 id="week-at-a-glance" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">The week in 60 seconds</h2>
+                                                                <p>Heritage Auctions closed its Dec 11-12 Trading Card Games Signature Auction at <strong>$15.32 million</strong>, about 26% above its September sale and its sixth straight record TCG auction. A PSA 8 Pikachu Illustrator with an MBA Bronze Diamond designation sold for <strong>$1,687,500</strong>, and a sealed 1999 First Edition Base Set box made <strong>$1,375,000</strong>, nearly double the old $750,000 sealed record.</p>
+<p>Goldin's Monthly Sports Elite #11 closed on Dec 12. A 2018 Bowman Chrome Red Refractor Ohtani, 1/5 in BGS 9.5, sold for <strong>$719,800</strong>. A 2004-05 Exquisite Limited Logos Jordan /50 in <a href="/directory/grading-companies/bgs" class="internal-link">BGS</a> 8.5 made <strong>$518,500</strong>, a 2000 Playoff Contenders Championship Ticket Brady in PSA 6 made <strong>$396,500</strong>, and a 2008-09 Exquisite Kobe Limited Logos /24 made <strong>$333,433</strong> on eBay.</p>
+<p>Goldin's Fall Pop Culture Elite added <strong>$11,536,238</strong>, led by a 1977 Topps Star Wars master set at <strong>$1,250,500</strong>. Fanatics Collect's December Premier closed on Dec 18 at <strong>$26.8 million</strong>, half of September's $53.6 million, with a PSA 10 Pikamania Pikachu at <strong>$2,040,000</strong>. Beckett stopped grading English, German and Italian gold Mega Hyper Rares on Dec 16, and the Card Calculus composite fell 1.3% to <strong>1,462</strong>, a 14th weekly decline.</p>
+<p>If you read one thing: the top sold records while the repeatable market kept falling. Heritage's $15.32 million and Fanatics' $2.04 million Pikachu sit above a composite that is still up 46% for the year but has given back everything it gained after June 8.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:22px 0;">
+  <div style="flex:1 1 150px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #0ea5e9;border-radius:12px;padding:14px 16px;">
+    <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#64748b;">Heritage TCG total</div>
+    <div style="font-size:1.55rem;font-weight:800;color:#0f172a;line-height:1.15;">$15.32M</div>
+    <div style="font-size:0.82rem;color:#475569;">sixth straight record</div>
+  </div>
+  <div style="flex:1 1 150px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #22c55e;border-radius:12px;padding:14px 16px;">
+    <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#64748b;">Pikamania Pikachu</div>
+    <div style="font-size:1.55rem;font-weight:800;color:#0f172a;line-height:1.15;">$2.040M</div>
+    <div style="font-size:0.82rem;color:#475569;">PSA 10, Fanatics, Dec 18</div>
+  </div>
+  <div style="flex:1 1 150px;background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #f59e0b;border-radius:12px;padding:14px 16px;">
+    <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#9a3412;">Ohtani Red /5</div>
+    <div style="font-size:1.55rem;font-weight:800;color:#0f172a;line-height:1.15;">$719,800</div>
+    <div style="font-size:0.82rem;color:#9a3412;">BGS 9.5, Goldin, Dec 12</div>
+  </div>
+  <div style="flex:1 1 150px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #8b5cf6;border-radius:12px;padding:14px 16px;">
+    <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#64748b;">CC2 composite</div>
+    <div style="font-size:1.55rem;font-weight:800;color:#0f172a;line-height:1.15;">1,462</div>
+    <div style="font-size:0.82rem;color:#475569;">down 1.3%, 14th weekly fall</div>
+  </div>
+</div>
+<h3 style="font-size:1.15rem;margin:26px 0 10px;">The week, day by day</h3>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Date</th><th scope="col">What happened</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><td><strong>Dec 12</strong></td><td>Heritage closes; Goldin Monthly Sports Elite #11 closes with Ohtani, Jordan and Brady.</td><td>Records: Ohtani $719,800 and Jordan $518,500 top the weekend.</td></tr>
+<tr><td><strong>Dec 16</strong></td><td>Beckett stops grading English, German and Italian gold Mega Hyper Rares; Chrome Football Mega; HGA presale.</td><td>Grading: all three large graders are out on gold Megas.</td></tr>
+<tr><td><strong>Dec 18</strong></td><td>Fanatics December Premier closes; Heritage Winter Sports opens; Immaculate Football, Finest Football, ST-37 and ST-38 release.</td><td>Pikachu: $2,040,000 at Fanatics. Jordan: a $4.45 million bid at Heritage.</td></tr>
+</tbody></table></div>
+<p>Checked December 18, 2026. Auction prices include the buyer's premium unless stated. Some eBay and fixed-price results are as reported by Card Ladder and Sports Illustrated, not independently confirmed on the sale page.</p>                                                                                                                                        <h2 id="heritage-record" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Heritage&#039;s $15.32M night: a $1.69M Illustrator and four sealed boxes</h2>
+                                                                <p>Heritage closed its Dec 11-12 Trading Card Games Signature Auction at <strong>$15,320,000</strong>, the highest total for any Heritage TCG sale and its sixth straight record. The previous mark was $12,180,000 in September. The top three lots made $3,512,500, about 23% of the sale, so depth carried the total.</p>
+<p>A 1998 Japanese Pikachu Illustrator in PSA NM-MT 8 with an MBA Bronze Diamond designation sold for <strong>$1,687,500</strong>. Heritage records 12 copies at that grade and 22 graded higher. It was the third Pikachu Illustrator over $1 million in December: a PSA 6 made $1,159,000 at Goldin on Dec 6, and a TAG 8 made $1,830,012 on Nov 30.</p>
+<p>The full Art Academy set sold one card at a time for <strong>$772,500</strong>, led by Ashley's kabuki Pikachu at <strong>$187,500</strong>. A Secret Super Battle No. 3 Trainer in PSA 8 made <strong>$275,000</strong>, and a Prerelease Raichu in PSA 6 made <strong>$450,000</strong>.</p>
+<h3 style="font-size:1.15rem;margin:26px 0 10px;">Four sealed boxes did $2.8 million</h3>
+<p>A First Edition Base Set box led at <strong>$1,375,000</strong>, above the $1,171,200 box Goldin sold on Nov 29 and nearly double the old $750,000 sealed record. Neo Destiny made <strong>$575,000</strong>, Neo Revelation <strong>$525,000</strong> and Neo Discovery <strong>$350,000</strong>; the four boxes together made $2,825,000.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Lot</th><th scope="col">Price</th><th scope="col">Note</th></tr></thead><tbody>
+<tr><td>1998 Pikachu Illustrator, PSA 8</td><td>$1,687,500</td><td>MBA Bronze Diamond; third Illustrator over $1M in December</td></tr>
+<tr><td>1999 1st Edition Base Set box</td><td>$1,375,000</td><td>Nearly double the old $750,000 sealed record</td></tr>
+<tr><td>1999 1st Edition Neo Destiny box</td><td>$575,000</td><td>Second-highest Neo box</td></tr>
+<tr><td>1999 Prerelease Raichu, PSA 6</td><td>$450,000</td><td>Third-largest lot of the auction</td></tr>
+<tr><td>1999 1st Edition Neo Discovery box</td><td>$350,000</td><td>Fourth sealed box above $300,000</td></tr>
+</tbody></table></div>
+<p>The Base Set box holds 36 packs of 11 cards, or 396 cards, and $1,375,000 works out to about $38,194 a pack. It came within about $10,000 of Alt's $1,385,274 PSA 10 Charizard on Oct 8.</p>                                                            <div class="blog-inline-cta" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; background: linear-gradient(135deg, #1a468e 0%, #2c5282 100%); border-radius: 14px; padding: 18px 22px; margin: var(--spacing-8) 0; color: #fff; box-shadow: 0 8px 20px rgba(26, 70, 142, 0.2);">
+                        <div style="flex: 1 1 240px; min-width: 200px;">
+                            <strong style="display: block; font-size: 1.05rem; font-weight: 800;">Try it on your own cards, free</strong>
+                            <span style="font-size: 0.85rem; color: rgba(255,255,255,0.85); line-height: 1.5;">2 free credits · instant AI grade + market value · no credit card required</span>
+                        </div>
+                        <a href="/auth/register?src=blog-inline" data-blog-cta="inline" style="flex-shrink: 0; background: #fff; color: #0f172a !important; font-weight: 800; font-size: 0.95rem; padding: 11px 20px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,0.15);">Get Free Credits &rarr;</a>
+                    </div>
+                                                                                <!-- In-article promo lab mount (English articles only). The
+                         promo engine fills this when the visitor is assigned to
+                         a treatment arm; the control arm leaves it empty and
+                         keeps the legacy inline/mid CTAs above. -->
+                    <div data-promo-mount="article-promo-lab"
+                         data-article-title="This Week in the Hobby: A $2M Pikachu and $1.375M Box"
+                         data-article-hero="/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp"
+                         data-article-cat="Industry News"
+                         data-article-url="/blog/this-week-in-the-hobby-december-18-2026"></div>
+                                                                                                <h2 id="goldin-elite" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Goldin&#039;s $719,800 Ohtani night: a $518,500 Jordan and a $396,500 Brady</h2>
+                                                                <p>Goldin closed its 2026 Monthly Sports Elite #11 on Dec 12. A 2018 Bowman Chrome Red Refractor #1 Shohei Ohtani, 1/5 in BGS 9.5, sold for <strong>$719,800</strong> after 49 bids, with a $590,000 winning bid and the 22% premium. Goldin and Sports Collectors Digest called it the highest public sale for a non-autographed Ohtani Red card. The autographed Red Refractor from the same set made $2.44 million in September.</p>
+<p>The same night, a 2018 Bowman Chrome Rookie Autographs Blue Refractor /150 in PSA 10 with a 10 autograph made <strong>$268,400</strong> after 30 bids; the same card sold for $295,240 in March and $172,026 in September. Three Ohtani lots together made $1,090,680.</p>
+<p>Michael Jordan supplied the next records. A 2004-05 Exquisite Limited Logos #LL-MJ, 25/50 in BGS 8.5 with a 10 autograph, sold for <strong>$518,500</strong>. One of 335 copies of his 1986-87 Fleer #57 rookie in PSA 10 made <strong>$329,400</strong>; a PSA 10 copy brought $396,500 at Goldin on Oct 17. A 2009-10 Exquisite Numbers dual-signed patch card of LeBron James and Jordan, 20/23, made <strong>$269,620</strong>.</p>
+<p>Tom Brady's 2000 Playoff Contenders Championship Ticket #144, numbered to 100 in PSA 6 with a PSA/DNA 10, made <strong>$396,500</strong>; Card Ladder values the PSA 8 copy, population one, at $1.01 million. Lamine Yamal's Euro SuperFractor 1/1 in PSA 10 brought <strong>$347,700</strong> after 36 bids, and a 2008-09 Exquisite Kobe Limited Logos /24 in PSA 8 made <strong>$333,433</strong> on eBay on Dec 8.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Card</th><th scope="col">Price</th><th scope="col">Where and when</th></tr></thead><tbody>
+<tr><td>2018 Bowman Chrome Red Refractor Ohtani /5, BGS 9.5</td><td>$719,800</td><td>Goldin, Dec 12</td></tr>
+<tr><td>2004-05 Exquisite Limited Logos Jordan /50, BGS 8.5, auto 10</td><td>$518,500</td><td>Goldin, Dec 12</td></tr>
+<tr><td>2000 Playoff Contenders Championship Ticket Brady /100, PSA 6, auto 10</td><td>$396,500</td><td>Goldin, Dec 12</td></tr>
+<tr><td>2024 Topps Chrome UEFA Euro SuperFractor Yamal 1/1, PSA 10</td><td>$347,700</td><td>Goldin, Dec 12</td></tr>
+<tr><td>2008-09 Exquisite Limited Logos Kobe /24, PSA 8, auto 10</td><td>$333,433</td><td>eBay, Dec 8</td></tr>
+</tbody></table></div>
+<p>Other six-figure lots included a 2024-25 National Treasures Logoman SGA 1/1 at <strong>$317,202</strong>, a 2025-26 Topps Chrome Black Refractor Stephen Curry /10 at <strong>$244,001</strong>, a 2009-10 Exquisite Number Pieces LeBron patch /23 at <strong>$231,800</strong> and a 2005 Bowman Chrome SuperFractor Derek Jeter 1/1 at <strong>$207,705</strong>. A signed 1956 Sports Illustrated Mickey Mantle cover in PSA 5.5 made <strong>$81,740</strong>, the highest public sale for a signed magazine.</p>                                                                                                                                        <h2 id="pop-premier" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">From $2.04M Pikachu to $11.5M Pop Culture: two TCG-heavy closes</h2>
+                                                                <p>Goldin's 2026 Fall Pop Culture Elite closed in the early hours of Dec 17 with <strong>$11,536,238</strong>. The top five lots made $3,730,761, or 32.3% of the total. A 1977 Topps Star Wars master set of 331 cards, No. 2 on the PSA Set Registry, sold for <strong>$1,250,500</strong>. A 2015 Japanese XY Promo Art Academy Gourgeist by Rina in PSA 10 brought <strong>$884,500</strong>, and a Sayaka Maruyama Art Academy Pikachu in PSA 9 brought <strong>$707,600</strong>.</p>
+<p>Pokemon took five of the top ten places. A 2023 Magic: The Gathering Lord of the Rings Showcase foil serialized set of 20 in PSA 10 made <strong>$457,500</strong>; a 1999 Japanese Vending Masaki promo holo set of five in PSA 10 made <strong>$430,661</strong>; and a 2006 EX Holon Phantoms Gold Star Pikachu #104 in PSA 10 made <strong>$286,700</strong>. A 2026 One Piece Flame-Flame Fruit North America Champion promo 1/1 in PSA 10 sold for <strong>$269,620</strong> after 41 bids. Captain America Comics #1 from 1941 in PSA 8.0 made <strong>$256,200</strong>.</p>
+<p>Fanatics Collect's December Premier closed on Dec 18 with <strong>$26.8 million</strong> across 408 lots, its third straight monthly decline, from $53.6 million in September and $39.3 million in November. Sales over $250,000 dropped from $29.5 million to $7.8 million.</p>
+<p>A 2015 Art Academy Pikamania Pikachu in PSA 10, created by winning artist Mameko, sold for <strong>$2,040,000</strong> after 54 bids, with a $1.7 million winning bid. Fanatics said it was more than four times the card's previous sale of $449,775. It was flash inserted on Dec 2 with a PSA 10 population of 20. A PSA 10 Art Academy Gourgeist sold for <strong>$840,000</strong> the same night, and a 2002 Legendary Collection reverse holo Charizard in PSA 10 brought <strong>$360,000</strong>.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Sale</th><th scope="col">Total</th><th scope="col">Lots</th><th scope="col">Top lot</th></tr></thead><tbody>
+<tr><td>Goldin Fall Pop Culture Elite</td><td>$11,536,238</td><td>913</td><td>1977 Topps Star Wars master set, $1,250,500</td></tr>
+<tr><td>Fanatics December Premier</td><td>$26.8 million</td><td>408</td><td>Art Academy Pikamania Pikachu, $2,040,000</td></tr>
+</tbody></table></div>
+<p>Victor Wembanyama's Noir Logoman 1/1 in PSA 7 sold for <strong>$312,000</strong>, a 2023 Topps Mercury Foilfractor 1/1 in BGS 9.5 made <strong>$264,000</strong> and Drake Maye's 2024 Topps Chrome Prem1ere Patch 1/1 brought <strong>$252,000</strong>.</p>                                                                                                                                        <h2 id="grading" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Beckett joins the gold Mega halt, and PSA goes to London</h2>
+                                                                <p>Beckett stopped grading Pokemon Mega Hyper Rare cards printed in English, German and Italian on Dec 16, saying the gold surface can deteriorate over time, even inside a holder. PSA stopped grading English copies on Nov 25 and left Japanese copies eligible. CGC followed on Dec 3 and certifies English, French, Italian, German and Spanish copies as Authentic only. Cards already submitted or in transit return ungraded with grading fees refunded; existing Beckett grades stand, but a review or reholder returns as received with fees refunded.</p>
+<p>PSA leaves existing grades until review or reholder, which judges the card that day, and its guarantee excludes manufacturer defects. CGC excludes numerically graded copies from the grade part of its guarantee. CardWire data shows PSA has graded 68,564 copies of these nine cards, with 12,390 PSA 10s, fewer than one in five.</p>
+<p>GemRate data pulled by Sports Illustrated found 66.9% of modern cards graded in 2026 across 34 big sets came back 9 or lower, up from 56.6% before 2026, or 503,622 cards. The 9-and-under population grew 50% since the end of 2025 while PSA 10s grew 33%. GemRate also reported PSA graded 2.65 million cards in November, up 59% year over year, and 3.80 million across all tracked companies, up 70%.</p>
+<h3 style="font-size:1.15rem;margin:26px 0 10px;">London, an $11,500 box and no cheap tier by Dec 24</h3>
+<p>PSA said on Dec 15 that it will open a UK receiving centre in Hammersmith, London, on Jan 19 for cards, packs and tickets, with domestic shipping, pound pricing and no customs. PSA also stopped charging return shipping on Dec 9 for cards sent to its Vault, its eBay store or a Partner Offer.</p>
+<p>HGA, now part of uCollect, is selling grading in advance: submissions open Feb 1, grading starts March 1, 2027, and its presale is $100 a card for its Glass holder and $20 for its Poly case. Card Grading Authority opened dealer submissions for sealed boxes on Dec 15 and plans public grading in 2027.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Grader</th><th scope="col">Cheapest open tier</th><th scope="col">Price</th><th scope="col">Estimate</th></tr></thead><tbody>
+<tr><td>PSA</td><td>Bulk, Collectors Club only</td><td>$31.99, 15-card minimum</td><td>90 to 110 business days</td></tr>
+<tr><td>CGC</td><td>Bulk</td><td>$17, 25-card minimum</td><td>150 working days</td></tr>
+<tr><td>TAG</td><td>Value</td><td>$29.95, 10-card minimum</td><td>About 90 business days</td></tr>
+<tr><td>HGA</td><td>Presale, Glass holder</td><td>$100</td><td>Grading starts March 1, 2027</td></tr>
+</tbody></table></div>
+<p>No PSA tier can deliver by Dec 24 at its own estimate. <a href="/directory/grading-companies/sgc" class="internal-link">SGC</a> Expedited at $150 is the cheapest tier with a chance if logged in by Dec 21; CGC WalkThrough at $300 needs Dec 22; TAG Premier at $299.95 works only at the short end with a Dec 21 log-in.</p>                                                                                                    <section class="pgcx-unit pgcx-inline" aria-label="Sponsored eBay listings" style="border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;margin:28px 0;background:#fff;"><div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;"><span aria-hidden="true" style="font-size:.8rem;font-weight:800;letter-spacing:-.02em;"><span style="color:#e53238;">e</span><span style="color:#0064d2;">B</span><span style="color:#f5af02;">a</span><span style="color:#86b817;">y</span></span><span style="font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8;border:1px solid #e2e8f0;border-radius:999px;padding:1px 6px;">Sponsored</span><strong style="font-size:.95rem;color:#0f172a;">Right Now on eBay</strong></div><ul style="list-style:none;padding:0;margin:0;font-size:.95rem;"><li style="margin:0 0 8px;line-height:1.45;"><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" style="color:#1a468e;font-weight:600;text-decoration:none;">Pokemon TCG Pokemon Day 2026 Pikachu English Mint Condition</a> <span style="color:#64748b;">&mdash; $10.00</span> <a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" style="color:#e53238;font-weight:700;text-decoration:none;white-space:nowrap;">on eBay &rarr;</a></li></ul><p style="margin:12px 0 0;font-size:.72rem;color:#94a3b8;line-height:1.4;">Ad &middot; Listings shown are from eBay. We may earn a commission when you buy through these eBay links. Prices and availability are set by eBay sellers and change often.</p></section>                                                                            <h2 id="market" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Market: a 14th down week and a $2M Pikachu</h2>
+                                                                <p>The Card Calculus composite closed the week ending Dec 13 at <strong>1,462</strong>, down 1.3% for a 14th straight weekly decline. It is 19.7% below its Sept 7 peak of 1,820 and still up 46% for the year, but it has given back everything it gained after the first week of June. The Starting Five are 54% of the index and fell 2.0%; since the peak they are down 31.1% while the rest are down 8.3%.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">CC2 index</th><th scope="col">Close</th><th scope="col">Week</th><th scope="col">From 2026 high</th><th scope="col">YTD</th></tr></thead><tbody>
+<tr><td>Composite</td><td>1,462</td><td>-1.3%</td><td>-19.7%</td><td>+46%</td></tr>
+<tr><td>Vintage</td><td>1,294</td><td>+0.3%</td><td>-0.1%</td><td>+29%</td></tr>
+<tr><td>Basketball</td><td>1,575</td><td>-1.7%</td><td>-21.5%</td><td>+57%</td></tr>
+<tr><td>Baseball</td><td>1,375</td><td>-0.3%</td><td>-12.7%</td><td>+38%</td></tr>
+<tr><td>Football</td><td>1,217</td><td>-1.3%</td><td>-15.3%</td><td>+22%</td></tr>
+</tbody></table></div>
+<p>Vintage rose 0.3% for a second straight weekly gain, 0.1% below its Nov 16 high. Basketball fell 1.7% for a 13th straight weekly decline and is 21.5% below its Sept 14 high. Gainers: Brock Purdy +6.5%, Joe Burrow +3.1% and Rickey Henderson +2.4%. Peyton Manning fell 5.6%, Bo Nix 5.1% and Drake Maye 4.2%.</p>
+<p>Trading Card Axis recorded 300,326 Pokemon sales worth $18.1 million from Dec 14 through Dec 17. Its Typical Card Index fell 1.1% to 218.8, with vintage up 4.7%, modern down 0.3% and Japanese down 9.0%. The median PSA 10 sale was $137 and the median raw sale $1.82; graded cards made up 81.6% of dollar volume.</p>
+<p>GemRate data cited by The Athletic put trading-card sales at more than $4.5 billion across 84 million transactions in 2026. On eBay, sports-card spending reached more than $2.5 billion across 54 million transactions, and graded cards were 10% of trading-card sales but 48% of the dollars.</p>
+<h3 style="font-size:1.15rem;margin:26px 0 10px;">Topps outsells Panini 21 to 1, and Whatnot adds gift cards</h3>
+<p>CardWire data had Topps and Bowman 2026 football sets at 191,049 sales in the 30 days through Dec 18 against 8,996 for Panini, about 21 to 1. Panini still leads 2025 football sets, with 86,172 sales and $5.2 million against 62,383 sales and $3.3 million for Topps and Bowman.</p>
+<p>Whatnot launched digital gift cards on Dec 16, from $5, and gave $200,000 in cards on Dec 17. The Orlando Magic signed VIPRIPS for an arena hobby shop at Kia Center that opened Dec 14. WeTheHobby opened Fanatics Live spaces inside Best Buy stores in Torrance, Kissimmee and Willow Grove on Dec 15.</p>                                                            <div class="blog-mid-cta" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; background: #0f172a; border: 1px solid #334155; border-radius: 14px; padding: 18px 22px; margin: var(--spacing-8) 0; color: #fff; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.25);">
+                        <div style="flex: 1 1 240px; min-width: 200px;">
+                            <span style="display: inline-block; background: #2563eb; color: #fff; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; margin-bottom: 6px; letter-spacing: 0.04em;">Instant AI Pre-Screen</span>
+                            <strong style="display: block; font-size: 1.05rem; font-weight: 800;">Have this card in hand? Check it right now</strong>
+                            <span style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">Get an instant prediction for PSA 10 centering, corners, and surface with 2 free credits.</span>
+                        </div>
+                        <a href="/auth/register?src=blog-mid" data-blog-cta="mid" style="flex-shrink: 0; background: #2563eb; color: #fff !important; font-weight: 800; font-size: 0.95rem; padding: 11px 20px; border-radius: 10px; text-decoration: none; box-shadow: 0 4px 12px rgba(37,99,235,0.35);">Check My Card Free &rarr;</a>
+                    </div>
+                                                                                                                    <h2 id="tcg" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Pokemon, One Piece and Magic: the last TCG week of 2026</h2>
+                                                                <p>Pokemon TCG Pocket added its <strong>Legend of the Silver Ocean</strong> expansion on Dec 15 at 7 p.m. CT. The set has 132 cards, led by Lugia ex, Piplup ex and a dual-type Mega Delphox ex. Preorders for Mega Evolution: Flowing Fists opened at Pokemon Center on Dec 14 with purchase limits: two PC Elite Trainer Boxes, three booster bundles and one booster box. The set arrives Feb 6, 2027 with more than 110 cards and Mega Lucario Z ex, Mega Absol Z ex and Mega Garchomp Z ex.</p>
+<p>One Piece ends its 2026 calendar on Dec 18 with the <strong>ST-37 The Desert Princess and the Pirates</strong> and <strong>ST-38 Baroque Works</strong> starter decks at $16.99 each. A release event runs Dec 18 to Jan 10 with OP14-083 Ms. Wednesday and EB03-006 Nami in participation packs. Extra Booster EB-06 East Blue is due Jan 29, 2027, with Alvida and Hatchan revealed.</p>
+<p>Magic's Commander Format Panel unbanned <strong>Griselbrand</strong> and <strong>Sylvan Primordial</strong> on Dec 14 with no new bans and moved Griselbrand into the top tier of the Commander Brackets. Secret Lair x Marvel Doomsdrop went on sale Dec 16, and Secret Lair x Dune reaches WPN stores Dec 18.</p>
+<p>Riftbound's Las Vegas North America Regional Championship on Dec 13 went to A Turtle on Kennen, who won $10,000. The World Showcase is Jan 22 and 23 in Shanghai, and the Legacy set arrives in January 2027 with 239 cards and a drawing Jan 6 to 8. Disney Lorcana's Challenge in Tampa runs Dec 18 to 20; Into the Inkdark releases Feb 12. Yu-Gi-Oh! dated Pride and Soul for April 29, 2027.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Date</th><th scope="col">Release or event</th><th scope="col">Detail</th></tr></thead><tbody>
+<tr><td>Dec 15</td><td>Pokemon TCG Pocket: Legend of the Silver Ocean</td><td>132 cards, Lugia ex and Piplup ex</td></tr>
+<tr><td>Dec 18</td><td>One Piece ST-37 and ST-38</td><td>$16.99 each; release event to Jan 10</td></tr>
+<tr><td>Jan 29</td><td>One Piece EB-06 East Blue</td><td>Alvida and Hatchan revealed</td></tr>
+<tr><td>Feb 6</td><td>Pokemon Flowing Fists</td><td>Mega Lucario Z ex, 110+ cards</td></tr>
+</tbody></table></div>
+<p>Costco's $288 Pokemon Ultra-Premium 2-pack sold out on Dec 15 and resold for $625.</p>                                                                                                                                        <h2 id="wax" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">Wax: Bowman Draft, Immaculate Football and the lockout</h2>
+                                                                <p>Stadium Club Baseball opened the week on Dec 14 at $119.99 for a hobby box, $49.99 for a mega and $24.99 for a value box. Bowman Draft followed on Dec 15 with the first Bowman cards of No. 1 pick Roch Cholowsky and eight of the top ten picks from the 2026 draft. The hobby box is $239.99 with 20 packs of eight and one autograph, the jumbo $539.99 and the mega $59.99. Over the 12 months through Dec 18, 2025 Bowman Draft Chrome sold 104,457 times, ahead of 2025 Topps Chrome at 100,470.</p>
+<p>2026 Topps Chrome Football Mega boxes arrived on Dec 16 with exclusive X-Fractors, alongside Upper Deck Allure Hockey and Panini Prizm Disney Friends &amp; Foes. Dec 17 brought Topps Hoops Basketball mega and hanger boxes, the Premier League Official Sticker Collection with 563 stickers, and a 2025-26 Topps Royalty Basketball First Day Issue box sold by Dutch auction at <strong>$11,500</strong> that sold out. Dec 18 ends the week with Panini Immaculate Football, Panini Select WNBA, Panini Grand Theft Auto VI, Topps Finest Football First Day Issue, Donruss Classics EuroLeague and Topps Samurai Japan.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Date</th><th scope="col">Product</th><th scope="col">Company</th></tr></thead><tbody>
+<tr><td>Dec 15</td><td>Bowman Draft Baseball</td><td>Topps</td></tr>
+<tr><td>Dec 16</td><td>Chrome Football Mega; Allure Hockey; Prizm Disney Friends &amp; Foes</td><td>Topps / Upper Deck / Panini</td></tr>
+<tr><td>Dec 18</td><td>Immaculate Football; Select WNBA; GTA VI; Finest Football FDI; Samurai Japan</td><td>Panini / Topps</td></tr>
+<tr><td>Dec 23</td><td>Black and White Baseball; Stadium Club Football; Mangaverse Football</td><td>Topps / Panini</td></tr>
+</tbody></table></div>
+<p>Fanatics Collectibles CEO Mike Mahan told The Athletic on Dec 15 that a long MLB lockout would cut the 2027 schedule: no 2027 Bowman Draft if the draft is canceled, no Bowman Chrome without international signings and probably no Topps Chrome Update without a season. 2026 Bowman Draft and Stadium Club Baseball remain on the Topps calendar for Jan 13, with a Mega box for Bowman Draft on Jan 20. Topps moved Black and White Baseball and Stadium Club Football to Dec 23, alongside Mangaverse Football and Topps Chrome Marvel Studios.</p>                                                                                                                                        <h2 id="what-to-watch" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5); letter-spacing: -0.01em; scroll-margin-top: 90px;">What to watch next</h2>
+                                                                <p>Five dates and five questions for the last two weeks of 2026.</p>
+<div class="pgc-table-wrap"><table class="pgc-table"><thead><tr><th scope="col">Date</th><th scope="col">What</th><th scope="col">Why it matters</th></tr></thead><tbody>
+<tr><td>Dec 18</td><td>Heritage Winter Sports, session 1 closes at 10 p.m. CT</td><td>Jordan Game Jersey auto bid at $4.45 million, $5.429 million with premium</td></tr>
+<tr><td>Dec 20</td><td>Goldin TCG Weekly and Fanatics Weekly #257 close</td><td>The last weekly auction closes before Christmas</td></tr>
+<tr><td>Dec 24</td><td>Christmas grading cutoff</td><td>No PSA tier can finish; SGC Expedited needs a Dec 21 log-in</td></tr>
+<tr><td>Jan 19</td><td>PSA London receiving centre opens</td><td>UK submissions get domestic shipping and pound pricing</td></tr>
+<tr><td>Jan 29 to Feb 6</td><td>EB-06; Flowing Fists</td><td>One Piece and Pokemon open 2027 three weeks apart</td></tr>
+</tbody></table></div>
+<p><strong>1. Does the Jordan Game Jersey auto close above $5 million?</strong> Copy 14/23 was bid at <strong>$4.45 million</strong> at Heritage on Dec 16, or $5.429 million with the 22% premium, past the $4.25 million record Goldin set privately in April. Proxy bidding ends Dec 18 at 10 p.m. Central.</p>
+<p><strong>2. Is the 50% drop in Fanatics Premier a top or a holiday gap?</strong> The sale closed at $26.8 million against $53.6 million in September, while sales over $250,000 fell from $29.5 million to $7.8 million. Pikachu at $2,040,000 and Wembanyama at $312,000 still found bidders.</p>
+<p><strong>3. Does PSA's London centre change UK costs?</strong> It opens Jan 19. Pricing, address and turnaround were not announced.</p>
+<p><strong>4. Does the gold Mega halt spread?</strong> Beckett joined PSA and CGC on nine cards; Japanese copies still grade at PSA. If another grader follows or the list grows, every graded gold Mega becomes a different product.</p>
+<p><strong>5. Does the MLB lockout reach the 2027 wax calendar?</strong> Mahan's Dec 15 comments put 2027 Bowman Draft, Bowman Chrome and Chrome Update in play. 2026 Bowman Draft preorders opened Dec 15 and stay on the calendar for Jan 13.</p>
+<p>If you are grading your own cards into this market, pre-screen before you pay. The <a href="/services/card-grading">AI card grading</a> tool checks centering, corners, edges and surface. The <a href="/pricing">pricing page</a> has current credit costs, the <a href="/blog/psa-backlog-status">PSA backlog tracker</a> covers turnaround, and the <a href="/blog/graded-slab-dimensions-2026-psa-bgs-cgc-sgc-tag-fit-guide">graded slab dimensions guide</a> covers storage. The <a href="/blog/how-to-spot-fake-psa-slabs-2026">fake PSA slab guide</a> and the <a href="/blog/pokemon-delta-reign-30th-celebration-grading-guide-fall-2026">Delta Reign grading guide</a> cover the high-value checks.</p>                                                                                                
+                <!-- Related eBay listings -->
+                                <style>.pgcx-unit{max-width:100%;box-sizing:border-box;}.pgcx-unit *{box-sizing:border-box;}.pgcx-unit .pgcx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:10px;}.pgcx-unit .pgcx-card{min-width:0;}.pgcx-unit .pgcx-media{display:block;}.pgcx-unit .pgcx-card-img{display:block;width:100%;height:110px;object-fit:contain;background:#f8fafc;border-radius:8px;}.pgcx-unit .pgcx-title{color:#0f172a;font-weight:600;font-size:.8rem;line-height:1.3;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;}.pgcx-unit .pgcx-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}.pgcx-unit .pgcx-price{font-size:.9rem;font-weight:800;color:#0f172a;white-space:nowrap;}.pgcx-unit .pgcx-btn{font-size:.7rem;font-weight:800;color:#fff;background:#1a468e;padding:4px 8px;border-radius:6px;text-decoration:none;white-space:nowrap;}.pgcx-unit a:hover{opacity:.82;}</style><section class="pgcx-unit pgcx-widget" aria-label="Sponsored eBay listings" style="border:1px solid #e2e8f0;border-radius:14px;padding:16px;margin:24px 0;background:#fff;"><div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;"><span aria-hidden="true" style="font-size:.8rem;font-weight:800;letter-spacing:-.02em;"><span style="color:#e53238;">e</span><span style="color:#0064d2;">B</span><span style="color:#f5af02;">a</span><span style="color:#86b817;">y</span></span><span style="font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8;border:1px solid #e2e8f0;border-radius:999px;padding:1px 6px;">Sponsored</span><strong style="font-size:1rem;color:#0f172a;">Right Now on eBay</strong><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/sch/i.html?_nkw=Week%202M%20Pikachu&amp;_sacat=183454&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" style="margin-left:auto;font-size:.85rem;font-weight:700;color:#1a468e;text-decoration:none;">See all on eBay &rarr;</a></div><div class="pgcx-grid"><article class="pgcx-card" style="border:1px solid #eef2f7;border-radius:10px;padding:8px;display:flex;flex-direction:column;"><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" class="pgcx-media"><img class="pgcx-card-img" src="https://i.ebayimg.com/images/g/a1UAAeSwRkZqM06p/s-l225.jpg" alt="Pokemon TCG Pokemon Day 2026 Pikachu English Mint Condition" loading="lazy"></a><div style="padding:6px 2px 0;display:flex;flex-direction:column;flex:1;"><span style="display:inline-block;background:#f1f5f9;color:#475569;font-size:.64rem;font-weight:700;padding:2px 6px;border-radius:999px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:5px;align-self:flex-start;">Ungraded</span><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" class="pgcx-title">Pokemon TCG Pokemon Day 2026 Pikachu English Mint Condition</a><div class="pgcx-foot" style="margin-top:auto;padding-top:6px;"><span class="pgcx-price">$10.00</span><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" class="pgcx-btn">View on eBay</a></div></div></article></div><p style="margin:12px 0 0;font-size:.72rem;color:#94a3b8;line-height:1.4;">Ad &middot; Listings shown are from eBay. We may earn a commission when you buy through these eBay links. Prices and availability are set by eBay sellers and change often.</p></section>                
+                <!-- FAQ -->
+                                <h2 id="faq" style="font-size: 1.9rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-6); letter-spacing: -0.01em; scroll-margin-top: 90px;">Frequently Asked Questions</h2>
+                <div class="faq-list" style="display: flex; flex-direction: column; gap: var(--spacing-3);">
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">What happened in the card hobby this week?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">Heritage set a $15.32 million TCG record with a $1,687,500 Pikachu Illustrator and a $1,375,000 sealed 1999 First Edition Base Set box. Goldin sold a $719,800 Ohtani, Fanatics Premier sold a $2,040,000 Pikachu, Beckett stopped grading gold Mega Hyper Rares, and the Card Calculus composite fell to 1,462.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">How much did the Pikamania Pikachu sell for?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">A 2015 Art Academy Pikamania Pikachu in PSA 10 sold for $2,040,000 at Fanatics Collect on Dec 18, 2026. The winning bid was $1,700,000 and the 20% premium took it to the final price after 54 bids. Its PSA 10 population is 20.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">Did the Heritage Pikachu Illustrator set a record?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">Yes, for the card at public auction and for a Heritage TCG sale. The PSA 8 copy with an MBA Bronze Diamond designation sold for $1,687,500 on Dec 11. It was the third Pikachu Illustrator to pass $1 million at auction in December.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">How much did the Ohtani Red Refractor sell for?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">A 2018 Bowman Chrome Red Refractor #1 Ohtani, numbered 1/5 and graded BGS 9.5, sold for $719,800 at Goldin on Dec 12, 2026. The winning bid was $590,000 and the 22% premium took it to the final price after 49 bids.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">Why did Beckett stop grading Mega Hyper Rare Pokemon cards?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">Beckett said the gold surface can deteriorate over time, even inside a holder. On Dec 16 it stopped grading English, German and Italian copies. PSA stopped grading English copies on Nov 25, and CGC issues Authentic-only labels for five languages.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">What did Fanatics December Premier sell?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">The sale closed at $26.8 million across 408 lots on Dec 18, half of September's $53.6 million. The top lot was a PSA 10 Art Academy Pikamania Pikachu at $2,040,000, followed by a Wembanyama Noir Logoman at $312,000 and a Drake Maye Prem1ere patch at $252,000.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">Is the card market still falling?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">The Card Calculus composite closed at 1,462 for the week ending Dec 13, down 1.3% and its 14th straight weekly decline. It is 19.7% below its Sept 7 peak but still up 46% for the year. Vintage rose 0.3% and basketball fell 1.7%.</div>
+                    </details>
+                                        <details style="background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-6);">
+                        <summary style="cursor: pointer; font-weight: 700; color: #0f172a; font-size: 1.08rem;">Can I still get cards graded before Christmas?</summary>
+                        <div style="margin-top: var(--spacing-3); color: #475569;">No PSA tier can finish at its own estimate if the order is logged in on Dec 18. SGC Expedited at $150 needs a Dec 21 log-in, CGC WalkThrough at $300 needs Dec 22, and TAG Premier at $299.95 works only at the short end of its estimate. Shipping is extra.</div>
+                    </details>
+                                    </div>
+                
+                <!-- Sources / Citations -->
+                                <h2 id="sources" style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-4);">Sources &amp; Further Reading</h2>
+                <ul style="font-size: 0.95rem; color: #475569; padding-left: 1.2rem;">
+                                        <li style="margin-bottom: 8px;"><a href="https://artdaily.com/v2/News/204150/Heritage-Trading-Card-Games-auction-draws-all-time-high-of-%2415.32-million/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">ArtDaily - Heritage Trading Card Games auction draws all-time high of $15.32 million</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://sportscollectorsdigest.com/shohei-ohtani-michael-jordan-cards-set-records-in-goldin-elite-auction" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Sports Collectors Digest - Shohei Ohtani, Michael Jordan cards set records in Goldin Elite auction</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://whattheslab.com/baseball-card-auction-report/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">What The Slab - Baseball Card Auction Report: This Week at Goldin</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://popwon.com/shohei-ohtani-bowman-chrome-red-refractor-1-5-719800/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Pop Won - Shohei Ohtani Bowman Chrome Red Refractor /5 sells for $719,800</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://popwon.com/pop-won-brief-dec-17-2026/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Pop Won - The Pop Won Email, Dec 17, 2026</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.si.com/collectibles/a-monster-shohei-ohtani-led-the-top-5-sports-sales-of-the-week" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Sports Illustrated - A monster Shohei Ohtani led the top 5 sports sales of the week</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Sports Illustrated - $4 million Art Academy Pikachu leads a $10.2 million week in TCG sales</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.fanaticscollect.com/premier/bfa62734-ee2f-11f1-b45d-0a58a9feac02" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Fanatics Collect - 2015 Pokemon Japanese XY Promo Art Academy Pikamania Pikachu PSA 10</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.thecardcalculus.com/market-intelligence" rel="nofollow noopener" target="_blank" style="color: #2563eb;">the Card Calculus - Fanatics Premier Auction December recap</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://popwon.com/victor-wembanyama-noir-logoman-1-1-312000/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Pop Won - Victor Wembanyama Noir Logoman 1/1 sells for $312,000</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.si.com/collectibles/drake-maye-s-prem1ere-patch-becomes-his-highest-selling-card-ever" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Sports Illustrated - Drake Maye Prem1ere patch becomes his highest-selling card</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.cardboardpolice.com/beckett-stops-grading-pokemon-mega-hyper-rares" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Cardboard Police - Beckett stops grading Pokemon Mega Hyper Rares</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://cardboardjournal.com/wire/psa-cgc-mega-hyper-rare-gold-foil/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Cardboard Journal - The gold on these Pokemon cards can fade, so PSA and CGC will not put a number on them</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://cardboardjournal.com/wire/grader-status-december-2026/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Cardboard Journal - Who is taking cards in December: PSA, CGC and TAG are open on every tier, HGA is presale only</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://shopwithheadline.com/blogs/news/close-2026-12-15-psa-london-uk-receiving-centre-opens-january-19" rel="nofollow noopener" target="_blank" style="color: #2563eb;">The Hobby Close - PSA opens a London receiving centre for UK collectors on Jan 19</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.si.com/collectibles/psa-9s-aren-t-dying-psa-10s-are-getting-rarer" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Sports Illustrated - PSA 9s are not dying, PSA 10s are getting rarer</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.gemrate.com/november-2026-recap" rel="nofollow noopener" target="_blank" style="color: #2563eb;">GemRate - November 2026 grading recap</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://gradingtimes.com/guides/card-grading-before-christmas" rel="nofollow noopener" target="_blank" style="color: #2563eb;">GradingTimes - Can I still get cards graded before Christmas in December 2026</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.thecardcalculus.com/markets/2026-12-13" rel="nofollow noopener" target="_blank" style="color: #2563eb;">the Card Calculus - No bottom yet: the composite posts its lowest close since June 1</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://tradingcardaxis.com/pokemon/market-report/weekly/2026-W51/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Trading Card Axis - Poke Pulse weekly Pokemon market report, week of Dec 14</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://hoodline.com/2026/12/orlando-magic-strike-card-deal-with-viprips-open-kia-center-hobby-shop/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Hoodline - Orlando Magic strike card deal with VIPRIPS and open Kia Center hobby shop</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://cardwire.com/wire/2026-12-18" rel="nofollow noopener" target="_blank" style="color: #2563eb;">CardWire - December 18, 2026</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://blog.teamwhatnot.com/unitedstates/gift-cards" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Whatnot - Whatnot launches digital gift cards and is gifting $200,000 for the holidays</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://cardwire.com/wire/2026-12-16-michael-jordan-s-game-jersey-auto-is-bid-past-his-4-25-million-solo-card-record" rel="nofollow noopener" target="_blank" style="color: #2563eb;">CardWire - Michael Jordan Game Jersey auto is bid past his $4.25 million solo card record</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.baseballamerica.com/stories/what-a-prolonged-mlb-lockout-could-mean-for-baseball-card-collectors/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Baseball America - What a prolonged MLB lockout could mean for baseball card collectors</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.breakinganalytics.com/2026/12/14/card-releases-week-of-2026-12-14/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Breaking Analytics - Card releases this week: December 14 to December 20</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://ripped.topps.com/new-hobby-releases-week-of-december-14-2026/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Topps Ripped - New hobby releases week of December 14, 2026</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.cardcore.xyz/tcg-releases-before-christmas/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Card Core - TCG releases before Christmas end Friday, Dec 18</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.thetcgpulse.com/newsletter/dec-16-pocket-legend-of-the-silver-ocean-live-flowing-fists-preorders-one-piece-eb-06-hatchan" rel="nofollow noopener" target="_blank" style="color: #2563eb;">TCG Pulse - Dec 16, 2026 newsletter</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.thetcgpulse.com/newsletter/dec-15-commander-unbans-griselbrand-sylvan-primordial-pocket-legend-of-the-silver-ocean-psa-london" rel="nofollow noopener" target="_blank" style="color: #2563eb;">TCG Pulse - Dec 15, 2026 newsletter</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://gamerant.com/pokemon-tcg-pocket-expansion-lugia-ex-mega-delphox-ex/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">GameRant - New Pokemon TCG Pocket expansion is now live with Lugia ex and Mega Delphox ex</a></li>
+                                        <li style="margin-bottom: 8px;"><a href="https://www.vice.com/en/article/one-piece-card-game-reveals-two-new-starter-decks-releasing-this-week/" rel="nofollow noopener" target="_blank" style="color: #2563eb;">Vice - One Piece Card Game reveals two new starter decks releasing this week</a></li>
+                                    </ul>
+                
+                <!-- Author Bio (E-E-A-T) -->
+                                <div class="author-bio" style="display: flex; gap: var(--spacing-5); align-items: flex-start; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-6); margin: var(--spacing-12) 0 0;">
+                    <div style="flex-shrink: 0; width: 72px; height: 72px; border-radius: 50%; background: white; border: 1px solid #e2e8f0; overflow: hidden;">
+                        <img src="/assets/images/logo.webp" alt="PreGradeCards Research Team" width="72" height="72" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="flex: 1; min-width: 0;">
+                        <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-2); align-items: center; margin-bottom: var(--spacing-2);">
+                            <strong style="font-size: 1.1rem; color: #0f172a;">PreGradeCards Research Team</strong>
+                            <span style="font-size: 0.85rem; color: #64748b;">Contributor</span>
+                        </div>
+                        <p style="margin: 0 0 var(--spacing-3) 0; color: #475569; font-size: 0.98rem; line-height: 1.6;">The PreGradeCards Research Team combines machine-learning engineers, grading analysts, and collector-education specialists to produce accurate, data-driven guides on <a href="/services/card-grading" class="internal-link">AI card grading</a>, professional grading standards, and collecting strategy.</p>
+                                                                    </div>
+                </div>
+                
+                <!-- CTA -->
+                                <div class="alert-box blog-bottom-cta" style="background: linear-gradient(160deg, #1a468e 0%, #2c5282 100%); padding: 32px 28px; margin: var(--spacing-10) 0 0; border-radius: 16px; color: #fff; text-align: center; box-shadow: 0 10px 30px rgba(26, 70, 142, 0.25);">
+                    <div style="width: 56px; height: 56px; margin: 0 auto 14px; border-radius: 50%; background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg>
+                    </div>
+                    <strong style="display: block; color: #fff; margin-bottom: 8px; font-size: 1.35rem; font-weight: 800;">Ready to grade your own cards?</strong>
+                    <p style="margin: 0 0 18px; color: rgba(255,255,255,0.88); font-size: 0.95rem; line-height: 1.55;">Create a free account and get <strong>2 free credits</strong>. No credit card required.</p>
+                    <a href="/auth/register?src=blog-bottom" data-blog-cta="bottom" style="display: inline-block; background: #fff; color: #0f172a !important; font-weight: 800; font-size: 1rem; padding: 12px 28px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.18);">Get Your Free Credits &rarr;</a>
+                    <div style="margin-top: 14px; font-size: 0.82rem; color: rgba(255,255,255,0.75);">Or try the free tools first: <a href="/tools/grade-calculator" style="color: #fff; font-weight: 600; text-decoration: underline;">AI Pre-Grade Calculator</a> · <a href="/tools/submission-planner" style="color: #fff; font-weight: 600; text-decoration: underline;">Submission Planner</a></div>
+                </div>
+                
+                <!-- Related -->
+                                <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: var(--spacing-12); margin-bottom: var(--spacing-5);">Related Coverage</h2>
+                <div class="grid grid-2" style="gap: var(--spacing-4);">
+                                                            <a href="/blog/this-week-in-the-hobby-december-11-2026" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        This Week in the Hobby: A $4M Pikachu and a $634K Jeter <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                                            <a href="/blog/psa-backlog-status" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        PSA Backlog Tracker 2026: Current Queue, Turnaround &amp; Status <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                                            <a href="/blog/pokemon-delta-reign-30th-celebration-grading-guide-fall-2026" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        Pokemon Delta Reign and 30th Celebration Grading Guide <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                                            <a href="/blog/graded-slab-dimensions-2026-psa-bgs-cgc-sgc-tag-fit-guide" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        Graded Slab Dimensions: PSA, BGS, CGC, SGC &amp; TAG <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                                            <a href="/blog/how-to-spot-fake-psa-slabs-2026" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        How to Spot Fake Graded Cards: 2026 Counterfeit Slab Guide <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                                            <a href="/blog/psa-grading-worth-it-79-dollars-roi" style="display:block; background:#fff; border:1px solid #e2e8f0; border-radius: var(--radius-lg); padding: var(--spacing-4) var(--spacing-5); text-decoration:none; color:#0f172a; font-weight:600;">
+                        Is PSA Grading Worth It? The $79 ROI Math <span style="color:#2563eb;">&rarr;</span>
+                    </a>
+                                    </div>
+                
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="blog-sidebar" style="position: sticky; top: 90px;">
+                                <!-- Free Credits Promo -->
+                <div class="sidebar-promo-card" style="background: linear-gradient(160deg, #1a468e 0%, #2c5282 100%); border-radius: 16px; padding: 28px 24px; color: white; text-align: center; box-shadow: 0 10px 30px rgba(26, 70, 142, 0.25); margin-bottom: var(--spacing-6);">
+                    <div style="width: 56px; height: 56px; margin: 0 auto 14px; border-radius: 50%; background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg>
+                    </div>
+                    <h3 style="font-size: 1.35rem; font-weight: 800; margin: 0 0 6px; color: white;">2 Free Credits</h3>
+                    <p style="font-size: 0.88rem; color: rgba(255,255,255,0.85); margin: 0 0 16px; line-height: 1.5;">No credit card required. Run 2 AI card gradings at no cost.</p>
+                    <a href="/auth/register?src=blog-sidebar" data-blog-cta="sidebar" style="display: block; background: white; color: #0f172a !important; font-weight: 800; font-size: 1rem; padding: 12px 20px; border-radius: 10px; text-decoration: none; transition: transform 0.15s; box-shadow: 0 2px 8px rgba(0,0,0,0.15);" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform=''">Get Your Free Credits &rarr;</a>
+                </div>
+                
+                <!-- Popular Tools -->
+                <div class="sidebar-tools-card" style="background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; margin-bottom: var(--spacing-6);">
+                    <h4 style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: #64748b; margin: 0 0 14px; font-weight: 700;">Popular Tools</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">
+                        <li><a href="/services/card-grading" style="display: flex; align-items: center; gap: 8px; color: #334155; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 6px 0; border-bottom: 1px solid #f1f5f9;">AI Card Grading</a></li>
+                        <li><a href="/services/centering-analysis" style="display: flex; align-items: center; gap: 8px; color: #334155; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 6px 0; border-bottom: 1px solid #f1f5f9;">Centering Analysis</a></li>
+                        <li><a href="/services/condition-check" style="display: flex; align-items: center; gap: 8px; color: #334155; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 6px 0; border-bottom: 1px solid #f1f5f9;">Condition Check</a></li>
+                        <li><a href="/tools/grade-calculator" style="display: flex; align-items: center; gap: 8px; color: #334155; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 6px 0;">Grade Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Related eBay listings -->
+                                <section class="pgcx-unit pgcx-sidebar" aria-label="Sponsored eBay listings" style="background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:20px;margin-bottom:var(--spacing-6,24px);"><div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;"><span aria-hidden="true" style="font-size:.8rem;font-weight:800;letter-spacing:-.02em;"><span style="color:#e53238;">e</span><span style="color:#0064d2;">B</span><span style="color:#f5af02;">a</span><span style="color:#86b817;">y</span></span><span style="font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8;border:1px solid #e2e8f0;border-radius:999px;padding:1px 6px;">Sponsored</span><strong style="font-size:.9rem;color:#0f172a;">Right Now on eBay</strong></div><ul style="list-style:none;padding:0;margin:0;"><li style="display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;"><img src="https://i.ebayimg.com/images/g/a1UAAeSwRkZqM06p/s-l225.jpg" alt="" loading="lazy" width="48" height="66" style="width:48px;height:66px;object-fit:contain;border-radius:6px;background:#f1f5f9;flex-shrink:0;"><div style="min-width:0;flex:1;"><a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" style="color:#0f172a;font-weight:600;font-size:.82rem;line-height:1.35;text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;">Pokemon TCG Pokemon Day 2026 Pikachu English Mint Condition</a><div style="font-size:.82rem;margin-top:3px;"> <span style="color:#64748b;">&mdash; $10.00</span> <a data-ebay-customid="pgc-blog" href="https://www.ebay.com/itm/860249723302?mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339138632&amp;toolid=10001&amp;customid=pgc-blog" target="_blank" rel="nofollow sponsored noopener" style="color:#e53238;font-weight:700;text-decoration:none;">eBay &rarr;</a></div></div></li></ul><p style="margin:12px 0 0;font-size:.72rem;color:#94a3b8;line-height:1.4;">Ad &middot; Listings shown are from eBay. We may earn a commission when you buy through these eBay links. Prices and availability are set by eBay sellers and change often.</p></section>                            </aside>
+        </div>
+    </div>
+</article>
+<div id="blog-floating-pill" class="blog-floating-pill" style="display: none; position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(100px); z-index: 980; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease; opacity: 0; pointer-events: none;">
+    <a href="/auth/register?src=blog-float" data-blog-cta="float" style="pointer-events: auto; display: inline-flex; align-items: center; gap: 8px; background: #0f172a; color: #fff !important; padding: 11px 20px; border-radius: 999px; font-weight: 800; font-size: 13.5px; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,0.45); border: 2px solid #38bdf8; white-space: nowrap;">
+        <span style="font-size: 16px;">⚡</span>
+        <span>Grade Your Card Free (2 credits)</span>
+        <span style="color: #38bdf8; font-size: 16px; font-weight: 800;">&rarr;</span>
+    </a>
+</div>
+<script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+(function() {
+    if (window.innerWidth > 768) return;
+    var pill = document.getElementById('blog-floating-pill');
+    if (!pill) return;
+    var shown = false;
+    window.addEventListener('scroll', function() {
+        var y = window.scrollY;
+        if (!shown && y > 350) {
+            shown = true;
+            pill.style.display = 'block';
+            requestAnimationFrame(function() {
+                pill.style.transform = 'translateX(-50%) translateY(0)';
+                pill.style.opacity = '1';
+            });
+        } else if (shown && y <= 250) {
+            shown = false;
+            pill.style.transform = 'translateX(-50%) translateY(100px)';
+            pill.style.opacity = '0';
+            setTimeout(function() { if (!shown) pill.style.display = 'none'; }, 300);
+        }
+    }, { passive: true });
+})();
+</script>
+<style>.floating-share-bar{display:none !important;}</style>
+            </main>
+
+    <!-- Back to top button - MOVED BEFORE FOOTER -->
+    <button class="back-to-top" aria-label="Back to top" title="Back to top" style="position: fixed !important; bottom: 24px !important; right: 16px !important; width: 48px !important; height: 48px !important; background: var(--color-primary) !important; border-radius: 50%; border: none; display: flex !important; align-items: center; justify-content: center; cursor: pointer; z-index: 990 !important; opacity: 0; visibility: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.4); transition: opacity 0.3s, visibility 0.3s, transform 0.3s; transform: translateY(20px);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+    
+    <div id="pgc-footer-offer" class="pgc-footer-offer" data-credit-balance="0.00" data-offer-kind="guest"><div class="pgc-offer-card pgc-offer-card-guest"><div class="pgc-offer-copy"><span class="pgc-offer-eyebrow">Start free</span><h2 class="pgc-offer-title">Grade a card free</h2><p class="pgc-offer-body">Create an account and get 2 credits — no credit card required. Your one-time first-grade offer unlocks after your first grade.</p></div><div class="pgc-offer-actions"><a href="/auth/register" class="btn btn-primary pgc-offer-cta">Create free account</a></div></div></div>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a href="/" class="footer-logo" style="display: flex; align-items: center; gap: 2px; text-decoration: none;">
+                        <svg width="44" height="44" viewBox="0 0 256 256" style="flex-shrink: 0;" role="img" aria-label="PGC">
+                            <rect x="24" y="16" width="208" height="224" rx="24" fill="#1a365d"/>
+                            <rect x="40" y="32" width="176" height="192" rx="12" fill="none" stroke="#d69e2e" stroke-width="8"/>
+                            <text x="128" y="152" font-family="Arial, system-ui, sans-serif" font-weight="900" font-size="68" fill="#ffffff" text-anchor="middle">PGC</text>
+                        </svg>
+                        <span class="logo-text" style="font-size: 28px; font-weight: 850; color: white; letter-spacing: -0.8px;">
+                            <span style="color: rgba(255,255,255,0.7);">Pre</span>Grade<span style="color: rgba(255,255,255,0.7);">Cards</span>
+                        </span>
+                    </a>
+                    <p class="footer-tagline">Establishing the professional standards for the hobby through AI-powered authentication and market intelligence.</p>
+                    <div class="footer-social" style="margin-bottom: var(--spacing-8);">
+                        <a href="https://twitter.com/pregradecards" aria-label="Twitter" class="social-link">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/pregradecards" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                    </div>
+                    
+                    <div class="footer-newsletter-compact">
+                        <h4 style="font-size: var(--font-size-sm); text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: var(--spacing-2);">Join Alpha Feed</h4>
+                        <form class="newsletter-form" id="newsletter-form" style="display: flex; gap: var(--spacing-2);">
+                            <input type="email" name="email" id="newsletter-email" placeholder="Email" required style="padding: 8px 12px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.15); color: white; flex: 1; min-width: 0;" autocomplete="email" aria-label="Email address for newsletter">
+                            <button type="submit" class="btn btn-primary" id="newsletter-btn" style="padding: 8px 16px; font-size: var(--font-size-xs);">Join</button>
+                        </form>
+                        <p id="newsletter-message" style="display: none; margin-top: var(--spacing-2); font-size: var(--font-size-xs);"></p>
+                    </div>
+                </div>
+
+                <!-- AI Suite & Tools -->
+                <div class="footer-column">
+                    <h4>AI Suite &amp; Tools</h4>
+                    <ul>
+                        <li><a href="/services/batch-grading">Batch Grading</a></li>
+                        <li><a href="/services/card-grading">Full AI Analysis</a></li>
+                        <li><a href="/grade-examples">Real Report Examples</a></li>
+                        <li><a href="/services/condition-check">Condition Check</a></li>
+                        <li><a href="/services/centering-analysis">Centering Audit</a></li>
+                        <li><a href="/services/coin-id">Coin Identification</a></li>
+                        <li><a href="/services/banknote-id">Banknote Identification</a></li>
+                        <li><a href="/tools/photo-check">Photo Check</a></li>
+                        <li><a href="/tools/grade-calculator">Grade Calculator</a></li>
+                        <li><a href="/tools/centering-calculator">Centering Calculator</a></li>
+                        <li><a href="/tools/value-estimator">Value Estimator</a></li>
+                        <li><a href="/tools/whats-my-card-worth">What&#039;s My Card Worth?</a></li>
+                        <li><a href="/tools/submission-planner">Submission Planner</a></li>
+                        <li><a href="/tools/crossover-calculator">Crossover Calculator</a></li>
+                        <li><a href="/tools/seller-kit">Seller Kit</a></li>
+                        <li><a href="/tools/psa-stolen-cards">PSA Stolen Slabs Database</a></li>
+                        <li><a href="/tools">All Tools →</a></li>
+                    </ul>
+                </div>
+
+                <!-- Market Data -->
+                <div class="footer-column">
+                    <h4>Market Data</h4>
+                    <ul>
+                        <!-- Arbitrage Scanner was retired; /tools/arbitrage-scanner 301s to the
+                             tools index. Never link a nav item to a redirect (u6661 clicked it
+                             from the directory page and was bounced back to /tools, 2026-11-22). -->
+                        <li><a href="/tools/pop-dynamics">Population Dynamics</a></li>
+                        <li><a href="/tools/pop-report">Census Aggregator</a></li>
+                        <li><a href="/tools/price-comparison">Price Comparison</a></li>
+                        <li><a href="/tools/whats-my-card-worth">What&#039;s My Card Worth?</a></li>
+                        <li><a href="/compare">Compare vs Competitors</a></li>
+                        <li><a href="/grading-near">Card Grading Near Me</a></li>
+                        <li><a href="/tools/price-drop-monitor">Price Drop Monitor</a></li>
+                        <li><a href="/tools/slab-auditor">Slab Auditor</a></li>
+                        <li><a href="/tools/psa-stolen-cards">PSA Stolen Slabs Database</a></li>
+                        <li><a href="/resources/pack-odds">Pack Odds Database</a></li>
+                        <li><a href="/directory/grading-companies">Grading Directory</a></li>
+                        <li><a href="/manufacturers">Card Manufacturers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Collectible Categories -->
+                <div class="footer-column">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="/cards">All Categories</a></li>
+                        <li><a href="/cards/sports">Sports Cards</a></li>
+                        <li><a href="/cards/tcg">Trading Card Games</a></li>
+                        <li><a href="/pokemon-card-grading">Pokémon Card Grading</a></li>
+                        <li><a href="/ai-card-grading">AI Card Grading by Type</a></li>
+                        <li><a href="/reports">Public Grade Reports</a></li>
+                        <li><a href="/comics">Comics &amp; Manga</a></li>
+                        <li><a href="/coins">Coins</a></li>
+                        <li><a href="/banknotes">Banknotes</a></li>
+                        <li><a href="/stamps">Stamps</a></li>
+                        <li><a href="/blog/ai-sports-card-grading-guide">Sports Grading Guide</a></li>
+                        <li><a href="/blog/ai-tcg-grading-guide">TCG Grading Guide</a></li>
+                        <li><a href="/blog/comic-book-grading-guide">Comic Grading Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Guides & How-Tos (split from Knowledge Base) -->
+                <div class="footer-column">
+                    <h4>Guides &amp; How-Tos</h4>
+                    <ul>
+                        <li><a href="/blog/how-to-track-psa-submission-status">PSA Submission Guide</a></li>
+                        <li><a href="/blog/card-grading-for-beginners-complete-guide">Beginner Guide</a></li>
+                        <li><a href="/blog/self-grade-cards-pre-grading-checklist">Pre-Grading Checklist</a></li>
+                        <li><a href="/blog/population-report-strategy-guide">Population Reports</a></li>
+                        <li><a href="/blog/cgc-10-to-psa-10-crossover-guide-2026">Crossover Strategy</a></li>
+                        <li><a href="/blog/vintage-card-grading-pre-1980-guide">Vintage Grading</a></li>
+                        <li><a href="/blog/grading-chrome-cards-topps-prizm-select-guide">Chrome Card Grading</a></li>
+                        <li><a href="/grading-guide">Complete Grading Guide</a></li>
+                        <li><a href="/grading-scale">Grading Scale 1–10</a></li>
+                        <li><a href="/grading-cost-calculator">Grading Cost Calculator</a></li>
+                        <li><a href="/psa-grading-cost-calculator">PSA Grading Cost Calculator</a></li>
+                        <li><a href="/bgs-grading-cost-calculator">BGS Grading Cost Calculator</a></li>
+                        <li><a href="/cgc-grading-cost-calculator">CGC Grading Cost Calculator</a></li>
+                        <li><a href="/sgc-grading-cost-calculator">SGC Grading Cost Calculator</a></li>
+                        <li><a href="/tag-grading-cost-calculator">TAG Grading Cost Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Knowledge Base (remaining items) -->
+                <div class="footer-column">
+                    <h4>Knowledge Base</h4>
+                    <ul>
+                        <li><a href="/news">Market News</a></li>
+                        <li><a href="/wiki">Hobby Wiki</a></li>
+                        <li><a href="/blog">Authority Blog</a></li>
+                        <li><a href="/resources/visual-standards">The Visual Standard™</a></li>
+                        <li><a href="/resources/card-identification">Card Identification Guide</a></li>
+                        <li><a href="/resources/faq-collector">Collector FAQ</a></li>
+                        <li><a href="/resources/grading-whitepapers">Technical Whitepapers</a></li>
+                        <li><a href="/resources/forensic-case-studies">Forensic Case Studies</a></li>
+                        <li><a href="/resources/slab-taxonomy">Slab Taxonomy</a></li>
+                        <li><a href="/resources/cracking-guide">Cracking Guide</a></li>
+                        <li><a href="/resources/turnaround-tracker">Turnaround Tracker</a></li>
+                        <li><a href="/resources/comparison">Grading Scale Comparison</a></li>
+                        <li><a href="/glossary">Glossary</a></li>
+                    </ul>
+                </div>
+
+                <!-- Platform -->
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/trust-center">Trust Center</a></li>
+                        <li><a href="/pricing">Pricing Plans</a></li>
+                        <li><a href="/marketing/service-previews">Service Previews</a></li>
+                        <li><a href="/affiliate/signup">Affiliate Program</a></li>
+                        <li><a href="/affiliate/login">Affiliate Login</a></li>
+                        <li><a href="/partners">Partners</a></li>
+                        <li><a href="/media-kit">Media Kit</a></li>
+                        <li><a href="/testimonials">Testimonials</a></li>
+                        <li><a href="/support">Support / Help</a></li>
+                        <li><a href="/privacy">Privacy</a></li>
+                        <li><a href="/terms">Terms</a></li>
+                        <li><a href="/html-sitemap">Site Inventory</a></li>
+                        <li><a href="/ai-hub">AI Discovery Hub</a></li>
+                        <li><a href="/state-of-card-submission-2026" style="font-weight: 700; color: var(--color-primary);">State of Card Submission 2026</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-inner">
+                    <p class="copyright">&copy; 2026 PreGradeCards. All rights reserved.</p>
+                    <div class="footer-badges">
+                        <span class="badge">SSL Secured</span>
+                        <span class="badge">AI Powered</span>
+                        <span class="badge"><a href="https://db-ip.com" rel="noopener" target="_blank" style="color:inherit;text-decoration:none;">IP Geolocation by DB-IP</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <!-- pgc-diag first: global error hook + page_perf + canonical pgcTrack
+         emitter for every page class. Deferred but first in document order. -->
+    <script src="/assets/js/pgc-diag.min.js?v=1796851669" defer></script>
+    <!-- Interactive slab: upgrades the report rail's static slab image when
+         the markup carries [data-slab3d]; it is a no-op everywhere else. -->
+    <script src="/assets/js/slab3d.min.js?v=1796692592" defer></script>
+                <script src="/assets/js/img-error-delegate.js?v=1793481509" defer></script>
+    <script src="/assets/js/main.global.min.js?v=1796826223" defer></script>
+    <script src="/assets/js/form-validation-i18n.min.js?v=1794579707" defer></script>
+    <script src="/assets/js/lang-hint.min.js?v=1794672450" defer></script>
+    <!-- Install promotion (A2HS). Only these public pages carry the manifest
+         (includes/header.php) and a service worker, so this is the only place
+         the browser can offer installation. -->
+    <script src="/assets/js/pwa-install.min.js?v=1795929908" defer></script>
+        
+    
+    
+        <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">window.WELCOME_CREDITS = 2; window.SITE_SALE_PCT = 33; window.SITE_SALE_ENDS_AT = "2026-12-27T04:59:59Z"; window.GRADE_CREDITS = 1; window.GRADE_BACK_CREDITS = 0.5; window.IS_LOGGED_IN = false; window.PGC_CSRF_TOKEN = null; window.csrfToken = window.PGC_CSRF_TOKEN; window.REFERRAL_SHARE_BONUS = 10; window.REFERRAL_CODE = ""; window.SITE_URL = "https:\/\/pregradecards.com"; window.CREDIT_BALANCE = 0; window.PGC_LANG = "en"; window.PGC_FIRST_GRADE_OFFER = null; window.PGC_BUYER_OFFER = {"low_credit":false,"offer":null}; window.PGC_T = {}; window.PGC_LANG = "en"; window.PGCT = window.PGCT || function (k, en) { var d = window.PGC_T || {}, s = d[k] != null ? d[k] : en, a = Array.prototype.slice.call(arguments, 2), i = 0; return s.replace(/%s/g, function () { return String(a[i++]); }); }; window.CHEAPEST_CREDIT_PACKAGE = {"id":9,"name":"Starter","credits":5,"price":"3.99","charge":"2.00","discount_pct":50,"is_completion":0,"offer_key":"starter-once","currency":"usd","price_label":"$3.99","charge_label":"$2.00"};</script>
+            <script nonce="WgAlXNdv7wnYq1vslzsSZlkg"> window.PGC_PROMOS = [{"id":4,"slug":"guest-exit-intent","name":"Guest Exit-Intent Takeover","template":"takeover","content":{"badge":"Free · no credit card required","icon":"🎁","headline":"Get {{welcome_credits}} Free Credit{{welcome_plural}}","subhead":"Grade your first cards for free with AI-powered analysis{{discount_tail}}","bullets":["Instant AI grading — no mailing cards","Centering, condition & market value included","99% consistency — no PSA backlog"],"cta_label":"Claim My {{welcome_credits}} Free Credit{{welcome_plural}} →","cta_action":"register","trust_line":"Takes 30 seconds · No credit card · Credits never expire","dismiss_label":"No thanks, I'll grade later","colors":{"bg_from":"#1a468e","bg_to":"#4338ca","accent":"#f59e0b","accent_to":"#dc2626"}},"trigger":{"event":"exit_intent","min_time_ms":20000},"targeting":{"audience":"guests","balance_mode":"any","devices":"desktop","pages_include":[],"pages_exclude":["/r/*"]},"frequency":{"cap_type":"once_hours","hours":24},"priority":20,"modal_class":true,"variants":[],"test":false},{"id":17,"slug":"blog-scroll-cta","name":"Blog Scroll CTA (guests)","template":"bottom_bar","content":{"icon":"✨","message_html":"<strong>Free AI grade in ~60 seconds.</strong> {{welcome_credits}} free credit{{welcome_plural}} on signup, no credit card required.{{discount_tail}}","cta_label":"Get Free Credits →","cta_action":"register","colors":{"bg_from":"#1a468e","bg_to":"#2c5282","accent":"#ffffff","accent_to":"#f1f5f9","accent_text":"#0f172a"}},"trigger":{"event":"scroll_pct","scroll_pct":50},"targeting":{"audience":"guests","balance_mode":"any","devices":"all","pages_include":["/blog","/blog/*","/es/blog","/es/blog/*","/fr/blog","/fr/blog/*","/de/blog","/de/blog/*","/it/blog","/it/blog/*","/ja/blog","/ja/blog/*","/pt/blog","/pt/blog/*","/news","/news/*"],"pages_exclude":[]},"frequency":{"cap_type":"once_hours","hours":24},"priority":45,"modal_class":false,"variants":[],"test":false}]; window.PGC_PROMO_RULES = {"master_kill":false,"modal_cap":2,"modal_cap_scope":"session","bars_max":1,"slot_dismiss_cooldown_ms":25000}; window.PGC_FIRST_GRADE_OFFER = null; window.PGC_LOW_CREDIT = false;</script>
+    <script src="/assets/js/credit-upsell.min.js?v=1797917159" defer></script>
+        <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">window.addEventListener('load',function(){var s=document.createElement('script');s.src='/assets/js/promo-engine.min.js?v=1797916969';s.defer=true;document.body.appendChild(s)})</script>
+    <script src="/assets/js/enhancements.min.js?v=1793918195" defer></script>
+    <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/assets/js/social-share.min.js?v=1793918195';s.defer=true;document.body.appendChild(s)},500)})</script>
+    <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">window.PGC_TRACKING = {visitor: false, conversion: true};</script>
+            
+    
+        <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+    document.addEventListener('DOMContentLoaded', function () {
+        var q = new URLSearchParams(location.search);
+        if (q.get('paid') !== '1') return;
+        var n = parseInt(q.get('credits') || '0', 10);
+        // Localized banner copy (numbers are swapped in client-side via the
+        // __N__/__B__/__G__ placeholders so word order can differ per language).
+        var T = {"received":"Payment received — __P__","added":"__N__ credits added to your account.","addedOne":"__N__ credit added to your account.","in":"your credits are in your account.","balance":"Your balance: __B__","totals":" — that\u0027s __G__ full grades.","totalsOne":" — that\u0027s __G__ full grade.","unknown":"Your new balance is shown in the credits chip at the top.","cta":"Grade a card now →","dismiss":"Dismiss"};
+        function pgcFill(s, k, v) {
+            return String(s).replace(k, String(v));
+        }
+        // Persistent banner (not a 9s toast): the buyer must be able to see
+        // what they got and where to go next. u4732 missed the toast-only
+        // confirmation and hunted through 4 dashboard pages for his credits.
+        var bal = window.CREDIT_BALANCE != null ? Number(window.CREDIT_BALANCE) : null;
+        var onGrade = !!document.getElementById('grading-form');
+        var d = document.createElement('div');
+        d.className = 'pgc-paid-banner';
+        d.setAttribute('role', 'status');
+        d.style.cssText = 'position:relative;z-index:50;background:#ecfdf5;border:2px solid #10b981;color:#065f46;padding:14px 44px 14px 18px;border-radius:12px;margin:14px auto;max-width:720px;width:calc(100% - 28px);box-sizing:border-box;font-size:14px;line-height:1.45;';
+        var h = document.createElement('div');
+        h.style.cssText = 'font-weight:800;font-size:15px;';
+        // ?credits= is a URL parameter — never let it contradict the live
+        // balance ("130 credits added" over "your balance: 1" is exactly the
+        // kind of thing that makes a buyer think the payment failed). Only
+        // quote the added amount when the balance actually backs it up.
+        var balKnown = bal != null && !isNaN(bal);
+        var consistent = balKnown && n > 0 && bal + 0.001 >= n;
+        var addedMsg = consistent
+            ? pgcFill(n === 1 ? T.addedOne : T.added, '__N__', n)
+            : T.in;
+        h.textContent = pgcFill(T.received, '__P__', addedMsg);
+        var s = document.createElement('div');
+        s.style.cssText = 'margin-top:2px;font-weight:600;';
+        if (balKnown) {
+            var shown = Math.round(bal * 100) / 100;
+            var grades = Math.floor(bal);
+            s.textContent = pgcFill(T.balance, '__B__', shown)
+                + pgcFill(grades === 1 ? T.totalsOne : T.totals, '__G__', grades);
+        } else {
+            s.textContent = T.unknown;
+        }
+        var a = document.createElement('a');
+        a.href = onGrade ? '#grading-form' : '/services/card-grading#grading-form';
+        a.textContent = T.cta;
+        a.style.cssText = 'display:inline-block;margin-top:10px;background:#059669;color:#fff;font-weight:800;padding:9px 16px;border-radius:9px;text-decoration:none;';
+        // On the grading page the anchor alone lands on a heading; point the
+        // buyer at the actual upload zone (and flag it) so a paid return has a
+        // visible next step instead of a dead scroll.
+        if (onGrade) {
+            // On the grading page, grade-v3.js injects #pgc-paid-ready directly above the upload form.
+            // On mobile viewports, keep this top banner compact and let the in-form card hold the primary CTA
+            // so the screen isn't overwhelmed with duplicate buttons.
+            if (window.innerWidth < 768) {
+                d.style.padding = '10px 36px 10px 14px';
+                d.style.margin = '8px auto 4px';
+                a.style.display = 'none';
+            }
+            a.addEventListener('click', function (ev) {
+                var zone = document.getElementById('upload-zone-front');
+                if (!zone) return;
+                ev.preventDefault();
+                zone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                var prev = zone.style.boxShadow;
+                zone.style.boxShadow = '0 0 0 3px #10b981';
+                setTimeout(function () { zone.style.boxShadow = prev; }, 2400);
+            });
+        }
+        var x = document.createElement('button');
+        x.type = 'button'; x.setAttribute('aria-label', T.dismiss); x.textContent = '\u00d7';
+        x.style.cssText = 'position:absolute;top:8px;right:10px;background:none;border:0;color:#065f46;font-size:22px;line-height:1;cursor:pointer;';
+        x.onclick = function () { d.remove(); };
+        d.appendChild(h); d.appendChild(s); d.appendChild(a); d.appendChild(x);
+        var host = document.querySelector('main') || document.body;
+        host.insertBefore(d, host.firstChild);
+        try {
+            if (!navigator.webdriver && window.PGC_TRACKING && window.PGC_TRACKING.conversion !== false) {
+                var b = new URLSearchParams();
+                b.append('event_type', 'paid_return_landed');
+                b.append('event_category', 'purchase');
+                b.append('page_url', location.pathname);
+                b.append('metadata', JSON.stringify({ credits: n, balance: bal, page: location.pathname }));
+                fetch('/api/log-event.php', { method: 'POST', body: b, keepalive: true, credentials: 'same-origin' }).catch(function () {});
+            }
+        } catch (_) {}
+        q.delete('paid'); q.delete('credits');
+        var qs = q.toString();
+        try { history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); } catch (_) {}
+    });
+    </script>
+
+        <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+    (function () {
+        if (!/^\/([a-z]{2}\/)?blog\/./.test(location.pathname)) return;
+        function trackingOn() {
+            return !navigator.webdriver && !(window.PGC_TRACKING && window.PGC_TRACKING.conversion === false);
+        }
+        function post(params) {
+            try {
+                if (!(navigator.sendBeacon && navigator.sendBeacon('/api/log-event.php', params))) {
+                    fetch('/api/log-event.php', { method: 'POST', body: params, keepalive: true, credentials: 'same-origin' }).catch(function () {});
+                }
+            } catch (_) {}
+        }
+        function beacon(surface, href) {
+            try {
+                if (!trackingOn()) return;
+                var b = new URLSearchParams();
+                b.append('event_type', 'blog_cta_click');
+                b.append('event_category', 'cta');
+                b.append('event_source', 'blog_' + surface);
+                b.append('page_url', location.pathname);
+                b.append('metadata', JSON.stringify({ surface: surface, href: href }));
+                post(b);
+            } catch (_) {}
+        }
+        var seenImpression = {};
+        function impression(surface, href) {
+            try {
+                if (!trackingOn() || !surface || seenImpression[surface]) return;
+                seenImpression[surface] = 1;
+                var b = new URLSearchParams();
+                b.append('event_type', 'blog_cta_impression');
+                b.append('event_category', 'cta');
+                b.append('event_source', 'blog_' + surface);
+                b.append('page_url', location.pathname);
+                b.append('metadata', JSON.stringify({ surface: surface, href: href || '' }));
+                post(b);
+            } catch (_) {}
+        }
+        document.addEventListener('click', function (e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+            if (!a) return;
+            var u; try { u = new URL(a.href, location.href); } catch (_) { return; }
+            if (u.origin !== location.origin || !/^\/(auth\/register|services\/card-grading|pricing)(\/|$)/.test(u.pathname)) return;
+            var s = a.closest('[data-blog-cta]');
+            beacon(s ? s.getAttribute('data-blog-cta') : 'link', u.pathname + u.search);
+        }, true);
+
+        function ctaCard(surface, guest, href) {
+            var d = document.createElement('div');
+            d.className = 'blog-inline-cta blog-auto-cta';
+            d.setAttribute('data-blog-cta', surface);
+            d.setAttribute('data-blog-cta-href', href);
+            d.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(135deg,#1a468e 0%,#2c5282 100%);border-radius:14px;padding:18px 22px;margin:28px 0;color:#fff;box-shadow:0 8px 20px rgba(26,70,142,.2);font-family:Inter,system-ui,sans-serif;line-height:1.5;text-align:left;';
+            var t = document.createElement('div');
+            t.style.cssText = 'flex:1 1 240px;min-width:200px;';
+            var st = document.createElement('strong');
+            st.style.cssText = 'display:block;font-size:1.05rem;font-weight:800;color:#fff;margin:0;';
+            st.textContent = guest ? 'What would your card grade? Find out free.' : 'Check your own card before you submit';
+            var sp = document.createElement('span');
+            sp.style.cssText = 'display:block;font-size:.88rem;color:rgba(255,255,255,.88);';
+            sp.textContent = guest
+                // No credit count: blog HTML is edge-cached and isn't in CfPurge's list, so a
+                // welcome_credits change (it went 1 -> 2 on 10-22) would show a stale number.
+                ? 'Instant AI pre-grade: centering, corners, edges, surface + market value. Your first grade is free, no credit card.'
+                : 'Instant AI pre-grade: centering, corners, edges, surface + market value.';
+            t.appendChild(st); t.appendChild(sp);
+            var a = document.createElement('a');
+            a.href = href;
+            a.textContent = guest ? 'Grade My Card Free \u2192' : 'Grade a Card \u2192';
+            a.style.cssText = 'flex-shrink:0;background:#fff;color:#0f172a;font-weight:800;font-size:.95rem;padding:11px 20px;border-radius:10px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.15);';
+            d.appendChild(t); d.appendChild(a);
+            return d;
+        }
+
+        function inject() {
+            if (document.querySelector('[data-blog-cta]')) return;
+            var box = document.querySelector('.blog-body') || document.querySelector('article.blog-article') || document.querySelector('article');
+            if (!box) return;
+            var hs = Array.prototype.filter.call(box.querySelectorAll('h2'), function (h) {
+                return !h.closest('form, aside, nav, header, footer, details, [class*="calc"], [class*="faq"], [id*="faq"]');
+            });
+            if (!hs.length) return;
+            var guest = window.IS_LOGGED_IN !== true;
+            var href = guest ? '/auth/register?src=blog-auto' : '/services/card-grading?src=blog-auto';
+            // Card after the first section (unchanged position).
+            var at = hs[1] || null;
+            var top = ctaCard('auto', guest, href);
+            if (at) at.parentNode.insertBefore(top, at); else hs[0].parentNode.insertBefore(top, hs[0].nextSibling);
+            // Second card at the halfway h2 on longer posts: the inline→bottom
+            // gap was the dead zone (end-of-article CTAs get ~2.5% of clicks).
+            if (hs.length >= 4) {
+                var mi = Math.min(hs.length - 1, Math.floor(hs.length / 2));
+                if (hs[mi] && hs[mi] !== at && hs[mi] !== hs[0]) {
+                    hs[mi].parentNode.insertBefore(ctaCard('auto-mid', guest, href), hs[mi]);
+                }
+            }
+            // Legacy pages carry no floating pill (the renderer's is mobile-only
+            // and template-only). Guest mobile is the majority of blog traffic.
+            if (guest && window.innerWidth <= 768) {
+                var pill = document.createElement('div');
+                pill.id = 'blog-floating-pill-auto';
+                pill.style.cssText = 'position:fixed;bottom:18px;left:50%;transform:translateX(-50%) translateY(100px);z-index:980;transition:transform .3s cubic-bezier(.16,1,.3,1),opacity .3s ease;opacity:0;pointer-events:none;';
+                var pa = document.createElement('a');
+                pa.href = href;
+                pa.setAttribute('data-blog-cta', 'auto-float');
+                pa.setAttribute('data-blog-cta-href', href);
+                pa.style.cssText = 'pointer-events:auto;display:inline-flex;align-items:center;gap:8px;background:#0f172a;color:#fff;padding:11px 20px;border-radius:999px;font-weight:800;font-size:13.5px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45);border:2px solid #38bdf8;white-space:nowrap;';
+                pa.textContent = '⚡ Grade My Card Free \u2192';
+                pill.appendChild(pa);
+                document.body.appendChild(pill);
+                var shown = false;
+                window.addEventListener('scroll', function () {
+                    var y = window.scrollY;
+                    if (!shown && y > 350) {
+                        shown = true;
+                        pill.style.opacity = '1';
+                        pill.style.transform = 'translateX(-50%) translateY(0)';
+                    } else if (shown && y <= 250) {
+                        shown = false;
+                        pill.style.opacity = '0';
+                        pill.style.transform = 'translateX(-50%) translateY(100px)';
+                    }
+                }, { passive: true });
+            }
+        }
+
+        function observeImpressions() {
+            if (!('IntersectionObserver' in window)) return;
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (!en.isIntersecting) return;
+                    var el = en.target;
+                    var s = el.getAttribute('data-blog-cta');
+                    var href = el.getAttribute('data-blog-cta-href') || (el.tagName === 'A' ? el.getAttribute('href') : '') || '';
+                    impression(s, href);
+                    io.unobserve(el);
+                });
+            }, { threshold: 0.5 });
+            Array.prototype.forEach.call(document.querySelectorAll('[data-blog-cta]'), function (el) { io.observe(el); });
+        }
+
+        function start() { inject(); observeImpressions(); }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+    })();
+    </script>
+
+    <script nonce="WgAlXNdv7wnYq1vslzsSZlkg">
+(function(){
+    try {
+        var done = document.cookie.indexOf('pgc_flow_done=1') !== -1;
+        var raw = localStorage.getItem('pgc_flow');
+        if (done) {
+            if (raw) localStorage.removeItem('pgc_flow');
+            document.cookie = 'pgc_flow_done=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+            return;
+        }
+        if (!raw || !navigator.sendBeacon) return;
+        // Same client gate as every other beacon (kill switch + automation +
+        // crawler UA). This inline script runs while parsing, before the
+        // deferred pgc-diag lands, so it cannot call window.pgcBeaconAllowed —
+        // PGC_TRACKING is already emitted above it on every layout.
+        var _ua = navigator.userAgent || '';
+        if (navigator.webdriver
+            || (window.PGC_TRACKING && window.PGC_TRACKING.conversion === false)
+            || (!/cubot/i.test(_ua) && /bot|crawl|spider|slurp|curl|wget|python|scrapy|headless|phantom|pingdom|uptime|facebookexternal|bytespider|gptbot|claudebot|petalbot|semrush|ahrefs|mj12|dotbot|rogerbot/i.test(_ua))) {
+            localStorage.removeItem('pgc_flow');
+            return;
+        }
+        var f = JSON.parse(raw), age = Date.now() - (f.t || 0);
+        if (age > 5 * 60 * 1000 && age < 24 * 3600 * 1000) {
+            var b = new URLSearchParams();
+            b.append('event_type', 'oauth_no_return');
+            b.append('event_category', 'signup');
+            b.append('event_source', 'flow_marker');
+            b.append('page_url', location.pathname);
+            b.append('metadata', JSON.stringify({
+                provider: f.p || '?',
+                elapsed_min: Math.round(age / 60000),
+                tapId: f.tapId || null,
+                // Browser class: in-app webviews cannot complete Apple's sheet,
+                // so abandonment there is expected, not a bug (2026-10-27 audit).
+                webview: /GSA\/|FBAN|FBAV|Instagram|TikTok|musical_ly|Snapchat|MicroMessenger|Line\//i.test(navigator.userAgent),
+                ua_class: /GSA\//i.test(navigator.userAgent) ? 'google-app'
+                    : (/FBAN|FBAV|Instagram/i.test(navigator.userAgent) ? 'meta-app'
+                    : (/iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'ios' : 'other'))
+            }));
+            navigator.sendBeacon('/api/log-event.php', b);
+        }
+        localStorage.removeItem('pgc_flow');
+    } catch (_) {}
+})();
+</script>
+
+        
+</body>
+</html>
