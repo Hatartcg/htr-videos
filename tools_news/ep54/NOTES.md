@@ -11,3 +11,4 @@ Built Thu 24 Dec 2026 by the news-script run (PENDING owner approval; news-guard
 - Music: music.py "sketchbook" marimba F major 100 bpm + brush + sub (new).
 - Viral: v1 edit 84 (0 red) → v2 92 → v3 98/100 (hook 35, pacing 23.5, audio 15, length 15, ending 10), 0 red. Prediction IG Fri 25 Dec 10:00 news, with 22–24 Dec news as --planned: 3%.
 - ASR (fetch/asr/ep54_final.mp3.v2.json): every word heard; diffs = digits (Whisper wrote «مليونين وأربعين ألف» as «2 .4 مليون ألف», 2015/100/PSA 10/18/54), «هذي/هذه», «فاناتيكس». Showroom line «العليا سكوير» heard right.
+- Final: videos/news_ep54_ig.mp4 = _tt (out_v3).
