@@ -708,3 +708,28 @@ Live (saved % before posting, last 30 days): 38 checked · 78.9% (30/38) · 28/2
 Slot evidence: before 12:00 25 reels · median 317 · 4 flew · best 1,424 (Espeon 17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,216 · 32 flew.
 Trial Reels 21 Dec at 48 h: 12:00 «Gengar VMAX ولا Rayquaza VMAX؟ صوّت» 1,360 · 19:30 «Jinx ولا Zed؟ عندك ثواني» 490 -> 1,319 (new winner on day 2) · 21:30 «$576 و Dumbo؟ آخر جولة» 1,413. The other 7 still show 0 views in Metricool (not estimated). 22 Dec: no batch. 23 Dec: the 20 Dec batch went out today, first reads next run.
 Meta ads: not reachable read-only — skipped. vidIQ: balance 1,939 but the outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-24 — reel-coach (v23 kept; no new rule; 1 HTR + 2 OH rows, 21 HTR + 3 OH updates)
+Metricool pull 24 Dec 19:35 UTC (IGRE02 is UTC, +3 h). 24 Dec reels are < 24 h — next run.
+New HTR IG row (prelim):
+- news ep52 23 Dec 10:04 «$1,375,000 على بوكس بوكيمون واحد مقفول من 1999!» -> 170 at ~37 h, 3-s 43.9% (lowest since Nov), reach 139, 0 sends, 1 save. NO reel-checks document before posting (11th «بدون فحص»). A shock $ on an iconic sealed box still died at 10:00.
+- 23 Dec 18:30 and 20:30: no Instagram reel at all (Metricool shows only the news + 10 Trial Reels; nothing scheduled for 24–26 Dec 18:30/20:30 either). The vs (94%) and stream-reply (75%) checks for 23 Dec never went out.
+Final 48-h reads: news ep51 Beerus «60,000» 574 (75% WRONG, false alarm); stream rate10 576 (75% WRONG, false alarm); guess jumps 1,371 (83% RIGHT).
+OH: 2 new rows (pixel guess Ace 23 Dec 12:10 = 26; ST-28 offer 18:08 = 36). 72 scored rows, 0 flyers — its 100% means nothing.
+
+Walk-forward HTR IG, n=106 (FLY_P 0.4): v23 = 91.5% (97/106) · 38/40 · FA 7. Errors: 5 of the 7 false alarms are 20:30 stream reels (myth, pit-wall, first card, diary, rate10); misses = 10:00 news 16 Dec and 21 Dec.
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v23 | 91.5% | 38/40 | 7 | — |
+| S stream reel with edit score (score_estimate) < 64 x0.5 | would drop pit-wall + rate10 | 38/40 | 5 | REJECTED before shipping — only 2 reels below 64 (fails the 3-reel test) and the cut sits right under last-pack (64); over all evening rows the score has no link to flying (the 9,831 vs scored 59) |
+| G hour_learn (hour penalty learned from rows) | 91.5% | 38/40 | 7 | no change |
+| T template_repeat_days 2 / 4 | 91.5% | 38/40 | 7 | no change |
+| L relabel every stream-* reel from challenge to opening (label rule: challenge = real play-along) | 89.6% | 36/40 | 7 | REJECTED — loses stream-call and hot take (old 5 openings were all Oct flops) |
+| L2 relabel only the non-game stream reels | 91.5% | 38/40 | 7 | no change |
+Observation (stream opener, now 6 weeks of data): question/game openers 1 flew of 5 (last-pack only), reaction/statement openers 4 of 5. Same as 23 Dec; still no rule that keeps last-pack.
+Observation (sealed news at 10:00): $1,375,000 box 170 — the sealed-news floor rests only on 13:00 posts (UPC 1,488, $1.17M box 1,430). 1 morning reel against it; watch ep53 (Pikachu Illustrator x3, 24 Dec 10:00, checked at 2%).
+Live (saved % before posting, last 30 days): 40 checked · 75.0% (30/40) · 28/29 flyers · FA 9 · 11 posted without a check. Gate 70%: 37 scored 70%+, 9 did not fly (4 of the 9 are 75% stream reels, 3 are 75% morning news scored on 16 Dec).
+Slot evidence: before 12:00 26 reels · median 296 · 4 flew · best 1,425 (17 Dec news). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,220 · 32 flew.
+Trial Reels 23 Dec (the 20 Dec batch, 10 of 10 posted per Metricool permalinks): only 2 return numbers — 17:00 «الجولة الأخيرة أصعب وحدة… توصل لها وأنت ٢ من ٢؟» 613 (3-s 60.0%, reach 468) and 21:30 «Blue-Eyes ولا Stardust Dragon؟ صوّت قبل تشوف الجواب» 544 (3-s 61.6%, reach 413); the other 8 show 0 views (not estimated). Same two hook types led on 21 Dec (cold open on the last round 1,413 / 1,319; two-option vote 1,360). Source guess_2026-11-29: all 5 hooks show 0 — no verdict possible.
+Meta ads: not reachable read-only — skipped. vidIQ: tools present but the outlier search asks for a yes per call — skipped in an unattended run.
