@@ -1,5 +1,3 @@
-c1224_pp2906.json https://tcgcsv.com/tcgplayer/3/2906/prices
-c1224_pp24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
-c1224_pp24519.json https://tcgcsv.com/tcgplayer/89/24519/prices
-c1224_pp24621.json https://tcgcsv.com/tcgplayer/2/24621/prices
-c1224_pp24528.json https://tcgcsv.com/tcgplayer/89/24528/prices
+blog_lorcana_inkdark.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/en_jbs83nhsz6.webp?fit=648%2C300&ssl=1
+blog_lorcana_inkdark_sq.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/sqjdbc9ngl_1x1-4.webp?fit=1080%2C1080&ssl=1
+blog_lorcana_inkdark_pack.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/zmadyrbjhp.webp?fit=1920%2C1080&ssl=1
