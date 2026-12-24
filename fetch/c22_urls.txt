@@ -1,4 +1,1 @@
-c22_img_lugia.jpg https://tcgplayer-cdn.tcgplayer.com/product/86905_in_1000x1000.jpg
-c22_img_umbreon.jpg https://tcgplayer-cdn.tcgplayer.com/product/90139_in_1000x1000.jpg
-c22_img_mickey.jpg https://tcgplayer-cdn.tcgplayer.com/product/454233_in_1000x1000.jpg
-c22_img_kaisa.jpg https://tcgplayer-cdn.tcgplayer.com/product/653094_in_1000x1000.jpg
+c22_cm1224_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/3PsqbcBF7BI3U2XNdCR6/YcstZkODmrjeYYK4GGdT/content.mp3?Expires=1798174800&KeyName=assets-cdn-key-1&Signature=CkaSRlF4yXpwc86gVpPpfnIKs7c=
