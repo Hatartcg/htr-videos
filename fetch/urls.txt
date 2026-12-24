@@ -1,2 +1,8 @@
-ep55_disc_pc.jpg https://storage.googleapis.com/images.pricecharting.com/edcdcb59cdff966e9cf041291b5154bf29d0feee5901325b078d872fe079985f/1600.jpg
-ep55_disc_bc.jpg https://bleedingcool.com/wp-content/uploads/2021/06/box-front-5-1200x628.jpg
+c1224_g3.json https://tcgcsv.com/tcgplayer/3/groups
+c1224_g71.json https://tcgcsv.com/tcgplayer/71/groups
+c1224_g2.json https://tcgcsv.com/tcgplayer/2/groups
+c1224_g89.json https://tcgcsv.com/tcgplayer/89/groups
+c1224_p1379.json https://tcgcsv.com/tcgplayer/3/1379/prices
+c1224_p158.json https://tcgcsv.com/tcgplayer/2/158/prices
+c1224_p24500.json https://tcgcsv.com/tcgplayer/71/24500/prices
+c1224_lu.txt https://tcgcsv.com/last-updated.txt
