@@ -1,0 +1,373 @@
+{
+ "total": 39.94,
+ "date_label": "25 ديسمبر 2026",
+ "imgdir": "img",
+ "cta_end": "اكتب جوابك في التعليقات",
+ "hard_cuts": true,
+ "smooth_zoom": 0.05,
+ "segs": [
+  {
+   "s": 0,
+   "e": 0.75,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "رسمة معجب!",
+   "img": "card.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 0.75,
+   "e": 1.9,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "رسمة معجب!",
+   "img": "art.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 1.9,
+   "e": 2.6,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "لبيكاتشو",
+   "img": "slab.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 2.6,
+   "e": 3.35,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "لبيكاتشو",
+   "img": "art.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 3.35,
+   "e": 4.6,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "بيكاتشو Pikamania",
+   "img": "board.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 4.6,
+   "e": 5.3,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "PSA 10",
+   "img": "card.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 5.3,
+   "e": 5.94,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "$2,040,000",
+   "sub": "PSA 10",
+   "img": "slab.png",
+   "hook": true,
+   "tsize": 130
+  },
+  {
+   "s": 5.94,
+   "e": 9.25,
+   "accent": "#ef4444",
+   "title": "أخبار وأسعار",
+   "sub": "",
+   "img": "title"
+  },
+  {
+   "s": 9.25,
+   "e": 10.6,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "Pikachu Pikamania",
+   "sub": "بيكاتشو بيكامينيا",
+   "img": "card.png"
+  },
+  {
+   "s": 10.6,
+   "e": 11.8,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "Pikachu Pikamania",
+   "sub": "بيكاتشو بيكامينيا",
+   "img": "art.png"
+  },
+  {
+   "s": 11.8,
+   "e": 12.5,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "مسابقة رسم",
+   "sub": "Pokémon Art Academy",
+   "img": "fanart.png"
+  },
+  {
+   "s": 12.5,
+   "e": 13.3,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "مسابقة رسم",
+   "sub": "Pokémon Art Academy",
+   "img": "card.png"
+  },
+  {
+   "s": 13.3,
+   "e": 14.95,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "سنة 2015",
+   "sub": "مسابقة رسم من بوكيمون",
+   "img": "art.png"
+  },
+  {
+   "s": 14.95,
+   "e": 16.5,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "الرسمات الفايزة",
+   "sub": "صارت كروت حقيقية",
+   "img": "card.png"
+  },
+  {
+   "s": 16.5,
+   "e": 17.6,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "كروت حقيقية",
+   "sub": "XY Promo",
+   "img": "slab.png"
+  },
+  {
+   "s": 17.6,
+   "e": 18.3,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "100 نسخة",
+   "sub": "لكل فايز",
+   "img": "hundred.png"
+  },
+  {
+   "s": 18.3,
+   "e": 19.0,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "100 نسخة",
+   "sub": "لكل فايز",
+   "img": "card.png"
+  },
+  {
+   "s": 19.0,
+   "e": 20.3,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "100 نسخة",
+   "sub": "لكل فايز",
+   "img": "card.png"
+  },
+  {
+   "s": 20.3,
+   "e": 21.3,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "ما نزلت في الباكات",
+   "sub": "أبداً",
+   "img": "hundred.png"
+  },
+  {
+   "s": 21.3,
+   "e": 22.4,
+   "accent": "#ef4444",
+   "chip": "Pokémon · Art Academy",
+   "title": "ما نزلت في الباكات",
+   "sub": "أبداً",
+   "img": "card.png"
+  },
+  {
+   "s": 22.4,
+   "e": 23.6,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "PSA 10",
+   "sub": "تقييم كامل",
+   "img": "slab.png"
+  },
+  {
+   "s": 23.6,
+   "e": 24.75,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "PSA 10",
+   "sub": "تقييم كامل",
+   "img": "card.png"
+  },
+  {
+   "s": 24.75,
+   "e": 25.5,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "Fanatics Collect",
+   "sub": "مزاد",
+   "img": "board.png"
+  },
+  {
+   "s": 25.5,
+   "e": 26.2,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "Fanatics Collect",
+   "sub": "مزاد",
+   "img": "slab.png"
+  },
+  {
+   "s": 26.2,
+   "e": 27.6,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "18 ديسمبر",
+   "sub": "$2,040,000",
+   "img": "slab.png"
+  },
+  {
+   "s": 27.6,
+   "e": 28.6,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "54 مزايدة",
+   "sub": "$2,040,000",
+   "img": "bids.png"
+  },
+  {
+   "s": 28.6,
+   "e": 29.6,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "54 مزايدة",
+   "sub": "$2,040,000",
+   "img": "card.png"
+  },
+  {
+   "s": 29.6,
+   "e": 30.9,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "أغلى قطعة",
+   "sub": "في المزاد كله!",
+   "img": "top.png"
+  },
+  {
+   "s": 30.9,
+   "e": 31.6,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "$2,040,000",
+   "sub": "الأغلى في المزاد",
+   "img": "board.png"
+  },
+  {
+   "s": 31.6,
+   "e": 32.4,
+   "accent": "#ef4444",
+   "chip": "Fanatics Collect · 18 ديسمبر",
+   "title": "$2,040,000",
+   "sub": "الأغلى في المزاد",
+   "img": "slab.png"
+  },
+  {
+   "s": 32.4,
+   "e": 34.0,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "لو تقدر ترسم كرت…",
+   "sub": "أي بوكيمون بترسم؟",
+   "img": "art.png"
+  },
+  {
+   "s": 34.0,
+   "e": 35.3,
+   "accent": "#ef4444",
+   "title": "أي بوكيمون بترسم؟",
+   "sub": "اكتب اسمه",
+   "img": "cta"
+  },
+  {
+   "s": 35.3,
+   "e": 35.8,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "أي بوكيمون بترسم؟",
+   "sub": "اكتب اسمه في التعليقات",
+   "img": "card.png"
+  },
+  {
+   "s": 35.8,
+   "e": 36.3,
+   "accent": "#ef4444",
+   "chip": "سؤال اليوم",
+   "title": "أي بوكيمون بترسم؟",
+   "sub": "اكتب اسمه في التعليقات",
+   "img": "art.png"
+  },
+  {
+   "s": 36.3,
+   "e": 37.1,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show.jpg"
+  },
+  {
+   "s": 37.1,
+   "e": 38.0,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  },
+  {
+   "s": 38.0,
+   "e": 38.9,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  },
+  {
+   "s": 38.9,
+   "e": 39.35,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show.jpg"
+  },
+  {
+   "s": 39.35,
+   "e": 39.94,
+   "accent": "#22c55e",
+   "chip": "معرض HTR · جدة",
+   "title": "زورونا",
+   "sub": "أبحر الجنوبية · العليا سكوير",
+   "img": "show2.jpg"
+  }
+ ]
+}
