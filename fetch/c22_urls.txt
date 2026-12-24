@@ -1,1 +1,15 @@
-c22_show_take.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/sR05RKqIFpZwJy0V45dr/FeyGds9yHjnBO4ZjmVI0/content.mp3?Expires=1797379200&KeyName=assets-cdn-key-1&Signature=z1yf3q19CmdABGRaJgUtdBe_I0U=
+c22_p_3_1387.json https://tcgcsv.com/tcgplayer/3/1387/products
+c22_p_3_1419.json https://tcgcsv.com/tcgplayer/3/1419/products
+c22_p_3_1397.json https://tcgcsv.com/tcgplayer/3/1397/products
+c22_p_3_1379.json https://tcgcsv.com/tcgplayer/3/1379/products
+c22_p_3_1377.json https://tcgcsv.com/tcgplayer/3/1377/products
+c22_p_3_1429.json https://tcgcsv.com/tcgplayer/3/1429/products
+c22_p_3_2377.json https://tcgcsv.com/tcgplayer/3/2377/products
+c22_p_3_2374.json https://tcgcsv.com/tcgplayer/3/2374/products
+c22_p_3_1444.json https://tcgcsv.com/tcgplayer/3/1444/products
+c22_p_89_24519.json https://tcgcsv.com/tcgplayer/89/24519/products
+c22_p_89_24344.json https://tcgcsv.com/tcgplayer/89/24344/products
+c22_p_71_17690.json https://tcgcsv.com/tcgplayer/71/17690/products
+c22_p_2_1279.json https://tcgcsv.com/tcgplayer/2/1279/products
+c22_p_68_24241.json https://tcgcsv.com/tcgplayer/68/24241/products
+c22_p_68_17675.json https://tcgcsv.com/tcgplayer/68/17675/products
