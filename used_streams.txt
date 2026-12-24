@@ -70,3 +70,4 @@
 2026-03-11 22-30-42.mp4 (Drive 1LNf86peyepGQ-AcQ2uMxYiGOYIPepwds, fetch/sw/cm1223c) | downloaded + ASR but NOT used (he sings a commercial song 97-136, price talk 120) | - | 2026-12-23
 2026-05-19 21-20-46.mp4 (Drive 1JZIePkiBs9nH9-yKMA6JpbWbWOEILsvo, fetch/sw/cm1223d) | downloaded + ASR but NOT used yet: background music plays under his voice the whole stream (audio unusable); Lucario pull visible at table 69.5-72.5 for a muted reel | - | 2026-12-23
 2026-03-18 03-48-30.mp4 (Drive 1Kq6RxOt57i7oKCl1-u4MaV9vu7s_3jnL, fetch/sw/cm1223e) | downloaded + ASR but NOT used (viewer names throughout) | - | 2026-12-23
+2026-05-19 21-20-46.mp4 (Drive 1JZIePkiBs9nH9-yKMA6JpbWbWOEILsvo, fetch/sw/cm1223d) | face 33.0-38.8 and 64.7-76.7 (= cm1223d_00 33-38.8, cm1223d_01 4-16; face cam window, muted) | reels/htr_news_pricechart_2026-12-27.mp4 | 2026-12-24
