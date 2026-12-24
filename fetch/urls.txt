@@ -1,3 +1,4 @@
-ep55_p1389.json https://tcgcsv.com/tcgplayer/3/1389/products
-ep55_p1434.json https://tcgcsv.com/tcgplayer/3/1434/products
-ep55_p1444.json https://tcgcsv.com/tcgplayer/3/1444/products
+ep55_rev.jpg https://tcgplayer-cdn.tcgplayer.com/product/634445_in_1000x1000.jpg
+ep55_bc.html https://bleedingcool.com/games/pokemon-tcg-neo-discovery-1st-ed-booster-box-auction-at-heritage/
+ep55_disc_pack.jpg https://tcgplayer-cdn.tcgplayer.com/product/138144_in_1000x1000.jpg
+ep55_pc.html https://www.pricecharting.com/game/pokemon-neo-discovery/booster-box-1st-edition
