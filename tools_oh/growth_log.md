@@ -79,3 +79,9 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 22 Dec: IB-07 cine product 39 views (first hours). Product reels this week 39–167 views; blur reveals 116–221 → blur stays the strongest format. Shares only on ST-25 (3); saves ~0.
 - 23 Dec run (Wed → fills Thu 24; 23 Dec already covered): 10:00 carousel «ون بيس ولا يوغي أوو ولا ناروتو؟»; stories 11/15/21 (ST-24 teaser, YGO MM vs Naruto, ST-30 -36% spotlight); 12:00 YGO MM blur (first non-One-Piece reel since 21 Dec); 18:00 ST-24 Bonney manga (-5%, new voice ~200 credits; ~280k left).
 - Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 111–115, not 1,000.
+
+2026-12-24 | 111 (Metricool 22 Dec; 23 Dec not synced) | 7 days: 110 (16 Dec) → 111 (22 Dec) = +1 net (+1 on 20 Dec, +1 on 21 Dec, -1 on 19 Dec; 22 Dec +0/-0) | ~111/day (889 to go in 8 days) | best 17–23 Dec: Naruto Mythos 2nd blur reveal 21 Dec 12:00 — 221 views, reach 196, skip 50%; ST-34 Katakuri blur 22 Dec 188 views, skip 45% (lowest)
+- 23 Dec (first hours): ST-35 Sabo blur 26 views, ST-28 Yamato sys product 36 views. Shares 0 all week except ST-25 (3); saves 1 (ST-30 manga).
+- 24 Dec run (Thu → fills Fri 25, Sat 26, Sun 27; 24 Dec already covered and 22–23 Dec all PUBLISHED): stories 11/15/21 ×3 days; 12:00 ST-25 Buggy blur v2 / leaders pick3 (Teach-Kuzan-Sabo) / ST-30 Luffy & Ace blur v2 (-36%); 18:00 Sat ST-33 Kuzan holo (-15%) + Sun SD-01 Set Sail cinematic (-5%) — new voices (~377 credits; ~279k left). Fri 25 18:00 left EMPTY: no in-stock TCG product is past the 14-day rule (YGO MM free 28 Dec, Naruto 2nd 29 Dec, ST-33 26 Dec, SD-01 27 Dec) and sitemap-2 has no new products.
+- Stock 24 Dec: 11 TCG pages InStock, offers unchanged (ST-30 -36%, ST-33/34/35/36 -15%, YGO MM -11%, Naruto 2nd / IB-07 / SD-01 / ST-25 / ST-27 -5%).
+- Pace honesty: +1 net in 7 days; at this trend 31 Dec ≈ 111–115, not 1,000.
