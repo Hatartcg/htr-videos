@@ -1,0 +1,395 @@
+{
+ "file": "videos/challenges/top10_2026-12-26.mp4",
+ "brand": "HTR",
+ "platform": "instagram",
+ "duration": 45.3,
+ "prediction": {
+  "fly_probability": 0.93,
+  "verdict": "بيفلير",
+  "format": "challenge",
+  "series": "top10",
+  "history_n": 104,
+  "why": [
+   "نوع الفكرة «تحدي/لعبة يشارك فيها المشاهد»: طار 31 من 40 (بدون الحلقات المكررة ورا بعض) في هالحساب",
+   "سلسلة «top10» نفسها: طارت 5 من 5 لما نزلت بعد راحة كافية"
+  ],
+  "to_make_it_fly": [
+   "تحدي: لا تعطي الجواب في الفيديو — يا تحطه في التعليقات (تعليق مثبّت/رد)، يا تنهي بدون جواب وتطلب «اكتب جوابك وأرسله لخويك»"
+  ],
+  "note": "تقدير من تاريخ هالحساب على هالمنصة نفسها، مو ضمان"
+ },
+ "score_estimate": 73,
+ "breakdown": {
+  "hook/35": 30,
+  "pacing/25": 3,
+  "audio/15": 15,
+  "length/15": 15,
+  "ending/10": 10
+ },
+ "cuts": [
+  2.9,
+  6.1,
+  8.9,
+  11.5,
+  14.1,
+  17.0,
+  19.7,
+  22.4,
+  25.2,
+  27.4,
+  30.4,
+  37.0,
+  43.3
+ ],
+ "cuts_per_sec": 0.29,
+ "first_word_at": 0.1,
+ "loudness_db": -17.4,
+ "timeline": [
+  {
+   "sec": 0,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 1,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 2,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 3,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 4,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 5,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 6,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 7,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 8,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 9,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 10,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 11,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 12,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 13,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 14,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 15,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 16,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 17,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 18,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 19,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 20,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 21,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 22,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 23,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 24,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 25,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 26,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 27,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 28,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 29,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 30,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 31,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 32,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 33,
+   "level": "green",
+   "issues": [],
+   "cut": false
+  },
+  {
+   "sec": 34,
+   "level": "yellow",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 35,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 36,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (7 ث)",
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 37,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 38,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 39,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 40,
+   "level": "yellow",
+   "issues": [
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 41,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (5 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 42,
+   "level": "red",
+   "issues": [
+    "لقطة طويلة بدون قطع (6 ث)",
+    "حركة قليلة"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 43,
+   "level": "green",
+   "issues": [],
+   "cut": true
+  },
+  {
+   "sec": 44,
+   "level": "yellow",
+   "issues": [
+    "ما فيه كلام"
+   ],
+   "cut": false
+  },
+  {
+   "sec": 45,
+   "level": "yellow",
+   "issues": [
+    "صمت"
+   ],
+   "cut": false
+  }
+ ],
+ "fix_first": [
+  "ث 35: لقطة طويلة بدون قطع (6 ث)، ما فيه كلام",
+  "ث 36: لقطة طويلة بدون قطع (7 ث)، ما فيه كلام",
+  "ث 41: لقطة طويلة بدون قطع (5 ث)، حركة قليلة",
+  "ث 42: لقطة طويلة بدون قطع (6 ث)، حركة قليلة"
+ ],
+ "hook_features": {
+  "mot_0_1": 0.001,
+  "mot_1_3": 0.75,
+  "mot_rest": 2.484,
+  "cuts_0_3": 1.0,
+  "first_cut": 2.9,
+  "cps": 0.287,
+  "audio_onset": 0.0,
+  "loud_0_1": 8.149,
+  "loud_rel": -17.412,
+  "bright0": 0.26,
+  "contrast0": 0.226,
+  "sat0": 0.743,
+  "edges0": 0.03,
+  "color0": 0.236,
+  "face0": 0.0,
+  "face_0_3": 0.0,
+  "dur": 45.3,
+  "text0": 0.122,
+  "change_0_1": 0.0
+ },
+ "note": "score_estimate = جودة المونتاج (للمقارنة بين النسخ). القرار من prediction.verdict. كله تقدير، مو ضمان."
+}

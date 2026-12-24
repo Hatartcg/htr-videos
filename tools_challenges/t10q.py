@@ -9,7 +9,12 @@ SPEC = json.load(open(sys.argv[1])); TM = SPEC['timing']; CARDS = SPEC['cards'] 
 N = len(CARDS); T_INTRO = TM['intro']; DUR = TM['dur'] + [TM['mystery']]; T_CTA = TM['cta']; T_END = TM.get('end', 2.8)
 ST = [T_INTRO + sum(DUR[:i]) for i in range(N)]; T_OUTRO = T_INTRO + sum(DUR); TOTAL = T_OUTRO + T_CTA + T_END
 CD0 = ST[N - 1] + TM['mystery'] - 3.0          # countdown starts 3 s before #1 beat ends
-bg = make_bg(cy=900)
+TH = SPEC.get('theme')
+if TH:   # optional look (24 Dec 2026): swap the palette so each top10 has its own colours
+    PURPLE = tuple(TH['main']); TEAL = tuple(TH['accent']); LILAC = tuple(TH['soft']); DIM = tuple(TH['dim']); RED = tuple(TH.get('hot', RED))
+    bg = make_bg(cy=900, base=tuple(TH['base']), glowc=PURPLE)
+else:
+    bg = make_bg(cy=900)
 CW = 560
 SPR = []
 for c in CARDS[:-1]:
@@ -22,7 +27,13 @@ def back_img(w, q=True):
         f = FB(int(w * .62)); bb = bd.textbbox((0, 0), '?', font=f)
         bd.text(((w - (bb[2] - bb[0])) / 2 - bb[0], (h - (bb[3] - bb[1])) / 2 - bb[1]), '?', font=f, fill=WHITE, stroke_width=max(2, w // 60), stroke_fill=(24, 18, 50))
     return BK
-BACK = card_spr(back_img(CW), RED, .8); BACK_S = card_spr(back_img(150))
+BACK = card_spr(back_img(CW), RED, .8)
+HK = SPEC.get('hook')   # optional hook card on frame 1: a real card + its price + a label (e.g. «#2 بس!»)
+if HK:
+    HK_C = card_spr(card_img(HK['img'], 500), PURPLE, .7)
+    HK_P = txt(HK['price'], FB(150), WHITE, stroke=8, glow=PURPLE, gr=26)
+    HK_L = pill(HK['label'], FL(64), RED, padx=40)
+    HK_N = fit_txt(HK['name'], FB, 46, 900, fill=WHITE); BACK_S = card_spr(back_img(150))
 BACK_I = card_spr(back_img(500), PURPLE, .8)
 S = end_assets(SPEC.get('tease', 'تابعنا عشان التحدي الجاي!'))
 S.update(t1=txt('أغلى ١٠ كروت في', FL(96), WHITE), t2=fit_txt(SPEC['set_title'], FB, 88, 960, fill=PURPLE, glow=PURPLE), game=pill(SPEC['game'], FB(40), (24, 18, 50), fg=(160, 240, 230), border=TEAL),
@@ -54,10 +65,18 @@ def render(t):
         out = eo((t - T_INTRO + .3) / .3)
         if t < TM.get('ib', 99):
             f = bg(0.0, 0, 16)
-            blit(f, S['t1'], W / 2, 300 - 300 * out, 1, 1 - out); blit(f, S['t2'], W / 2, 420 - 300 * out, 1, 1 - out)
-            blit(f, S['game'], W / 2, 530 - 300 * out, 1, 1 - out)
-            blit(f, BACK, W / 2, 1010 + 900 * out, 1, 1)
-            blit(f, S['who'], W / 2, 1560 + 500 * out, 1, 1 - out)
+            if HK:
+                blit(f, HK_P, W / 2, 250, 1, 1)
+                blit(f, HK_C, W / 2, 800, 1, 1, -3)
+                blit(f, HK_L, W / 2 + 290, 520, 1, 1, 6)
+                blit(f, HK_N, W / 2, 1230, 1, 1)
+                blit(f, S['t1'], W / 2, 1400, .8, 1); blit(f, S['t2'], W / 2, 1500, .85, 1)
+                blit(f, S['who'], W / 2, 1650, .8, 1)
+            else:
+                blit(f, S['t1'], W / 2, 300 - 300 * out, 1, 1 - out); blit(f, S['t2'], W / 2, 420 - 300 * out, 1, 1 - out)
+                blit(f, S['game'], W / 2, 530 - 300 * out, 1, 1 - out)
+                blit(f, BACK, W / 2, 1010 + 900 * out, 1, 1)
+                blit(f, S['who'], W / 2, 1560 + 500 * out, 1, 1 - out)
         else:   # hard cut: close-up on the mystery card (after the calm 1-3 s)
             k = t - TM['ib']; f = bg(t, .25, 20)
             blit(f, S['qp'], W / 2, 330 - 400 * out, 1 + .04 * math.sin(t * 6), 1 - out)

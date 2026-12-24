@@ -24,7 +24,7 @@ txt = [' '.join(w['w'].strip() for w in W_ if a - .05 <= (w['s'] + w['e']) / 2 <
 for i, t in enumerate(txt): print(i, round(cuts[i], 2), round(L[i], 2), t)
 fr = lambda x: round(x * 30) / 30
 sp = json.load(open(spec)); n = len(L)
-sp['timing'] = dict(intro=fr(max(3.0, L[0] + .35)), dur=[fr(max(2.5, l + .55)) for l in L[1:-2]], mystery=fr(L[-2] + .3 + 3.0), cta=fr(L[-1] + .9), end=2.8, ib=float(os.environ.get('IB', '2.85')))
+sp['timing'] = dict(intro=fr(max(3.0, L[0] + .35)), dur=[fr(max(2.2, l + float(os.environ.get('PAD','.55')))) for l in L[1:-2]], mystery=fr(L[-2] + .3 + 3.0), cta=fr(L[-1] + float(os.environ.get('CTAPAD','.9'))), end=float(os.environ.get('END','2.8')), ib=float(os.environ.get('IB', '2.85')))
 json.dump(sp, open(spec, 'w'), ensure_ascii=False, indent=1)
 tot = float(subprocess.run(['python3', 't10q.py', spec, 'cues'], capture_output=True, text=True, check=True).stdout.strip().split()[-1])
 cu = json.load(open('cues.json')); offs = cu['offs']; offs[0] = 0.05

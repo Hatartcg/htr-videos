@@ -1,0 +1,60 @@
+{
+ "title1": "مجموعها",
+ "title2": "فوق 7,000 دولار!",
+ "subtitle": "كم سعر كل كرت؟",
+ "source": "سعر السوق في TCGplayer · 23 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "no_reveal": true,
+ "static_intro": true,
+ "share": "أرسله لخويك اللي يقول إنه خبير أسعار!",
+ "rounds": [
+  {
+   "img": "/home/claude/htr-videos/fetch/im_253266.jpg",
+   "name": "GENGAR VMAX",
+   "set": "POKÉMON · Fusion Strike · Alt Art 271/264",
+   "options": [
+    "$2,600",
+    "$340",
+    "$981"
+   ],
+   "answer": 2
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/im_714655.jpg",
+   "name": "DARK MAGICIAN",
+   "set": "YU-GI-OH! · The Pharaoh's Servant · 1st Ed.",
+   "options": [
+    "$915",
+    "$2,900",
+    "$260"
+   ],
+   "answer": 0
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/im_664913.jpg",
+   "name": "AHRI, INQUISITIVE",
+   "set": "RIFTBOUND · Spiritforged · 227*/221",
+   "options": [
+    "$1,800",
+    "$5,500",
+    "$14,000"
+   ],
+   "answer": 1
+  }
+ ],
+ "timing": {
+  "intro": 4.966666666666667,
+  "think": [
+   6.866666666666666,
+   4.466666666666667,
+   4.466666666666667
+  ],
+  "rlen": [
+   10.766666666666667,
+   8.366666666666667,
+   8.366666666666667
+  ],
+  "outro": 8.9,
+  "end": 2.0
+ }
+}

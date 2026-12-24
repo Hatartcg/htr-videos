@@ -1,0 +1,125 @@
+{
+ "set_title": "HYPERIA CITY",
+ "set_short": "HYPERIA CITY",
+ "game": "DISNEY LORCANA",
+ "source": "سعر السوق في TCGplayer · 23 ديسمبر 2026",
+ "tease": "تابعنا عشان التحدي الجاي!",
+ "theme": {
+  "main": [
+   30,
+   205,
+   235
+  ],
+  "accent": [
+   255,
+   80,
+   150
+  ],
+  "soft": [
+   190,
+   245,
+   255
+  ],
+  "dim": [
+   110,
+   160,
+   175
+  ],
+  "base": [
+   3,
+   22,
+   30
+  ],
+  "hot": [
+   255,
+   70,
+   120
+  ]
+ },
+ "hook": {
+  "img": "/home/claude/htr-videos/fetch/c1224_722592.jpg",
+  "price": "$936",
+  "label": "#2 بس!",
+  "name": "CINDERELLA - UNINTENTIONAL ICON"
+ },
+ "cards": [
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722577.jpg",
+   "name": "MERLIN - PROFOUNDLY CURIOUS",
+   "rarity": "Enchanted 227/204",
+   "price": 92.83
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722575.jpg",
+   "name": "REMEMBER ME",
+   "rarity": "Enchanted 225/204",
+   "price": 98.37
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722588.jpg",
+   "name": "MARIE - CAUGHT IN THE ACT",
+   "rarity": "Enchanted 238/204",
+   "price": 133.58
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722576.jpg",
+   "name": "RAPUNZEL - OUTGOING ARTIST",
+   "rarity": "Enchanted 226/204",
+   "price": 144.79
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722573.jpg",
+   "name": "AURORA - DELIGHTFUL MUSICIAN",
+   "rarity": "Enchanted 223/204",
+   "price": 168.3
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722579.jpg",
+   "name": "MAX GOOF - KARAOKE STAR",
+   "rarity": "Enchanted 229/204",
+   "price": 187.21
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722580.jpg",
+   "name": "BELLE - EXCEPTIONAL WRITER",
+   "rarity": "Enchanted 230/204",
+   "price": 211.35
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722586.jpg",
+   "name": "ARIEL - COLLECTOR OF ODDITIES",
+   "rarity": "Enchanted 236/204",
+   "price": 302.78
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722592.jpg",
+   "name": "CINDERELLA - UNINTENTIONAL ICON",
+   "rarity": "Iconic 242/204",
+   "price": 935.84
+  },
+  {
+   "img": "/home/claude/htr-videos/fetch/c1224_722591.jpg",
+   "name": "MICKEY MOUSE - BEST IN TOWN",
+   "rarity": "Iconic 241/204",
+   "price": 1856.67
+  }
+ ],
+ "timing": {
+  "intro": 6.333333333333333,
+  "dur": [
+   2.566666666666667,
+   2.6333333333333333,
+   2.7,
+   2.7333333333333334,
+   2.7666666666666666,
+   2.8666666666666667,
+   2.566666666666667,
+   2.2666666666666666,
+   3.0
+  ],
+  "mystery": 6.5,
+  "cta": 6.366666666666666,
+  "end": 2.0,
+  "ib": 2.85
+ }
+}
