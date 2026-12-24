@@ -1,4 +1,10 @@
-ep54_cr.html https://pokemon.cardsrealm.com/en-us/articles/pikachu-pikamania-sells-for-over-2-million-at-auction
-ep54_si.html https://www.si.com/collectibles/art-academy-cards-dominate-another-5-million-week-in-pokemon-sales
-ep55_ha.html https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609
-ep54_pg.html https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026
+ep54_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/vLv2cXnOa77p1V0MEHN5/MyyvZMivphryPZFs8uxn/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20_2026-12-24T03%3A57%3A30.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25AA%25D8%25B5%25D8%25AF%25D9%2591%25D9%2582_2026-12-24T03%253A57%253A30.mp3&Expires=1798174800&KeyName=assets-cdn-key-1&Signature=qVYLB8q-CfVS87wekjCmg9PSuEo=
+ep55_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/2uz4oRUn6435BN8KHGDP/C5twBh9poiq98Tp4zIBn/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20_2026-12-24T03%3A57%3A35.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D9%2585%25D9%2584%25D9%258A%25D9%2588%25D9%2586_2026-12-24T03%253A57%253A35.mp3&Expires=1798174800&KeyName=assets-cdn-key-1&Signature=U7O1syCWx2OX3MmwNzONeh8r3VU=
+ep54_cr_og.jpg https://cdn.cardsrealm.com/images/uploads/1797776172-75ba4dbe1c3f.jpeg?&width=1280
+ep54_cr2.png https://cdn.cardsrealm.com/file/uploads/8-1797612789-3978577ef2d0.png
+ep54_si1.png https://images2.minutemediacdn.com/image/upload/images/voltaxMediaLibrary/mmsport/si_collects/01maac1b4995tq94sqm7.png
+ep54_si2.png https://images2.minutemediacdn.com/image/upload/images/voltaxMediaLibrary/mmsport/si_collects/01maac6kqf4r2zqx6e61.png
+ep54_si3.png https://images2.minutemediacdn.com/image/upload/images/voltaxMediaLibrary/mmsport/si_collects/01maac823pc4vnm4pfam.png
+ep54_pg.webp https://pregradecards.com/assets/images/blog/this-week-in-the-hobby-december-18-2026.webp
+ep55_groups.json https://tcgcsv.com/tcgplayer/3/groups
+ep55_tcg563754.jpg https://tcgplayer-cdn.tcgplayer.com/product/563754_in_1000x1000.jpg
