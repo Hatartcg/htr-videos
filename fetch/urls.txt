@@ -1,4 +1,5 @@
-c1224_pp1397.json https://tcgcsv.com/tcgplayer/3/1397/prices
-c1224_pp24707.json https://tcgcsv.com/tcgplayer/2/24707/prices
-c1224_pp24698.json https://tcgcsv.com/tcgplayer/89/24698/prices
-c1224_pr1397.json https://tcgcsv.com/tcgplayer/3/1397/products
+c1224_pp2906.json https://tcgcsv.com/tcgplayer/3/2906/prices
+c1224_pp24344.json https://tcgcsv.com/tcgplayer/89/24344/prices
+c1224_pp24519.json https://tcgcsv.com/tcgplayer/89/24519/prices
+c1224_pp24621.json https://tcgcsv.com/tcgplayer/2/24621/prices
+c1224_pp24528.json https://tcgcsv.com/tcgplayer/89/24528/prices
