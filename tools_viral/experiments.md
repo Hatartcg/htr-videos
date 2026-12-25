@@ -733,3 +733,27 @@ Live (saved % before posting, last 30 days): 40 checked · 75.0% (30/40) · 28/2
 Slot evidence: before 12:00 26 reels · median 296 · 4 flew · best 1,425 (17 Dec news). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,220 · 32 flew.
 Trial Reels 23 Dec (the 20 Dec batch, 10 of 10 posted per Metricool permalinks): only 2 return numbers — 17:00 «الجولة الأخيرة أصعب وحدة… توصل لها وأنت ٢ من ٢؟» 613 (3-s 60.0%, reach 468) and 21:30 «Blue-Eyes ولا Stardust Dragon؟ صوّت قبل تشوف الجواب» 544 (3-s 61.6%, reach 413); the other 8 show 0 views (not estimated). Same two hook types led on 21 Dec (cold open on the last round 1,413 / 1,319; two-option vote 1,360). Source guess_2026-11-29: all 5 hooks show 0 — no verdict possible.
 Meta ads: not reachable read-only — skipped. vidIQ: tools present but the outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-25 — reel-coach (v24 SHIPPED: no big-$/sealed floor before 12:00; 1 HTR + 2 OH rows, 24 HTR + 4 OH updates)
+Metricool pull 25 Dec 19:25 UTC (IGRE02 is UTC, +3 h). 25 Dec news (10:00, fan-art «٢,٠٤٠,٠٠٠ دولار») is < 24 h — next run; Metricool scheduler shows it PUBLISHED on IG, YouTube copy ERROR (daily upload quota).
+New HTR IG row (prelim): news ep53 24 Dec 10:03 «Pikachu Illustrator انباع ٣ مرات فوق المليون دولار بأقل من ١٢ يوم!» -> 189 at ~36 h, 3-s 54.8%, reach 150, 0 sends, 0 saves; reel-check 2% -> RIGHT (pending 48 h).
+24 Dec 18:30 and 20:30: no IG reel (stream exam 71% and the 23 Dec vs never went out). 25 Dec 20:30 stream ritual (75%) not in Metricool's scheduler or analytics by 22:20.
+Final reads: ep52 sealed box 177 (~60 h, no check). 7-day: 18 Dec guess 1,328, bloopers 1,363, deck-guide 1,254.
+OH: 2 new rows (YGO box guess 24 Dec 12:12 = 33; ST-24 offer 18:06 = 21); Yamato offer 23 Dec 36 -> 134. 76 rows, 0 flyers — its 100% means nothing.
+
+Walk-forward HTR IG n=107: v23 = 90.7% (97/107) · 38/40 · FA 8. New FA vs yesterday: ep52 sealed box at 10:00 lifted to 60% by the sealed-news floor (learned only from 13:00 posts).
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v23 | 90.7% | 38/40 | 8 | — |
+| A every floor (face, extreme, sealed) off before 12:00 | 90.7% | 36/40 | 6 | REJECTED — loses 17 Dec ($1,952,000 + face) and 18 Dec deck-guide (face) |
+| A2 extreme + sealed floors off before 12:00, face floor kept | 92.5% | 38/40 | 6 | KEPT (v24) |
+| B face floor learned from the same series family (stream-*) | 90.7% | 38/40 | 8 | no change |
+| C A2 + fly_p 0.45 | 91.6% | 37/40 | 6 | REJECTED (loses a flyer) |
+Three-reel test for A2: morning big-$/sealed reels without a face = fan-art $4,026,000 13 Dec (273), sealed box $1,375,000 23 Dec (177), Pikachu Illustrator x3 24 Dec (189 at 36 h; read again at 48 h — revert v24 if it flies) -> 0 of 3, weeks of 13 Dec and 20 Dec. The only morning big-$ flyer (17 Dec, 1,429) had Hadi's face and stays caught. Not the reverse of a rule from the last 14 days (v19 sealed floor 7 Dec, extreme floor Nov; v22 16 Dec rejected this for resting on one reel — now three).
+Observation (count-led morning hook): Rotterdam 1,132 and ep50 1,185 flew, ep53 (count of sales + $1M) 189 did not -> 2 of 3, no rule.
+Observation (stream opener): unchanged — question/game openers 1 of 5 flew, reaction openers 4 of 5. 25 Dec ritual opens on a question («فيه أحد غيري ينفخ على الباك؟»).
+Live (saved % before posting, last 30 days): 38 checked · 76.3% (29/38) · 27/27 flyers · FA 9 · 10 posted without a check · ep53 2% pending (will be RIGHT). Gate 70%: 36 scored 70%+, 9 did not fly.
+Slot evidence: before 12:00 27 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,220 · 32 flew.
+Trial Reels 23 Dec batch at 48 h: 17:00 «الجولة الأخيرة أصعب وحدة… توصل لها وأنت ٢ من ٢؟» 613 -> 1,194 (WINNER, cold open on the last round — leads for the 3rd batch running), 21:30 «Blue-Eyes ولا Stardust Dragon؟ صوّت قبل تشوف الجواب» 544 -> 918; other 8 still 0 views in Metricool (not estimated). No batch 24–25 Dec (lab push 403).
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.

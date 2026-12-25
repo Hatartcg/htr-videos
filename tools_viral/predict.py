@@ -342,8 +342,10 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if len(rec) >= 2 and sum(h["fly"] for h in rec) / len(rec) < rules.get("momentum_rate", 0.5):
             p *= rules.get("momentum_x", 0.65)
             why.append(f"آخر {len(rec)} {LABELS.get(fmt, fmt)} بآخر {md} أيام طار منها {sum(h['fly'] for h in rec)} بس: المتابعين تجاهلوا الحساب مؤخراً فالريل يبدأ بارد — انشر أقوى حلقة مجرّبة أو استنى")
+    fmh = rules.get("floor_min_hour")
+    am_block = bool(fmh) and post_hour is not None and post_hour < fmh
     ff = rules.get("face_floor")
-    if ff and face:
+    if ff and face and not (am_block and rules.get("floor_block_face", True)):
         # v18 (6 Dec 2026): a real person (Hadi's face/character/genuine reaction) on screen in the first 3 s.
         # Instagram says it favours original content over reposts/aggregated clips (creators.instagram.com/recommendations-and-originality, "original
         # content" update Apr 2024) and ranks on watch time + sends per reach; the public TCG outliers we log
@@ -353,6 +355,10 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         # platform prior. Applied after the hour penalty (UPC flew at 13:00). Walk-forward n=73:
         # 97.3% 19/20 FA1 -> 97.3% 20/20 FA2 (new FA: OP-18 news 19 Nov, same template, 285).
         fr = [h for h in done if h.get("face")]
+        if rules.get("face_by_family"):
+            fam = [h for h in fr if h["series"].split("-")[0] == series.split("-")[0]]
+            if len(fam) >= 3:
+                fr = fam
         fp = (sum(h["fly"] for h in fr) + 1) / (len(fr) + 2) if len(fr) >= 3 else ff
         if fp > p and not _template_repeat(fmt, "face", post_date, past, rules):
             p = fp
@@ -365,7 +371,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
                 am = [h for h in done if h.get("hour") is not None and h["hour"] < 12]
                 why.append(f"تنبيه: نسبة الوجه هذي جاية من ريلز نزلت الظهر والمساء — ريلز الوجه قبل ١٢ الظهر: {len(fm_)} (طار {sum(h['fly'] for h in fm_)})، وكل ريلز قبل ١٢ الظهر: طار {sum(h['fly'] for h in am)} من {len(am)}. الرقم هنا تقدير بدون دليل لهالوقت")
     sf = rules.get("sealed_news_floor")
-    if sf and fmt == "news" and sealed:
+    if sf and fmt == "news" and sealed and not am_block:
         # v19 (7 Dec 2026): news about a SEALED box (booster box / ETB / UPC). HTR IG: 30th UPC 180->300 (17 Nov
         # 13:06, 1,488) and the $1,171,200 sealed-box auction record (6 Dec 13:07, 1,430 at 33 h, 5 sends, 3 saves)
         # both flew at 13:00, while card-price news at the same hour flopped ($990K Charizard 306, $2.7M Torchic 475).
@@ -378,7 +384,7 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if sp > p and not _template_repeat(fmt, "sealed", post_date, past, rules):
             p = sp
             why.append(f"خبر عن بوكس مقفول: الأخبار عن البوكسات في هالحساب طار منها {sum(h['fly'] for h in sr)} من {len(sr)} حتى الساعة 1 الظهر — الناس تحفظها وترسلها لأنها شي يملكونه أو بيشترونه (حدها الأدنى {sp:.0%})")
-    if extreme:
+    if extreme and not am_block:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"
     tips = []
