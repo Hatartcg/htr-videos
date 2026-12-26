@@ -757,3 +757,28 @@ Live (saved % before posting, last 30 days): 38 checked · 76.3% (29/38) · 27/2
 Slot evidence: before 12:00 27 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,220 · 32 flew.
 Trial Reels 23 Dec batch at 48 h: 17:00 «الجولة الأخيرة أصعب وحدة… توصل لها وأنت ٢ من ٢؟» 613 -> 1,194 (WINNER, cold open on the last round — leads for the 3rd batch running), 21:30 «Blue-Eyes ولا Stardust Dragon؟ صوّت قبل تشوف الجواب» 544 -> 918; other 8 still 0 views in Metricool (not estimated). No batch 24–25 Dec (lab push 403).
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-26 — reel-coach (v24 kept; no new rule; 1 HTR + 1 OH row, 17 HTR + 14 OH updates)
+Metricool pull 26 Dec 19:22 UTC (IGRE02 is UTC, +3 h). 26 Dec news ep55 (10:00, 3 Neo boxes $1,450,000) is < 24 h — next run.
+New HTR IG row (prelim): news ep54 25 Dec 10:04 «٢,٠٤٠,٠٠٠ دولار على رسمة معجب لبيكاتشو!» -> 179 at ~36 h, 3-s 57.2%, reach 153, 0 sends, 0 saves. NO reel-checks document before posting (بدون فحص). 4th morning big-$ reel without a face under 300 (v24 side: fan-art 273, sealed 184, ep53 202, ep54 179).
+Final 48-h read: ep53 Pikachu Illustrator x3 = 202 -> reel-check 2% RIGHT. 7-day reads: 19 Dec news 807, sort vs 1,346, first card 599 (final, unchanged verdicts).
+Posting gap: no IG reel at 18:30 or 20:30 from 23 Dec to 26 Dec (4 evenings). 26 Dec 18:30 top10 (93%) and 20:30 sealed forecast (87%) not in Metricool's scheduler or analytics; nothing scheduled for 27 Dec (guess 86%, 10:00 pricechart). No maker commits in the repo since 24 Dec 08:57.
+OH: 1 new row (pixel guess Buggy 25 Dec 12:04 = 114); no 18:00 offer reel on 25 Dec. 77 rows, 0 flyers — its 100% means nothing.
+
+Walk-forward HTR IG n=108 (1 pending): v24 = 92.6% (100/108) · 38/40 · FA 6. FA: 5 are 20:30 stream reels lifted by the face floor (myth, pit-wall, first card, diary, rate10) + market 4 Nov; misses: 10:00 news 16 Dec (Rotterdam) and 21 Dec (ep50).
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v24 | 92.6% | 38/40 | 6 | — |
+| C1 any reel with another reel earlier the same evening (<= 3 h) x0.5 | 90.7% | 31/40 | 1 | REJECTED — loses 7 flyers (the 2-reel evening is not what kills the stream reel: reactsplit, bloopers, hot take, call all flew 2 h after an 18:30 reel) |
+| C1b same, stream reels only | 93.5% | 34/40 | 1 | REJECTED — loses 4 flyers |
+| C1c same, face reels only | 92.6% | 33/40 | 1 | REJECTED |
+| C1d any reel, x0.65 | 92.6% | 38/40 | 6 | no change |
+| C2 evening opener with a question mark: floor = learned rate (platform signal: a direct question invites replies/sends) | 92.6% | 38/40 | 6 | no change (evening question openers 14/20 flew, but the FA stream reels are already above 0.4) |
+| C2b same as a ratio vs all evening rows | 92.6% | 38/40 | 6 | no change |
+| C3 count-led 10:00 news («نسخة/مرات») floor 0.45 | 92.6% | 39/40 | 7 | REJECTED by the three-reel test — only 2 reels on its side (Rotterdam 16 Dec, ep50 21 Dec); ep53 (count of sales) 202 against it |
+Observation (stream reels at 20:30): 5 flew / 5 did not since 11 Dec; no pre-posting feature in the CSV separates them (hour, gap to the 18:30 reel, question opener, face all equal). The face floor gives them 71-75%; the honest number for this family is about 50%. Needs a new pre-posting feature (chase-card value on frame 1?) logged by the content maker before a rule can be tested.
+Live (saved % before posting, last 30 days): 38 checked · 76.3% (29/38) · 26/26 flyers · FA 9 · 11 posted without a check. Gate 70%: 35 scored 70%+, 9 did not fly.
+Slot evidence: before 12:00 28 reels · median 274 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
+Trial Reels: no batch posted since 23 Dec. videos/trials/2026-12-26 (top10_2026-11-26 + hilo1213, 10 files) pushed 26 Dec 06:11 but nothing in trial-lab docs or Metricool. 23 Dec batch at ~3 days: last round 1,195 (winner, note already sent), Blue-Eyes vote 919; the other 8 still 0 in Metricool (not estimated).
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
