@@ -1,0 +1,9 @@
+[
+{"name": "c1", "kind": "cover", "kicker": "دليل المبتدئ", "title": ["أول مرة تلعب ون بيس؟", "من وين تبدأ؟"], "imgs": ["fetch/oh1203_st34_og.webp", "/home/claude/work/assets/sd01.png", "fetch/oh1203_st30_og.webp"], "sub": "اسحب وشوف"},
+{"name": "c2", "kind": "info", "num": 1, "head": "ابدأ بستارتر ديك", "en": "STARTER DECK", "img": "fetch/oh1203_st34_og.webp", "lines": ["ديك جاهز تلعب فيه", "51 كرت مع الليدر", "10 كروت DON", "بلاي شيت وباك بوستر"], "foot": "أغلبها عليها خصم الحين"},
+{"name": "c3", "kind": "info", "num": 2, "head": "تبي تلعب مع خويك؟", "en": "SET SAIL DECK SET SD-01", "img": "/home/claude/work/assets/sd01.png", "imgw": 380, "lines": ["ديكين جاهزين", "كل ديك 51 كرت", "بلاي شيت لشخصين", "وباك OP-17"], "foot": "المبارزة تبدأ من أول يوم"},
+{"name": "c4", "kind": "info", "num": 3, "head": "ديك الأخوين", "en": "STARTER DECK EX ST-30", "img": "fetch/oh1203_st30_og.webp", "lines": ["51 كرت مع الليدر", "10 كروت DON", "بلاي شيت", "وباك بونص فيه 3 كروت"], "foot": "أكبر عرض عندنا -36%"},
+{"name": "c5", "kind": "info", "num": 4, "head": "لو أنت جامع", "en": "ILLUSTRATION BOX 07", "img": "/home/claude/work/assets/ib07_box.png", "lines": ["كروت بروموشن", "برسمة خاصة لرايلي وشاكي", "مع باكات بوستر"], "foot": "عليه -5% الحين"},
+{"name": "c6", "kind": "info", "num": 5, "head": "خطوتك الأولى", "en": "QUICK START", "lines": ["اختار ليدر يعجبك", "العب فيه كم جولة", "بعدها قوّي ديكك بالباكات"], "foot": "قوانين اللعب الرسمية بموقع اللعبة"},
+{"name": "c7", "kind": "cta", "title": "أنت من أي نوع؟", "lines": ["علّق برقم: 1 ولا 2 ولا 3 ولا 4", "احفظه لين تطلب أول ديك", "الطلب من otakkuhaveen.com"], "imgs": ["fetch/oh1203_st34_og.webp", "/home/claude/work/assets/sd01.png", "fetch/oh1203_st30_og.webp"]}
+]
