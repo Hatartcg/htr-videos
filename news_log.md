@@ -166,3 +166,5 @@ Format: date | game | item
 2026-12-25 | Pokémon | Art Academy winners each received 100 copies of their card; never sold in packs (SI + CardsRealm)
 2026-12-26 | Prices | HOOK (ep55): Heritage TCG Signature Auction (sale 7460, Dec 11–12, 2026) — First Edition sealed booster boxes: Neo Destiny $575,000, Neo Revelation $525,000, Neo Discovery $350,000 = $1,450,000 (Heritage press release Dec 15 + PreGradeCards Dec 18) (PENDING owner approval)
 2026-12-26 | Prices | Same Heritage auction grossed $15.32M — Heritage's biggest TCG auction (Heritage + PreGradeCards)
+2026-12-28 | Pokémon | HOOK (ep56): The Pokémon Company "Pokémon in Figures" (as of end of March 2026) — over 85 billion TCG cards produced since 1996, up from 75 billion a year earlier → ~10 billion printed in one year (FY Apr 2025–Mar 2026) = more than 1 in 9 Pokémon cards ever (Kotaku May 27 + GamesRadar May 27 + PokeGuardian May 27, all from the official figures page) (PENDING owner approval)
+2026-12-28 | Pokémon | Pokémon TCG sold in over 90 countries and regions (PokeGuardian + Comicbook, from Pokémon in Figures)
