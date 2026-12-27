@@ -1,3 +1,10 @@
-blog_lorcana_inkdark.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/en_jbs83nhsz6.webp?fit=648%2C300&ssl=1
-blog_lorcana_inkdark_sq.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/sqjdbc9ngl_1x1-4.webp?fit=1080%2C1080&ssl=1
-blog_lorcana_inkdark_pack.webp https://i0.wp.com/disneylorcana.com/wp-content/uploads/2026/09/zmadyrbjhp.webp?fit=1920%2C1080&ssl=1
+ep56_pack.jpg https://tcgplayer-cdn.tcgplayer.com/product/712099_in_1000x1000.jpg
+ep56_art4.jpg https://tcgplayer-cdn.tcgplayer.com/product/712100_in_1000x1000.jpg
+ep56_case.jpg https://tcgplayer-cdn.tcgplayer.com/product/712096_in_1000x1000.jpg
+ep56_box.jpg https://tcgplayer-cdn.tcgplayer.com/product/712094_in_1000x1000.jpg
+ep56_zard.png https://images.pokemontcg.io/base1/4_hires.png
+ep56_pika.png https://images.pokemontcg.io/base1/58_hires.png
+ep56_back1.jpg https://upload.wikimedia.org/wikipedia/en/3/3b/Pokemon_Trading_Card_Game_cardback.jpg
+ep56_back2.jpg https://archives.bulbagarden.net/media/upload/1/17/Cardback.jpg
+ep56_kotaku.html https://kotaku.com/10-billion-pokemon-cards-were-printed-last-year-and-it-still-wasnt-enough-2000699977
+ep56_pg.html https://www.pokeguardian.com/3191786_pokemon-cards-continue-strong-sales-as-total-production-hits-85-billion
