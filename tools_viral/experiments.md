@@ -782,3 +782,26 @@ Live (saved % before posting, last 30 days): 38 checked · 76.3% (29/38) · 26/2
 Slot evidence: before 12:00 28 reels · median 274 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
 Trial Reels: no batch posted since 23 Dec. videos/trials/2026-12-26 (top10_2026-11-26 + hilo1213, 10 files) pushed 26 Dec 06:11 but nothing in trial-lab docs or Metricool. 23 Dec batch at ~3 days: last round 1,195 (winner, note already sent), Blue-Eyes vote 919; the other 8 still 0 in Metricool (not estimated).
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-27 — reel-coach (v25 SHIPPED: ask-opener cap for 20:30 stream reels; 1 HTR + 2 OH rows, 18 HTR + 2 OH updates)
+Metricool pull 27 Dec 19:20 UTC (IGRE02 is UTC, +3 h). 27 Dec: NO IG reel in any slot (10:00, 18:30, 20:30) and nothing scheduled in Metricool for 28 Dec (news ep56 checked 3%; top5 28 Dec gate-fail 61%; stream surgery 27 Dec / player 28 Dec rechecked honestly at 60%).
+New HTR IG row (prelim): news ep55 26 Dec 10:03 «٣ بوكسات Neo مقفولة انباعت بـ $1,450,000! أي بوكس تختار؟» -> 559 at ~36 h, 3-s 36.9% (lowest of the month), reach 489, 1 send, 3 saves. NO reel-checks document (بدون فحص). Best of the five morning big-$ reels without a face (273, 184, 202, 179, 559) but under 1,000 — v24 side holds (5 of 5).
+Updates: ep54 214 (final 48 h+), ep53 215, ep52 194; 7-day: 20 Dec reels final (news 451, guess 1,506, reactsplit 1,432).
+OH: 2 new rows (three-leaders vote 26 Dec 12:07 = 113, 3-s 23.2%; ST-33 Kuzan offer 18:08 = 51). 79 rows, 0 flyers — its 100% means nothing.
+
+New column `opener` (stream reels only, pre-posting, set by the maker): ask = the first line asks the VIEWER to answer/guess/rate; react = his real line/reaction/statement. Labelled from the hook text already in the CSV: ask = lastpack 28 Nov (flew), myth 11 Dec, pitwall 16 Dec, firstcard 19 Dec, rate10 22 Dec; react = call, hottake, bloopers («إيش سويت أنا؟» is him talking to himself, not a question to the viewer), reactsplit (all flew), diary (did not).
+Walk-forward HTR IG n=109 (1 pending): v24 = 92.7% (101/109) · 38/40 · FA 6.
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v24 | 92.7% | 38/40 | 6 | — |
+| A1 stream ask-opener: cap at learned ask rate (Laplace, >= 3 known rows), after the face floor | 93.6% | 38/40 | 5 | KEPT (v25) — rate10 fixed; firstcard lands on 40% (still a FA) |
+| A2 same with the raw rate k/n | 94.5% | 38/40 | 4 | REJECTED — unsmoothed rate on 3–4 rows is a fit, not a rule |
+| A3 ask opener x0.6 when the learned rate < 50% | 92.7% | 38/40 | 6 | no change |
+| B stream-family momentum (last stream reels 2–6 days old mostly flopped -> x0.65 after floors) | 92.7% | 38/40 | 6 | no change |
+Three-reel test for A1: 4 reels on its side (myth 11 Dec, pitwall 16 Dec, firstcard 19 Dec, rate10 22 Dec) from 3 weeks (7, 14, 21 Dec); 1 against (lastpack 28 Nov, which the learned cap never touches because it came first). Not the reverse of any rule from the last 14 days (v24 25 Dec = morning floors; C2 26 Dec rejected, not shipped). Caveat written down: the ask/react label was assigned after the results; it is defined from the opening line only, so the maker can set it before posting (reel_score --opener ask|react).
+Platform signal: Instagram ranks Reels on watch time and sends per reach (about.instagram.com/blog/announcements/instagram-ranking-explained; creators.instagram.com/grow/reels-tips) — a viewer asked a question before the reel gives a reason to care swipes in the first seconds (ask openers average 3-s rate 54.4% vs react 59.7% in these rows).
+Live (saved % before posting, last 30 days): 36 checked · 75.0% (27/36) · 24/24 flyers · FA 9 · 11 posted without a check. Gate 70%: 33 scored 70%+, 9 did not fly.
+Slot evidence: before 12:00 29 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
+Trial Reels: no batch since 23 Dec (lab push 403, 9th time; 26 Dec batch built but not schedulable). 23 Dec batch at ~4 days: last round 1,195 (winner, note sent 25 Dec), Blue-Eyes vote 921; other 8 still 0 in Metricool (not estimated).
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.

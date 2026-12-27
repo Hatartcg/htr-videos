@@ -189,6 +189,7 @@ def load_history(csv_path, fly_hold=45.0, fly_views=None, fly_by=None, placement
                      "story": is_story((r.get("file") or "") + " " + (r.get("hook") or "")),
                      "sealed": is_sealed((r.get("file") or "") + " " + (r.get("hook") or "")),
                      "face": (r.get("face") or "").strip().lower() in ("yes", "1", "true"),
+                     "opener": (r.get("opener") or "").strip().lower(),
                      "hook_usd": float(r["hook_usd"]) if (r.get("hook_usd") or "").strip() else None})
     return rows
 
@@ -202,7 +203,7 @@ def best_formats(history):
 
 
 def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None, dur=None, post_hour=None,
-            motion=None, hook_usd=None, topics=None, story=None, face=None, sealed=None):
+            motion=None, hook_usd=None, topics=None, story=None, face=None, sealed=None, opener=None):
     rules = rules or {"fatigue": True, "calm": True}
     past = [h for h in history if h["date"] < post_date]
     done = [h for h in past if not h.get("pending")]  # results known; `past` also holds pending/planned reels (spacing only)
@@ -384,6 +385,21 @@ def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None,
         if sp > p and not _template_repeat(fmt, "sealed", post_date, past, rules):
             p = sp
             why.append(f"خبر عن بوكس مقفول: الأخبار عن البوكسات في هالحساب طار منها {sum(h['fly'] for h in sr)} من {len(sr)} حتى الساعة 1 الظهر — الناس تحفظها وترسلها لأنها شي يملكونه أو بيشترونه (حدها الأدنى {sp:.0%})")
+    if rules.get("ask_opener_cap") and series.startswith("stream") and (opener or "").lower() == "ask":
+        # v25 (27 Dec 2026): a stream reel (20:30) whose first line ASKS THE VIEWER to answer/guess/rate
+        # («فيه هِت ولا لا؟», «خرافة ولا حقيقة؟», «الهِت طلع بأي باك؟», «تذكر أول كرت…؟», «كم تعطي…من ١٠؟») is capped at the
+        # learned rate of past ask-opener stream reels (Laplace, once >= 3 known rows), AFTER the face floor. Reaction
+        # openers (his real line: «رسمياً… تالت مرة يطلع!», «البرامو مو زي الراير!», «جالك زارد… كله ex») flew 4 of 5;
+        # ask openers 1 of 5 (last-pack 28 Nov only). Instagram ranks Reels on watch time and sends per reach
+        # (about.instagram.com/blog/announcements/instagram-ranking-explained; creators.instagram.com/grow/reels-tips):
+        # a question before the viewer has seen a reason to care loses the first seconds. Walk-forward n=109:
+        # 92.7% 38/40 FA6 -> 93.6% 38/40 FA5 (rate10 22 Dec fixed; the cap starts only once 3 ask rows are known).
+        ar = [h for h in done if h["series"].startswith("stream") and h.get("opener") == "ask"]
+        if len(ar) >= 3:
+            ap_ = (sum(h["fly"] for h in ar) + 1) / (len(ar) + 2)
+            if ap_ < p:
+                p = ap_
+                why.append(f"ريل ستريم يبدأ بسؤال للمشاهد: ريلز الستريم اللي تبدأ بسؤال طار منها {sum(h['fly'] for h in ar)} من {len(ar)}، واللي تبدأ بردة فعل/جملته الحقيقية أكثر — ابدأ بجملته أو ردة فعله وخلّ السؤال بعد الثانية ٣ (سقفها {ap_:.0%})")
     if extreme and not am_block:
         p = max(p, EXTREME_P)  # applied last: the hour/fatigue penalties do not hold a million-dollar hook back
     verdict = "بيفلير" if p >= rules.get("fly_p", FLY_P) else "ما بيفلير"
@@ -419,7 +435,7 @@ def walk_forward(history, rules=None):
         # evening rule is checked on history like the other rules (HTR IG: 87.8% → 89.8%, no flyer lost).
         r = predict(h["format"], h["series"], h["date"], None, hs[:i], rules=rules, dur=h.get("dur"), post_hour=h.get("hour"),
                     motion=h.get("motion"), hook_usd=h.get("hook_usd"), topics=h.get("topics"), story=h.get("story"),
-                    face=h.get("face"), sealed=h.get("sealed"))
+                    face=h.get("face"), sealed=h.get("sealed"), opener=h.get("opener"))
         pf = r["verdict"] == "بيفلير"
         ok += pf == h["fly"]; caught += pf and h["fly"]; fa += pf and not h["fly"]
     n = sum(not h.get("pending") for h in hs)
