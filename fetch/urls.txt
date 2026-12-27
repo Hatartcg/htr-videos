@@ -1,10 +1,2 @@
-ep56_pack.jpg https://tcgplayer-cdn.tcgplayer.com/product/712099_in_1000x1000.jpg
-ep56_art4.jpg https://tcgplayer-cdn.tcgplayer.com/product/712100_in_1000x1000.jpg
-ep56_case.jpg https://tcgplayer-cdn.tcgplayer.com/product/712096_in_1000x1000.jpg
-ep56_box.jpg https://tcgplayer-cdn.tcgplayer.com/product/712094_in_1000x1000.jpg
-ep56_zard.png https://images.pokemontcg.io/base1/4_hires.png
-ep56_pika.png https://images.pokemontcg.io/base1/58_hires.png
-ep56_back1.jpg https://upload.wikimedia.org/wikipedia/en/3/3b/Pokemon_Trading_Card_Game_cardback.jpg
-ep56_back2.jpg https://archives.bulbagarden.net/media/upload/1/17/Cardback.jpg
-ep56_kotaku.html https://kotaku.com/10-billion-pokemon-cards-were-printed-last-year-and-it-still-wasnt-enough-2000699977
-ep56_pg.html https://www.pokeguardian.com/3191786_pokemon-cards-continue-strong-sales-as-total-production-hits-85-billion
+ep56_voice.mp3 https://storage.googleapis.com/xi-backend/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/SLLkBnznVaUd9aL4n52v/d6cVsdk9iPPzd74AgS33/content.mp3?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=xi-backend-prod%40xi-labs.iam.gserviceaccount.com%2F20261227%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261227T035330Z&X-Goog-Expires=90000&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20%20_2026-12-27T03%3A53%3A21.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25B9%25D8%25B4%25D8%25B1%25D8%25A9%2520_2026-12-27T03%253A53%253A21.mp3&X-Goog-Signature=3495f680b2b304f660ef5b4545aa1e7e8fbd2fc0b96169f69808ae6fb8bfe07a310b1dc18a167360c4414058b4c8df82ef5790af24da14c53f0f5f31e3a00090a9fc96ea2481ebc1360b059b741454d1495895ce9971fb43cbcc7ab0fb4ec9e77e82d5968483f2151b21f913f7d6c71600ac236469ac0db940ecb1528f023f81066e660fe0a96c3ac5d156ed40b6989c739784dcefbe888731c1c87848082f0d88d2665fff7e1a91c29b9146a9ae0750d0cb5604b0f14ab5c0dffe3d3868eca05e32cb6b4b25ff364e29c3194cc26dbee409bd5b86e6be64fcefac50287cd6177438664c26a1dacb9dae9435c6df03a1e149d4f544dbe4a0862854d415930e6a
+ep56_back3.png https://upload.wikimedia.org/wikipedia/en/thumb/3/3b/Pokemon_Trading_Card_Game_cardback.jpg/250px-Pokemon_Trading_Card_Game_cardback.jpg
