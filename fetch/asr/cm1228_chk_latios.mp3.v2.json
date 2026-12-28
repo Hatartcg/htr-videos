@@ -1,0 +1,18 @@
+{
+ "file": "cm1228_chk_latios.mp3",
+ "words": [
+  {
+   "w": "Latios!",
+   "s": 0.0,
+   "e": 0.52,
+   "p": 0.87
+  }
+ ],
+ "heard": "Latios!",
+ "unclear": [],
+ "banned": [],
+ "chars_per_sec": 13.5,
+ "match": 1.0,
+ "diff": [],
+ "verdict": "FAIL"
+}

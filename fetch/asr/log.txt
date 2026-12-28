@@ -1,3 +1,5 @@
-Mon Dec 28 04:03:48 UTC 2026
+Mon Dec 28 04:24:24 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-ep57_final.mp3 FAIL match 0.89 cps 10.0 unclear [('ب46', np.float64(0.66)), ('وهذه', np.float64(0.77)), ('والكروت', np.float64(0.69)), ('اغلباكت', np.float64(0.77)), ('شريتها؟', np.float64(0.75))] banned [] diff [{'op': 'replace', 'expected': 'باكات', 'heard': 'باكه'}, {'op': 'replace', 'expected': 'بسته واربعين', 'heard': 'ب46'}, {'op': 'replace', 'expected': 'اثنين وخمسين باكت', 'heard': '52 باكه'}, {'op': 'replace', 'expected': 'يو بي اس', 'heard': 'UPS'}, {'op': 'replace', 'expected': 'يو بي اس', 'heard': 'UPS'}, {'op': 'replace', 'expected': 'اغلي باكت شريته', 'heard': 'اغلباكت شريتهه'}]
+cm1228_chk_mickey.mp3 FAIL match 1.0 cps 14.3 unclear [('Lorcana,', np.float64(0.68))] banned [] diff []
+cm1228_chk_latios.mp3 FAIL match 1.0 cps 13.5 unclear [] banned [] diff []
+cm1228_chk_op.mp3 FAIL match 1.0 cps 14.4 unclear [('One', np.float64(0.72)), ('First', np.float64(0.27))] banned [] diff []
