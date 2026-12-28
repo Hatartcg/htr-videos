@@ -1,1 +1,5 @@
-ep57_voice.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/d4JfQez80paC7WecxoVh/FIttYvLxTZuOGaREfEux/content.mp3?Expires=1798520400&KeyName=assets-cdn-key-1&Signature=2tUsagiAI7nGKbVO5S4NJhkv5FY=
+ep57_cards_big.jpg https://images.foxtv.com/static.fox13news.com/www.fox13news.com/content/uploads/2026/11/1280/720/pokemon-cards-11.30.jpg?ve=1&tl=1
+ep57_cards.jpg https://images.foxtv.com/static.fox13news.com/www.fox13news.com/content/uploads/2026/11/932/524/pokemon-cards-11.30.jpg?ve=1&tl=1
+ep57_mcso.jpg https://images.foxtv.com/static.fox13news.com/www.fox13news.com/content/uploads/2026/11/1280/720/mazur-mcso-theft-11.30.jpg?ve=1&tl=1
+ep57_icv2.jpg https://icv2.com/images/uploads/2e78694beab22449b63db2b57f10d32ec19554340db187bebfe7cd65.jpg
+ep57_wpec.png https://gray-woio-prod.gtv-cdn.com/resizer/v2/3IQGDXKUS5HTFPTHYEKQOKXSUU.png?auth=6ecd23a3b617929a2f8bba2e11668561c5b5c39a03c8fc8bfdb599015551ffb3&width=1200&height=600&smart=true
