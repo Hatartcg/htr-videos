@@ -1,0 +1,545 @@
+{
+ "title": "UPS worker stole 52 Pokémon packs ($46,000) — dealer offered them to the owner (Martin County, FL, Nov 2026)",
+ "words": "tools_news/ep57/words_el.json",
+ "mix": "tools_news/ep57/mix.wav",
+ "pal": {
+  "bg": "#0b1220",
+  "acc": "#ef4444",
+  "acc2": "#b91c1c"
+ },
+ "brand": "HTR  NEWS",
+ "cap_y": 1580,
+ "cap_size": 90,
+ "merge": [
+  [
+   "يو بي إس",
+   "UPS"
+  ],
+  [
+   "يو بي إس…",
+   "UPS"
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.0,
+   "t1": 2.2,
+   "text": "$46,000",
+   "size": 170,
+   "y": 1100
+  },
+  {
+   "t0": 2.2,
+   "t1": 4.9,
+   "text": "STOLEN… OFFERED TO THE OWNER?!",
+   "size": 96,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 4.9,
+   "t1": 5.95,
+   "text": "$46,000",
+   "size": 140,
+   "y": 1100
+  },
+  {
+   "t0": 6.0,
+   "t1": 9.3,
+   "text": "TCG NEWS",
+   "size": 130,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 9.3,
+   "t1": 10.9,
+   "text": "FLORIDA • USA",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 10.9,
+   "t1": 14.1,
+   "text": "52 PACKS",
+   "size": 150,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 14.1,
+   "t1": 15.7,
+   "text": "UPS CENTER",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 15.7,
+   "t1": 19.6,
+   "text": "UPS WORKER",
+   "size": 120,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 19.6,
+   "t1": 23.2,
+   "text": "LOCAL CARD SHOP",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 23.2,
+   "t1": 25.9,
+   "text": "THE OWNER HIMSELF!",
+   "size": 110,
+   "y": 1060
+  },
+  {
+   "t0": 25.9,
+   "t1": 29.4,
+   "text": "ARRESTED",
+   "size": 150,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 29.4,
+   "t1": 31.2,
+   "text": "CARDS RETURNED",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 31.2,
+   "t1": 34.1,
+   "text": "TRACK YOUR SHIPMENT",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 34.1,
+   "t1": 36.9,
+   "text": "KNOW THE SOURCE",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 36.9,
+   "t1": 40.5,
+   "text": "YOUR PRICIEST PACK?",
+   "size": 100,
+   "y": 1060
+  },
+  {
+   "t0": 42.8,
+   "t1": 44.0,
+   "text": "HTR SHOWROOM • JEDDAH",
+   "size": 96,
+   "y": 1060,
+   "box": "bg"
+  }
+ ],
+ "breaks": [
+  "منك…",
+  "للبيع!",
+  "TCG",
+  "فلوريدا،",
+  "بوكيمون",
+  "إس…",
+  "لصاحبها.",
+  "أخذها،",
+  "قريب.",
+  "الباكات…",
+  "نفسه!",
+  "الموظف",
+  "مسروقات،",
+  "لصاحبها.",
+  "يدك،",
+  "غالية",
+  "مصدرها.",
+  "شريته؟",
+  "بالتعليقات.",
+  "زورونا",
+  "معرضنا",
+  "الجنوبية"
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    380,
+    300,
+    900,
+    720
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 0.9,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 12.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 2.2,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    360,
+    1120,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 3.6,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    300,
+    380,
+    800,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 4.9,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 22.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 6.0,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 30.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 7.6,
+   "kind": "img",
+   "src": "fetch/ep57_cards_big.jpg",
+   "box": [
+    1000,
+    700
+   ],
+   "cy": 820,
+   "zoom": 0.12,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 8.4,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    380,
+    660,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 9.3,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    420,
+    0,
+    860,
+    330
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 10.9,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    620,
+    380,
+    1120,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 11.6,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    360,
+    1120,
+    700
+   ],
+   "tint": 0.1,
+   "zoom": 0.11
+  },
+  {
+   "t0": 12.6,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 40.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 14.1,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 34.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 15.7,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    380,
+    660,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 16.5,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    620,
+    380,
+    1120,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 17.3,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 50.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 18.9,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 44.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 19.5,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 48.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 20.3,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    360,
+    1120,
+    700
+   ],
+   "zoom": 0.11,
+   "tint": 0.12
+  },
+  {
+   "t0": 21.8,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 8.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 23.2,
+   "kind": "face",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 52.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 24.6,
+   "kind": "img",
+   "src": "fetch/ep57_cards_big.jpg",
+   "box": [
+    1000,
+    700
+   ],
+   "cy": 820,
+   "zoom": 0.12
+  },
+  {
+   "t0": 25.9,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    420,
+    0,
+    860,
+    330
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 27.5,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    400,
+    380,
+    900,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 28.4,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    360,
+    1120,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 29.4,
+   "kind": "img",
+   "src": "fetch/ep57_cards_big.jpg",
+   "box": [
+    1000,
+    700
+   ],
+   "cy": 820,
+   "zoom": 0.12,
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t0": 30.3,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    300,
+    380,
+    800,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 31.2,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 20.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 32.8,
+   "kind": "face",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 6.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 34.1,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 32.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 35.9,
+   "kind": "face",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 16.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 36.9,
+   "kind": "cover",
+   "src": "fetch/ep57_cards_big.jpg",
+   "crop": [
+    160,
+    360,
+    1120,
+    700
+   ],
+   "zoom": 0.11
+  },
+  {
+   "t0": 38.2,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 44.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 39.5,
+   "kind": "face",
+   "src": "fetch/drive/s0036_01.mp4",
+   "ss": 26.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 40.5,
+   "kind": "img",
+   "src": "tools_news/ep56/img/show.jpg",
+   "box": [
+    1000,
+    1400
+   ],
+   "cy": 860,
+   "zoom": 0.1
+  },
+  {
+   "t0": 41.8,
+   "kind": "img",
+   "src": "tools_news/ep56/img/show2.jpg",
+   "box": [
+    1000,
+    1400
+   ],
+   "cy": 860,
+   "zoom": 0.1
+  },
+  {
+   "t0": 42.8,
+   "kind": "hands",
+   "src": "fetch/drive/s0036_00.mp4",
+   "ss": 10.0,
+   "x": 140,
+   "zoom": 0.05
+  }
+ ]
+}
