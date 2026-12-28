@@ -91,3 +91,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - DECISION next week: product reels caught up with blurs → keep both daily slots; 12:00 alternates blur / pick3 (pick3 Mon) instead of 5 blurs in a row; non-One-Piece products whenever free (YGO MM Mon, Naruto 2nd Tue). Carousels stay (owner's slot) but are lowest — ask owner if Mon/Thu carousels should become a 3rd reel.
 - 27 Dec run (Sun → fills Mon 28; 27 Dec already covered): 10:00 carousel «أول مرة تلعب ون بيس؟»; stories 11/15/21 (YGO MM teaser, ST-36 vs ST-30, Naruto 2nd spotlight); 12:00 decks pick3 (ST-34/36/30); 18:00 YGO MM system-HUD (-11%, new voice ~200 credits; ~277k left).
 - Pace honesty: +2 net in 7 days; 31 Dec realistic ≈ 112–115, not 1,000.
+
+2026-12-28 | 111 (Metricool 26 Dec; 27 Dec not synced) | 7 days 20–26 Dec: 111 → 111 (+3 gained 20/21/25 Dec, -1 26 Dec; peak 112 on 24 Dec) | ~222/day (889 to go in 4 days) | best 21–27 Dec: Naruto Mythos 2nd blur reveal 21 Dec 12:00 — 221 views, reach 196, skip 50%; ST-34 Katakuri blur 22 Dec 188 views, skip 45%
+- 26 Dec: leaders pick3 122 views / ST-33 Kuzan holo 133; 27 Dec (first hours): ST-30 blur 45, SD-01 cine 54. Shares 0, saves 0 all week except 1 save on ST-30 manga (21 Dec).
+- 28 Dec run (Mon → fills Tue 29; 28 Dec already covered): stories 11/15/21 (Naruto teaser, ST-34 vs ST-35, ST-36 -15% spotlight); 12:00 ST-36 Kid blur; 18:00 Naruto Mythos 2nd manga (-5%, new voice ~199 credits; ~276k left).
+- Pace honesty: flat this week (111); 31 Dec realistic ≈ 111–114, not 1,000.
