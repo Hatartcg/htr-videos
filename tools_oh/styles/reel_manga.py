@@ -126,6 +126,13 @@ CFG = {
         price='-5%', sar='عليه خصم الحين', stock='متوفر الآن', order='تعالوا اطلبوه!', spot=(56, 225, 255), seed=1224, sfx_x=.64, h0=True, hookfs=76, z0=.22,
         punch=[(0.5, 0.14, 0.35), (1.0, 0.1, 0.3), (2.23, 0.14, 0.35), (2.73, 0.1, 0.3), (2.93, 0.14, 0.35), (3.43, 0.1, 0.3), (3.57, 0.14, 0.35), (4.07, 0.1, 0.3), (4.53, 0.14, 0.35), (5.03, 0.1, 0.3), (6.2, 0.14, 0.35), (6.7, 0.1, 0.3), (7.28, 0.14, 0.35), (7.78, 0.1, 0.3), (8.85, 0.14, 0.35), (9.35, 0.1, 0.3), (10.1, 0.14, 0.35), (10.6, 0.1, 0.3), (11.32, 0.14, 0.35), (11.82, 0.1, 0.3), (13.3, 0.14, 0.35), (13.8, 0.1, 0.3)],
         impact=[0.5, 2.23, 2.93, 3.57, 4.53, 6.2, 7.28, 8.85, 10.1, 11.32, 13.3]),
+    'nar1229m': dict(
+        TOTAL=13.4, T_GAME=2.23, T_PROD=3.17, T_NAME=4.03, T_F1=5.3, T_F2=6.47, T_F2b=99, T_F2c=7.7, T_PRICE=8.57, T_CTA=11.37, T_END2=12.6,
+        hook='٢٤ باك.. مين يطلّع سيكرت؟', game=['NARUTO'], sfx='DATTEBAYO!', label='MYTHOS BOX', name=['NARUTO MYTHOS', '2ND EDITION'],
+        f1=dict(kind='num', n=24, cap='باك في البوكس'), f2=dict(kind='caps', caps=['فرص سيكرت رير', 'وبارالل!']),
+        price='-5%', sar='عليه خصم الحين', stock='الكمية محدودة', order='تعالوا اطلبوه!', spot=(255, 61, 154), seed=1229, sfx_x=.64, h0=True, hookfs=74, z0=.22,
+        punch=[(0.5, 0.14, 0.35), (1.0, 0.1, 0.3), (1.43, 0.14, 0.35), (1.93, 0.1, 0.3), (2.23, 0.14, 0.35), (2.73, 0.1, 0.3), (3.17, 0.14, 0.35), (3.67, 0.1, 0.3), (4.03, 0.14, 0.35), (4.53, 0.1, 0.3), (5.3, 0.14, 0.35), (5.8, 0.1, 0.3), (6.47, 0.14, 0.35), (6.97, 0.1, 0.3), (8.57, 0.14, 0.35), (9.07, 0.1, 0.3), (9.73, 0.14, 0.35), (10.23, 0.1, 0.3), (11.37, 0.14, 0.35), (11.87, 0.1, 0.3), (13.1, 0.14, 0.35), (13.6, 0.1, 0.3)],
+        impact=[0.5, 1.43, 2.23, 3.17, 4.03, 5.3, 6.47, 8.57, 9.73, 11.37, 13.1]),
 }[KEY]
 globals().update({k: v for k, v in CFG.items() if k.startswith('T')})
 TOTAL = CFG['TOTAL']; SPOT = CFG['spot']
@@ -298,10 +305,10 @@ def num_scene(f, t, t0, t1, fc, which):
     yb = 1500 if not fc.get('extra') else 1560
     blit(f, sp, W / 2 + 700 * (1 - eo((lt - .15) / .35)), yb + 8 * math.sin(t * 2.4), .9, 1, -3 + 2 * math.sin(t * 1.4))
 
-def caps_scene(f, t, t0, t1, fc):
+def caps_scene(f, t, t0, t1, fc, which='f1'):
     lt = t - t0
     blit(f, PROD_SM, W / 2, 470 + 8 * math.sin(t * 2), ebk(lt / .4) * 1.25, 1, -4)
-    for i, (tc, spr) in enumerate(zip([t0 + .05, T_F1b], S['f1caps'])):
+    for i, (tc, spr) in enumerate(zip([t0 + .05, (T_F1b if which == 'f1' else CFG.get('T_F2c', 99))], S[which + 'caps'])):
         if t > tc:
             k = t - tc; x = W / 2 + (650 if i % 2 == 0 else -650) * (1 - eo(k / .25))
             blit(f, spr, x + (60 if i == 0 else -60), 1020 + 300 * i, 1 + .12 * env(t, tc + .2, .25), eo(k / .15), 3 if i == 0 else -3)
@@ -359,6 +366,7 @@ def render(t):
     if T_F2 <= t < T_PRICE:
         fc = CFG['f2']
         if fc['kind'] == 'num': num_scene(f, t, T_F2, T_PRICE, fc, 'f2')
+        elif fc['kind'] == 'caps': caps_scene(f, t, T_F2, T_PRICE, fc, 'f2')
         else: grid_scene(f, t, T_F2, T_PRICE, fc)
     # price
     if T_PRICE <= t < T_CTA:
