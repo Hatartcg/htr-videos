@@ -805,3 +805,26 @@ Live (saved % before posting, last 30 days): 36 checked · 75.0% (27/36) · 24/2
 Slot evidence: before 12:00 29 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
 Trial Reels: no batch since 23 Dec (lab push 403, 9th time; 26 Dec batch built but not schedulable). 23 Dec batch at ~4 days: last round 1,195 (winner, note sent 25 Dec), Blue-Eyes vote 921; other 8 still 0 in Metricool (not estimated).
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-28 — reel-coach (v25 kept; no new rule; 0 new HTR rows, 2 OH rows, 16 HTR + 13 OH updates)
+Metricool pull 28 Dec 19:30 UTC (IGRE02 is UTC, +3 h). 27 and 28 Dec: NO normal-slot IG reel on HTR (10:00, 18:30, 20:30) — 2nd and 3rd empty day in a row. Nothing scheduled for 29 Dec at 10:00 / 18:30 / 20:30 (CH-20261229-1830-guess was checked 86% but is not in Metricool). 29 Dec has 10 TRIAL_REEL posts scheduled (11:00–22:30, created 28 Dec 20:47 from the owner's account) with no TR-20261229 documents in trial-lab.
+Updates (48 h+ / 7 days): ep55 Neo boxes 559 -> 593 (3-s 37.4%, 1 send, 4 saves; final, did not fly), ep54 214 -> 223, ep53 215 -> 217, ep52 195; 7-day finals 21–22 Dec unchanged verdicts (guess jumps 1,413, rate10 621, diary 644, ep50 1,246).
+OH: 2 new rows (Luffy/Ace brothers pixel guess 27 Dec 12:07 = 45, 3-s 21.4%; SD-01 Set Sail offer 18:08 = 54). Kuzan offer 51 -> 133 at 48 h. 80 rows, 0 flyers — its 100% means nothing.
+
+Walk-forward HTR IG n=110: v25 = 93.6% (103/110) · 38/40 · FA 5 (unchanged; ep55 scored as a correct «ما بيفلير»).
+| variant | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v25 | 93.6% | 38/40 | 5 | — |
+| A template_repeat_days 2 (ep50 21 Dec face news is blocked by the face template 18 Dec) | 93.6% | 38/40 | 5 | no change — ep50 is also 1–2 days after face news 19 and 20 Dec (both flopped), so the block is right |
+| A' template_repeat_days 1 / 4 | 91.8% / 93.6% | 38/40 | 7 / 5 | REJECTED / no change |
+| B face_floor 0.40 / 0.50 | 93.6% | 38/40 | 5 | no change (learned rate is used once >= 3 face rows) |
+| C daily news exempt from fatigue (news is daily by the owner's schedule, so every episode gets x0.35 and only 9 of ~30 news rows feed the rate) | 93.6% | 38/40 | 5 | no change — the before-18:00 hour penalty decides alone (0.02 -> 0.04) |
+| D face floor learned from the same series family | 93.6% | 38/40 | 5 | no change |
+| E stream reels as one series (family fatigue + family rate) | 91.8% | 34/40 | 3 | REJECTED — loses 4 flyers (reactsplit, bloopers, hottake, call all came one day after another stream reel) |
+Observation (morning question hook): 10:00 reels whose first line asks a question flew 2 of 4, but both flyers had Hadi's face (17 Dec, 18 Dec deck guide); without a face 0 of 2 (ep54 223, ep55 593). The face, not the question, is the signal — no rule.
+Observation (ep55): the choice question «أي بوكس تختار؟» brought the best saves of the five faceless morning big-$ reels (4 saves, 1 send) but the lowest 3-s rate of the month (37.4%): the question sat after a long number line.
+Live (saved % before posting, last 30 days): 35 checked · 74.3% (26/35) · 23/23 flyers · FA 9 · 11 posted without a check. Gate 70%: 32 scored 70%+, 9 did not fly.
+Slot evidence: before 12:00 29 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
+Trial Reels: no batch posted 24–28 Dec. 23 Dec batch at ~5 days: last round 1,195 (winner, note sent 25 Dec), Blue-Eyes vote 921; other 8 still 0 in Metricool (not estimated). 29 Dec batch of 10 is in Metricool's scheduler — read it on 30–31 Dec.
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
