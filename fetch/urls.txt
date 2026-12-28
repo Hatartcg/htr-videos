@@ -1,11 +1,2 @@
-oh1228_sitemap2.xml https://otakkuhaveen.com/ar/sitemap-2.xml
-oh1228_naruto2.html https://otakkuhaveen.com/ar/naruto-mythos-box-2nd-edition/p1296766591
-oh1228_st36.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-36/p1923102929
-oh1228_ygomm.html https://otakkuhaveen.com/ar/yu-gi-oh-magnificent-monsters-booster-box/p1797686848
-oh1228_st35.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-35/p301076936
-oh1228_st34.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-34/p1533537222
-oh1228_st27.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-27/p297530509
-oh1228_ib07.html https://otakkuhaveen.com/ar/one-piece-card-game-illustration-box-07/p1037678566
-oh1228_st33.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-33/p444269311
-oh1228_sd01.html https://otakkuhaveen.com/ar/one-piece-card-game-set-sail-deck-set-sd-01/p2055881822
-oh1228_st30.html https://otakkuhaveen.com/ar/one-piece-card-game-starter-deck-st-30/p1884409316
+oh1228_nar_t1.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/DFwQbfUiHNh5AWhyKWNM/l4zC16AjUcOMqiOSMXjP/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20_2026-12-28T04%3A26%3A48.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25B9%25D8%25A9_2026-12-28T04%253A26%253A48.mp3&Expires=1798524000&KeyName=assets-cdn-key-1&Signature=BZfAD0BeujE0c3VQJqKt6sYyQV8=
+oh1228_nar_t2.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/xGd7ETNdFKACB9XRZqJp/eYcmxiCpghelB85BdTyG/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bexcited%5D%20_2026-12-28T04%3A26%3A49.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bexcited%255D%2520%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25B9%25D8%25A9_2026-12-28T04%253A26%253A49.mp3&Expires=1798524000&KeyName=assets-cdn-key-1&Signature=YHV8NSBHc6OKOxsPPPV3ceit4Y4=
