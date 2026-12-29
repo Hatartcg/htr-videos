@@ -1,3 +1,4 @@
-Tue Dec 29 09:10:10 UTC 2026
+Tue Dec 29 09:31:47 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1229_heat.mp3 FAIL match None cps 12.3 unclear [('لا', np.float64(0.58)), ('تيوس', np.float64(0.78)), ('هذا', np.float64(0.61)), ('بألف', np.float64(0.66)), ('One', np.float64(0.08)), ('First', np.float64(0.67)), ('Lorcana', np.float64(0.67)), ('وتابعهم', np.float64(0.76)), ('في', np.float64(0.62))] banned [] diff None
+cm1229_metro.mp3 FAIL match None cps 9.6 unclear [('وهي', np.float64(0.77)), ('لوركانة', np.float64(0.73)), ('مية', np.float64(0.78)), ('ايريول', np.float64(0.68)), ('لوركانة', np.float64(0.76))] banned [] diff None
+cm1229_piece.mp3 FAIL match None cps 9.7 unclear [('إنك', np.float64(0.58)), ('من', np.float64(0.64)), ('بس', np.float64(0.77)), ('سهل،', np.float64(0.77)), ('الخويك', np.float64(0.79))] banned [] diff None
