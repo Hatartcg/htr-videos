@@ -1,0 +1,167 @@
+[
+ {
+  "date": "2026-12-29",
+  "time": "11:00",
+  "type": "TRIAL_REEL",
+  "caption": "Pikachu ex بـ $499… وهو مو رقم ١! 😳",
+  "source": "top101126",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "12:00",
+  "type": "TRIAL_REEL",
+  "caption": "Gate Guardian أغلى من $420؟ ولا أقل؟ 🤔",
+  "source": "hilo1213",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "13:00",
+  "type": "TRIAL_REEL",
+  "caption": "مين أغلى من Pikachu ex؟ رقم ١ في Ascended Heroes 👀",
+  "source": "top101126",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "14:00",
+  "type": "TRIAL_REEL",
+  "caption": "آخر جولة: Dumbo فوق $576 ولا تحت؟ ⬆️⬇️",
+  "source": "hilo1213",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "15:00",
+  "type": "TRIAL_REEL",
+  "caption": "أغلى كرت في Ascended Heroes… كم تتوقع سعره؟ 🤔",
+  "source": "top101126",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "16:00",
+  "type": "TRIAL_REEL",
+  "caption": "لا تحكم من الشكل! Latias Star أغلى من $879؟",
+  "source": "hilo1213",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "17:00",
+  "type": "TRIAL_REEL",
+  "caption": "أرسله لخويك اللي فتح Ascended Heroes 📩 وشوفوا مين يعرف رقم ١",
+  "source": "top101126",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "18:30",
+  "type": "REEL",
+  "file": "videos/challenges/guess_2026-12-29.mp4",
+  "caption": "ثلاث كروت مجموعها فوق $7,000… تعرف سعر كل واحد؟ 😳",
+  "format": "challenge",
+  "series": "guess",
+  "hook_usd": 7000.0,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "19:30",
+  "type": "TRIAL_REEL",
+  "caption": "أرسله لخويك اللي يجمع Yu-Gi-Oh! 📩 B. Skull Dragon بـ $420… و Gate Guardian؟",
+  "source": "hilo1213",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_surgery_2026-12-27.mp4",
+  "caption": "موضوع حساس جداً… أخطر عملية بالستريم 😅",
+  "format": "challenge",
+  "series": "stream-surgery",
+  "opener": "react",
+  "fly_probability": 0.69,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "21:30",
+  "type": "TRIAL_REEL",
+  "caption": "Mega Dragonite ex بـ $368… وما وصل حتى للمركز الثاني 😮",
+  "source": "top101126",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "22:30",
+  "type": "TRIAL_REEL",
+  "caption": "Rayquaza ex بـ $879… و Latias Star؟ أعلى ولا أقل؟",
+  "source": "hilo1213",
+  "fly_probability": 0.2,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_surf_2026-12-30.mp4",
+  "caption": "كنا نقول الحظ ناشف… وبعدها طلع هالكرت 🌊",
+  "format": "challenge",
+  "series": "stream-surf",
+  "opener": "react",
+  "fly_probability": 0.69,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_complaint_2026-12-31.mp4",
+  "caption": "قدّمت شكوى رسمية ضد ميغا إيفولوشن… وشوفوا الرد 😂",
+  "format": "challenge",
+  "series": "stream-complaint",
+  "opener": "react",
+  "fly_probability": 0.69,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_lesson_2027-01-01.mp4",
+  "caption": "أول درس لهجة مغربية على الهواء… وانتهى بـ GAME OVER 😂",
+  "format": "challenge",
+  "series": "stream-lesson",
+  "opener": "react",
+  "fly_probability": 0.69,
+  "passed": false,
+  "checked_at": "2026-12-29T08:51Z"
+ }
+]

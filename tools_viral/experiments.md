@@ -828,3 +828,23 @@ Live (saved % before posting, last 30 days): 35 checked · 74.3% (26/35) · 23/2
 Slot evidence: before 12:00 29 reels · median 275 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
 Trial Reels: no batch posted 24–28 Dec. 23 Dec batch at ~5 days: last round 1,195 (winner, note sent 25 Dec), Blue-Eyes vote 921; other 8 still 0 in Metricool (not estimated). 29 Dec batch of 10 is in Metricool's scheduler — read it on 30–31 Dec.
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+
+## 2026-12-29 — v26 SHIPPED: real rate per kind and time, everything measured at 70%, and gate.py (owner: «صلّح الفاحص», no reel unchecked or under 70% is scheduled, a weak reel is improved until it passes)
+What was wrong
+1. The pass mark in this log was 0.40, the makers' gate is 0.70. Every variant that moved a reel from 75% to 57% was written down as "no change" (face floor per series family: tested 25 and 28 Dec, "no change" both times). fly_p is now 0.70 in the profile, so walk-forward and live_accuracy.py judge at the mark the makers use.
+2. The recurring 75% was the pooled rate of all face reels, applied over the hour, fatigue and series rules. From 17 Dec: 12 reels got 75%, 6 flew.
+3. The walk-forward 93.6% (v25) is measured on the reels its 25 versions were tuned on. The saved % before posting is the honest number: 73.5% since 29 Nov.
+Model (rules.model = "cell"): account -> kind (play-along / stream / news / ...) -> kind + time of day -> series (play-alongs) or opening line (streams), each pulled to the level above by 3 pseudo-posts, last 45 days, never surer than (flew+1)/(posts+2). Kept: same series within 2 days x0.35, number under $800 x0.5, busy 1-3 s x0.7. Gone for HTR Instagram: face / extreme-number / sealed-news / new-series / explainer floors, momentum, hour factor (the time of day is in the rate itself). v25 rules stay in the profile as rules_v25. Other platforms are untouched (same numbers before and after).
+Same 34 reels that had a saved % before posting, 29 Nov - 22 Dec + 24 Dec, each predicted only from earlier reels (the $800 rule counted only after 4 Dec, when it was written):
+| | passed 70% | flew | did not | flyers held back | overall right |
+|---|---|---|---|---|---|
+| saved % at the time (live) | 31 | 22 | 9 | 0 of 22 | 73.5% |
+| v26 walk-forward | 16 | 14 | 2 (top5 1 Dec, stream diary 21 Dec) | 8 of 22 | 70.6% |
+| v25 walk-forward (tuned on these reels) | 23 | 20 | 3 | 2 of 22 | 85.3% |
+So: of the reels it passes, 88% flew instead of 71%. OVERALL ACCURACY DID NOT IMPROVE and 90% overall is not reached: streams (5 of 10) and morning news (3 of 12) are coin-flips with what is known before posting, and v26 says so instead of 75%. v26 is a walk-forward number, not a live one: judge it on the reels posted from 29 Dec on.
+Choices tested once, not tuned further: window none/45/30 days and 1/2/3 pseudo-posts (passes 16-19, never more than 2 misses, whatever the choice; 45 and 3 had the lowest log-loss); face as an extra level for news (worse Brier, not used).
+What the rows say since 24 Nov: play-along in the evening 20 of 21 flew (median 1,512). Stream 5 of 10. News before 12:00 3 of 12. News 12-18 2 of 8. No play-along was posted between 22 Dec and 29 Dec.
+Trial copies (calibration_trials.csv, new): first copy batch of a source 19 of 25 reached 1,000; second batch 2 of 15. On 21 and 23 Dec ten copies went out each day and only 3 and 2 were shown to anyone (the others read 0-2 views, reach 0-1; four of them return 1-2 views, so Metricool does read them). gate.py: a source copied before fails, at most 3 copies a day.
+gate.py: check (one reel, says what to change), audit (the whole Metricool schedule; no saved record = fail; every % is recomputed against the week as it stands), fill (what can pass in a slot). Exit 1 = do not schedule. Tests: test_gate.py.
+Next runs: compare variants at 0.70, report live accuracy first, and do not add a rule for a single reel. Log each batch of trial copies in calibration_trials.csv after 48 h.

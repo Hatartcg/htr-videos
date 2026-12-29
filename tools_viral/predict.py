@@ -149,11 +149,13 @@ def planned_rows(specs, before=None):
     out = []
     for sp in specs or []:
         d, fmt, ser, *fl = [x.strip().lower() for x in sp.split(":")]
+        hh = next((int(x[1:]) for x in fl if x[:1] == "h" and x[1:].isdigit()), None)  # v26: optional ":h18" posting hour
+        fl = [x for x in fl if not (x[:1] == "h" and x[1:].isdigit())]
         bad = set(fl) - {"face", "sealed", ""}
         if fmt not in FORMATS or bad:
             raise ValueError(f"--planned {sp!r}: use YYYY-MM-DD:format:series[:face][:sealed], format one of {FORMATS}")
         out.append({"date": dt.date.fromisoformat(d), "format": fmt, "series": ser, "fly": False, "pending": True,
-                    "dur": None, "placement": "", "hour": None, "motion": False, "topics": set(), "story": False,
+                    "dur": None, "placement": "", "hour": hh, "motion": False, "topics": set(), "story": False,
                     "sealed": "sealed" in fl, "face": "face" in fl, "hook_usd": None})
     return out
 
@@ -202,9 +204,90 @@ def best_formats(history):
     return sorted(rate, key=lambda k: -rate[k])
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# v26 (29 Dec 2026): the probability IS the account's own result for the same KIND of reel at the same TIME of day.
+# Why: v18's face floor lifted every reel with Hadi's face to one pooled number (~75%), whatever the kind and hour. From
+# 16 Dec it gave 70-75% to 12 stream / morning reels: 6 flew, 6 did not. The experiments log could not see it because
+# every variant was scored at 0.40 while the makers' gate is 0.70 ("75% -> 57%" counted as "no change").
+# Reading: account -> kind -> kind+time of day -> series (play-alongs only), each level pulled toward the one above by
+# `cell_m` pseudo-posts, over the last `cell_days` days. Only three spacing/number penalties stay. No floors.
+CELL_AR = {"play": "تحدي يلعبه المشاهد", "stream": "مقطع ستريم", "news": "أخبار"}
+SLOT_AR = {"am": "قبل ١٢ الظهر", "noon": "من ١٢ الظهر لـ٦ المغرب", "eve": "من ٦ المغرب وبعد"}
+
+
+def kind_of(fmt, series):
+    if fmt == "challenge":
+        return "stream" if (series or "").startswith("stream") else "play"
+    return fmt
+
+
+def slot_of(hour):
+    return "eve" if hour is None or hour >= 18 else ("noon" if hour >= 12 else "am")
+
+
+def _n(rows):
+    return sum(h["fly"] for h in rows), len(rows)
+
+
+def predict_cell(fmt, series, post_date, mot_1_3, history, rules, post_hour=None, hook_usd=None, opener=None):
+    m, days = rules.get("cell_m", 3), rules.get("cell_days", 45)
+    kind, slot = kind_of(fmt, series), slot_of(post_hour)
+    known = [h for h in history if h["date"] < post_date and not h.get("pending") and (post_date - h["date"]).days <= days]
+    sm = lambda rows, prior: (sum(h["fly"] for h in rows) + m * prior) / (len(rows) + m)
+    p = sm(known, 0.35)
+    same = [h for h in known if kind_of(h["format"], h["series"]) == kind]
+    p = sm(same, p)
+    cell = [h for h in same if slot_of(h.get("hour")) == slot]
+    p = sm(cell, p)
+    name = CELL_AR.get(kind, LABELS.get(fmt, fmt))
+    k, n = _n(cell)
+    why = [f"«{name}» {SLOT_AR[slot]}: طار {k} من {n} بآخر {days} يوم" if n else
+           f"«{name}» {SLOT_AR[slot]}: ما نزل منه شي بآخر {days} يوم، فالرقم تقدير من باقي الحساب"]
+    tips = []
+    if kind == "play":
+        ser = [h for h in cell if h["series"] == series]
+        p = min(sm(ser, p), (k + 1) / (n + 2)) if n else p  # never surer than the evidence: 20 of 21 is 91%, not 98%
+        if ser:
+            why.append(f"سلسلة «{series}» نفسها: طار {_n(ser)[0]} من {len(ser)}")
+        fd = rules.get("fatigue_days", 2)
+        # `history` also carries planned rows; a same-day reel of the same series counts as a repeat too
+        near = [h for h in history if h["series"] == series and 0 <= (post_date - h["date"]).days <= fd
+                and not (h["date"] == post_date and h.get("hour") is not None and h["hour"] == post_hour)
+                and not (h["date"] == post_date and h.get("hour") is not None and post_hour is not None and h["hour"] > post_hour)]
+        if near:
+            gap = min((post_date - h["date"]).days for h in near)
+            p *= FATIGUE_X
+            why.append(f"نفس السلسلة «{series}» " + ("نفس اليوم" if gap == 0 else f"قبل {gap} يوم") + f": لازم بينهم {fd + 1} أيام")
+            tips.append(f"أبعد «{series}» {fd + 1} أيام عن اللي قبلها، أو بدّل السلسلة")
+        mu = rules.get("modest_usd")
+        if mu and hook_usd and hook_usd < mu:
+            p *= rules.get("modest_x", 0.5)
+            why.append(f"الرقم على الشاشة صغير (${hook_usd:,.0f})")
+            tips.append(f"خل أول رقم على الشاشة ${mu:,.0f} أو أكثر")
+    if kind == "stream" and opener and rules.get("stream_opener"):
+        # v25's ask-opener cap, now read both ways: the opening line's own record, once it has 3 settled reels
+        grp = [h for h in cell if h.get("opener") == opener.lower()]
+        if len(grp) >= 3:
+            gk, gn = _n(grp)
+            p = min(sm(grp, p), (gk + 1) / (gn + 2))
+            why.append(("يبدأ بسؤال للمشاهد" if opener.lower() == "ask" else "يبدأ بردة فعل أو جملة حقيقية") + f": طار {gk} من {gn}")
+        if opener.lower() == "ask":
+            tips.append("ابدأ بردة الفعل أو الجملة الحقيقية، وخل السؤال بعد الثانية ٣")
+    if rules.get("calm") and mot_1_3 is not None and mot_1_3 > CALM_LIMIT:
+        p *= CALM_X
+        why.append("الثانية ١ إلى ٣ فيها حركة زايدة")
+        tips.append("ثبّت اللقطة من ١ إلى ٣ ثواني")
+    gate = rules.get("fly_p", 0.70)
+    return {"fly_probability": round(p, 2), "verdict": "بيفلير" if round(p, 2) >= gate else "ما بيفلير", "format": fmt, "series": series,
+            "kind": kind, "slot": slot, "history_n": len(known), "why": why, "to_make_it_fly": tips,
+            "note": "تقدير من نتايج هالحساب لنفس النوع ونفس الوقت، مو ضمان"}
+
+
 def predict(fmt, series, post_date, mot_1_3, history, fly_hold=45.0, rules=None, dur=None, post_hour=None,
             motion=None, hook_usd=None, topics=None, story=None, face=None, sealed=None, opener=None):
     rules = rules or {"fatigue": True, "calm": True}
+    if rules.get("model") == "cell":  # v26: HTR Instagram. Other profiles keep the rules below.
+        return predict_cell(fmt, series, post_date, mot_1_3, history, rules, post_hour, hook_usd, opener)
     past = [h for h in history if h["date"] < post_date]
     done = [h for h in past if not h.get("pending")]  # results known; `past` also holds pending/planned reels (spacing only)
     same = [h for h in done if h["format"] == fmt]
@@ -456,6 +539,8 @@ if __name__ == "__main__":
         if bad:
             print(f"WARNING: {len(bad)} Otaku Haven rows inside {os.path.basename(hp)} — move them to calibration_otaku.csv (they inflate HTR accuracy)")
     acc, c, f, fa, n = walk_forward(H, P.get("rules"))
-    print(f"{P['platform']}: {n} posts · accuracy {acc:.0%} · flyers caught {c}/{f} · false alarms {fa} · best formats {best_formats([h for h in H if not h['pending']])[:3]}")
+    gate = P.get("rules", {}).get("fly_p", FLY_P)
+    print(f"{P['platform']}: {n} posts · pass mark {gate:.0%} · accuracy {acc:.0%} · flyers caught {c}/{f} · false alarms {fa} · "
+          f"of the reels it passed {c / max(1, c + fa):.0%} flew · best formats {best_formats([h for h in H if not h['pending']])[:3]}")
     if any(h["pending"] for h in H):
         print("pending (read before 48 h, not scored): " + " · ".join(f"{h['date']} {h['series']}" for h in H if h["pending"]))
