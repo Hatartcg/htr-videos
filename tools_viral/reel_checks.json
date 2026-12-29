@@ -96,14 +96,15 @@
   "date": "2026-12-29",
   "time": "20:30",
   "type": "REEL",
-  "file": "reels/htr_stream_surgery_2026-12-27.mp4",
-  "caption": "موضوع حساس جداً… أخطر عملية بالستريم 😅",
+  "file": "reels/htr_hilo_heatcheck_2026-12-29.mp4",
+  "caption": "Latios نطّ من $1,119 إلى $1,998 بأسبوع واحد! 🌡️",
   "format": "challenge",
-  "series": "stream-surgery",
-  "opener": "react",
-  "fly_probability": 0.69,
-  "passed": false,
-  "checked_at": "2026-12-29T08:51Z"
+  "series": "higher-lower",
+  "hook_usd": 1998.0,
+  "mot_1_3": 0.558,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-29T09:21Z"
  },
  {
   "date": "2026-12-29",
