@@ -1,0 +1,543 @@
+{
+ "title": "PSA 10 2002 Legendary Collection reverse holo Gengar #11 — $1,410,000 at Alt (Dec 2026), $408,000 at Fanatics (Jun 2026); pop 12",
+ "words": "tools_news/ep58/words_el.json",
+ "mix": "tools_news/ep58/mix.wav",
+ "pal": {
+  "bg": "#140b24",
+  "acc": "#ef4444",
+  "acc2": "#b91c1c"
+ },
+ "brand": "HTR  NEWS",
+ "cap_y": 1580,
+ "cap_size": 90,
+ "merge": [
+  [
+   "بي إس إيه عشرة",
+   "PSA 10"
+  ],
+  [
+   "بي إس إيه",
+   "PSA"
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 40.0,
+   "t1": 41.66,
+   "text": "أرسله لخويك اللي عنده كروت قديمة",
+   "size": 84,
+   "y": 1330,
+   "box": "bg",
+   "font": "lalezar",
+   "color": "white"
+  },
+  {
+   "t0": 0.0,
+   "t1": 3.8,
+   "text": "$1,410,000",
+   "size": 170,
+   "y": 1100
+  },
+  {
+   "t0": 3.8,
+   "t1": 7.1,
+   "text": "6 MONTHS AGO: $408,000",
+   "size": 100,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 7.1,
+   "t1": 10.6,
+   "text": "TCG NEWS",
+   "size": 130,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 10.6,
+   "t1": 12.5,
+   "text": "GENGAR • REVERSE HOLO",
+   "size": 96,
+   "y": 1060
+  },
+  {
+   "t0": 12.5,
+   "t1": 16.26,
+   "text": "LEGENDARY COLLECTION • 2002",
+   "size": 90,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 16.26,
+   "t1": 17.96,
+   "text": "PSA 10",
+   "size": 160,
+   "y": 1060
+  },
+  {
+   "t0": 17.96,
+   "t1": 21.06,
+   "text": "ONLY 12 IN THE WORLD",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 21.06,
+   "t1": 25.36,
+   "text": "JUNE 2026: $408,000",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 25.36,
+   "t1": 30.16,
+   "text": "DEC 2026: $1,410,000",
+   "size": 110,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 30.16,
+   "t1": 32.96,
+   "text": "3X+ IN 6 MONTHS",
+   "size": 120,
+   "y": 1060
+  },
+  {
+   "t0": 32.96,
+   "t1": 35.26,
+   "text": "MOST EXPENSIVE GENGAR EVER",
+   "size": 96,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 35.26,
+   "t1": 37.46,
+   "text": "#1 LEGENDARY COLLECTION CARD",
+   "size": 90,
+   "y": 1330,
+   "box": "bg"
+  },
+  {
+   "t0": 37.46,
+   "t1": 40.0,
+   "text": "NEXT $1M POKÉMON?",
+   "size": 110,
+   "y": 1060
+  },
+  {
+   "t0": 44.06,
+   "t1": 45.1,
+   "text": "HTR SHOWROOM • JEDDAH",
+   "size": 96,
+   "y": 1060,
+   "box": "bg"
+  }
+ ],
+ "breaks": [
+  "PSA 10",
+  "دولار…",
+  "ألف!",
+  "TCG",
+  "هولو،",
+  "كولكشن",
+  "واثنين.",
+  "عشرة…",
+  "كله،",
+  "بهالتقييم.",
+  "يونيو،",
+  "دولار.",
+  "ديسمبر،",
+  "آلاف…",
+  "شهور!",
+  "التاريخ،",
+  "كولكشن.",
+  "بعده؟",
+  "بالتعليقات.",
+  "زورونا",
+  "معرضنا",
+  "الجنوبية"
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "zoom": 0.09
+  },
+  {
+   "t0": 0.9,
+   "kind": "face",
+   "src": "fetch/drive/s2254_00.mp4",
+   "ss": 6.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 3.0,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.08
+  },
+  {
+   "t0": 3.8,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    115,
+    77,
+    1494,
+    498
+   ],
+   "zoom": 0.08
+  },
+  {
+   "t0": 5.0,
+   "kind": "face",
+   "src": "fetch/drive/s2254_00.mp4",
+   "ss": 20.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 6.0,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "tint": 0.15,
+   "zoom": 0.1
+  },
+  {
+   "t0": 7.1,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_01.mp4",
+   "ss": 4.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 8.6,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_03.mp4",
+   "ss": 30.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 10.6,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.07
+  },
+  {
+   "t0": 11.5,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    115,
+    77,
+    1494,
+    498
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 12.5,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 14.0,
+   "kind": "face",
+   "src": "fetch/drive/s2254_01.mp4",
+   "ss": 12.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 15.2,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_01.mp4",
+   "ss": 16.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 16.26,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    1100,
+    160,
+    1520,
+    420
+   ],
+   "zoom": 0.09
+  },
+  {
+   "t0": 17.06,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    115,
+    77,
+    1494,
+    498
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 17.96,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    480,
+    880,
+    1020,
+    1400
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 19.36,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_01.mp4",
+   "ss": 40.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 21.06,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.1
+  },
+  {
+   "t0": 21.96,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 22.96,
+   "kind": "face",
+   "src": "fetch/drive/s2254_03.mp4",
+   "ss": 26.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 23.96,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_03.mp4",
+   "ss": 20.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 25.36,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "zoom": 0.08
+  },
+  {
+   "t0": 27.36,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.1
+  },
+  {
+   "t0": 28.66,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    1100,
+    160,
+    1520,
+    420
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 30.16,
+   "kind": "face",
+   "src": "fetch/drive/s2254_03.mp4",
+   "ss": 40.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 31.36,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_04.mp4",
+   "ss": 10.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 32.96,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    480,
+    880,
+    1020,
+    1400
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 33.96,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.1
+  },
+  {
+   "t0": 35.26,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    115,
+    77,
+    1494,
+    498
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 36.26,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    306,
+    823,
+    1302,
+    1647
+   ],
+   "zoom": 0.1
+  },
+  {
+   "t0": 37.46,
+   "kind": "face",
+   "src": "fetch/drive/s2254_04.mp4",
+   "ss": 30.0,
+   "zoom": 0.05
+  },
+  {
+   "t0": 38.96,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_04.mp4",
+   "ss": 44.0,
+   "x": 140,
+   "zoom": 0.05
+  },
+  {
+   "t0": 40.36,
+   "kind": "img",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "box": [
+    900,
+    1480
+   ],
+   "cy": 840,
+   "zoom": 0.06
+  },
+  {
+   "t0": 41.66,
+   "kind": "img",
+   "src": "tools_news/ep56/img/show.jpg",
+   "box": [
+    1000,
+    1400
+   ],
+   "cy": 860,
+   "zoom": 0.16
+  },
+  {
+   "t0": 42.3,
+   "kind": "cover",
+   "src": "fetch/ep58_gengar_alt.jpg",
+   "crop": [
+    153,
+    708,
+    1455,
+    2547
+   ],
+   "zoom": 0.12
+  },
+  {
+   "t0": 42.96,
+   "kind": "img",
+   "src": "tools_news/ep56/img/show2.jpg",
+   "box": [
+    1000,
+    1400
+   ],
+   "cy": 860,
+   "zoom": 0.16
+  },
+  {
+   "t0": 44.06,
+   "kind": "hands",
+   "src": "fetch/drive/s2254_04.mp4",
+   "ss": 50.0,
+   "x": 140,
+   "zoom": 0.05
+  }
+ ]
+}
