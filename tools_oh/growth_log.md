@@ -96,3 +96,8 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 26 Dec: leaders pick3 122 views / ST-33 Kuzan holo 133; 27 Dec (first hours): ST-30 blur 45, SD-01 cine 54. Shares 0, saves 0 all week except 1 save on ST-30 manga (21 Dec).
 - 28 Dec run (Mon → fills Tue 29; 28 Dec already covered): stories 11/15/21 (Naruto teaser, ST-34 vs ST-35, ST-36 -15% spotlight); 12:00 ST-36 Kid blur; 18:00 Naruto Mythos 2nd manga (-5%, new voice ~199 credits; ~276k left).
 - Pace honesty: flat this week (111); 31 Dec realistic ≈ 111–114, not 1,000.
+
+2026-12-29 | 112 (Metricool 27 Dec; 28 Dec not synced) | 7 days 21–27 Dec: 111 → 112 (+2 gained 21/25 Dec, -1 26 Dec) | ~296/day (888 to go in 3 days) | best 22–28 Dec: ST-34 Katakuri blur 22 Dec 12:00 — 188 views, reach 149, skip 45% (lowest); ST-24 Bonney manga 24 Dec 138 views, ST-28 Yamato sys 137
+- 27 Dec: SD-01 cine 111 views / reach 98 (1 share); ST-30 blur 54. 28 Dec (first hours): decks pick3 27 views (skip 83%), YGO MM sys 25. Saves 0 all week, shares 1.
+- 29 Dec run (Tue → fills Wed 30; 29 Dec already covered): stories 11/15/21 (Sabo teaser, Katakuri vs Kuzan, ST-30 -36% spotlight); 12:00 boxes pick3 «آخر بوكس بالسنة» (Naruto 2nd / YGO MM / IB-07); 18:00 ST-35 Sabo holo (-15%, new voice ~200 credits; ~261k left).
+- Pace honesty: +1 net in 7 days; 31 Dec realistic ≈ 112–114, not 1,000.
