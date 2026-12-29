@@ -164,6 +164,16 @@ def main():
     sea = is_sealed(A.video + " " + (A.hook_text or ""))
     pred = predict(fmt_, ser_, pdate, feats["mot_1_3"], hist(), prof.get("fly_hold_pct", 45), prof.get("rules"), dur, ph,
                    motion=mo, hook_usd=A.hook_usd, topics=tps, story=sto, face=A.face, sealed=sea, opener=A.opener)
+    if prof["platform"] == "instagram" and prof["brand"] == "HTR" and A.date and A.time and not prof.get("placements"):
+        # 29 Dec 2026: the same number the scheduling gate gives, i.e. against the reels already in this week's plan
+        # (reel_checks.json). Before this a second «guess» two days later still read 91% here and 32% at the gate.
+        import gate as G
+        others = [c for c in G.load_checks() if c.get("type", "REEL") == "REEL" and not (c["date"] == A.date and c["time"] == A.time.zfill(5))]
+        rules, h = G.profile()
+        rec = {"date": A.date, "time": A.time.zfill(5), "format": fmt_, "series": ser_, "mot_1_3": feats["mot_1_3"], "hook_usd": A.hook_usd, "opener": A.opener}
+        pred = G.score(rec, rules, h + planned_rows(A.planned), others)
+        pred["gate_pass"] = pred["fly_probability"] >= rules["fly_p"]
+        if not pred["gate_pass"]: pred["to_make_it_fly"] = G.advise(rec, pred, rules, h, others)
     if prof.get("placements"):
         # Paid Meta video: Instagram and Facebook audiences behave differently (Delta Reign ad, 15 Nov 2026:
         # 3-s hook 33–44% on Instagram vs 10–11% on Facebook; FB "reel overlay" never plays the video).
@@ -207,6 +217,9 @@ def main():
         from report_html import write_report
         write_report(rep, prof, A.report, A.png)
     print(js if not A.out else f"{pred['verdict']} (p={pred['fly_probability']}) · edit {score}/100 → {A.out}")
+    if A.out and "gate_pass" in pred:
+        print("البوابة: " + ("يعدّي" if pred["gate_pass"] else "يرسب، لا ينجدول") + f" {pred['fly_probability']:.0%}")
+        for x in pred["to_make_it_fly"] if not pred["gate_pass"] else []: print("  التعديل: " + x)
 
 if __name__ == "__main__":
     main()
