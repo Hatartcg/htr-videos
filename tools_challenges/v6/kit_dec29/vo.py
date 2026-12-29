@@ -16,7 +16,7 @@ def lay(mp3, lines, tail, out, words=None, lead=.03, scale=1.0):
         for w in json.load(open(words)):
             w = dict(w, s=w['s'] / scale, e=w['e'] / scale)
             for o, s0, s1 in off:
-                m = (w['s'] + w['e']) / 2
+                m = max((w['s'] + w['e']) / 2, min(w['e'] - .03, (w['s'] + w['e']) / 2 + .25))
                 if s0 <= m < s1: W.append(dict(w=w['w'], s=round(max(0, w['s'] - s0 + o), 2), e=round(w['e'] - s0 + o, 2), p=w.get('p', .9))); break
     return dur, off, W
 def at(off, i, src): o, s0, _ = off[i]; return o + src - s0      # source second -> video second, inside line i
