@@ -848,3 +848,22 @@ What the rows say since 24 Nov: play-along in the evening 20 of 21 flew (median 
 Trial copies (calibration_trials.csv, new): first copy batch of a source 19 of 25 reached 1,000; second batch 2 of 15. On 21 and 23 Dec ten copies went out each day and only 3 and 2 were shown to anyone (the others read 0-2 views, reach 0-1; four of them return 1-2 views, so Metricool does read them). gate.py: a source copied before fails, at most 3 copies a day.
 gate.py: check (one reel, says what to change), audit (the whole Metricool schedule; no saved record = fail; every % is recomputed against the week as it stands), fill (what can pass in a slot). Exit 1 = do not schedule. Tests: test_gate.py.
 Next runs: compare variants at 0.70, report live accuracy first, and do not add a rule for a single reel. Log each batch of trial copies in calibration_trials.csv after 48 h.
+
+
+## 2026-12-29 (night) — reel-coach (v26 kept; no new rule; 1 HTR row + 7 updates, 2 OH rows + 11 updates)
+Metricool pull 29 Dec 19:21 UTC (IGRE02 is UTC, +3 h). New HTR IG row: news ep56 28 Dec 10:03 «عشرة مليار كرت بوكيمون… انطبعت في سنة وحدة بس!» -> 397 at ~36 h, 3-s 51.5%, reach 349, 0 sends, 1 save; reel-check 3% (news-ep56-20261228) -> right so far (pending until 48 h). 28 Dec 18:30 / 20:30 empty. 29 Dec: news 10:00 (UPS 52 packs, no reel-checks doc and no gate record), guess 18:30 (gate 91%) and heat-check 20:30 (gate 91%) published — read them on 30 Dec. TikTok and YouTube copies of the 29 Dec news show ERROR in Metricool (YouTube: daily upload quota).
+OH: 2 new rows (ST-34 pick one 28 Dec 12:07 = 27, 3-s 17.4%; Magnificent Monsters offer 18:08 = 25). 82 rows, 0 flyers.
+Walk-forward HTR IG n=110 at the 70% mark: v26 = 75.5% (83/110) · 14/40 · FA 1 · of those it passed 93% flew. Since 29 Nov: 75.6% (34/45) · 14/24 · FA 1.
+| variant (each alone, walk-forward, judged at 0.70) | accuracy | flyers caught | false alarms | decision |
+|---|---|---|---|---|
+| baseline v26 | 75.5% | 14/40 | 1 | — |
+| K2 stream opener record used from 2 settled reels (not 3) | 76.4% | 15/40 | 1 | REJECTED — the one gain is bloopers 18 Dec alone (a rule for one reel), and it loosens v25's 3-row minimum shipped 27 Dec (reverse inside 14 days) |
+| K3 play-along series record over all time (not 45 days) | 75.5% | 14/40 | 1 | no change |
+| K4 platform signal: last reel of the same series kept < 50% past 3 s -> x0.75 | 75.5% | 14/40 | 1 | REJECTED — no verdict changes, Brier worse (0.145 -> 0.147) |
+| K4b same at < 55% | 73.6% | 12/40 | 1 | REJECTED — loses 2 flyers |
+Observation (share trigger, platform signal "sends per reach"): no normal-slot reel in the CSV opens with «أرسله لخويك»; it sits in the caption body only. The three trial copies that opened with it (21 Dec 11:04, 23 Dec 10:06 and 19:32) got 0 views — not shown at all, so they say nothing about the line. Cannot be tested until a normal-slot reel opens with it.
+Observation (where v26 still misses): evening play-alongs on 2 Dec sat at 0.67-0.68 (thin record then), and react-opener streams before they had 3 settled reels (call 0.47, hottake 0.49, bloopers 0.59). Both resolve as records grow; no rule.
+Live (saved % before posting, since 29 Nov): 34 checked · 73.5% (25/34) · 22/22 flyers · FA 9 · 11 posted without a check (+ 29 Dec news). Gate 70%: 31 scored 70%+, 9 did not fly.
+Slot evidence: before 12:00 30 reels · median 296 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
+Trial Reels: 29 Dec batch — 1 of 10 posted (TR-20261229-01, 11:00, under 24 h); 02–10 are drafts by the owner. Gate had given the copy 20% (source copied before). Nothing to read yet.
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
