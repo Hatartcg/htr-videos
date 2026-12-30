@@ -1,5 +1,1 @@
-t5_1231_seg_rai.mp3 | Raichu First Edition
-t5_1231_seg_cro.mp3 | Crobat Crystal from Skyridge
-t5_1231_seg_mag.mp3 | Magneton First Edition
-t5_1231_seg_kai.mp3 | Kai Sa Metal from Riftbound
-t5_1231_seg_num.mp3 | زاد ستمية وستة وسبعين دولار
+t5_1231_rt1.mp3 | زاد ستمية وستة وسبعين دولار
