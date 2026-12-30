@@ -1,7 +1,3 @@
-Wed Dec 30 05:19:40 UTC 2026
+Wed Dec 30 05:35:51 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-t5_1231_seg_rai.mp3 FAIL match 1.0 cps 16.1 unclear [('First', np.float64(0.4))] banned [] diff []
-t5_1231_seg_cro.mp3 FAIL match 0.44 cps 16.3 unclear [('Crystal', np.float64(0.58)), ('means', np.float64(0.57)), ('sky', np.float64(0.63)), ('ridge.', np.float64(0.56))] banned [] diff [{'op': 'replace', 'expected': 'from Skyridge', 'heard': 'means sky ridge'}]
-t5_1231_seg_mag.mp3 FAIL match 1.0 cps 18.9 unclear [('First', np.float64(0.44))] banned [] diff []
-t5_1231_seg_kai.mp3 FAIL match 0.25 cps 15.8 unclear [('Kaisa', np.float64(0.7)), ('Metalman', np.float64(0.64))] banned [] diff [{'op': 'replace', 'expected': 'Kai Sa Metal from', 'heard': 'Kaisa Metalman'}]
-t5_1231_seg_num.mp3 FAIL match 0.5 cps 4.8 unclear [('677', np.float64(0.66))] banned [] diff [{'op': 'replace', 'expected': 'ستميه وسته وسبعين', 'heard': '677'}]
+t5_1231_rt1.mp3 FAIL match 0.5 cps 3.8 unclear [] banned [] diff [{'op': 'replace', 'expected': 'ستميه وسته وسبعين', 'heard': '676'}]
