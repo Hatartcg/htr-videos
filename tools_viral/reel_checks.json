@@ -142,6 +142,20 @@
  },
  {
   "date": "2026-12-31",
+  "time": "18:30",
+  "type": "REEL",
+  "file": "videos/challenges/top5_2026-12-31.mp4",
+  "caption": "Kai'Sa Metal صار بـ $3,500 بأسبوع واحد… ورقم ١ قفز أكثر منه! مين؟ 👀",
+  "format": "challenge",
+  "series": "top5",
+  "hook_usd": 3500.0,
+  "mot_1_3": 1.16,
+  "fly_probability": 0.77,
+  "passed": true,
+  "checked_at": "2026-12-30T05:38Z"
+ },
+ {
+  "date": "2026-12-31",
   "time": "20:30",
   "type": "REEL",
   "file": "reels/htr_metro_hyperia_top10_2026-12-31.mp4",
@@ -166,19 +180,5 @@
   "fly_probability": 0.91,
   "passed": true,
   "checked_at": "2026-12-29T10:03Z"
- },
- {
-  "date": "2027-01-05",
-  "time": "20:30",
-  "type": "REEL",
-  "file": "reels/htr_guess_heist_2027-01-05.mp4",
-  "caption": "حرامية قطعوا الكهرباء عن محل كروت بوكيمون ليلة الكريسماس… كم سرقوا؟ A ولا B ولا C؟",
-  "format": "challenge",
-  "series": "guess",
-  "hook_usd": 300000.0,
-  "mot_1_3": 1.12,
-  "fly_probability": 0.91,
-  "passed": true,
-  "checked_at": "2026-12-30T04:57Z"
  }
 ]

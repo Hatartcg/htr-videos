@@ -14,6 +14,10 @@ AR = lambda s: F('font_lalezar.ttf', s)
 NUM = lambda s: F('font_anton.ttf', s)
 TXT = lambda s: F('font_cairo.ttf', s)
 LIGHT, VIOL, INK, MUT, TANG, WHITE, MINT = (243, 240, 255), (88, 40, 220), (22, 14, 50), (120, 110, 160), (255, 104, 60), (255, 255, 255), (0, 205, 160)
+# optional spec "theme" (added 30 Dec 2026): {"light":[..],"dark":[..],"ink":[..],"mut":[..],"accent":[..],"alt_dark":[..],"alt_light":[..]}
+TH = spec.get('theme', {})
+if TH:
+    LIGHT, VIOL, INK, MUT, TANG = [tuple(TH.get(k, d)) for k, d in (('light', LIGHT), ('dark', VIOL), ('ink', INK), ('mut', MUT), ('accent', TANG))]
 def eo(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
 def ebk(x, s=1.9): x = min(max(x, 0), 1) - 1; return 1 + (s + 1) * x ** 3 + s * x ** 2
 def timg(s, f, fill=INK, stroke=0, sfill=None, pad=10):
@@ -47,7 +51,7 @@ def card(k, w, blur=0):
     if key not in CARDS: CARDS[key] = cardimg(IMG[k], w, blur)
     return CARDS[key]
 def stripes(dark, t, alt=False, spd=60):
-    base = ((52, 20, 150) if alt else VIOL) if dark else ((200, 190, 246) if alt else LIGHT)
+    base = ((tuple(TH.get('alt_dark', (52, 20, 150))) if alt else VIOL) if dark else (tuple(TH.get('alt_light', (200, 190, 246))) if alt else LIGHT))
     b = Image.new('RGBA', (W, H), base + (255,)); d = ImageDraw.Draw(b)
     col = tuple(min(255, c + 14) for c in base) + (255,); off = int(t * spd) % 160
     for x in range(-H - 160, W + 160, 160): d.polygon([(x + off, 0), (x + off + 60, 0), (x + off + 60 + H, H), (x + off + H, H)], fill=col)
@@ -66,8 +70,13 @@ def sc_hook(fr, t, S, lt):
     h = S['hook']; z = 1 + 0.025 * eo(lt / 3)
     paste(fr, timg(h['big'], NUM(300), TANG, 8, INK), W / 2, 450, z)
     paste(fr, timg(h['sub'], AR(104), INK), W / 2, 680)
-    c = card(h['img'], 500, 26); paste(fr, c, W / 2, 1180, z)
-    paste(fr, timg('?', NUM(330), WHITE, 10, VIOL), W / 2, 1180)
+    if h.get('clear'):  # optional (30 Dec 2026): the real card, sharp, no «?»
+        c = card(h['img'], 520); paste(fr, c, W / 2, 1200, z)
+        if h.get('name'): paste(fr, boxed(h['name'], NUM(64), WHITE, INK, 24, 26, 6), W / 2, 1585)
+        if h.get('before'): paste(fr, pair(h['before'], h['now'], 84, INK), W / 2, 1690)
+    else:
+        c = card(h['img'], 500, 26); paste(fr, c, W / 2, 1180, z)
+        paste(fr, timg('?', NUM(330), WHITE, 10, VIOL), W / 2, 1180)
     paste(fr, timg(h['src'], TXT(40), MUT), W / 2, 1770)
 def sc_title(fr, t, S, lt):
     for i, (wt, s, y, col, f) in enumerate(S['words']):
@@ -97,7 +106,7 @@ def sc_pause(fr, t, S, lt):
     p = S['pause']
     paste(fr, timg(p['l1'], AR(220), TANG, 6, INK), W / 2, 430, 0.5 + 0.5 * ebk(lt / 0.3))
     paste(fr, timg(p['l2'], AR(120), INK), W / 2, 650)
-    tk = (t - p['cd']) % 1 if t >= p['cd'] else 1; paste(fr, card(p['img'], 460, 30), W / 2, 1130, 1 + 0.06 * max(0, 1 - tk / .3), 1, 4 * math.sin(t * 7) if t >= p['cd'] else 0)
+    tk = (t - p['cd']) % 1 if t >= p['cd'] else 1; paste(fr, card(p['img'], 460, p.get('blur', 30)), W / 2, 1130, 1 + 0.06 * max(0, 1 - tk / .3), 1, 4 * math.sin(t * 7) if t >= p['cd'] else 0)
     cd0 = p['cd']; tt = t - cd0
     if 0 <= tt < 3:
         n = 3 - int(tt); fx = tt % 1
@@ -128,7 +137,7 @@ def sc_cta(fr, t, S, lt):
         if t >= it: k = ebk((t - it) / 0.35); paste(fr, bookmark(200, TANG), W / 2, 650, k, 1, 8 * math.sin((t - it) * 6) * max(0, 1 - (t - it)))
     if S.get('shop'):
         sh = boxed('أبحر الجنوبية · العليا سكوير', AR(74), WHITE, INK, 30); paste(fr, sh, W / 2, 1150, 1 + 0.03 * math.sin(t * 5))
-        for i, k in enumerate(['ray', 'ahri', 'clef', 'gyar', 'mew']): paste(fr, card(k, 190), 150 + i * 195, 1560 + 16 * math.sin(t * 2 + i), 1, 1, -8 + 4 * i)
+        for i, k in enumerate(S.get('thumbs', ['ray', 'ahri', 'clef', 'gyar', 'mew'])): paste(fr, card(k, 190), 150 + i * 195, 1560 + 16 * math.sin(t * 2 + i), 1, 1, -8 + 4 * i)
 def sc_loop(fr, t, S, lt): sc_hook(fr, t, S, 3)
 FN = dict(hook=sc_hook, title=sc_title, rank=sc_rank, pause=sc_pause, reveal=sc_reveal, cta=sc_cta, loop=sc_loop)
 SUBF = TXT(44)
@@ -138,10 +147,11 @@ def sub(fr, t):
             im = boxed(s['t'], SUBF, WHITE, (0, 0, 0, 175), 18, 22, 6)
             if im.width > W - 60: im = im.resize((W - 60, int(im.height * (W - 60) / im.width)))
             paste(fr, im, W / 2, spec.get('sub_y', 1865))
+CTABAR = boxed(spec.get('ctabar', {}).get('text', 'تابعنا • لايك • احفظ • علّق ولو بنقطة'), AR(66), WHITE, TANG, 30, 36, 12) if spec.get('ctabar') else None
 FACE = spec.get('face'); FH = 690
 if FACE:
     _fp = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(FACE['s0']), '-t', str(D + 1), '-i', FACE['src'], '-vf',
-                            f"fps={FPS},crop=720:{FACE.get('h', 452)}:0:{FACE.get('y', 0)},scale={W}:{FH}", '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+                            f"fps={FPS},crop={FACE.get('w', 720)}:{FACE.get('h', 452)}:{FACE.get('x', 0)}:{FACE.get('y', 0)},scale={W}:{FH}", '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
 def face_frame():
     b = _fp.stdout.read(W * FH * 3)
     if len(b) == W * FH * 3: face_frame.last = Image.frombytes('RGB', (W, FH), b).convert('RGBA')
@@ -163,6 +173,9 @@ def frame(i):
         if fl <= t < fl + 0.2: fr.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(255 * (1 - (t - fl) / 0.2)))))
     if FACE: fr = split(fr, t, dk)
     chrome(fr, t, dk)
+    cb = spec.get('ctabar')  # optional (30 Dec 2026): owner's engagement bar on the ending
+    if cb and t >= cb['s']:
+        k = eo((t - cb['s']) / 0.3); paste(fr, CTABAR, W / 2, cb.get('y', 1820) + 60 * (1 - k), 1, k)
     if SUBS: sub(fr, t)
     return fr.convert('RGB')
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
