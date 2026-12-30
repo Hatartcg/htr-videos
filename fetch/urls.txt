@@ -1,2 +1,1 @@
-t5_1231_107009.jpg https://tcgplayer-cdn.tcgplayer.com/product/107009_in_1000x1000.jpg
-t5_1231_689172_b.jpg https://tcgplayer-cdn.tcgplayer.com/product/689172_in_1000x1000.jpg
+t5_1231_vo.mp3 https://elevenlabsusercontent.com/database/workspace/ba0999f8929149b288e730b6651ddf1b/content_generation/TueqXVrIhUSV4yWiRb0o/jF3JLsLblFnsimCWprQ6/content.mp3?Expires=1798696800&KeyName=assets-cdn-key-1&Signature=o8N_ap7LYpwAJvUcJHnnwetbF7Y=
