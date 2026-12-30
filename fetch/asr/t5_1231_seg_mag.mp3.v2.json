@@ -1,0 +1,37 @@
+{
+ "file": "t5_1231_seg_mag.mp3",
+ "words": [
+  {
+   "w": "Magneton",
+   "s": 0.0,
+   "e": 0.4,
+   "p": 0.96
+  },
+  {
+   "w": "First",
+   "s": 0.4,
+   "e": 0.72,
+   "p": 0.44
+  },
+  {
+   "w": "Edition",
+   "s": 0.72,
+   "e": 1.06,
+   "p": 0.94
+  }
+ ],
+ "heard": "Magneton First Edition",
+ "unclear": [
+  {
+   "w": "First",
+   "s": 0.4,
+   "e": 0.72,
+   "p": 0.44
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 18.9,
+ "match": 1.0,
+ "diff": [],
+ "verdict": "FAIL"
+}

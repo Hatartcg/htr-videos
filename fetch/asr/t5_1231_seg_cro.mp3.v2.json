@@ -1,0 +1,73 @@
+{
+ "file": "t5_1231_seg_cro.mp3",
+ "words": [
+  {
+   "w": "Crobat",
+   "s": 0.0,
+   "e": 0.36,
+   "p": 0.88
+  },
+  {
+   "w": "Crystal",
+   "s": 0.36,
+   "e": 0.68,
+   "p": 0.58
+  },
+  {
+   "w": "means",
+   "s": 0.68,
+   "e": 1.12,
+   "p": 0.57
+  },
+  {
+   "w": "sky",
+   "s": 1.12,
+   "e": 1.36,
+   "p": 0.63
+  },
+  {
+   "w": "ridge.",
+   "s": 1.36,
+   "e": 1.66,
+   "p": 0.56
+  }
+ ],
+ "heard": "Crobat Crystal means sky ridge.",
+ "unclear": [
+  {
+   "w": "Crystal",
+   "s": 0.36,
+   "e": 0.68,
+   "p": 0.58
+  },
+  {
+   "w": "means",
+   "s": 0.68,
+   "e": 1.12,
+   "p": 0.57
+  },
+  {
+   "w": "sky",
+   "s": 1.12,
+   "e": 1.36,
+   "p": 0.63
+  },
+  {
+   "w": "ridge.",
+   "s": 1.36,
+   "e": 1.66,
+   "p": 0.56
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 16.3,
+ "match": 0.44,
+ "diff": [
+  {
+   "op": "replace",
+   "expected": "from Skyridge",
+   "heard": "means sky ridge"
+  }
+ ],
+ "verdict": "FAIL"
+}

@@ -1,0 +1,37 @@
+{
+ "file": "t5_1231_seg_rai.mp3",
+ "words": [
+  {
+   "w": "Raichu",
+   "s": 0.0,
+   "e": 0.5,
+   "p": 0.97
+  },
+  {
+   "w": "First",
+   "s": 0.5,
+   "e": 0.72,
+   "p": 0.4
+  },
+  {
+   "w": "Edition",
+   "s": 0.72,
+   "e": 1.12,
+   "p": 0.94
+  }
+ ],
+ "heard": "Raichu First Edition",
+ "unclear": [
+  {
+   "w": "First",
+   "s": 0.5,
+   "e": 0.72,
+   "p": 0.4
+  }
+ ],
+ "banned": [],
+ "chars_per_sec": 16.1,
+ "match": 1.0,
+ "diff": [],
+ "verdict": "FAIL"
+}
