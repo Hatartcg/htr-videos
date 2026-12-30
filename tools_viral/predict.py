@@ -234,7 +234,7 @@ def predict_cell(fmt, series, post_date, mot_1_3, history, rules, post_hour=None
     kind, slot = kind_of(fmt, series), slot_of(post_hour)
     known = [h for h in history if h["date"] < post_date and not h.get("pending") and (post_date - h["date"]).days <= days]
     sm = lambda rows, prior: (sum(h["fly"] for h in rows) + m * prior) / (len(rows) + m)
-    p = sm(known, 0.35)
+    p = sm(known, rules.get("cell_prior", 0.35))
     same = [h for h in known if kind_of(h["format"], h["series"]) == kind]
     p = sm(same, p)
     cell = [h for h in same if slot_of(h.get("hour")) == slot]
@@ -246,7 +246,7 @@ def predict_cell(fmt, series, post_date, mot_1_3, history, rules, post_hour=None
     tips = []
     if kind == "play":
         ser = [h for h in cell if h["series"] == series]
-        p = min(sm(ser, p), (k + 1) / (n + 2)) if n else p  # never surer than the evidence: 20 of 21 is 91%, not 98%
+        p = (min(sm(ser, p), (k + 1) / (n + 2)) if rules.get("cell_cap", True) else sm(ser, p)) if n else p  # never surer than the evidence: 20 of 21 is 91%, not 98%
         if ser:
             why.append(f"سلسلة «{series}» نفسها: طار {_n(ser)[0]} من {len(ser)}")
         fd = rules.get("fatigue_days", 2)

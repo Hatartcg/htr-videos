@@ -45,6 +45,12 @@ t = {"date": "2026-12-20", "source": "new"}
 assert G.score_trial(t, RULES, 0, T)["fly_probability"] >= 0.70 and not G.score_trial(t, RULES, 0, T)["over_daily_cap"]
 assert G.score_trial(t, RULES, 3, T)["over_daily_cap"]
 assert G.score_trial({**t, "source": "s1"}, RULES, 0, T)["fly_probability"] < 0.70, "a source already copied fails"
+# 30 Dec 2026: a short name with no reel behind it fails ("top10" is top101126; "pricetag1201" has no row)
+K = {"new", "s1", "top101126"}
+assert G.score_trial({**t, "source": "top10"}, RULES, 0, T, known=K)["fly_probability"] == 0.0
+assert G.score_trial({**t, "source": "pricetag1201"}, RULES, 0, T, known=K)["fly_probability"] == 0.0
+assert G.score_trial(t, RULES, 0, T, known=K)["fly_probability"] >= 0.70
+assert "top101126" in G.source_names() and "top10" not in G.source_names()
 # Metricool's own JSON is read as is; stories, other networks and drafts are left out
 raw = {"data": [{"id": 1, "publicationDate": {"dateTime": "2026-12-20T18:30:00"}, "text": "أ\nب", "autoPublish": True,
                  "providers": [{"network": "instagram", "status": "PENDING"}], "instagramData": {"type": "REEL"}},

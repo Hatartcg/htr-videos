@@ -104,9 +104,27 @@ def fresh_sources(rows, top=3):
     return sorted(out, reverse=True)[:top]
 
 
-def score_trial(rec, rules, day_index, rows=None):
-    """A Trial Reel is a copy, so the question is: has this source been copied before, and how many go out that day?"""
+def source_names():
+    """Every play-along of the account under the one short name a copy must use: series + MMDD (hilo1213, top101126)."""
+    import re
+    out = set()
+    for r in csv.DictReader(open(os.path.join(HERE, "calibration.csv"), encoding="utf-8")):
+        m = re.search(r"(\d{4})-(\d\d)-(\d\d)", r["file"])
+        if m and P.kind_of(r["format"], r["series"]) == "play":
+            out.add({"higher-lower": "hilo"}.get(r["series"], r["series"]) + m.group(2) + m.group(3))
+    return out
+
+
+def score_trial(rec, rules, day_index, rows=None, known=None):
+    """A Trial Reel is a copy, so the question is: has this source been copied before, and how many go out that day?
+    30 Dec 2026 (trial-lab): "top10" passed 73% though it is top101126, copied before, and "pricetag1201" passed with no
+    reel behind it. With `known` (the CLI and audit pass source_names()), a name with no row in calibration.csv fails."""
     rows = trial_rows() if rows is None else rows
+    if known is not None and rec.get("source") not in known | {r["source"] for r in rows}:
+        near = sorted(n for n in known if n.startswith((rec.get("source") or "")[:4]))[:4]
+        return {"fly_probability": 0.0, "over_daily_cap": False,
+                "why": [f"المصدر «{rec.get('source')}» ما له صف بريلز الحساب (calibration.csv)، فما نعرف هو أي ريل ولا إذا انسخ قبل"],
+                "to_make_it_fly": ["اكتب اسم المصدر نفسه: السلسلة + الشهر واليوم" + (": " + " · ".join(near) if near else "")]}
     rows = [r for r in rows if r["date"] < rec["date"]]
     m = rules.get("cell_m", 3)
     fly = lambda s: sum(float(r["views"]) >= 1000 for r in s)
@@ -183,7 +201,7 @@ def audit(posts, checks, rules, hist, now=None):
             out.append({**row, "pass": False, "fly_probability": None, "why": ["ما له فحص محفوظ لهالخانة"], "fix": ["افحصه بـ gate.py check --save قبل الجدولة"]})
             continue
         if trial:
-            r = score_trial(c, rules, idx)
+            r = score_trial(c, rules, idx, known=source_names())
             ok, fix = r["fly_probability"] >= rules["fly_p"] and not r["over_daily_cap"], r["to_make_it_fly"]
         else:
             others = [recs[j] for j, q in enumerate(posts) if j != i and recs[j] and q["type"] == "REEL"]
@@ -240,7 +258,7 @@ def main():
         if not A.source: ap.error("a TRIAL_REEL needs --source")
         rec["source"] = A.source
         same = {c["time"] for c in checks if c["date"] == A.date and c.get("type") == "TRIAL_REEL" and c["time"] < A.time}
-        r = score_trial(rec, rules, len(same))
+        r = score_trial(rec, rules, len(same), known=source_names())
         ok, fix = r["fly_probability"] >= rules["fly_p"] and not r["over_daily_cap"], r["to_make_it_fly"]
     else:
         if not (A.format and A.series): ap.error("--format and --series are required")

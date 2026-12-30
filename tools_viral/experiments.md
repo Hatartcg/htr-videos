@@ -867,3 +867,20 @@ Live (saved % before posting, since 29 Nov): 34 checked · 73.5% (25/34) · 22/2
 Slot evidence: before 12:00 30 reels · median 296 · 4 flew · best 1,429 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 56 · median 1,223 · 32 flew.
 Trial Reels: 29 Dec batch — 1 of 10 posted (TR-20261229-01, 11:00, under 24 h); 02–10 are drafts by the owner. Gate had given the copy 20% (source copied before). Nothing to read yet.
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search asks for a yes per call — skipped in an unattended run.
+
+## 2026-12-30 (night) — reel-coach (v26 kept; gate.py fix for Trial-Reel sources SHIPPED; 3 HTR + 2 OH rows, 8 HTR + 13 OH updates)
+Metricool pull 30 Dec 19:35 UTC (IGRE02 is UTC, +3 h). New HTR IG rows: news ep57 29 Dec 10:04 «موظف UPS أخذ ٥٢ باكت…» 282 at ~36 h, 3-s 52.1%, reach 206 — NO reel-checks doc (بدون فحص قبل النشر); guess 29 Dec 18:32 «ثلاث كروت مجموعها فوق $7,000…» 675 at ~28 h, 3-s 44.8% (gate 91%, pending 48 h); heat-check higher-lower 29 Dec 20:34 «Latios نطّ من $1,119 إلى $1,998…» 748 at ~26 h, 3-s 60.8% (gate 91%, pending). Finals: ep56 434 (did not fly, check 3% right), ep55 608, guess jumps 22 Dec 1,418 (7 d), rate10 627 (7 d). 30 Dec: no IG reel in analytics yet (20:30 sealed forecast shows PUBLISHED in the planner).
+OH: 2 new rows (red-hair pixel guess 48, Naruto Mythos 24 packs 43); 86 rows, 0 flyers — 100% means nothing.
+Live (saved % before posting, since 30 Nov): 35 checked · 74.3% (26/35) · 22/22 flyers · FA 9 · 11 posted without a check (+ ep57 29 Dec).
+Walk-forward HTR IG n=111 at 0.70: v26 = 75.7% (84/111) · 14/40 · FA 1.
+| variant (each alone, walk-forward, 0.70) | accuracy | flyers | FA | decision |
+|---|---|---|---|---|
+| baseline v26 | 75.7% | 14/40 | 1 | — |
+| L1 account prior 0.50 instead of 0.35 (`cell_prior`) | 75.7% | 14/40 | 1 | no change — no verdict moves |
+| L2 drop the play-along evidence cap (k+1)/(n+2) (`cell_cap: false`) | 78.4% | 17/40 | 1 | REJECTED by the 14-day rule: the cap shipped 29 Dec in v26; removing it is its reverse. Gains are 3 reels from 2 weeks (top10 26 Nov 0.64→0.73, vs 27 Nov 0.69→0.81, top10 2 Dec 0.68→0.81) — re-test after 12 Jan if it still holds |
+predict.py now reads `cell_prior` and `cell_cap` from the rules (defaults = v26 behaviour, numbers unchanged).
+SHIPPED (not a rule, a gate bug from trial-lab 30 Dec): gate.py TRIAL_REEL check accepted any short name. `--source top10` passed 73% though it is top101126 (copied twice before → 20%), and `pricetag1201` passed with no reel behind it. Now check and audit fail a source with no play-along row in calibration.csv and suggest the real names. test_gate.py: 4 new asserts, all pass.
+Observation (platform signal, sum vs single jump): guess 29 Dec opened on a SUM of three prices → 3-s 44.8%, the lowest evening guess since Nov; heat-check same night opened on one card's jump in a week → 60.8%. One pair only; wait for 3 reels.
+Trial Reels: 29 Dec only TR-01 posted (11:06, top101126 batch 2) → 1 view, reach 1 at ~35 h. No batch 30/31 Dec (repo upload 403). Logged in calibration_trials.csv.
+Slot evidence: before 12:00 31 reels · median 282 · 4 flew · best 1,429. 12–18 h 25 · median 336 · 4 flew. 18 h+ 58 · median 1,184 · 32 flew.
+Meta ads: not reachable read-only — skipped. vidIQ: outlier search not run in an unattended run.
