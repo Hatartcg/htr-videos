@@ -1,1 +1,5 @@
-t5_1231_vo.mp3 | كرت واحد صار بثلاث آلاف وخمسمية دولار وقبل أسبوع بس كان بألفين وثمنمية هذي أكبر خمس قفزات أسعار هالأسبوع ورقم واحد مخفي رقم خمسة Raichu First Edition من ثلاثمية وخمسة عشر لأربعمية وسبعة وسبعين رقم أربعة Crobat Crystal من Skyridge من ميتين وأربعين لأربعمية وسبعين رقم ثلاثة Magneton First Edition من مية وخمسة وثلاثين لثلاثمية وثمانية وستين رقم اثنين Kai'Sa Metal من Riftbound زاد ستمية وستة وسبعين دولار ورقم واحد قفز أكثر منه مين تتوقع اكتبه قبل ما يخلص العد الجواب بأول تعليق تابعنا لايك احفظ الفيديو وعلق ولو بنقطة
+t5_1231_seg_rai.mp3 | Raichu First Edition
+t5_1231_seg_cro.mp3 | Crobat Crystal from Skyridge
+t5_1231_seg_mag.mp3 | Magneton First Edition
+t5_1231_seg_kai.mp3 | Kai Sa Metal from Riftbound
+t5_1231_seg_num.mp3 | زاد ستمية وستة وسبعين دولار
