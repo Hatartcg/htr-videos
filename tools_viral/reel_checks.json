@@ -166,5 +166,19 @@
   "fly_probability": 0.91,
   "passed": true,
   "checked_at": "2026-12-29T10:03Z"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_guess_heist_2027-01-05.mp4",
+  "caption": "حرامية قطعوا الكهرباء عن محل كروت بوكيمون ليلة الكريسماس… كم سرقوا؟ A ولا B ولا C؟",
+  "format": "challenge",
+  "series": "guess",
+  "hook_usd": 300000.0,
+  "mot_1_3": 1.12,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-30T04:57Z"
  }
 ]
