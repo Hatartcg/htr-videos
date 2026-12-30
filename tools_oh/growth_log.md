@@ -101,3 +101,9 @@ Columns: date | followers | +gained/-lost | needed per day to hit 1,000 by 31 De
 - 27 Dec: SD-01 cine 111 views / reach 98 (1 share); ST-30 blur 54. 28 Dec (first hours): decks pick3 27 views (skip 83%), YGO MM sys 25. Saves 0 all week, shares 1.
 - 29 Dec run (Tue → fills Wed 30; 29 Dec already covered): stories 11/15/21 (Sabo teaser, Katakuri vs Kuzan, ST-30 -36% spotlight); 12:00 boxes pick3 «آخر بوكس بالسنة» (Naruto 2nd / YGO MM / IB-07); 18:00 ST-35 Sabo holo (-15%, new voice ~200 credits; ~261k left).
 - Pace honesty: +1 net in 7 days; 31 Dec realistic ≈ 112–114, not 1,000.
+
+2026-12-30 | 113 (Metricool 28 Dec; 29 Dec not synced) | 7 days 22–28 Dec: 111 → 113 (+2 gained 25/28 Dec, -1 26 Dec) | ~296/day (887 to go in 3 days) | best 23–29 Dec: ST-24 Bonney manga 24 Dec 18:00 — 138 views, reach 112; ST-28 Yamato sys 23 Dec 137; ST-33 Kuzan holo 26 Dec 134
+- 29 Dec: ST-36 Kid blur 48 views (skip 42.5%, lowest ever) / Naruto 2nd manga 43 (1 save). 28 Dec: decks pick3 32 (skip 86%), YGO MM sys 40. Shares 1 all week (SD-01), saves 1.
+- 30 Dec run (Wed → fills Thu 31; 30 Dec already covered): 10:00 carousel «ستارتر ديك ولا بوستر بوكس؟»; stories 11/15/21 (Katakuri teaser, Teach vs Kid, YGO MM -11% spotlight); 12:00 ST-33 Kuzan blur «آخر لغز بالسنة»; 18:00 ST-34 Katakuri manga (-15%, new voice ~233 credits; ~260k left).
+- Observation: pick3 reels have the worst 3-s skip (77–86%); blur reveals hold best (42–57%). Recommend replacing pick3 with blur/«هذا ولا هذا» in January.
+- Pace honesty: +2 net in 7 days; 31 Dec realistic ≈ 113–115, not 1,000 (Dec net ≈ +5).
