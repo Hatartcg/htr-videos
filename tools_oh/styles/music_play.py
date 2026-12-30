@@ -65,6 +65,7 @@ P = {
     'blur1224y': dict(bpm=128, DUR=13.0, seed=60, CH=[[57, 60, 64, 69], [53, 57, 60, 65], [50, 53, 57, 62], [52, 56, 59, 64]], BS=[33, 29, 26, 28], cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(1, 3, 0, 2, 3, 1, 2, 0)),  # A minor i-VI-iv-V
     'blur1229k': dict(bpm=140, DUR=13.0, seed=64, CH=[[62, 66, 69, 74], [59, 62, 66, 71], [55, 59, 62, 67], [57, 61, 64, 69]], BS=[38, 35, 31, 33], cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(0, 2, 1, 3, 1, 3, 0, 2)),  # D major I-vi-IV-V
     'pick1230': dict(bpm=130, DUR=13.0, seed=65, CH=[[58, 62, 65, 70], [55, 58, 62, 67], [51, 55, 58, 63], [53, 57, 60, 65]], BS=[34, 31, 27, 29], cuts=[1.4, 2.6, 3.8, 5.0, 8.0, 10.6], ticks=[5.0, 6.0, 7.0], reveal=None, arp=(3, 0, 2, 1, 2, 3, 1, 0)),  # Bb major I-vi-IV-V
+    'blur1231z': dict(bpm=152, DUR=13.0, seed=66, CH=[[59, 62, 66, 71], [55, 59, 62, 67], [62, 66, 69, 74], [57, 61, 64, 69]], BS=[35, 31, 38, 33], cuts=[1.5, 8.5, 10.6], ticks=[1.5, 2.9, 4.3, 5.7, 7.1], reveal=8.5, arp=(2, 0, 3, 1, 0, 2, 1, 3)),  # B minor i-VI-III-VII
 }[KEY]
 globals().update(DUR=P['DUR']); N = int(SR * DUR); rng = np.random.default_rng(P['seed'])
 mus = np.zeros((N, 2)); drm = np.zeros((N, 2)); sfx = np.zeros((N, 2)); kenv = np.zeros(N)

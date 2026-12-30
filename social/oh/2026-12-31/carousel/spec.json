@@ -1,0 +1,9 @@
+[
+{"name": "c1", "kind": "cover", "kicker": "قبل تطلب أول طلب بـ 2027", "title": ["ستارتر ديك ولا بوستر بوكس؟", "وش الفرق؟"], "imgs": ["fetch/oh1203_st34_og.webp", "/home/claude/work/assets/naruto2_box.png", "fetch/oh1201_ygomm_box_crop.png"], "sub": "اسحب وشوف"},
+{"name": "c2", "kind": "info", "num": 1, "head": "الستارتر ديك = تلعب على طول", "en": "STARTER DECK ST-34", "img": "fetch/oh1203_st34_og.webp", "lines": ["ديك جاهز للعب مباشرة", "51 كرت مع الليدر", "10 كروت DON", "بلاي شيت وباك بوستر"], "foot": "مناسب للبداية أو لتقوية تشكيلتك"},
+{"name": "c3", "kind": "info", "num": 2, "head": "البوستر بوكس = مفاجآت", "en": "NARUTO MYTHOS BOX 2ND", "img": "/home/claude/work/assets/naruto2_box.png", "lines": ["24 باك في البوكس", "درجات ندرة متعددة", "فرص سيكرت رير وبارالل"], "foot": "الكمية محدودة جدا"},
+{"name": "c4", "kind": "info", "num": 3, "head": "بوكس الندرة العالية", "en": "YU-GI-OH! MAGNIFICENT MONSTERS", "img": "fetch/oh1201_ygomm_box_crop.png", "lines": ["3 باكات بالبوكس", "كل باك فيه 5 ألترا رير", "و3 سيكرت رير إضافية", "18 بطاقة إجمالا"], "foot": "عليه خصم الحين"},
+{"name": "c5", "kind": "info", "num": 4, "head": "للجامعين", "en": "ONE PIECE ILLUSTRATION BOX 07", "img": "/home/claude/work/assets/ib07_box.png", "lines": ["كروت بروموشن", "برسمة خاصة لرايلي وشاكي", "مع باكات بوستر"], "foot": "إصدار رسمي من Bandai"},
+{"name": "c6", "kind": "info", "num": 5, "head": "وش يناسبك؟", "en": "QUICK PICK", "lines": ["تبي تلعب الليلة: ستارتر ديك", "تحب الفتح والسحبات: بوستر بوكس", "تجمع الرسمات: بوكس خاص"], "foot": "الكروت داخل الباكات عشوائية"},
+{"name": "c7", "kind": "cta", "title": "أنت من أي فريق؟", "lines": ["علّق: ديك ولا بوكس", "احفظه وأرسله لخويك اللي محتار", "الطلب من otakkuhaveen.com"], "imgs": ["fetch/oh1203_st34_og.webp", "/home/claude/work/assets/naruto2_box.png", "fetch/oh1201_ygomm_box_crop.png"]}
+]
