@@ -1,4 +1,5 @@
-Thu Dec 31 04:27:04 UTC 2026
+Thu Dec 31 04:35:12 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1231_final_twins_tail.mp3 PASS match 0.89 cps 12.0 unclear [] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'اشتركوه'}]
-cm1231_final_twins_mid.mp3 FAIL match 0.77 cps 3.9 unclear [('and', np.float64(0.06)), ('how', np.float64(0.26)), ('how', np.float64(0.71))] banned [] diff [{'op': 'insert', 'expected': '', 'heard': 'and'}, {'op': 'delete', 'expected': 'tell me', 'heard': ''}]
+cm1231_final_twins_cta.mp3 FAIL match 0.83 cps 8.5 unclear [('كم', np.float64(0.47)), ('من', np.float64(0.76)), ('اشترك', np.float64(0.55)), ('هتر', np.float64(0.71)), ('اشتركوا', np.float64(0.7))] banned [] diff [{'op': 'replace', 'expected': 'كمل', 'heard': 'كم من'}, {'op': 'insert', 'expected': '', 'heard': 'اشترك'}, {'op': 'insert', 'expected': '', 'heard': 'اشتركوه'}, {'op': 'insert', 'expected': '', 'heard': 'وزوروه'}]
+cm1231_final_twins_head.mp3 FAIL match 0.47 cps 11.6 unclear [('How', np.float64(0.42)), ('is', np.float64(0.28)), ('possible?', np.float64(0.43))] banned [] diff [{'op': 'replace', 'expected': 'how', 'heard': 'How'}, {'op': 'delete', 'expected': 'possible how how', 'heard': ''}, {'op': 'insert', 'expected': '', 'heard': 'How How is possible'}]
+cm1231_final_twins_mid.mp3 FAIL match 0.5 cps 7.4 unclear [('How', np.float64(0.11))] banned [] diff [{'op': 'replace', 'expected': 'how', 'heard': 'How'}, {'op': 'delete', 'expected': 'how come', 'heard': ''}]

@@ -2,75 +2,45 @@
  "file": "cm1231_final_twins_mid.mp3",
  "words": [
   {
-   "w": "and",
-   "s": 0.0,
-   "e": 1.52,
-   "p": 0.06
+   "w": "How",
+   "s": 5.46,
+   "e": 6.22,
+   "p": 0.11
   },
   {
-   "w": "how",
-   "s": 1.52,
-   "e": 2.04,
-   "p": 0.26
+   "w": "come,",
+   "s": 6.22,
+   "e": 6.98,
+   "p": 0.94
   },
   {
-   "w": "come",
-   "s": 2.04,
-   "e": 3.48,
+   "w": "guys?",
+   "s": 7.28,
+   "e": 7.52,
    "p": 0.97
-  },
-  {
-   "w": "guys",
-   "s": 3.48,
-   "e": 4.04,
-   "p": 0.93
-  },
-  {
-   "w": "how",
-   "s": 4.04,
-   "e": 4.92,
-   "p": 0.71
-  },
-  {
-   "w": "come",
-   "s": 4.92,
-   "e": 5.4,
-   "p": 0.99
   }
  ],
- "heard": "and how come guys how come",
+ "heard": "How come, guys?",
  "unclear": [
   {
-   "w": "and",
-   "s": 0.0,
-   "e": 1.52,
-   "p": 0.06
-  },
-  {
-   "w": "how",
-   "s": 1.52,
-   "e": 2.04,
-   "p": 0.26
-  },
-  {
-   "w": "how",
-   "s": 4.04,
-   "e": 4.92,
-   "p": 0.71
+   "w": "How",
+   "s": 5.46,
+   "e": 6.22,
+   "p": 0.11
   }
  ],
  "banned": [],
- "chars_per_sec": 3.9,
- "match": 0.77,
+ "chars_per_sec": 7.4,
+ "match": 0.5,
  "diff": [
   {
-   "op": "insert",
-   "expected": "",
-   "heard": "and"
+   "op": "replace",
+   "expected": "how",
+   "heard": "How"
   },
   {
    "op": "delete",
-   "expected": "tell me",
+   "expected": "how come",
    "heard": ""
   }
  ],
