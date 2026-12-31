@@ -1,0 +1,90 @@
+{
+ "source": "سعر السوق في TCGplayer · 30 ديسمبر 2026",
+ "hook1": "Lugia أغلى ولا أرخص؟",
+ "hook_en": "",
+ "face": {
+  "src": "/home/claude/htr-videos/fetch/sw/cm1223d_00.mp4",
+  "s0": 0,
+  "y0": 70
+ },
+ "audio": "/home/claude/gp/mix_hilo.wav",
+ "rounds": [
+  {
+   "game": "بوكيمون",
+   "img_a": "/home/claude/htr-videos/fetch/cha0102_106999.jpg",
+   "name_a": "CHARIZARD · BASE SET",
+   "price_a": "$1,633",
+   "img_b": "/home/claude/htr-videos/fetch/cha0102_86903.jpg",
+   "name_b": "LUGIA · NEO GENESIS 1ST"
+  },
+  {
+   "game": "يوغي أوو",
+   "img_a": "/home/claude/htr-videos/fetch/cha0102_21954.jpg",
+   "name_a": "EXODIA · LOB 1ST",
+   "price_a": "$673",
+   "img_b": "/home/claude/htr-videos/fetch/cha0102_58618.jpg",
+   "name_b": "SHINING FLARE WINGMAN"
+  },
+  {
+   "game": "لوركانا",
+   "img_a": "/home/claude/htr-videos/fetch/cha0102_690216.jpg",
+   "name_a": "BUZZ LIGHTYEAR · ICONIC",
+   "price_a": "$1,739",
+   "img_b": "/home/claude/htr-videos/fetch/cha0102_651106.jpg",
+   "name_b": "MINNIE MOUSE · ICONIC"
+  }
+ ],
+ "end_lines": [
+  [
+   "الجواب بأول تعليق!",
+   [
+    224,
+    54,
+    122
+   ],
+   1260,
+   0.0
+  ],
+  [
+   "أرسله لخويك اللي يقول الكروت القديمة أغلى",
+   [
+    16,
+    30,
+    56
+   ],
+   1380,
+   0.4
+  ],
+  [
+   "تابعنا • لايك • احفظ • علّق ولو بنقطة",
+   [
+    22,
+    170,
+    96
+   ],
+   1500,
+   0.8
+  ]
+ ],
+ "timing": {
+  "q": [
+   {
+    "in": 5.333333333333333,
+    "b": 10.3,
+    "cd": 14.066666666666666
+   },
+   {
+    "in": 17.4,
+    "b": 21.766666666666666,
+    "cd": 25.233333333333334
+   },
+   {
+    "in": 28.6,
+    "b": 32.9,
+    "cd": 34.93333333333333
+   }
+  ],
+  "end": 38.266666666666666
+ },
+ "dur": 47.53333333333333
+}
