@@ -884,3 +884,23 @@ Observation (platform signal, sum vs single jump): guess 29 Dec opened on a SUM 
 Trial Reels: 29 Dec only TR-01 posted (11:06, top101126 batch 2) → 1 view, reach 1 at ~35 h. No batch 30/31 Dec (repo upload 403). Logged in calibration_trials.csv.
 Slot evidence: before 12:00 31 reels · median 282 · 4 flew · best 1,429. 12–18 h 25 · median 336 · 4 flew. 18 h+ 58 · median 1,184 · 32 flew.
 Meta ads: not reachable read-only — skipped. vidIQ: outlier search not run in an unattended run.
+
+## 2026-12-31 (night) — reel-coach (v26 kept; no new rule; 1 HTR row + 47 updates, 2 OH rows + 8 updates, 3 platform reference rows)
+Metricool pull 31 Dec 19:35 UTC (IGRE02 is UTC, +3 h). 48-h reads: guess 29 Dec 18:32 «ثلاث كروت مجموعها فوق $7,000…» 675 -> 1,260 (FLEW on day 2, 3-s 50.1%, reach 1,053, 1 send, 5 saves, 3 comments) and heat-check 29 Dec 20:34 «Latios نطّ من $1,119 إلى $1,998…» 748 -> 1,261 (FLEW on day 2, 3-s 61.3%, reach 1,073, 0 sends, 1 save) — gate 91% RIGHT on both. ep57 29 Dec final 310 (did not fly, بدون فحص قبل النشر). New row: sealed forecast 30 Dec 20:31 «بوكس بوكيمون واحد صار بسعر سيارة…» 332 at ~26 h, 3-s 47.0%, reach 253, 1 send, 0 saves — gate 91%, pending 48 h, very likely the first false alarm of v26 live. 30 Dec had no 10:00 news and no 18:30 reel (vs checked 94% not posted).
+OH: 2 new rows (Naruto last box pick 30 Dec 12:11 = 47; Sabo offer 18:06 = 37); 88 rows, 0 flyers — 100% means nothing.
+Walk-forward HTR IG n=114 at 0.70: v26 = 76.3% (87/114) · 16/42 · FA 1 (was 75.7% · 14/40 — the two 29 Dec flyers were caught).
+| variant (each alone, walk-forward, 0.70) | accuracy | flyers | FA | decision |
+|---|---|---|---|---|
+| baseline v26 | 76.3% | 16/42 | 1 | — |
+| M1 cell_days 30 (45 now) | 78.1% | 18/42 | 1 | REJECTED — the 2 gains are both 2 Dec (guess 0.67→0.75, top10 0.68→0.75): one week, 2 reels; log-loss over all rows worse (0.4634 → 0.4645) |
+| M1' cell_days 60 | 76.3% | 16/42 | 1 | no change |
+| M2 platform signal "hook clarity": play-along whose first line is a statement, not a question the viewer answers, x0.75 | 73.7% | 13/42 | 1 | REJECTED — loses 3 flyers (guess 18 Dec, vs 19 Dec, heat-check 29 Dec all opened on a statement and flew) |
+| M2' same x0.85 | 76.3% | 16/42 | 1 | no change, Brier worse (0.1411 → 0.1457) |
+| M3 fatigue_days 3 / 1 | 74.6% / 76.3% | 14 / 16 | 1 / 1 | REJECTED / no change |
+| M4 modest_usd 500 / 1000 | 75.4% / 75.4% | 16 / 15 | 2 / 1 | REJECTED |
+Observation (sum vs single jump, 30 Dec): closed — the sum opener (guess 29 Dec) also flew on day 2.
+Observation (sealed opener, 1 reel): sealed flyers 12 Dec (1,651) and 20 Dec (1,513) opened on the OLD low price as a question («لو اشتريتها بـ 144 دولار؟»); 30 Dec opened on «صار بسعر سيارة» with no number → 332. Public outliers agree (platform_refs.csv: Sylveon box '2013: $20' 123K, box tag '2021: $120' 206K). One reel against: wait for 3.
+Live (saved % before posting, since 1 Dec): 37 checked · 75.7% (28/37) · 24/24 flyers · FA 9 · 11 posted without a check (all morning news). Gate 70%: 33 scored 70%+, 9 did not fly. Pending: sealed 30 Dec 91% -> 332.
+Slot evidence: before 12:00 31 reels · median 310 · 4 flew · best 1,439 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 59 · median 1,251 · 34 flew.
+Trial Reels: no batch 30–31 Dec (lab push 403 again on 31 Dec). TR-20261229-01 at 48 h: 1 view, reach 1 (written to trial-lab).
+vidIQ: outlier search run (5 credits, balance 1,509): 3 rows added to platform_refs.csv. Meta ads: not reachable read-only — skipped.
