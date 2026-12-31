@@ -1,3 +1,4 @@
-Thu Dec 31 04:19:03 UTC 2026
+Thu Dec 31 04:27:04 UTC 2026
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cm1231_final_twins.mp3 FAIL match None cps 7.3 unclear [('كيف', np.float64(0.66)), ('يمكن', np.float64(0.64)), ('أن', np.float64(0.21)), ('يكون', np.float64(0.59)), ('هذا', np.float64(0.74)), ('ممكن؟', np.float64(0.47)), ('كيف؟', np.float64(0.66)), ('يمكن؟', np.float64(0.73)), ('يا', np.float64(0.47))] banned [] diff None
+cm1231_final_twins_tail.mp3 PASS match 0.89 cps 12.0 unclear [] banned [] diff [{'op': 'replace', 'expected': 'هتر', 'heard': 'اشتركوه'}]
+cm1231_final_twins_mid.mp3 FAIL match 0.77 cps 3.9 unclear [('and', np.float64(0.06)), ('how', np.float64(0.26)), ('how', np.float64(0.71))] banned [] diff [{'op': 'insert', 'expected': '', 'heard': 'and'}, {'op': 'delete', 'expected': 'tell me', 'heard': ''}]
