@@ -170,20 +170,6 @@
  },
  {
   "date": "2027-01-01",
-  "time": "18:30",
-  "type": "REEL",
-  "file": "videos/challenges/vs_2027-01-01.mp4",
-  "caption": "Rayquaza ولا Giratina؟ واحد منهم فوق $1,000! 🤔",
-  "format": "challenge",
-  "series": "vs",
-  "hook_usd": 1000.0,
-  "mot_1_3": 0.635,
-  "fly_probability": 0.91,
-  "passed": true,
-  "checked_at": "2026-12-31T04:45Z"
- },
- {
-  "date": "2027-01-01",
   "time": "20:30",
   "type": "REEL",
   "file": "reels/htr_piece_guess_2027-01-01.mp4",
@@ -194,20 +180,6 @@
   "fly_probability": 0.91,
   "passed": true,
   "checked_at": "2026-12-29T10:03Z"
- },
- {
-  "date": "2027-01-02",
-  "time": "18:30",
-  "type": "REEL",
-  "file": "videos/challenges/hilo_2027-01-02.mp4",
-  "caption": "Charizard بـ $1,633… وLugia؟ أغلى ولا أرخص؟ 🤔",
-  "format": "challenge",
-  "series": "higher-lower",
-  "hook_usd": 1633.0,
-  "mot_1_3": 0.002,
-  "fly_probability": 0.91,
-  "passed": true,
-  "checked_at": "2026-12-31T05:04Z"
  },
  {
   "date": "2027-01-05",
@@ -222,5 +194,47 @@
   "fly_probability": 0.91,
   "passed": true,
   "checked_at": "2026-12-30T04:57Z"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_twins_2027-01-06.mp4",
+  "caption": "لقيت الفرق بين الكرتين؟ 👀 عندك ٥ ثواني.. والجواب يصدم 😂",
+  "format": "challenge",
+  "series": "spot",
+  "opener": "react",
+  "mot_1_3": 0.587,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-31T05:01Z"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "18:30",
+  "type": "REEL",
+  "file": "videos/challenges/vs_2027-01-01.mp4",
+  "caption": "Rayquaza ولا Giratina؟ واحد منهم فوق $1,000! 🤔",
+  "format": "challenge",
+  "series": "vs",
+  "hook_usd": 1000.0,
+  "mot_1_3": 0.635,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-31T04:45Z"
+ },
+ {
+  "date": "2027-01-02",
+  "time": "18:30",
+  "type": "REEL",
+  "file": "videos/challenges/hilo_2027-01-02.mp4",
+  "caption": "Charizard بـ $1,633… وLugia؟ أغلى ولا أرخص؟ 🤔",
+  "format": "challenge",
+  "series": "higher-lower",
+  "hook_usd": 1633.0,
+  "mot_1_3": 0.002,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-31T05:04Z"
  }
 ]
