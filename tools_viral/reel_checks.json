@@ -194,5 +194,19 @@
   "fly_probability": 0.91,
   "passed": true,
   "checked_at": "2026-12-30T04:57Z"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "20:30",
+  "type": "REEL",
+  "file": "reels/htr_stream_twins_2027-01-06.mp4",
+  "caption": "لقيت الفرق بين الكرتين؟ 👀 عندك ٥ ثواني.. والجواب يصدم 😂",
+  "format": "challenge",
+  "series": "spot",
+  "opener": "react",
+  "mot_1_3": 0.587,
+  "fly_probability": 0.91,
+  "passed": true,
+  "checked_at": "2026-12-31T05:01Z"
  }
 ]
