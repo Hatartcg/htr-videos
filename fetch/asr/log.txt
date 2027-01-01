@@ -1,4 +1,3 @@
-Thu Dec 31 05:19:43 UTC 2026
+Fri Jan  1 03:00:48 UTC 2027
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-cha0102_names.mp3 FAIL match 0.69 cps 18.2 unclear [('Eulogia?', np.float64(0.7)), ('from', np.float64(0.52))] banned [] diff [{'op': 'replace', 'expected': 'Lugia', 'heard': 'Eulogia'}, {'op': 'replace', 'expected': 'Base Set Lugia First Edition', 'heard': 'the base set Eulogia the first edition from'}]
-cha0102_buzzprice.mp3 FAIL match 1.0 cps 12.8 unclear [('بألف', np.float64(0.62)), ('وسبعمية', np.float64(0.77))] banned [] diff []
+ny27_t1.mp3 FAIL match 0.86 cps 9.7 unclear [('2026', np.float64(0.67)), ('اول', np.float64(0.77)), ('الولية', np.float64(0.69)), ('لنا', np.float64(0.75))] banned [] diff [{'op': 'replace', 'expected': 'الفين وسته وعشرين', 'heard': '2026'}, {'op': 'replace', 'expected': 'الفين وسبعه وعشرين', 'heard': '2027'}, {'op': 'replace', 'expected': 'للاعبين', 'heard': 'لللاعبين'}, {'op': 'replace', 'expected': 'العليه', 'heard': 'الوليه'}, {'op': 'replace', 'expected': 'بتفتحه', 'heard': 'بتفتحهه'}]
