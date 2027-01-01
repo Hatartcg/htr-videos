@@ -904,3 +904,20 @@ Live (saved % before posting, since 1 Dec): 37 checked · 75.7% (28/37) · 24/24
 Slot evidence: before 12:00 31 reels · median 310 · 4 flew · best 1,439 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 59 · median 1,251 · 34 flew.
 Trial Reels: no batch 30–31 Dec (lab push 403 again on 31 Dec). TR-20261229-01 at 48 h: 1 view, reach 1 (written to trial-lab).
 vidIQ: outlier search run (5 credits, balance 1,509): 3 rows added to platform_refs.csv. Meta ads: not reachable read-only — skipped.
+
+## 2027-01-01 (night) — reel-coach (v26 kept; no new rule; live_accuracy.py argument fix SHIPPED; 1 HTR row + 7 updates, 2 OH rows + 2 updates)
+Metricool pull 1 Jan 2027 19:30 UTC (IGRE02 is UTC, +3 h). 48-h read: sealed forecast 30 Dec 20:31 «بوكس بوكيمون واحد صار بسعر سيارة…» 332 at 26 h -> 1,228 (FLEW on day 2, 3-s 48.9%, reach 1,071, 2 sends) — gate 91% RIGHT, not a false alarm. 7-day finals: guess 29 Dec 1,269, heat-check 29 Dec 1,276, ep54 239. New row: top10 Hyperia City 31 Dec 20:35 «سندريلا بـ936 دولار، وهي مو رقم ١…» 251 at ~26 h, 3-s 52.8%, reach 135, avg watch 4.9 s (lowest avg watch of any evening play-along), 0 sends, 0 saves — gate 91%, pending 48 h; posted on New Year's Eve. 31 Dec had no 10:00 news and no 18:30 reel (top5 Kai'Sa checked 77%, not posted). 1 Jan vs 18:30 and piece-guess 20:30 are under 24 h: read tomorrow.
+OH: 2 new rows (last puzzle 31 Dec 12:11 = 28, 3-s 53.8%; Katakuri 18:14 = 12, 3-s 18.2%); 90 rows, 0 flyers — 100% means nothing.
+Live (saved % before posting, last 30 days since 2 Dec): 35 checked · 77.1% (27/35) · 24/24 flyers · FA 8 · 11 posted without a check (all morning news). Gate 70%: 32 scored 70%+, 8 did not fly (3 news, 5 streams, all 11–22 Dec). Pending: top10 31 Dec 91% -> 251.
+Walk-forward HTR IG n=115 at 0.70: v26 = 76.5% (88/115) · 17/43 · FA 1 · Brier 0.1399 (was 76.3% · 16/42 — the sealed flyer was caught).
+| variant (each alone, walk-forward, 0.70) | accuracy | flyers | FA | Brier | decision |
+|---|---|---|---|---|---|
+| baseline v26 | 76.5% | 17/43 | 1 | 0.1399 | — |
+| N1 evening cell split 18–19 h / 20 h+ (four time slots) | 74.8% | 15/43 | 1 | 0.1436 | REJECTED — loses vs 1 Dec and sealed 12 Dec; the thinner cells pull evening play-alongs under 70% |
+| N7 evidence cap (k+1)/(n+2) on every kind's cell, not only play-alongs | 76.5% | 16/43 | 0 | 0.1383 | REJECTED — removes the stream-diary 21 Dec false alarm but also holds back the stream-reactsplit 20 Dec flyer; 2 reels, one week; flyers go down |
+SHIPPED (not a rule, a tool bug): live_accuracy.py read "--help" (or any non-date) as the start date and printed every row ever as "since --help" (49 checked · 79.6%), a number that looks like the live figure but is not. Now -h/--help prints usage and a non-date stops with a message. Numbers for valid calls unchanged; test_gate.py ok.
+Observation closed (sealed opener, 31 Dec): the sealed reel that opened on a statement with no number ALSO flew on day 2 (1,228). The observation had one reel and now has none: dropped.
+Observation (New Year's Eve, 1 reel): top10 31 Dec had avg watch 4.9 s and reach 135 at 26 h, far under every evening play-along since Nov. Holiday night, one reel: no rule; read it at 48 h.
+Slot evidence: before 12:00 31 reels · median 316 · 4 flew · best 1,439 (17 Dec). 12–18 h 25 · median 336 · 4 flew. 18 h+ 60 · median 1,240 · 35 flew.
+Trial Reels: no new batch since 29 Dec (only TR-01 posted; 1 view, reach 1). Nothing new to read.
+Meta ads: not reachable read-only — skipped. vidIQ outlier search not run this time (3 refs added 31 Dec).

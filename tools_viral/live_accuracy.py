@@ -73,11 +73,16 @@ def slots(profile_path):
 if __name__ == "__main__":
     import datetime as _dt
     # 12 Dec 2026: the owner's report counts the LAST 30 DAYS by default (pass a date to change it, "all" for everything)
-    if len(sys.argv) < 2:  # 17 Dec 2026: print usage instead of an IndexError
+    if len(sys.argv) < 2 or any(a in ("-h", "--help") for a in sys.argv[1:]):  # 17 Dec 2026 / 1 Jan 2027: "--help" was read as a date and printed every row ever as "since --help"
         sys.exit("usage: python3 tools_viral/live_accuracy.py tools_viral/profiles/instagram.json [since YYYY-MM-DD | all]")
     if len(sys.argv) > 3 and sys.argv[2] == "since":  # 20 Dec 2026: "since 2026-11-20" was read as the date "since" (0 rows, silently)
         del sys.argv[2]
     since = sys.argv[2] if len(sys.argv) > 2 else (_dt.date.today() - _dt.timedelta(days=30)).isoformat()
+    if since != "all":
+        try:
+            _dt.date.fromisoformat(since)
+        except ValueError:
+            sys.exit(f"'{since}' is not a date: use YYYY-MM-DD or all")
     R = live(sys.argv[1], None if since == "all" else since)
     print(f"window: {'all rows' if since == 'all' else 'posted since ' + since}")
     print(f"live: {R['n']} checked reels · accuracy {R['accuracy']:.1%} · flyers caught {R['caught']}/{R['flyers']} · "
